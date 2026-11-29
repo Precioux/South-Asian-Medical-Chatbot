@@ -1,0 +1,74 @@
+{
+ "BGE-M3|en": {
+  "section@1": 0.8849799489609916,
+  "section@2": 0.957710535909588,
+  "section@3": 0.9742982136347065,
+  "answer@1|section": 0.8341232227488151,
+  "answer@2|section": 0.9006562158220927,
+  "overall_top3sections_then_answer@1": 0.812684765875395,
+  "overall_top3sections_then_answer@2": 0.8775077421744595
+ },
+ "BGE-M3|km": {
+  "section@1": 0.8470652570178636,
+  "section@2": 0.9152387896463726,
+  "section@3": 0.9355632519139628,
+  "answer@1|section": 0.7852716004374772,
+  "answer@2|section": 0.8681188479766678,
+  "overall_top3sections_then_answer@1": 0.7346712521409683,
+  "overall_top3sections_then_answer@2": 0.8121800924608545
+ },
+ "BGE-M3|lo": {
+  "section@1": 0.8704885162231134,
+  "section@2": 0.9415785636164783,
+  "section@3": 0.9619941669704702,
+  "answer@1|section": 0.7961173897192855,
+  "answer@2|section": 0.8714910681735326,
+  "overall_top3sections_then_answer@1": 0.7658602851337093,
+  "overall_top3sections_then_answer@2": 0.8383693241498028
+ },
+ "BGE-M3|vi": {
+  "section@1": 0.8954611738971928,
+  "section@2": 0.9597156398104265,
+  "section@3": 0.9739336492890995,
+  "answer@1|section": 0.8480678089682829,
+  "answer@2|section": 0.918702150929639,
+  "overall_top3sections_then_answer@1": 0.8259617760330907,
+  "overall_top3sections_then_answer@2": 0.8947549384646485
+ },
+ "SEA-LION-Embed-300M|en": {
+  "section@1": 0.8696682464454977,
+  "section@2": 0.951148377688662,
+  "section@3": 0.966824644549763,
+  "answer@1|section": 0.8155304411228582,
+  "answer@2|section": 0.8868939117754283,
+  "overall_top3sections_then_answer@1": 0.7884749288581189,
+  "overall_top3sections_then_answer@2": 0.8574708910056273
+ },
+ "SEA-LION-Embed-300M|km": {
+  "section@1": 0.8263762304046665,
+  "section@2": 0.9005650747356908,
+  "section@3": 0.9250820269777615,
+  "answer@1|section": 0.769321910317171,
+  "answer@2|section": 0.8563616478308421,
+  "overall_top3sections_then_answer@1": 0.7116858721946122,
+  "overall_top3sections_then_answer@2": 0.7922047690013714
+ },
+ "SEA-LION-Embed-300M|lo": {
+  "section@1": 0.8515311702515495,
+  "section@2": 0.9274516952242071,
+  "section@3": 0.950419248997448,
+  "answer@1|section": 0.7694130514035727,
+  "answer@2|section": 0.8569996354356544,
+  "overall_top3sections_then_answer@1": 0.7312649744838184,
+  "overall_top3sections_then_answer@2": 0.8145089499018414
+ },
+ "SEA-LION-Embed-300M|vi": {
+  "section@1": 0.8810608822457163,
+  "section@2": 0.9515129420342691,
+  "section@3": 0.9681917608457893,
+  "answer@1|section": 0.8307510025519504,
+  "answer@2|section": 0.9108640174990886,
+  "overall_top3sections_then_answer@1": 0.8043262759851777,
+  "overall_top3sections_then_answer@2": 0.8818910369935125
+ }
+}

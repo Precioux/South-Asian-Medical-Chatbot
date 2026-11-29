@@ -1,0 +1,2179 @@
+{
+ "chunks": 1626,
+ "stats": {
+  "km": {
+   "chunks": 1626,
+   "ok": 1529,
+   "attempt_greedy": 1544,
+   "attempt_sample3": 15,
+   "attempt_sample1": 45,
+   "fail_drugs": 45,
+   "fail_script": 18,
+   "fail_numbers": 9,
+   "fail_too_short": 2,
+   "fail_units": 25,
+   "attempt_sample2": 22,
+   "fail_added_content": 9,
+   "fail_negation": 1
+  },
+  "lo": {
+   "chunks": 1626,
+   "ok": 1530,
+   "attempt_greedy": 1587,
+   "fail_script": 42,
+   "attempt_sample2": 12,
+   "attempt_sample1": 21,
+   "fail_numbers": 15,
+   "fail_units": 9,
+   "attempt_sample3": 6,
+   "fail_added_content": 9,
+   "fail_drugs": 22,
+   "fail_negation": 1,
+   "fail_foreign_script": 1
+  },
+  "vi": {
+   "chunks": 1626,
+   "ok": 1555,
+   "attempt_greedy": 1604,
+   "fail_script": 44,
+   "fail_numbers": 23,
+   "attempt_sample2": 5,
+   "attempt_sample3": 4,
+   "attempt_sample1": 13,
+   "fail_added_content": 4,
+   "fail_drugs": 1,
+   "fail_too_short": 1
+  }
+ },
+ "flagged": [
+  {
+   "chunk_id": "s01_assessment_the_patients_in_emergency_roo_0045",
+   "lang": "km",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. I §1 Assessment the Patients in Emergency Room, pp. 15–16"
+  },
+  {
+   "chunk_id": "s02_oxygen_therapy_and_respiratory_supports_0001",
+   "lang": "lo",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §2 Oxygen Therapy and Respiratory Supports, p. 17"
+  },
+  {
+   "chunk_id": "s02_oxygen_therapy_and_respiratory_supports_0001",
+   "lang": "vi",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §2 Oxygen Therapy and Respiratory Supports, p. 17"
+  },
+  {
+   "chunk_id": "s02_oxygen_therapy_and_respiratory_supports_0007",
+   "lang": "km",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §2 Oxygen Therapy and Respiratory Supports, p. 18"
+  },
+  {
+   "chunk_id": "s02_oxygen_therapy_and_respiratory_supports_0007",
+   "lang": "lo",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §2 Oxygen Therapy and Respiratory Supports, p. 18"
+  },
+  {
+   "chunk_id": "s02_oxygen_therapy_and_respiratory_supports_0007",
+   "lang": "vi",
+   "fails": [
+    "numbers"
+   ],
+   "citation": "Ch. I §2 Oxygen Therapy and Respiratory Supports, p. 18"
+  },
+  {
+   "chunk_id": "s02_oxygen_therapy_and_respiratory_supports_0016",
+   "lang": "km",
+   "fails": [
+    "numbers"
+   ],
+   "citation": "Ch. I §2 Oxygen Therapy and Respiratory Supports, p. 20"
+  },
+  {
+   "chunk_id": "s02_oxygen_therapy_and_respiratory_supports_0016",
+   "lang": "lo",
+   "fails": [
+    "numbers"
+   ],
+   "citation": "Ch. I §2 Oxygen Therapy and Respiratory Supports, p. 20"
+  },
+  {
+   "chunk_id": "s02_oxygen_therapy_and_respiratory_supports_0016",
+   "lang": "vi",
+   "fails": [
+    "numbers"
+   ],
+   "citation": "Ch. I §2 Oxygen Therapy and Respiratory Supports, p. 20"
+  },
+  {
+   "chunk_id": "s02_oxygen_therapy_and_respiratory_supports_0020",
+   "lang": "km",
+   "fails": [
+    "numbers"
+   ],
+   "citation": "Ch. I §2 Oxygen Therapy and Respiratory Supports, p. 21"
+  },
+  {
+   "chunk_id": "s02_oxygen_therapy_and_respiratory_supports_0020",
+   "lang": "lo",
+   "fails": [
+    "numbers"
+   ],
+   "citation": "Ch. I §2 Oxygen Therapy and Respiratory Supports, p. 21"
+  },
+  {
+   "chunk_id": "s02_oxygen_therapy_and_respiratory_supports_0020",
+   "lang": "vi",
+   "fails": [
+    "numbers"
+   ],
+   "citation": "Ch. I §2 Oxygen Therapy and Respiratory Supports, p. 21"
+  },
+  {
+   "chunk_id": "s02_oxygen_therapy_and_respiratory_supports_0026",
+   "lang": "vi",
+   "fails": [
+    "numbers"
+   ],
+   "citation": "Ch. I §2 Oxygen Therapy and Respiratory Supports, p. 24"
+  },
+  {
+   "chunk_id": "s02_oxygen_therapy_and_respiratory_supports_0029",
+   "lang": "lo",
+   "fails": [
+    "numbers"
+   ],
+   "citation": "Ch. I §2 Oxygen Therapy and Respiratory Supports, p. 26"
+  },
+  {
+   "chunk_id": "s03_early_warning_score_in_hospital_0001",
+   "lang": "lo",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §3 Early Warning Score in Hospital, p. 29"
+  },
+  {
+   "chunk_id": "s03_early_warning_score_in_hospital_0001",
+   "lang": "vi",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §3 Early Warning Score in Hospital, p. 29"
+  },
+  {
+   "chunk_id": "s03_early_warning_score_in_hospital_0008",
+   "lang": "km",
+   "fails": [
+    "numbers"
+   ],
+   "citation": "Ch. I §3 Early Warning Score in Hospital, p. 30"
+  },
+  {
+   "chunk_id": "s03_early_warning_score_in_hospital_0008",
+   "lang": "lo",
+   "fails": [
+    "numbers"
+   ],
+   "citation": "Ch. I §3 Early Warning Score in Hospital, p. 30"
+  },
+  {
+   "chunk_id": "s03_early_warning_score_in_hospital_0014",
+   "lang": "km",
+   "fails": [
+    "too_short"
+   ],
+   "citation": "Ch. I §3 Early Warning Score in Hospital, p. 31"
+  },
+  {
+   "chunk_id": "s03_early_warning_score_in_hospital_0015",
+   "lang": "km",
+   "fails": [
+    "too_short"
+   ],
+   "citation": "Ch. I §3 Early Warning Score in Hospital, p. 31"
+  },
+  {
+   "chunk_id": "s04_shock_0001",
+   "lang": "vi",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §4 Shock, p. 36"
+  },
+  {
+   "chunk_id": "s04_shock_0004",
+   "lang": "km",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §4 Shock, p. 36"
+  },
+  {
+   "chunk_id": "s04_shock_0007",
+   "lang": "km",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §4 Shock, p. 37"
+  },
+  {
+   "chunk_id": "s04_shock_0007",
+   "lang": "lo",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §4 Shock, p. 37"
+  },
+  {
+   "chunk_id": "s04_shock_0031",
+   "lang": "km",
+   "fails": [
+    "units"
+   ],
+   "citation": "Ch. I §4 Shock, p. 44"
+  },
+  {
+   "chunk_id": "s05_hemorrhagic_shock_0001",
+   "lang": "lo",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §5 Hemorrhagic Shock, p. 50"
+  },
+  {
+   "chunk_id": "s05_hemorrhagic_shock_0001",
+   "lang": "vi",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §5 Hemorrhagic Shock, p. 50"
+  },
+  {
+   "chunk_id": "s06_stroke_syndrome_in_emergency_0001",
+   "lang": "lo",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §6 Stroke Syndrome in Emergency, p. 63"
+  },
+  {
+   "chunk_id": "s06_stroke_syndrome_in_emergency_0001",
+   "lang": "vi",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §6 Stroke Syndrome in Emergency, p. 63"
+  },
+  {
+   "chunk_id": "s07_coma_0001",
+   "lang": "lo",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §7 Coma, p. 76"
+  },
+  {
+   "chunk_id": "s07_coma_0001",
+   "lang": "vi",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §7 Coma, p. 76"
+  },
+  {
+   "chunk_id": "s07_coma_0022",
+   "lang": "lo",
+   "fails": [
+    "units"
+   ],
+   "citation": "Ch. I §7 Coma, p. 83"
+  },
+  {
+   "chunk_id": "s08_allergic_reaction_0001",
+   "lang": "vi",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §8 Allergic Reaction, p. 86"
+  },
+  {
+   "chunk_id": "s08_allergic_reaction_0018",
+   "lang": "km",
+   "fails": [
+    "units",
+    "drugs"
+   ],
+   "citation": "Ch. I §8 Allergic Reaction, p. 91"
+  },
+  {
+   "chunk_id": "s09_general_management_of_poisoning_0001",
+   "lang": "lo",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §9 General Management of Poisoning, p. 95"
+  },
+  {
+   "chunk_id": "s09_general_management_of_poisoning_0001",
+   "lang": "vi",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §9 General Management of Poisoning, p. 95"
+  },
+  {
+   "chunk_id": "s09_general_management_of_poisoning_0008",
+   "lang": "lo",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §9 General Management of Poisoning, p. 97"
+  },
+  {
+   "chunk_id": "s09_general_management_of_poisoning_0009",
+   "lang": "lo",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §9 General Management of Poisoning, p. 97"
+  },
+  {
+   "chunk_id": "s09_general_management_of_poisoning_0011",
+   "lang": "km",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §9 General Management of Poisoning, p. 97"
+  },
+  {
+   "chunk_id": "s09_general_management_of_poisoning_0012",
+   "lang": "km",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §9 General Management of Poisoning, p. 97"
+  },
+  {
+   "chunk_id": "s09_general_management_of_poisoning_0012",
+   "lang": "lo",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §9 General Management of Poisoning, p. 97"
+  },
+  {
+   "chunk_id": "s09_general_management_of_poisoning_0022",
+   "lang": "km",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §9 General Management of Poisoning, p. 101"
+  },
+  {
+   "chunk_id": "s09_general_management_of_poisoning_0022",
+   "lang": "lo",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §9 General Management of Poisoning, p. 101"
+  },
+  {
+   "chunk_id": "s09_general_management_of_poisoning_0023",
+   "lang": "km",
+   "fails": [
+    "added_content"
+   ],
+   "citation": "Ch. I §9 General Management of Poisoning, p. 101"
+  },
+  {
+   "chunk_id": "s09_general_management_of_poisoning_0023",
+   "lang": "lo",
+   "fails": [
+    "added_content"
+   ],
+   "citation": "Ch. I §9 General Management of Poisoning, p. 101"
+  },
+  {
+   "chunk_id": "s09_general_management_of_poisoning_0024",
+   "lang": "km",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §9 General Management of Poisoning, p. 101"
+  },
+  {
+   "chunk_id": "s09_general_management_of_poisoning_0024",
+   "lang": "lo",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §9 General Management of Poisoning, p. 101"
+  },
+  {
+   "chunk_id": "s09_general_management_of_poisoning_0024",
+   "lang": "vi",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §9 General Management of Poisoning, p. 101"
+  },
+  {
+   "chunk_id": "s09_general_management_of_poisoning_0026",
+   "lang": "lo",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §9 General Management of Poisoning, p. 102"
+  },
+  {
+   "chunk_id": "s09_general_management_of_poisoning_0032",
+   "lang": "km",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §9 General Management of Poisoning, p. 103"
+  },
+  {
+   "chunk_id": "s09_general_management_of_poisoning_0032",
+   "lang": "lo",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §9 General Management of Poisoning, p. 103"
+  },
+  {
+   "chunk_id": "s10_paracetamol_poisoning_0001",
+   "lang": "lo",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §10 Paracetamol Poisoning, p. 107"
+  },
+  {
+   "chunk_id": "s10_paracetamol_poisoning_0001",
+   "lang": "vi",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §10 Paracetamol Poisoning, p. 107"
+  },
+  {
+   "chunk_id": "s10_paracetamol_poisoning_0009",
+   "lang": "km",
+   "fails": [
+    "units"
+   ],
+   "citation": "Ch. I §10 Paracetamol Poisoning, pp. 108–109"
+  },
+  {
+   "chunk_id": "s10_paracetamol_poisoning_0009",
+   "lang": "lo",
+   "fails": [
+    "units",
+    "drugs"
+   ],
+   "citation": "Ch. I §10 Paracetamol Poisoning, pp. 108–109"
+  },
+  {
+   "chunk_id": "s10_paracetamol_poisoning_0010",
+   "lang": "km",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. I §10 Paracetamol Poisoning, p. 109"
+  },
+  {
+   "chunk_id": "s10_paracetamol_poisoning_0011",
+   "lang": "lo",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. I §10 Paracetamol Poisoning, p. 109"
+  },
+  {
+   "chunk_id": "s10_paracetamol_poisoning_0015",
+   "lang": "lo",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. I §10 Paracetamol Poisoning, p. 111"
+  },
+  {
+   "chunk_id": "s10_paracetamol_poisoning_0019",
+   "lang": "km",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. I §10 Paracetamol Poisoning, p. 112"
+  },
+  {
+   "chunk_id": "s10_paracetamol_poisoning_0020",
+   "lang": "km",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. I §10 Paracetamol Poisoning, p. 112"
+  },
+  {
+   "chunk_id": "s10_paracetamol_poisoning_0023",
+   "lang": "lo",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. I §10 Paracetamol Poisoning, p. 113"
+  },
+  {
+   "chunk_id": "s10_paracetamol_poisoning_0024",
+   "lang": "km",
+   "fails": [
+    "negation"
+   ],
+   "citation": "Ch. I §10 Paracetamol Poisoning, p. 114"
+  },
+  {
+   "chunk_id": "s10_paracetamol_poisoning_0024",
+   "lang": "lo",
+   "fails": [
+    "numbers"
+   ],
+   "citation": "Ch. I §10 Paracetamol Poisoning, p. 114"
+  },
+  {
+   "chunk_id": "s10_paracetamol_poisoning_0024",
+   "lang": "vi",
+   "fails": [
+    "numbers"
+   ],
+   "citation": "Ch. I §10 Paracetamol Poisoning, p. 114"
+  },
+  {
+   "chunk_id": "s10_paracetamol_poisoning_0027",
+   "lang": "km",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. I §10 Paracetamol Poisoning, p. 115"
+  },
+  {
+   "chunk_id": "s11_methamphetamines_poisoning_0001",
+   "lang": "lo",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §11 Methamphetamines Poisoning, p. 116"
+  },
+  {
+   "chunk_id": "s11_methamphetamines_poisoning_0001",
+   "lang": "vi",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §11 Methamphetamines Poisoning, p. 116"
+  },
+  {
+   "chunk_id": "s12_organophosphate_and_carbamate_insecticid_0001",
+   "lang": "lo",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §12 Organophosphate and Carbamate Insecticides Poisoning, p. 123"
+  },
+  {
+   "chunk_id": "s12_organophosphate_and_carbamate_insecticid_0001",
+   "lang": "vi",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §12 Organophosphate and Carbamate Insecticides Poisoning, p. 123"
+  },
+  {
+   "chunk_id": "s13_methanol_and_ethylene_glycol_intoxicatio_0015",
+   "lang": "vi",
+   "fails": [
+    "numbers"
+   ],
+   "citation": "Ch. I §13 Methanol And Ethylene Glycol Intoxication, p. 136"
+  },
+  {
+   "chunk_id": "s14_cardiopulmonary_arrest_basic_and_advance_0001",
+   "lang": "vi",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §14 Cardiopulmonary Arrest Basic and Advance Cardiac Life Support, p. 141"
+  },
+  {
+   "chunk_id": "s14_cardiopulmonary_arrest_basic_and_advance_0060",
+   "lang": "km",
+   "fails": [
+    "numbers"
+   ],
+   "citation": "Ch. I §14 Cardiopulmonary Arrest Basic and Advance Cardiac Life Support, p. 153"
+  },
+  {
+   "chunk_id": "s14_cardiopulmonary_arrest_basic_and_advance_0060",
+   "lang": "lo",
+   "fails": [
+    "numbers"
+   ],
+   "citation": "Ch. I §14 Cardiopulmonary Arrest Basic and Advance Cardiac Life Support, p. 153"
+  },
+  {
+   "chunk_id": "s14_cardiopulmonary_arrest_basic_and_advance_0060",
+   "lang": "vi",
+   "fails": [
+    "numbers"
+   ],
+   "citation": "Ch. I §14 Cardiopulmonary Arrest Basic and Advance Cardiac Life Support, p. 153"
+  },
+  {
+   "chunk_id": "s14_cardiopulmonary_arrest_basic_and_advance_0070",
+   "lang": "lo",
+   "fails": [
+    "units"
+   ],
+   "citation": "Ch. I §14 Cardiopulmonary Arrest Basic and Advance Cardiac Life Support, p. 154"
+  },
+  {
+   "chunk_id": "s15_acute_metabolic_complication_of_diabetes_0001",
+   "lang": "lo",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §15 Acute Metabolic Complication of Diabetes Mellitus, Hyperosmolar Hyperglycemia State, p. 159"
+  },
+  {
+   "chunk_id": "s15_acute_metabolic_complication_of_diabetes_0006",
+   "lang": "lo",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. I §15 Acute Metabolic Complication of Diabetes Mellitus, Hyperosmolar Hyperglycemia State, p. 160"
+  },
+  {
+   "chunk_id": "s15_acute_metabolic_complication_of_diabetes_0011",
+   "lang": "km",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. I §15 Acute Metabolic Complication of Diabetes Mellitus, Hyperosmolar Hyperglycemia State, p. 162"
+  },
+  {
+   "chunk_id": "s15_acute_metabolic_complication_of_diabetes_0012",
+   "lang": "km",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. I §15 Acute Metabolic Complication of Diabetes Mellitus, Hyperosmolar Hyperglycemia State, pp. 162–163"
+  },
+  {
+   "chunk_id": "s15_acute_metabolic_complication_of_diabetes_0016",
+   "lang": "km",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. I §15 Acute Metabolic Complication of Diabetes Mellitus, Hyperosmolar Hyperglycemia State, p. 164"
+  },
+  {
+   "chunk_id": "s15_acute_metabolic_complication_of_diabetes_0019",
+   "lang": "km",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. I §15 Acute Metabolic Complication of Diabetes Mellitus, Hyperosmolar Hyperglycemia State, p. 166"
+  },
+  {
+   "chunk_id": "s15_acute_metabolic_complication_of_diabetes_0019",
+   "lang": "lo",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. I §15 Acute Metabolic Complication of Diabetes Mellitus, Hyperosmolar Hyperglycemia State, p. 166"
+  },
+  {
+   "chunk_id": "s15_acute_metabolic_complication_of_diabetes_0020",
+   "lang": "km",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. I §15 Acute Metabolic Complication of Diabetes Mellitus, Hyperosmolar Hyperglycemia State, p. 166"
+  },
+  {
+   "chunk_id": "s16_traumatism_in_adult_0001",
+   "lang": "lo",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §16 Traumatism In Adult, p. 167"
+  },
+  {
+   "chunk_id": "s16_traumatism_in_adult_0001",
+   "lang": "vi",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §16 Traumatism In Adult, p. 167"
+  },
+  {
+   "chunk_id": "s16_traumatism_in_adult_0018",
+   "lang": "km",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. I §16 Traumatism In Adult, p. 172"
+  },
+  {
+   "chunk_id": "s17_initial_management_of_head_trauma_0003",
+   "lang": "lo",
+   "fails": [
+    "numbers",
+    "added_content"
+   ],
+   "citation": "Ch. I §17 Initial Management of Head Trauma, p. 177"
+  },
+  {
+   "chunk_id": "s17_initial_management_of_head_trauma_0003",
+   "lang": "vi",
+   "fails": [
+    "numbers",
+    "added_content"
+   ],
+   "citation": "Ch. I §17 Initial Management of Head Trauma, p. 177"
+  },
+  {
+   "chunk_id": "s18_initial_management_of_chest_trauma_0008",
+   "lang": "km",
+   "fails": [
+    "numbers"
+   ],
+   "citation": "Ch. I §18 Initial Management of chest Trauma, p. 186"
+  },
+  {
+   "chunk_id": "s18_initial_management_of_chest_trauma_0008",
+   "lang": "lo",
+   "fails": [
+    "numbers"
+   ],
+   "citation": "Ch. I §18 Initial Management of chest Trauma, p. 186"
+  },
+  {
+   "chunk_id": "s18_initial_management_of_chest_trauma_0008",
+   "lang": "vi",
+   "fails": [
+    "numbers"
+   ],
+   "citation": "Ch. I §18 Initial Management of chest Trauma, p. 186"
+  },
+  {
+   "chunk_id": "s19_acute_abdominal_syndrome_0001",
+   "lang": "vi",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §19 Acute Abdominal Syndrome, p. 193"
+  },
+  {
+   "chunk_id": "s20_hyperkalemia_0001",
+   "lang": "vi",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §20 Hyperkalemia, p. 202"
+  },
+  {
+   "chunk_id": "s20_hyperkalemia_0007",
+   "lang": "km",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. I §20 Hyperkalemia, pp. 203–204"
+  },
+  {
+   "chunk_id": "s20_hyperkalemia_0011",
+   "lang": "km",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. I §20 Hyperkalemia, p. 204"
+  },
+  {
+   "chunk_id": "s20_hyperkalemia_0011",
+   "lang": "lo",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. I §20 Hyperkalemia, p. 204"
+  },
+  {
+   "chunk_id": "s20_hyperkalemia_0016",
+   "lang": "km",
+   "fails": [
+    "units"
+   ],
+   "citation": "Ch. I §20 Hyperkalemia, p. 206"
+  },
+  {
+   "chunk_id": "s20_hyperkalemia_0016",
+   "lang": "vi",
+   "fails": [
+    "added_content"
+   ],
+   "citation": "Ch. I §20 Hyperkalemia, p. 206"
+  },
+  {
+   "chunk_id": "s20_hyperkalemia_0021",
+   "lang": "km",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. I §20 Hyperkalemia, p. 208"
+  },
+  {
+   "chunk_id": "s21_hypokalemia_0001",
+   "lang": "vi",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §21 Hypokalemia, p. 210"
+  },
+  {
+   "chunk_id": "s21_hypokalemia_0003",
+   "lang": "km",
+   "fails": [
+    "added_content"
+   ],
+   "citation": "Ch. I §21 Hypokalemia, p. 210"
+  },
+  {
+   "chunk_id": "s21_hypokalemia_0003",
+   "lang": "lo",
+   "fails": [
+    "added_content"
+   ],
+   "citation": "Ch. I §21 Hypokalemia, p. 210"
+  },
+  {
+   "chunk_id": "s21_hypokalemia_0016",
+   "lang": "km",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. I §21 Hypokalemia, p. 214"
+  },
+  {
+   "chunk_id": "s21_hypokalemia_0020",
+   "lang": "km",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. I §21 Hypokalemia, p. 215"
+  },
+  {
+   "chunk_id": "s21_hypokalemia_0024",
+   "lang": "km",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. I §21 Hypokalemia, p. 216"
+  },
+  {
+   "chunk_id": "s21_hypokalemia_0028",
+   "lang": "km",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. I §21 Hypokalemia, pp. 215–217"
+  },
+  {
+   "chunk_id": "s21_hypokalemia_0028",
+   "lang": "lo",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. I §21 Hypokalemia, pp. 215–217"
+  },
+  {
+   "chunk_id": "s21_hypokalemia_0030",
+   "lang": "km",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. I §21 Hypokalemia, p. 217"
+  },
+  {
+   "chunk_id": "s21_hypokalemia_0030",
+   "lang": "lo",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. I §21 Hypokalemia, p. 217"
+  },
+  {
+   "chunk_id": "s22_hypernatremia_0001",
+   "lang": "vi",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §22 Hypernatremia, p. 219"
+  },
+  {
+   "chunk_id": "s22_hypernatremia_0016",
+   "lang": "km",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. I §22 Hypernatremia, p. 224"
+  },
+  {
+   "chunk_id": "s23_hyponatremia_0001",
+   "lang": "lo",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §23 Hyponatremia, p. 228"
+  },
+  {
+   "chunk_id": "s23_hyponatremia_0001",
+   "lang": "vi",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §23 Hyponatremia, p. 228"
+  },
+  {
+   "chunk_id": "s24_sepsis_and_septic_shock_empirical_antibi_0001",
+   "lang": "lo",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §24 Sepsis and Septic Shock, Empirical Antibiotherapy, p. 236"
+  },
+  {
+   "chunk_id": "s24_sepsis_and_septic_shock_empirical_antibi_0001",
+   "lang": "vi",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §24 Sepsis and Septic Shock, Empirical Antibiotherapy, p. 236"
+  },
+  {
+   "chunk_id": "s25_severe_acute_respiratory_infection_sari__0001",
+   "lang": "lo",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §25 Severe Acute Respiratory infection (SARI) And Influenza, p. 244"
+  },
+  {
+   "chunk_id": "s25_severe_acute_respiratory_infection_sari__0001",
+   "lang": "vi",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §25 Severe Acute Respiratory infection (SARI) And Influenza, p. 244"
+  },
+  {
+   "chunk_id": "s25_severe_acute_respiratory_infection_sari__0024",
+   "lang": "km",
+   "fails": [
+    "units"
+   ],
+   "citation": "Ch. I §25 Severe Acute Respiratory infection (SARI) And Influenza, p. 251"
+  },
+  {
+   "chunk_id": "s26_snake_bites_0002",
+   "lang": "lo",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §26 Snake Bites, p. 253"
+  },
+  {
+   "chunk_id": "s26_snake_bites_0002",
+   "lang": "vi",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §26 Snake Bites, p. 253"
+  },
+  {
+   "chunk_id": "s26_snake_bites_0003",
+   "lang": "km",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §26 Snake Bites, p. 253"
+  },
+  {
+   "chunk_id": "s26_snake_bites_0003",
+   "lang": "lo",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §26 Snake Bites, p. 253"
+  },
+  {
+   "chunk_id": "s26_snake_bites_0003",
+   "lang": "vi",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §26 Snake Bites, p. 253"
+  },
+  {
+   "chunk_id": "s26_snake_bites_0031",
+   "lang": "lo",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §26 Snake Bites, p. 260"
+  },
+  {
+   "chunk_id": "s27_massive_blood_transfusion_0001",
+   "lang": "lo",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §27 Massive blood Transfusion, p. 263"
+  },
+  {
+   "chunk_id": "s27_massive_blood_transfusion_0001",
+   "lang": "vi",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §27 Massive blood Transfusion, p. 263"
+  },
+  {
+   "chunk_id": "s27_massive_blood_transfusion_0007",
+   "lang": "km",
+   "fails": [
+    "units"
+   ],
+   "citation": "Ch. I §27 Massive blood Transfusion, p. 264"
+  },
+  {
+   "chunk_id": "s28_acute_coronary_syndrome_st_elevation_myo_0001",
+   "lang": "vi",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. II §28 Acute Coronary Syndrome St-elevation Myocardial Infarction (STEMI), p. 272"
+  },
+  {
+   "chunk_id": "s28_acute_coronary_syndrome_st_elevation_myo_0003",
+   "lang": "vi",
+   "fails": [
+    "numbers"
+   ],
+   "citation": "Ch. II §28 Acute Coronary Syndrome St-elevation Myocardial Infarction (STEMI), p. 272"
+  },
+  {
+   "chunk_id": "s28_acute_coronary_syndrome_st_elevation_myo_0009",
+   "lang": "lo",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. II §28 Acute Coronary Syndrome St-elevation Myocardial Infarction (STEMI), p. 273"
+  },
+  {
+   "chunk_id": "s28_acute_coronary_syndrome_st_elevation_myo_0015",
+   "lang": "lo",
+   "fails": [
+    "numbers"
+   ],
+   "citation": "Ch. II §28 Acute Coronary Syndrome St-elevation Myocardial Infarction (STEMI), p. 275"
+  },
+  {
+   "chunk_id": "s29_acute_coronary_syndrome_acs_non_st_eleva_0014",
+   "lang": "lo",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. II §29 Acute Coronary Syndrome (ACS)NON-ST Elevation Myocardial Infarction (NSTEMI), p. 282"
+  },
+  {
+   "chunk_id": "s29_acute_coronary_syndrome_acs_non_st_eleva_0019",
+   "lang": "lo",
+   "fails": [
+    "added_content"
+   ],
+   "citation": "Ch. II §29 Acute Coronary Syndrome (ACS)NON-ST Elevation Myocardial Infarction (NSTEMI), p. 283"
+  },
+  {
+   "chunk_id": "s29_acute_coronary_syndrome_acs_non_st_eleva_0021",
+   "lang": "vi",
+   "fails": [
+    "added_content"
+   ],
+   "citation": "Ch. II §29 Acute Coronary Syndrome (ACS)NON-ST Elevation Myocardial Infarction (NSTEMI), p. 283"
+  },
+  {
+   "chunk_id": "s29_acute_coronary_syndrome_acs_non_st_eleva_0030",
+   "lang": "km",
+   "fails": [
+    "added_content"
+   ],
+   "citation": "Ch. II §29 Acute Coronary Syndrome (ACS)NON-ST Elevation Myocardial Infarction (NSTEMI), p. 286"
+  },
+  {
+   "chunk_id": "s30_chronic_coronary_syndrome_0001",
+   "lang": "vi",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. II §30 Chronic Coronary Syndrome, p. 289"
+  },
+  {
+   "chunk_id": "s30_chronic_coronary_syndrome_0008",
+   "lang": "vi",
+   "fails": [
+    "numbers"
+   ],
+   "citation": "Ch. II §30 Chronic Coronary Syndrome, pp. 290–291"
+  },
+  {
+   "chunk_id": "s30_chronic_coronary_syndrome_0012",
+   "lang": "lo",
+   "fails": [
+    "negation",
+    "script"
+   ],
+   "citation": "Ch. II §30 Chronic Coronary Syndrome, p. 291"
+  },
+  {
+   "chunk_id": "s31_emergency_tachy_arrhythmia_0001",
+   "lang": "vi",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. II §31 Emergency Tachy-Arrhythmia, p. 293"
+  },
+  {
+   "chunk_id": "s31_emergency_tachy_arrhythmia_0009",
+   "lang": "km",
+   "fails": [
+    "added_content"
+   ],
+   "citation": "Ch. II §31 Emergency Tachy-Arrhythmia, p. 294"
+  },
+  {
+   "chunk_id": "s31_emergency_tachy_arrhythmia_0009",
+   "lang": "lo",
+   "fails": [
+    "added_content"
+   ],
+   "citation": "Ch. II §31 Emergency Tachy-Arrhythmia, p. 294"
+  },
+  {
+   "chunk_id": "s31_emergency_tachy_arrhythmia_0009",
+   "lang": "vi",
+   "fails": [
+    "numbers"
+   ],
+   "citation": "Ch. II §31 Emergency Tachy-Arrhythmia, p. 294"
+  },
+  {
+   "chunk_id": "s31_emergency_tachy_arrhythmia_0017",
+   "lang": "lo",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. II §31 Emergency Tachy-Arrhythmia, p. 295"
+  },
+  {
+   "chunk_id": "s31_emergency_tachy_arrhythmia_0027",
+   "lang": "km",
+   "fails": [
+    "added_content"
+   ],
+   "citation": "Ch. II §31 Emergency Tachy-Arrhythmia, p. 298"
+  },
+  {
+   "chunk_id": "s32_emergency_bradycardia_0007",
+   "lang": "km",
+   "fails": [
+    "numbers"
+   ],
+   "citation": "Ch. II §32 Emergency Bradycardia, p. 303"
+  },
+  {
+   "chunk_id": "s32_emergency_bradycardia_0007",
+   "lang": "lo",
+   "fails": [
+    "numbers"
+   ],
+   "citation": "Ch. II §32 Emergency Bradycardia, p. 303"
+  },
+  {
+   "chunk_id": "s32_emergency_bradycardia_0007",
+   "lang": "vi",
+   "fails": [
+    "numbers"
+   ],
+   "citation": "Ch. II §32 Emergency Bradycardia, p. 303"
+  },
+  {
+   "chunk_id": "s32_emergency_bradycardia_0008",
+   "lang": "km",
+   "fails": [
+    "numbers"
+   ],
+   "citation": "Ch. II §32 Emergency Bradycardia, p. 303"
+  },
+  {
+   "chunk_id": "s32_emergency_bradycardia_0008",
+   "lang": "lo",
+   "fails": [
+    "numbers"
+   ],
+   "citation": "Ch. II §32 Emergency Bradycardia, p. 303"
+  },
+  {
+   "chunk_id": "s32_emergency_bradycardia_0008",
+   "lang": "vi",
+   "fails": [
+    "numbers"
+   ],
+   "citation": "Ch. II §32 Emergency Bradycardia, p. 303"
+  },
+  {
+   "chunk_id": "s32_emergency_bradycardia_0009",
+   "lang": "km",
+   "fails": [
+    "numbers"
+   ],
+   "citation": "Ch. II §32 Emergency Bradycardia, p. 304"
+  },
+  {
+   "chunk_id": "s32_emergency_bradycardia_0009",
+   "lang": "lo",
+   "fails": [
+    "numbers"
+   ],
+   "citation": "Ch. II §32 Emergency Bradycardia, p. 304"
+  },
+  {
+   "chunk_id": "s32_emergency_bradycardia_0009",
+   "lang": "vi",
+   "fails": [
+    "numbers"
+   ],
+   "citation": "Ch. II §32 Emergency Bradycardia, p. 304"
+  },
+  {
+   "chunk_id": "s33_pulmonary_embolism_0001",
+   "lang": "vi",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. II §33 Pulmonary Embolism, p. 306"
+  },
+  {
+   "chunk_id": "s33_pulmonary_embolism_0010",
+   "lang": "lo",
+   "fails": [
+    "units"
+   ],
+   "citation": "Ch. II §33 Pulmonary Embolism, p. 309"
+  },
+  {
+   "chunk_id": "s33_pulmonary_embolism_0014",
+   "lang": "lo",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. II §33 Pulmonary Embolism, pp. 308–310"
+  },
+  {
+   "chunk_id": "s34_acute_pulmonary_edema_0001",
+   "lang": "vi",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. II §34 Acute Pulmonary Edema, p. 313"
+  },
+  {
+   "chunk_id": "s34_acute_pulmonary_edema_0016",
+   "lang": "vi",
+   "fails": [
+    "numbers"
+   ],
+   "citation": "Ch. II §34 Acute Pulmonary Edema, p. 317"
+  },
+  {
+   "chunk_id": "s35_hypertension_0001",
+   "lang": "vi",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. II §35 Hypertension, p. 320"
+  },
+  {
+   "chunk_id": "s35_hypertension_0003",
+   "lang": "km",
+   "fails": [
+    "added_content"
+   ],
+   "citation": "Ch. II §35 Hypertension, p. 320"
+  },
+  {
+   "chunk_id": "s35_hypertension_0007",
+   "lang": "lo",
+   "fails": [
+    "numbers"
+   ],
+   "citation": "Ch. II §35 Hypertension, p. 321"
+  },
+  {
+   "chunk_id": "s35_hypertension_0007",
+   "lang": "vi",
+   "fails": [
+    "numbers"
+   ],
+   "citation": "Ch. II §35 Hypertension, p. 321"
+  },
+  {
+   "chunk_id": "s35_hypertension_0012",
+   "lang": "lo",
+   "fails": [
+    "foreign_script"
+   ],
+   "citation": "Ch. II §35 Hypertension, p. 323"
+  },
+  {
+   "chunk_id": "s35_hypertension_0021",
+   "lang": "lo",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. II §35 Hypertension, p. 325"
+  },
+  {
+   "chunk_id": "s35_hypertension_0022",
+   "lang": "km",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. II §35 Hypertension, p. 325"
+  },
+  {
+   "chunk_id": "s35_hypertension_0022",
+   "lang": "lo",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. II §35 Hypertension, p. 325"
+  },
+  {
+   "chunk_id": "s35_hypertension_0023",
+   "lang": "km",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. II §35 Hypertension, p. 325"
+  },
+  {
+   "chunk_id": "s35_hypertension_0023",
+   "lang": "lo",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. II §35 Hypertension, p. 325"
+  },
+  {
+   "chunk_id": "s35_hypertension_0023",
+   "lang": "vi",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. II §35 Hypertension, p. 325"
+  },
+  {
+   "chunk_id": "s35_hypertension_0026",
+   "lang": "km",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. II §35 Hypertension, p. 325"
+  },
+  {
+   "chunk_id": "s35_hypertension_0026",
+   "lang": "lo",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. II §35 Hypertension, p. 325"
+  },
+  {
+   "chunk_id": "s35_hypertension_0026",
+   "lang": "vi",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. II §35 Hypertension, p. 325"
+  },
+  {
+   "chunk_id": "s35_hypertension_0033",
+   "lang": "km",
+   "fails": [
+    "units"
+   ],
+   "citation": "Ch. II §35 Hypertension, p. 328"
+  },
+  {
+   "chunk_id": "s35_hypertension_0033",
+   "lang": "lo",
+   "fails": [
+    "units"
+   ],
+   "citation": "Ch. II §35 Hypertension, p. 328"
+  },
+  {
+   "chunk_id": "s36_chronic_heart_failure_0001",
+   "lang": "vi",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. II §36 Chronic Heart failure, p. 332"
+  },
+  {
+   "chunk_id": "s36_chronic_heart_failure_0005",
+   "lang": "lo",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. II §36 Chronic Heart failure, p. 333"
+  },
+  {
+   "chunk_id": "s36_chronic_heart_failure_0022",
+   "lang": "km",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. II §36 Chronic Heart failure, pp. 337–338"
+  },
+  {
+   "chunk_id": "s36_chronic_heart_failure_0023",
+   "lang": "lo",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. II §36 Chronic Heart failure, p. 338"
+  },
+  {
+   "chunk_id": "s36_chronic_heart_failure_0024",
+   "lang": "lo",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. II §36 Chronic Heart failure, p. 339"
+  },
+  {
+   "chunk_id": "s36_chronic_heart_failure_0026",
+   "lang": "km",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. II §36 Chronic Heart failure, p. 340"
+  },
+  {
+   "chunk_id": "s36_chronic_heart_failure_0031",
+   "lang": "lo",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. II §36 Chronic Heart failure, p. 341"
+  },
+  {
+   "chunk_id": "s36_chronic_heart_failure_0032",
+   "lang": "km",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. II §36 Chronic Heart failure, p. 341"
+  },
+  {
+   "chunk_id": "s36_chronic_heart_failure_0032",
+   "lang": "lo",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. II §36 Chronic Heart failure, p. 341"
+  },
+  {
+   "chunk_id": "s36_chronic_heart_failure_0032",
+   "lang": "vi",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. II §36 Chronic Heart failure, p. 341"
+  },
+  {
+   "chunk_id": "s36_chronic_heart_failure_0033",
+   "lang": "km",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. II §36 Chronic Heart failure, p. 341"
+  },
+  {
+   "chunk_id": "s36_chronic_heart_failure_0033",
+   "lang": "lo",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. II §36 Chronic Heart failure, p. 341"
+  },
+  {
+   "chunk_id": "s36_chronic_heart_failure_0033",
+   "lang": "vi",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. II §36 Chronic Heart failure, p. 341"
+  },
+  {
+   "chunk_id": "s37_aortic_regurgitation_ar_0023",
+   "lang": "km",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. II §37 Aortic regurgitation (AR), p. 351"
+  },
+  {
+   "chunk_id": "s37_aortic_regurgitation_ar_0023",
+   "lang": "lo",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. II §37 Aortic regurgitation (AR), p. 351"
+  },
+  {
+   "chunk_id": "s37_aortic_regurgitation_ar_0024",
+   "lang": "km",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. II §37 Aortic regurgitation (AR), p. 351"
+  },
+  {
+   "chunk_id": "s37_aortic_regurgitation_ar_0024",
+   "lang": "lo",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. II §37 Aortic regurgitation (AR), p. 351"
+  },
+  {
+   "chunk_id": "s38_aortic_stenosis_as_0002",
+   "lang": "vi",
+   "fails": [
+    "numbers"
+   ],
+   "citation": "Ch. II §38 Aortic Stenosis (AS), p. 353"
+  },
+  {
+   "chunk_id": "s39_management_of_aortic_aneurysm_0001",
+   "lang": "vi",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. II §39 Management of Aortic Aneurysm, p. 359"
+  },
+  {
+   "chunk_id": "s39_management_of_aortic_aneurysm_0010",
+   "lang": "vi",
+   "fails": [
+    "numbers"
+   ],
+   "citation": "Ch. II §39 Management of Aortic Aneurysm, pp. 361–362"
+  },
+  {
+   "chunk_id": "s39_management_of_aortic_aneurysm_0011",
+   "lang": "vi",
+   "fails": [
+    "numbers"
+   ],
+   "citation": "Ch. II §39 Management of Aortic Aneurysm, p. 362"
+  },
+  {
+   "chunk_id": "s42_management_and_surveillance_of_prostheti_0001",
+   "lang": "vi",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. II §42 Management And Surveillance of Prosthetic Valves, p. 379"
+  },
+  {
+   "chunk_id": "s42_management_and_surveillance_of_prostheti_0013",
+   "lang": "km",
+   "fails": [
+    "added_content"
+   ],
+   "citation": "Ch. II §42 Management And Surveillance of Prosthetic Valves, p. 382"
+  },
+  {
+   "chunk_id": "s42_management_and_surveillance_of_prostheti_0013",
+   "lang": "lo",
+   "fails": [
+    "added_content"
+   ],
+   "citation": "Ch. II §42 Management And Surveillance of Prosthetic Valves, p. 382"
+  },
+  {
+   "chunk_id": "s43_deep_venous_thrombosis_0001",
+   "lang": "vi",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. II §43 Deep Venous Thrombosis, p. 384"
+  },
+  {
+   "chunk_id": "s43_deep_venous_thrombosis_0008",
+   "lang": "lo",
+   "fails": [
+    "units"
+   ],
+   "citation": "Ch. II §43 Deep Venous Thrombosis, p. 385"
+  },
+  {
+   "chunk_id": "s44_prevention_of_deep_venous_thrombosis_0001",
+   "lang": "vi",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. II §44 Prevention Of Deep Venous Thrombosis, p. 390"
+  },
+  {
+   "chunk_id": "s44_prevention_of_deep_venous_thrombosis_0011",
+   "lang": "km",
+   "fails": [
+    "added_content"
+   ],
+   "citation": "Ch. II §44 Prevention Of Deep Venous Thrombosis, p. 392"
+  },
+  {
+   "chunk_id": "s45_infectious_endocarditis_0013",
+   "lang": "vi",
+   "fails": [
+    "numbers"
+   ],
+   "citation": "Ch. II §45 Infectious Endocarditis, p. 397"
+  },
+  {
+   "chunk_id": "s45_infectious_endocarditis_0024",
+   "lang": "lo",
+   "fails": [
+    "units"
+   ],
+   "citation": "Ch. II §45 Infectious Endocarditis, p. 399"
+  },
+  {
+   "chunk_id": "s45_infectious_endocarditis_0027",
+   "lang": "km",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. II §45 Infectious Endocarditis, p. 399"
+  },
+  {
+   "chunk_id": "s45_infectious_endocarditis_0028",
+   "lang": "km",
+   "fails": [
+    "units"
+   ],
+   "citation": "Ch. II §45 Infectious Endocarditis, p. 399"
+  },
+  {
+   "chunk_id": "s45_infectious_endocarditis_0029",
+   "lang": "km",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. II §45 Infectious Endocarditis, p. 399"
+  },
+  {
+   "chunk_id": "s45_infectious_endocarditis_0029",
+   "lang": "lo",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. II §45 Infectious Endocarditis, p. 399"
+  },
+  {
+   "chunk_id": "s45_infectious_endocarditis_0030",
+   "lang": "lo",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. II §45 Infectious Endocarditis, p. 399"
+  },
+  {
+   "chunk_id": "s45_infectious_endocarditis_0032",
+   "lang": "km",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. II §45 Infectious Endocarditis, p. 399"
+  },
+  {
+   "chunk_id": "s45_infectious_endocarditis_0036",
+   "lang": "vi",
+   "fails": [
+    "added_content"
+   ],
+   "citation": "Ch. II §45 Infectious Endocarditis, p. 400"
+  },
+  {
+   "chunk_id": "s45_infectious_endocarditis_0051",
+   "lang": "lo",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. II §45 Infectious Endocarditis, p. 401"
+  },
+  {
+   "chunk_id": "s45_infectious_endocarditis_0055",
+   "lang": "km",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. II §45 Infectious Endocarditis, p. 401"
+  },
+  {
+   "chunk_id": "s46_infectious_endocarditis_0001",
+   "lang": "vi",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. II §46 Infectious Endocarditis, p. 404"
+  },
+  {
+   "chunk_id": "s46_infectious_endocarditis_0012",
+   "lang": "km",
+   "fails": [
+    "units"
+   ],
+   "citation": "Ch. II §46 Infectious Endocarditis, p. 407"
+  },
+  {
+   "chunk_id": "s46_infectious_endocarditis_0014",
+   "lang": "km",
+   "fails": [
+    "units"
+   ],
+   "citation": "Ch. II §46 Infectious Endocarditis, p. 407"
+  },
+  {
+   "chunk_id": "s46_infectious_endocarditis_0015",
+   "lang": "km",
+   "fails": [
+    "added_content"
+   ],
+   "citation": "Ch. II §46 Infectious Endocarditis, p. 407"
+  },
+  {
+   "chunk_id": "s46_infectious_endocarditis_0015",
+   "lang": "lo",
+   "fails": [
+    "units"
+   ],
+   "citation": "Ch. II §46 Infectious Endocarditis, p. 407"
+  },
+  {
+   "chunk_id": "s46_infectious_endocarditis_0016",
+   "lang": "km",
+   "fails": [
+    "units",
+    "drugs"
+   ],
+   "citation": "Ch. II §46 Infectious Endocarditis, p. 407"
+  },
+  {
+   "chunk_id": "s46_infectious_endocarditis_0018",
+   "lang": "lo",
+   "fails": [
+    "added_content"
+   ],
+   "citation": "Ch. II §46 Infectious Endocarditis, p. 408"
+  },
+  {
+   "chunk_id": "s46_infectious_endocarditis_0019",
+   "lang": "km",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. II §46 Infectious Endocarditis, p. 408"
+  },
+  {
+   "chunk_id": "s46_infectious_endocarditis_0019",
+   "lang": "lo",
+   "fails": [
+    "added_content"
+   ],
+   "citation": "Ch. II §46 Infectious Endocarditis, p. 408"
+  },
+  {
+   "chunk_id": "s46_infectious_endocarditis_0021",
+   "lang": "km",
+   "fails": [
+    "units"
+   ],
+   "citation": "Ch. II §46 Infectious Endocarditis, p. 408"
+  },
+  {
+   "chunk_id": "s46_infectious_endocarditis_0023",
+   "lang": "km",
+   "fails": [
+    "numbers"
+   ],
+   "citation": "Ch. II §46 Infectious Endocarditis, p. 409"
+  },
+  {
+   "chunk_id": "s46_infectious_endocarditis_0023",
+   "lang": "lo",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. II §46 Infectious Endocarditis, p. 409"
+  },
+  {
+   "chunk_id": "s46_infectious_endocarditis_0024",
+   "lang": "lo",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. II §46 Infectious Endocarditis, p. 409"
+  },
+  {
+   "chunk_id": "s46_infectious_endocarditis_0027",
+   "lang": "lo",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. II §46 Infectious Endocarditis, p. 409"
+  },
+  {
+   "chunk_id": "s46_infectious_endocarditis_0028",
+   "lang": "km",
+   "fails": [
+    "units",
+    "drugs"
+   ],
+   "citation": "Ch. II §46 Infectious Endocarditis, p. 409"
+  },
+  {
+   "chunk_id": "s46_infectious_endocarditis_0029",
+   "lang": "km",
+   "fails": [
+    "units",
+    "drugs"
+   ],
+   "citation": "Ch. II §46 Infectious Endocarditis, p. 409"
+  },
+  {
+   "chunk_id": "s46_infectious_endocarditis_0029",
+   "lang": "lo",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. II §46 Infectious Endocarditis, p. 409"
+  },
+  {
+   "chunk_id": "s46_infectious_endocarditis_0031",
+   "lang": "km",
+   "fails": [
+    "units",
+    "drugs"
+   ],
+   "citation": "Ch. II §46 Infectious Endocarditis, p. 409"
+  },
+  {
+   "chunk_id": "s46_infectious_endocarditis_0033",
+   "lang": "km",
+   "fails": [
+    "units",
+    "drugs"
+   ],
+   "citation": "Ch. II §46 Infectious Endocarditis, p. 409"
+  },
+  {
+   "chunk_id": "s46_infectious_endocarditis_0033",
+   "lang": "lo",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. II §46 Infectious Endocarditis, p. 409"
+  },
+  {
+   "chunk_id": "s46_infectious_endocarditis_0034",
+   "lang": "km",
+   "fails": [
+    "units",
+    "drugs"
+   ],
+   "citation": "Ch. II §46 Infectious Endocarditis, p. 409"
+  },
+  {
+   "chunk_id": "s46_infectious_endocarditis_0035",
+   "lang": "km",
+   "fails": [
+    "units",
+    "drugs"
+   ],
+   "citation": "Ch. II §46 Infectious Endocarditis, p. 409"
+  },
+  {
+   "chunk_id": "s46_infectious_endocarditis_0035",
+   "lang": "vi",
+   "fails": [
+    "drugs",
+    "too_short"
+   ],
+   "citation": "Ch. II §46 Infectious Endocarditis, p. 409"
+  },
+  {
+   "chunk_id": "s46_infectious_endocarditis_0036",
+   "lang": "km",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. II §46 Infectious Endocarditis, p. 409"
+  },
+  {
+   "chunk_id": "s46_infectious_endocarditis_0037",
+   "lang": "km",
+   "fails": [
+    "units",
+    "drugs"
+   ],
+   "citation": "Ch. II §46 Infectious Endocarditis, p. 409"
+  },
+  {
+   "chunk_id": "s46_infectious_endocarditis_0038",
+   "lang": "km",
+   "fails": [
+    "units",
+    "drugs"
+   ],
+   "citation": "Ch. II §46 Infectious Endocarditis, p. 409"
+  },
+  {
+   "chunk_id": "s46_infectious_endocarditis_0039",
+   "lang": "km",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. II §46 Infectious Endocarditis, p. 409"
+  },
+  {
+   "chunk_id": "s46_infectious_endocarditis_0040",
+   "lang": "km",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. II §46 Infectious Endocarditis, p. 409"
+  },
+  {
+   "chunk_id": "s46_infectious_endocarditis_0041",
+   "lang": "km",
+   "fails": [
+    "units",
+    "drugs"
+   ],
+   "citation": "Ch. II §46 Infectious Endocarditis, p. 409"
+  },
+  {
+   "chunk_id": "s46_infectious_endocarditis_0042",
+   "lang": "km",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. II §46 Infectious Endocarditis, p. 409"
+  },
+  {
+   "chunk_id": "s46_infectious_endocarditis_0043",
+   "lang": "km",
+   "fails": [
+    "units",
+    "drugs"
+   ],
+   "citation": "Ch. II §46 Infectious Endocarditis, p. 409"
+  },
+  {
+   "chunk_id": "s46_infectious_endocarditis_0045",
+   "lang": "km",
+   "fails": [
+    "units"
+   ],
+   "citation": "Ch. II §46 Infectious Endocarditis, p. 409"
+  },
+  {
+   "chunk_id": "s46_infectious_endocarditis_0048",
+   "lang": "km",
+   "fails": [
+    "units"
+   ],
+   "citation": "Ch. II §46 Infectious Endocarditis, p. 410"
+  },
+  {
+   "chunk_id": "s46_infectious_endocarditis_0053",
+   "lang": "km",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. II §46 Infectious Endocarditis, p. 410"
+  },
+  {
+   "chunk_id": "s46_infectious_endocarditis_0055",
+   "lang": "km",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. II §46 Infectious Endocarditis, p. 410"
+  },
+  {
+   "chunk_id": "s46_infectious_endocarditis_0058",
+   "lang": "km",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. II §46 Infectious Endocarditis, p. 411"
+  },
+  {
+   "chunk_id": "s46_infectious_endocarditis_0058",
+   "lang": "lo",
+   "fails": [
+    "units"
+   ],
+   "citation": "Ch. II §46 Infectious Endocarditis, p. 411"
+  },
+  {
+   "chunk_id": "s46_infectious_endocarditis_0059",
+   "lang": "lo",
+   "fails": [
+    "added_content"
+   ],
+   "citation": "Ch. II §46 Infectious Endocarditis, p. 411"
+  },
+  {
+   "chunk_id": "s46_infectious_endocarditis_0061",
+   "lang": "km",
+   "fails": [
+    "units"
+   ],
+   "citation": "Ch. II §46 Infectious Endocarditis, p. 411"
+  },
+  {
+   "chunk_id": "s46_infectious_endocarditis_0061",
+   "lang": "lo",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. II §46 Infectious Endocarditis, p. 411"
+  },
+  {
+   "chunk_id": "s46_infectious_endocarditis_0063",
+   "lang": "km",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. II §46 Infectious Endocarditis, pp. 408–410"
+  },
+  {
+   "chunk_id": "s48_constrictive_pericarditis_0001",
+   "lang": "vi",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. II §48 Constrictive Pericarditis, p. 419"
+  },
+  {
+   "chunk_id": "s49_management_of_cardiovascular_diseases_du_0001",
+   "lang": "vi",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. II §49 Management of Cardiovascular Diseases During Pregnancy, p. 428"
+  },
+  {
+   "chunk_id": "s49_management_of_cardiovascular_diseases_du_0031",
+   "lang": "lo",
+   "fails": [
+    "drugs"
+   ],
+   "citation": "Ch. II §49 Management of Cardiovascular Diseases During Pregnancy, pp. 436–437"
+  },
+  {
+   "chunk_id": "s49_management_of_cardiovascular_diseases_du_0047",
+   "lang": "lo",
+   "fails": [
+    "numbers"
+   ],
+   "citation": "Ch. II §49 Management of Cardiovascular Diseases During Pregnancy, p. 441"
+  },
+  {
+   "chunk_id": "s49_management_of_cardiovascular_diseases_du_0048",
+   "lang": "lo",
+   "fails": [
+    "numbers"
+   ],
+   "citation": "Ch. II §49 Management of Cardiovascular Diseases During Pregnancy, p. 442"
+  },
+  {
+   "chunk_id": "s49_management_of_cardiovascular_diseases_du_0049",
+   "lang": "vi",
+   "fails": [
+    "numbers"
+   ],
+   "citation": "Ch. II §49 Management of Cardiovascular Diseases During Pregnancy, p. 442"
+  },
+  {
+   "chunk_id": "s49_management_of_cardiovascular_diseases_du_0050",
+   "lang": "vi",
+   "fails": [
+    "numbers"
+   ],
+   "citation": "Ch. II §49 Management of Cardiovascular Diseases During Pregnancy, p. 442"
+  },
+  {
+   "chunk_id": "s49_management_of_cardiovascular_diseases_du_0056",
+   "lang": "lo",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. II §49 Management of Cardiovascular Diseases During Pregnancy, p. 443"
+  },
+  {
+   "chunk_id": "s50_cardiovascular_drugs_and_pregnancy_0001",
+   "lang": "vi",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. II §50 Cardiovascular Drugs and Pregnancy, p. 451"
+  },
+  {
+   "chunk_id": "s51_cardiac_evaluation_before_non_cardiac_su_0001",
+   "lang": "vi",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. II §51 Cardiac Evaluation before NON-Cardiac Surgery (NCS), p. 456"
+  }
+ ]
+}

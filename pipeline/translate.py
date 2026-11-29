@@ -125,8 +125,8 @@ def translate_segments(cfg, segs):
     if dev.startswith("cuda") and not torch.cuda.is_available():
         if not tc.get("allow_cpu"):
             raise StageFailed("stage 1 needs a GPU (no model code on the login node). Run it on runai:\n"
-                              "  bash ../config/submit_H.sh h200 pipeline-translate "
-                              "\"/mnt/__USERNAME__/ml/run_pipeline.py --to translate\" 1 8\n"
+                              "  bash <env.submit_script> h200 pipeline-translate "
+                              "\"<env.container_project_dir>/run_pipeline.py --to translate\" 1 8\n"
                               "or set translate.allow_cpu: true in config.yaml.")
         dev = "cpu"
     tok = AutoTokenizer.from_pretrained(tc["model"])
@@ -252,8 +252,8 @@ def run(cfg, log):
 if __name__ == "__main__":                                   # worker: python -m pipeline.translate <job.json>
     import sys
     _job = json.load(open(sys.argv[1]))
-    os.environ.setdefault("HF_HOME", _job["cfg"]["hf_home"] if os.path.isabs(_job["cfg"]["hf_home"]) else
-                          os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), _job["cfg"]["hf_home"]))
+    from pipeline.common import env
+    os.environ.setdefault("HF_HOME", env("hf_home", _job["cfg"]))
     os.environ.setdefault("USE_TF", "0"); os.environ.setdefault("HF_HUB_OFFLINE", "1")
     _job["stats"] = translate_segments(_job["cfg"], _job["segments"])
     write_json(sys.argv[1], _job)

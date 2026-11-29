@@ -1,0 +1,7082 @@
+{
+ "params": {
+  "Q_DUP": 0.95,
+  "ANS_EQ": 0.9,
+  "Q_CONF": 0.92
+ },
+ "drop": {
+  "s01_assessment_the_patients_in_emergency_roo_0007_q00": "meta question",
+  "s01_assessment_the_patients_in_emergency_roo_0018_q00": "meta question",
+  "s02_oxygen_therapy_and_respiratory_supports_0001_q00": "meta question",
+  "s02_oxygen_therapy_and_respiratory_supports_0001_q01": "meta question",
+  "s02_oxygen_therapy_and_respiratory_supports_0017_q00": "meta question",
+  "s02_oxygen_therapy_and_respiratory_supports_0019_q01": "meta question",
+  "s02_oxygen_therapy_and_respiratory_supports_0028_q00": "meta question",
+  "s03_early_warning_score_in_hospital_0025_q04": "meta question",
+  "s04_shock_0001_q00": "meta question",
+  "s06_stroke_syndrome_in_emergency_0034_q00": "meta question",
+  "s07_coma_0001_q00": "meta question",
+  "s07_coma_0001_q01": "meta question",
+  "s09_general_management_of_poisoning_0001_q00": "meta question",
+  "s09_general_management_of_poisoning_0001_q01": "meta question",
+  "s10_paracetamol_poisoning_0001_q00": "meta question",
+  "s10_paracetamol_poisoning_0001_q01": "meta question",
+  "s11_methamphetamines_poisoning_0001_q00": "meta question",
+  "s12_organophosphate_and_carbamate_insecticid_0001_q00": "meta question",
+  "s14_cardiopulmonary_arrest_basic_and_advance_0007_q01": "meta question",
+  "s14_cardiopulmonary_arrest_basic_and_advance_0007_q03": "meta question",
+  "s14_cardiopulmonary_arrest_basic_and_advance_0019_q02": "meta question",
+  "s14_cardiopulmonary_arrest_basic_and_advance_0064_q04": "meta question",
+  "s15_acute_metabolic_complication_of_diabetes_0001_q00": "meta question",
+  "s16_traumatism_in_adult_0001_q00": "meta question",
+  "s16_traumatism_in_adult_0001_q01": "meta question",
+  "s17_initial_management_of_head_trauma_0001_q00": "meta question",
+  "s17_initial_management_of_head_trauma_0021_q00": "meta question",
+  "s18_initial_management_of_chest_trauma_0001_q00": "meta question",
+  "s18_initial_management_of_chest_trauma_0029_q00": "meta question",
+  "s24_sepsis_and_septic_shock_empirical_antibi_0001_q00": "meta question",
+  "s26_snake_bites_0001_q00": "meta question",
+  "s26_snake_bites_0001_q01": "meta question",
+  "s26_snake_bites_0023_q00": "meta question",
+  "s27_massive_blood_transfusion_0001_q00": "meta question",
+  "s28_acute_coronary_syndrome_st_elevation_myo_0013_q04": "meta question",
+  "s29_acute_coronary_syndrome_acs_non_st_eleva_0001_q01": "meta question",
+  "s29_acute_coronary_syndrome_acs_non_st_eleva_0007_q00": "meta question",
+  "s29_acute_coronary_syndrome_acs_non_st_eleva_0007_q01": "meta question",
+  "s29_acute_coronary_syndrome_acs_non_st_eleva_0007_q03": "meta question",
+  "s30_chronic_coronary_syndrome_0001_q00": "meta question",
+  "s30_chronic_coronary_syndrome_0001_q01": "meta question",
+  "s31_emergency_tachy_arrhythmia_0013_q05": "meta question",
+  "s33_pulmonary_embolism_0001_q00": "meta question",
+  "s33_pulmonary_embolism_0001_q01": "meta question",
+  "s34_acute_pulmonary_edema_0001_q01": "meta question",
+  "s34_acute_pulmonary_edema_0006_q01": "meta question",
+  "s35_hypertension_0001_q00": "meta question",
+  "s35_hypertension_0001_q01": "meta question",
+  "s36_chronic_heart_failure_0001_q00": "meta question",
+  "s36_chronic_heart_failure_0001_q01": "meta question",
+  "s36_chronic_heart_failure_0008_q00": "meta question",
+  "s37_aortic_regurgitation_ar_0009_q02": "meta question",
+  "s37_aortic_regurgitation_ar_0024_q00": "meta question",
+  "s38_aortic_stenosis_as_0001_q01": "meta question",
+  "s38_aortic_stenosis_as_0005_q03": "meta question",
+  "s38_aortic_stenosis_as_0005_q04": "meta question",
+  "s39_management_of_aortic_aneurysm_0001_q00": "meta question",
+  "s40_mitral_regurgitation_mr_0001_q00": "meta question",
+  "s41_mitral_stenosis_ms_0009_q05": "meta question",
+  "s42_management_and_surveillance_of_prostheti_0001_q00": "meta question",
+  "s43_deep_venous_thrombosis_0001_q00": "meta question",
+  "s43_deep_venous_thrombosis_0001_q01": "meta question",
+  "s44_prevention_of_deep_venous_thrombosis_0001_q00": "meta question",
+  "s44_prevention_of_deep_venous_thrombosis_0001_q01": "meta question",
+  "s45_infectious_endocarditis_0001_q00": "meta question",
+  "s45_infectious_endocarditis_0001_q01": "meta question",
+  "s45_infectious_endocarditis_0056_q00": "meta question",
+  "s45_infectious_endocarditis_0057_q06": "meta question",
+  "s46_infectious_endocarditis_0001_q01": "meta question",
+  "s46_infectious_endocarditis_0060_q06": "meta question",
+  "s46_infectious_endocarditis_0062_q00": "meta question",
+  "s46_infectious_endocarditis_0062_q01": "meta question",
+  "s46_infectious_endocarditis_0062_q02": "meta question",
+  "s46_infectious_endocarditis_0067_q00": "meta question",
+  "s48_constrictive_pericarditis_0001_q00": "meta question",
+  "s49_management_of_cardiovascular_diseases_du_0001_q00": "meta question",
+  "s49_management_of_cardiovascular_diseases_du_0058_q00": "meta question",
+  "s50_cardiovascular_drugs_and_pregnancy_0001_q00": "meta question",
+  "s50_cardiovascular_drugs_and_pregnancy_0001_q01": "meta question",
+  "s50_cardiovascular_drugs_and_pregnancy_0007_q06": "meta question",
+  "s51_cardiac_evaluation_before_non_cardiac_su_0008_q00": "meta question"
+ },
+ "merge": {
+  "s45_infectious_endocarditis_0017_q00": [
+   "s45_infectious_endocarditis_0018_q01",
+   "s45_infectious_endocarditis_0024_q03",
+   "s45_infectious_endocarditis_0029_q00",
+   "s45_infectious_endocarditis_0032_q00",
+   "s45_infectious_endocarditis_0035_q00",
+   "s45_infectious_endocarditis_0041_q00",
+   "s45_infectious_endocarditis_0043_q01",
+   "s45_infectious_endocarditis_0045_q00",
+   "s45_infectious_endocarditis_0046_q03",
+   "s46_infectious_endocarditis_0017_q01",
+   "s46_infectious_endocarditis_0019_q03",
+   "s46_infectious_endocarditis_0020_q01",
+   "s46_infectious_endocarditis_0026_q03",
+   "s46_infectious_endocarditis_0028_q00",
+   "s46_infectious_endocarditis_0031_q00",
+   "s46_infectious_endocarditis_0032_q01",
+   "s46_infectious_endocarditis_0044_q00",
+   "s46_infectious_endocarditis_0054_q00",
+   "s46_infectious_endocarditis_0055_q02",
+   "s46_infectious_endocarditis_0056_q01"
+  ],
+  "s45_infectious_endocarditis_0044_q01": [
+   "s45_infectious_endocarditis_0016_q02",
+   "s45_infectious_endocarditis_0018_q00",
+   "s45_infectious_endocarditis_0040_q00",
+   "s45_infectious_endocarditis_0043_q00",
+   "s45_infectious_endocarditis_0046_q02",
+   "s45_infectious_endocarditis_0048_q02",
+   "s46_infectious_endocarditis_0015_q00",
+   "s46_infectious_endocarditis_0019_q01",
+   "s46_infectious_endocarditis_0020_q00",
+   "s46_infectious_endocarditis_0053_q00",
+   "s46_infectious_endocarditis_0055_q01",
+   "s46_infectious_endocarditis_0056_q00",
+   "s46_infectious_endocarditis_0058_q01"
+  ],
+  "s45_infectious_endocarditis_0039_q00": [
+   "s45_infectious_endocarditis_0016_q01",
+   "s45_infectious_endocarditis_0017_q01",
+   "s45_infectious_endocarditis_0041_q01",
+   "s45_infectious_endocarditis_0046_q00",
+   "s46_infectious_endocarditis_0014_q01",
+   "s46_infectious_endocarditis_0015_q01",
+   "s46_infectious_endocarditis_0017_q00",
+   "s46_infectious_endocarditis_0019_q00",
+   "s46_infectious_endocarditis_0052_q00",
+   "s46_infectious_endocarditis_0054_q01"
+  ],
+  "s45_infectious_endocarditis_0029_q01": [
+   "s45_infectious_endocarditis_0031_q00",
+   "s45_infectious_endocarditis_0036_q00",
+   "s45_infectious_endocarditis_0051_q00",
+   "s46_infectious_endocarditis_0043_q00",
+   "s46_infectious_endocarditis_0044_q01",
+   "s46_infectious_endocarditis_0046_q00",
+   "s46_infectious_endocarditis_0050_q00",
+   "s46_infectious_endocarditis_0060_q00",
+   "s46_infectious_endocarditis_0061_q00"
+  ],
+  "s45_infectious_endocarditis_0024_q01": [
+   "s45_infectious_endocarditis_0022_q01",
+   "s45_infectious_endocarditis_0026_q00",
+   "s45_infectious_endocarditis_0027_q00",
+   "s46_infectious_endocarditis_0024_q01",
+   "s46_infectious_endocarditis_0026_q01",
+   "s46_infectious_endocarditis_0029_q00",
+   "s46_infectious_endocarditis_0030_q00"
+  ],
+  "s45_infectious_endocarditis_0030_q00": [
+   "s45_infectious_endocarditis_0031_q01",
+   "s45_infectious_endocarditis_0037_q00",
+   "s45_infectious_endocarditis_0051_q03",
+   "s46_infectious_endocarditis_0044_q02",
+   "s46_infectious_endocarditis_0046_q02",
+   "s46_infectious_endocarditis_0050_q02",
+   "s46_infectious_endocarditis_0060_q03"
+  ],
+  "s45_infectious_endocarditis_0042_q00": [
+   "s45_infectious_endocarditis_0044_q00",
+   "s45_infectious_endocarditis_0048_q00",
+   "s45_infectious_endocarditis_0051_q01",
+   "s46_infectious_endocarditis_0055_q00",
+   "s46_infectious_endocarditis_0058_q00",
+   "s46_infectious_endocarditis_0060_q01",
+   "s46_infectious_endocarditis_0061_q01"
+  ],
+  "s46_infectious_endocarditis_0034_q00": [
+   "s46_infectious_endocarditis_0035_q00",
+   "s46_infectious_endocarditis_0037_q00",
+   "s46_infectious_endocarditis_0038_q00",
+   "s46_infectious_endocarditis_0039_q00",
+   "s46_infectious_endocarditis_0040_q00",
+   "s46_infectious_endocarditis_0041_q00",
+   "s46_infectious_endocarditis_0042_q00"
+  ],
+  "s45_infectious_endocarditis_0024_q02": [
+   "s45_infectious_endocarditis_0028_q00",
+   "s45_infectious_endocarditis_0031_q03",
+   "s45_infectious_endocarditis_0034_q01",
+   "s46_infectious_endocarditis_0026_q02",
+   "s46_infectious_endocarditis_0030_q01",
+   "s46_infectious_endocarditis_0032_q00"
+  ],
+  "s45_infectious_endocarditis_0014_q04": [
+   "s45_infectious_endocarditis_0040_q03",
+   "s45_infectious_endocarditis_0046_q05",
+   "s46_infectious_endocarditis_0015_q04",
+   "s46_infectious_endocarditis_0017_q04",
+   "s46_infectious_endocarditis_0053_q03"
+  ],
+  "s45_infectious_endocarditis_0046_q04": [
+   "s45_infectious_endocarditis_0045_q01",
+   "s45_infectious_endocarditis_0049_q04",
+   "s45_infectious_endocarditis_0052_q01",
+   "s46_infectious_endocarditis_0058_q03",
+   "s46_infectious_endocarditis_0061_q04"
+  ],
+  "s45_infectious_endocarditis_0014_q03": [
+   "s45_infectious_endocarditis_0042_q03",
+   "s46_infectious_endocarditis_0015_q03",
+   "s46_infectious_endocarditis_0017_q03",
+   "s46_infectious_endocarditis_0055_q03"
+  ],
+  "s45_infectious_endocarditis_0016_q00": [
+   "s45_infectious_endocarditis_0017_q02",
+   "s46_infectious_endocarditis_0014_q00",
+   "s46_infectious_endocarditis_0018_q01",
+   "s46_infectious_endocarditis_0019_q02"
+  ],
+  "s45_infectious_endocarditis_0025_q03": [
+   "s45_infectious_endocarditis_0028_q01",
+   "s45_infectious_endocarditis_0040_q01",
+   "s45_infectious_endocarditis_0042_q02",
+   "s46_infectious_endocarditis_0053_q01"
+  ],
+  "s45_infectious_endocarditis_0030_q01": [
+   "s45_infectious_endocarditis_0031_q02",
+   "s45_infectious_endocarditis_0037_q01",
+   "s45_infectious_endocarditis_0051_q02",
+   "s46_infectious_endocarditis_0060_q02"
+  ],
+  "s46_infectious_endocarditis_0018_q00": [
+   "s45_infectious_endocarditis_0019_q00",
+   "s45_infectious_endocarditis_0050_q03",
+   "s46_infectious_endocarditis_0021_q01",
+   "s46_infectious_endocarditis_0049_q00"
+  ],
+  "s20_hyperkalemia_0002_q00": [
+   "s20_hyperkalemia_0019_q03",
+   "s20_hyperkalemia_0022_q00",
+   "s20_hyperkalemia_0023_q00"
+  ],
+  "s31_emergency_tachy_arrhythmia_0035_q01": [
+   "s31_emergency_tachy_arrhythmia_0043_q01",
+   "s41_mitral_stenosis_ms_0013_q01",
+   "s41_mitral_stenosis_ms_0016_q03"
+  ],
+  "s35_hypertension_0036_q02": [
+   "s35_hypertension_0037_q02",
+   "s35_hypertension_0038_q06",
+   "s35_hypertension_0039_q00"
+  ],
+  "s45_infectious_endocarditis_0014_q05": [
+   "s45_infectious_endocarditis_0045_q03",
+   "s46_infectious_endocarditis_0017_q05",
+   "s46_infectious_endocarditis_0049_q02"
+  ],
+  "s45_infectious_endocarditis_0028_q02": [
+   "s46_infectious_endocarditis_0027_q01",
+   "s46_infectious_endocarditis_0029_q01",
+   "s46_infectious_endocarditis_0031_q01"
+  ],
+  "s01_assessment_the_patients_in_emergency_roo_0017_q00": [
+   "s34_acute_pulmonary_edema_0014_q10",
+   "s34_acute_pulmonary_edema_0020_q06"
+  ],
+  "s02_oxygen_therapy_and_respiratory_supports_0008_q03": [
+   "s02_oxygen_therapy_and_respiratory_supports_0008_q00",
+   "s02_oxygen_therapy_and_respiratory_supports_0024_q01"
+  ],
+  "s04_shock_0018_q01": [
+   "s04_shock_0019_q00",
+   "s24_sepsis_and_septic_shock_empirical_antibi_0002_q00"
+  ],
+  "s04_shock_0038_q02": [
+   "s04_shock_0006_q02",
+   "s24_sepsis_and_septic_shock_empirical_antibi_0025_q06"
+  ],
+  "s06_stroke_syndrome_in_emergency_0004_q05": [
+   "s07_coma_0007_q00",
+   "s17_initial_management_of_head_trauma_0006_q00"
+  ],
+  "s16_traumatism_in_adult_0005_q00": [
+   "s05_hemorrhagic_shock_0008_q00",
+   "s05_hemorrhagic_shock_0009_q00"
+  ],
+  "s29_acute_coronary_syndrome_acs_non_st_eleva_0025_q06": [
+   "s29_acute_coronary_syndrome_acs_non_st_eleva_0025_q01",
+   "s29_acute_coronary_syndrome_acs_non_st_eleva_0025_q03"
+  ],
+  "s35_hypertension_0010_q00": [
+   "s35_hypertension_0013_q00",
+   "s35_hypertension_0014_q00"
+  ],
+  "s35_hypertension_0036_q00": [
+   "s35_hypertension_0038_q00",
+   "s35_hypertension_0040_q00"
+  ],
+  "s35_hypertension_0036_q01": [
+   "s35_hypertension_0037_q01",
+   "s35_hypertension_0038_q08"
+  ],
+  "s36_chronic_heart_failure_0016_q07": [
+   "s36_chronic_heart_failure_0018_q02",
+   "s40_mitral_regurgitation_mr_0021_q04"
+  ],
+  "s45_infectious_endocarditis_0010_q02": [
+   "s46_infectious_endocarditis_0009_q03",
+   "s46_infectious_endocarditis_0010_q01"
+  ],
+  "s45_infectious_endocarditis_0014_q02": [
+   "s46_infectious_endocarditis_0015_q02",
+   "s46_infectious_endocarditis_0017_q02"
+  ],
+  "s45_infectious_endocarditis_0015_q00": [
+   "s45_infectious_endocarditis_0034_q00",
+   "s46_infectious_endocarditis_0020_q02"
+  ],
+  "s45_infectious_endocarditis_0024_q00": [
+   "s46_infectious_endocarditis_0024_q00",
+   "s46_infectious_endocarditis_0026_q00"
+  ],
+  "s45_infectious_endocarditis_0028_q03": [
+   "s46_infectious_endocarditis_0027_q02",
+   "s46_infectious_endocarditis_0049_q01"
+  ],
+  "s45_infectious_endocarditis_0033_q00": [
+   "s46_infectious_endocarditis_0047_q00"
+  ],
+  "s45_infectious_endocarditis_0038_q03": [
+   "s46_infectious_endocarditis_0022_q04",
+   "s46_infectious_endocarditis_0063_q04"
+  ],
+  "s45_infectious_endocarditis_0045_q02": [
+   "s46_infectious_endocarditis_0058_q04"
+  ],
+  "s45_infectious_endocarditis_0049_q00": [
+   "s45_infectious_endocarditis_0050_q00",
+   "s46_infectious_endocarditis_0048_q00"
+  ],
+  "s45_infectious_endocarditis_0049_q01": [
+   "s45_infectious_endocarditis_0050_q01",
+   "s46_infectious_endocarditis_0048_q02"
+  ],
+  "s45_infectious_endocarditis_0051_q04": [
+   "s46_infectious_endocarditis_0060_q04",
+   "s46_infectious_endocarditis_0061_q02"
+  ],
+  "s45_infectious_endocarditis_0053_q03": [
+   "s45_infectious_endocarditis_0054_q03",
+   "s46_infectious_endocarditis_0064_q04"
+  ],
+  "s45_infectious_endocarditis_0064_q00": [
+   "s46_infectious_endocarditis_0008_q02",
+   "s46_infectious_endocarditis_0075_q00"
+  ],
+  "s46_infectious_endocarditis_0037_q01": [
+   "s46_infectious_endocarditis_0038_q01",
+   "s46_infectious_endocarditis_0041_q01"
+  ],
+  "s46_infectious_endocarditis_0039_q02": [
+   "s46_infectious_endocarditis_0040_q02",
+   "s46_infectious_endocarditis_0042_q02"
+  ],
+  "s01_assessment_the_patients_in_emergency_roo_0011_q06": [
+   "s01_assessment_the_patients_in_emergency_roo_0020_q00"
+  ],
+  "s01_assessment_the_patients_in_emergency_roo_0020_q05": [
+   "s01_assessment_the_patients_in_emergency_roo_0021_q01"
+  ],
+  "s01_assessment_the_patients_in_emergency_roo_0040_q04": [
+   "s01_assessment_the_patients_in_emergency_roo_0041_q03"
+  ],
+  "s02_oxygen_therapy_and_respiratory_supports_0013_q08": [
+   "s02_oxygen_therapy_and_respiratory_supports_0014_q01"
+  ],
+  "s02_oxygen_therapy_and_respiratory_supports_0015_q03": [
+   "s02_oxygen_therapy_and_respiratory_supports_0016_q00"
+  ],
+  "s02_oxygen_therapy_and_respiratory_supports_0025_q04": [
+   "s02_oxygen_therapy_and_respiratory_supports_0026_q10"
+  ],
+  "s03_early_warning_score_in_hospital_0006_q00": [
+   "s24_sepsis_and_septic_shock_empirical_antibi_0010_q00"
+  ],
+  "s03_early_warning_score_in_hospital_0006_q01": [
+   "s24_sepsis_and_septic_shock_empirical_antibi_0010_q01"
+  ],
+  "s03_early_warning_score_in_hospital_0006_q04": [
+   "s03_early_warning_score_in_hospital_0007_q01"
+  ],
+  "s03_early_warning_score_in_hospital_0017_q03": [
+   "s03_early_warning_score_in_hospital_0018_q01"
+  ],
+  "s03_early_warning_score_in_hospital_0020_q01": [
+   "s49_management_of_cardiovascular_diseases_du_0013_q07"
+  ],
+  "s03_early_warning_score_in_hospital_0022_q03": [
+   "s37_aortic_regurgitation_ar_0011_q03"
+  ],
+  "s03_early_warning_score_in_hospital_0023_q04": [
+   "s03_early_warning_score_in_hospital_0024_q00"
+  ],
+  "s04_shock_0006_q03": [
+   "s04_shock_0012_q03"
+  ],
+  "s04_shock_0009_q02": [
+   "s04_shock_0012_q04"
+  ],
+  "s04_shock_0013_q01": [
+   "s04_shock_0014_q00"
+  ],
+  "s04_shock_0014_q05": [
+   "s04_shock_0015_q02"
+  ],
+  "s04_shock_0018_q00": [
+   "s04_shock_0019_q01"
+  ],
+  "s04_shock_0033_q06": [
+   "s04_shock_0036_q01"
+  ],
+  "s04_shock_0035_q00": [
+   "s08_allergic_reaction_0020_q00"
+  ],
+  "s04_shock_0035_q01": [
+   "s08_allergic_reaction_0020_q01"
+  ],
+  "s04_shock_0035_q03": [
+   "s08_allergic_reaction_0020_q03"
+  ],
+  "s04_shock_0035_q11": [
+   "s08_allergic_reaction_0021_q05"
+  ],
+  "s04_shock_0035_q12": [
+   "s08_allergic_reaction_0020_q12"
+  ],
+  "s05_hemorrhagic_shock_0009_q04": [
+   "s16_traumatism_in_adult_0005_q03"
+  ],
+  "s05_hemorrhagic_shock_0009_q10": [
+   "s05_hemorrhagic_shock_0010_q01"
+  ],
+  "s05_hemorrhagic_shock_0017_q07": [
+   "s05_hemorrhagic_shock_0018_q09"
+  ],
+  "s05_hemorrhagic_shock_0017_q08": [
+   "s05_hemorrhagic_shock_0018_q10"
+  ],
+  "s06_stroke_syndrome_in_emergency_0002_q03": [
+   "s06_stroke_syndrome_in_emergency_0003_q02"
+  ],
+  "s06_stroke_syndrome_in_emergency_0029_q05": [
+   "s06_stroke_syndrome_in_emergency_0030_q00"
+  ],
+  "s07_coma_0004_q04": [
+   "s07_coma_0005_q01"
+  ],
+  "s07_coma_0008_q00": [
+   "s07_coma_0009_q00"
+  ],
+  "s07_coma_0015_q05": [
+   "s07_coma_0016_q05"
+  ],
+  "s07_coma_0023_q00": [
+   "s07_coma_0028_q00"
+  ],
+  "s08_allergic_reaction_0007_q03": [
+   "s08_allergic_reaction_0008_q01"
+  ],
+  "s08_allergic_reaction_0016_q00": [
+   "s08_allergic_reaction_0017_q00"
+  ],
+  "s08_allergic_reaction_0023_q07": [
+   "s08_allergic_reaction_0024_q07"
+  ],
+  "s09_general_management_of_poisoning_0006_q08": [
+   "s09_general_management_of_poisoning_0007_q05"
+  ],
+  "s09_general_management_of_poisoning_0018_q03": [
+   "s09_general_management_of_poisoning_0019_q02"
+  ],
+  "s10_paracetamol_poisoning_0008_q01": [
+   "s10_paracetamol_poisoning_0008_q02"
+  ],
+  "s10_paracetamol_poisoning_0012_q05": [
+   "s10_paracetamol_poisoning_0013_q02"
+  ],
+  "s10_paracetamol_poisoning_0019_q03": [
+   "s10_paracetamol_poisoning_0020_q03"
+  ],
+  "s10_paracetamol_poisoning_0022_q04": [
+   "s10_paracetamol_poisoning_0023_q00"
+  ],
+  "s13_methanol_and_ethylene_glycol_intoxicatio_0007_q02": [
+   "s13_methanol_and_ethylene_glycol_intoxicatio_0008_q02"
+  ],
+  "s13_methanol_and_ethylene_glycol_intoxicatio_0008_q01": [
+   "s13_methanol_and_ethylene_glycol_intoxicatio_0009_q00"
+  ],
+  "s13_methanol_and_ethylene_glycol_intoxicatio_0009_q04": [
+   "s13_methanol_and_ethylene_glycol_intoxicatio_0010_q04"
+  ],
+  "s13_methanol_and_ethylene_glycol_intoxicatio_0011_q05": [
+   "s13_methanol_and_ethylene_glycol_intoxicatio_0012_q04"
+  ],
+  "s13_methanol_and_ethylene_glycol_intoxicatio_0012_q00": [
+   "s13_methanol_and_ethylene_glycol_intoxicatio_0013_q00"
+  ],
+  "s13_methanol_and_ethylene_glycol_intoxicatio_0017_q05": [
+   "s13_methanol_and_ethylene_glycol_intoxicatio_0018_q03"
+  ],
+  "s14_cardiopulmonary_arrest_basic_and_advance_0043_q05": [
+   "s14_cardiopulmonary_arrest_basic_and_advance_0044_q08"
+  ],
+  "s14_cardiopulmonary_arrest_basic_and_advance_0045_q01": [
+   "s14_cardiopulmonary_arrest_basic_and_advance_0047_q03"
+  ],
+  "s14_cardiopulmonary_arrest_basic_and_advance_0045_q02": [
+   "s14_cardiopulmonary_arrest_basic_and_advance_0047_q01"
+  ],
+  "s14_cardiopulmonary_arrest_basic_and_advance_0051_q01": [
+   "s14_cardiopulmonary_arrest_basic_and_advance_0066_q02"
+  ],
+  "s14_cardiopulmonary_arrest_basic_and_advance_0056_q05": [
+   "s14_cardiopulmonary_arrest_basic_and_advance_0057_q00"
+  ],
+  "s14_cardiopulmonary_arrest_basic_and_advance_0060_q03": [
+   "s14_cardiopulmonary_arrest_basic_and_advance_0063_q00"
+  ],
+  "s15_acute_metabolic_complication_of_diabetes_0013_q07": [
+   "s15_acute_metabolic_complication_of_diabetes_0014_q03"
+  ],
+  "s16_traumatism_in_adult_0002_q03": [
+   "s16_traumatism_in_adult_0020_q01"
+  ],
+  "s16_traumatism_in_adult_0011_q05": [
+   "s16_traumatism_in_adult_0012_q00"
+  ],
+  "s16_traumatism_in_adult_0016_q06": [
+   "s16_traumatism_in_adult_0017_q01"
+  ],
+  "s18_initial_management_of_chest_trauma_0010_q07": [
+   "s18_initial_management_of_chest_trauma_0015_q00"
+  ],
+  "s19_acute_abdominal_syndrome_0002_q00": [
+   "s19_acute_abdominal_syndrome_0010_q00"
+  ],
+  "s19_acute_abdominal_syndrome_0004_q03": [
+   "s19_acute_abdominal_syndrome_0005_q05"
+  ],
+  "s19_acute_abdominal_syndrome_0007_q03": [
+   "s19_acute_abdominal_syndrome_0008_q00"
+  ],
+  "s19_acute_abdominal_syndrome_0015_q00": [
+   "s19_acute_abdominal_syndrome_0016_q00"
+  ],
+  "s19_acute_abdominal_syndrome_0018_q02": [
+   "s19_acute_abdominal_syndrome_0019_q00"
+  ],
+  "s20_hyperkalemia_0005_q04": [
+   "s20_hyperkalemia_0006_q00"
+  ],
+  "s21_hypokalemia_0009_q02": [
+   "s21_hypokalemia_0010_q00"
+  ],
+  "s21_hypokalemia_0013_q00": [
+   "s21_hypokalemia_0014_q00"
+  ],
+  "s21_hypokalemia_0015_q01": [
+   "s21_hypokalemia_0016_q00"
+  ],
+  "s21_hypokalemia_0019_q07": [
+   "s21_hypokalemia_0020_q01"
+  ],
+  "s22_hypernatremia_0003_q02": [
+   "s22_hypernatremia_0004_q00"
+  ],
+  "s23_hyponatremia_0002_q00": [
+   "s23_hyponatremia_0017_q00"
+  ],
+  "s23_hyponatremia_0003_q04": [
+   "s23_hyponatremia_0004_q00"
+  ],
+  "s23_hyponatremia_0007_q02": [
+   "s23_hyponatremia_0008_q00"
+  ],
+  "s23_hyponatremia_0011_q05": [
+   "s23_hyponatremia_0012_q00"
+  ],
+  "s24_sepsis_and_septic_shock_empirical_antibi_0017_q00": [
+   "s24_sepsis_and_septic_shock_empirical_antibi_0018_q00"
+  ],
+  "s25_severe_acute_respiratory_infection_sari__0004_q04": [
+   "s25_severe_acute_respiratory_infection_sari__0005_q01"
+  ],
+  "s25_severe_acute_respiratory_infection_sari__0006_q05": [
+   "s25_severe_acute_respiratory_infection_sari__0007_q02"
+  ],
+  "s25_severe_acute_respiratory_infection_sari__0010_q03": [
+   "s25_severe_acute_respiratory_infection_sari__0011_q02"
+  ],
+  "s25_severe_acute_respiratory_infection_sari__0023_q06": [
+   "s25_severe_acute_respiratory_infection_sari__0024_q00"
+  ],
+  "s26_snake_bites_0002_q02": [
+   "s26_snake_bites_0003_q01"
+  ],
+  "s26_snake_bites_0002_q04": [
+   "s26_snake_bites_0003_q04"
+  ],
+  "s26_snake_bites_0015_q03": [
+   "s26_snake_bites_0016_q00"
+  ],
+  "s26_snake_bites_0021_q03": [
+   "s26_snake_bites_0022_q00"
+  ],
+  "s26_snake_bites_0026_q07": [
+   "s26_snake_bites_0027_q04"
+  ],
+  "s26_snake_bites_0028_q05": [
+   "s26_snake_bites_0029_q06"
+  ],
+  "s27_massive_blood_transfusion_0002_q03": [
+   "s27_massive_blood_transfusion_0002_q04"
+  ],
+  "s27_massive_blood_transfusion_0016_q04": [
+   "s27_massive_blood_transfusion_0017_q00"
+  ],
+  "s27_massive_blood_transfusion_0017_q05": [
+   "s27_massive_blood_transfusion_0018_q00"
+  ],
+  "s28_acute_coronary_syndrome_st_elevation_myo_0001_q00": [
+   "s28_acute_coronary_syndrome_st_elevation_myo_0016_q00"
+  ],
+  "s28_acute_coronary_syndrome_st_elevation_myo_0003_q01": [
+   "s29_acute_coronary_syndrome_acs_non_st_eleva_0004_q00"
+  ],
+  "s28_acute_coronary_syndrome_st_elevation_myo_0008_q00": [
+   "s29_acute_coronary_syndrome_acs_non_st_eleva_0008_q00"
+  ],
+  "s28_acute_coronary_syndrome_st_elevation_myo_0024_q01": [
+   "s28_acute_coronary_syndrome_st_elevation_myo_0026_q07"
+  ],
+  "s28_acute_coronary_syndrome_st_elevation_myo_0030_q01": [
+   "s29_acute_coronary_syndrome_acs_non_st_eleva_0035_q01"
+  ],
+  "s28_acute_coronary_syndrome_st_elevation_myo_0030_q02": [
+   "s29_acute_coronary_syndrome_acs_non_st_eleva_0035_q02"
+  ],
+  "s31_emergency_tachy_arrhythmia_0013_q02": [
+   "s31_emergency_tachy_arrhythmia_0017_q00"
+  ],
+  "s31_emergency_tachy_arrhythmia_0013_q03": [
+   "s31_emergency_tachy_arrhythmia_0017_q01"
+  ],
+  "s32_emergency_bradycardia_0012_q01": [
+   "s32_emergency_bradycardia_0014_q01"
+  ],
+  "s33_pulmonary_embolism_0005_q03": [
+   "s43_deep_venous_thrombosis_0004_q02"
+  ],
+  "s33_pulmonary_embolism_0005_q05": [
+   "s33_pulmonary_embolism_0006_q00"
+  ],
+  "s33_pulmonary_embolism_0010_q03": [
+   "s43_deep_venous_thrombosis_0008_q03"
+  ],
+  "s33_pulmonary_embolism_0011_q01": [
+   "s43_deep_venous_thrombosis_0007_q01"
+  ],
+  "s33_pulmonary_embolism_0013_q02": [
+   "s43_deep_venous_thrombosis_0011_q04"
+  ],
+  "s34_acute_pulmonary_edema_0005_q00": [
+   "s34_acute_pulmonary_edema_0006_q02"
+  ],
+  "s34_acute_pulmonary_edema_0012_q07": [
+   "s34_acute_pulmonary_edema_0013_q07"
+  ],
+  "s35_hypertension_0013_q03": [
+   "s35_hypertension_0014_q07"
+  ],
+  "s35_hypertension_0021_q02": [
+   "s35_hypertension_0022_q00"
+  ],
+  "s35_hypertension_0024_q00": [
+   "s35_hypertension_0025_q00"
+  ],
+  "s35_hypertension_0024_q01": [
+   "s35_hypertension_0025_q01"
+  ],
+  "s35_hypertension_0040_q02": [
+   "s35_hypertension_0041_q03"
+  ],
+  "s36_chronic_heart_failure_0002_q04": [
+   "s36_chronic_heart_failure_0026_q00"
+  ],
+  "s36_chronic_heart_failure_0016_q00": [
+   "s40_mitral_regurgitation_mr_0022_q00"
+  ],
+  "s36_chronic_heart_failure_0016_q06": [
+   "s36_chronic_heart_failure_0018_q01"
+  ],
+  "s36_chronic_heart_failure_0016_q08": [
+   "s36_chronic_heart_failure_0018_q03"
+  ],
+  "s36_chronic_heart_failure_0025_q00": [
+   "s36_chronic_heart_failure_0026_q02"
+  ],
+  "s36_chronic_heart_failure_0032_q00": [
+   "s36_chronic_heart_failure_0033_q08"
+  ],
+  "s36_chronic_heart_failure_0042_q03": [
+   "s36_chronic_heart_failure_0043_q06"
+  ],
+  "s37_aortic_regurgitation_ar_0010_q04": [
+   "s37_aortic_regurgitation_ar_0015_q00"
+  ],
+  "s37_aortic_regurgitation_ar_0011_q00": [
+   "s41_mitral_stenosis_ms_0016_q00"
+  ],
+  "s37_aortic_regurgitation_ar_0017_q01": [
+   "s41_mitral_stenosis_ms_0024_q02"
+  ],
+  "s39_management_of_aortic_aneurysm_0007_q03": [
+   "s39_management_of_aortic_aneurysm_0008_q02"
+  ],
+  "s39_management_of_aortic_aneurysm_0010_q04": [
+   "s39_management_of_aortic_aneurysm_0011_q02"
+  ],
+  "s40_mitral_regurgitation_mr_0016_q00": [
+   "s40_mitral_regurgitation_mr_0018_q00"
+  ],
+  "s40_mitral_regurgitation_mr_0016_q01": [
+   "s40_mitral_regurgitation_mr_0018_q01"
+  ],
+  "s40_mitral_regurgitation_mr_0019_q00": [
+   "s40_mitral_regurgitation_mr_0020_q05"
+  ],
+  "s41_mitral_stenosis_ms_0010_q04": [
+   "s41_mitral_stenosis_ms_0024_q00"
+  ],
+  "s41_mitral_stenosis_ms_0010_q05": [
+   "s41_mitral_stenosis_ms_0024_q01"
+  ],
+  "s41_mitral_stenosis_ms_0013_q00": [
+   "s41_mitral_stenosis_ms_0016_q02"
+  ],
+  "s42_management_and_surveillance_of_prostheti_0009_q07": [
+   "s50_cardiovascular_drugs_and_pregnancy_0021_q02"
+  ],
+  "s43_deep_venous_thrombosis_0014_q04": [
+   "s43_deep_venous_thrombosis_0015_q00"
+  ],
+  "s45_infectious_endocarditis_0002_q00": [
+   "s46_infectious_endocarditis_0002_q00"
+  ],
+  "s45_infectious_endocarditis_0002_q01": [
+   "s46_infectious_endocarditis_0002_q01"
+  ],
+  "s45_infectious_endocarditis_0002_q02": [
+   "s46_infectious_endocarditis_0002_q02"
+  ],
+  "s45_infectious_endocarditis_0002_q03": [
+   "s46_infectious_endocarditis_0002_q03"
+  ],
+  "s45_infectious_endocarditis_0002_q04": [
+   "s46_infectious_endocarditis_0002_q04"
+  ],
+  "s45_infectious_endocarditis_0002_q06": [
+   "s46_infectious_endocarditis_0002_q05"
+  ],
+  "s45_infectious_endocarditis_0003_q00": [
+   "s46_infectious_endocarditis_0003_q00"
+  ],
+  "s45_infectious_endocarditis_0003_q01": [
+   "s46_infectious_endocarditis_0003_q01"
+  ],
+  "s45_infectious_endocarditis_0003_q02": [
+   "s46_infectious_endocarditis_0003_q02"
+  ],
+  "s45_infectious_endocarditis_0003_q03": [
+   "s46_infectious_endocarditis_0003_q03"
+  ],
+  "s45_infectious_endocarditis_0004_q00": [
+   "s46_infectious_endocarditis_0004_q00"
+  ],
+  "s45_infectious_endocarditis_0004_q01": [
+   "s46_infectious_endocarditis_0004_q01"
+  ],
+  "s45_infectious_endocarditis_0005_q00": [
+   "s46_infectious_endocarditis_0005_q00"
+  ],
+  "s45_infectious_endocarditis_0005_q03": [
+   "s46_infectious_endocarditis_0005_q05"
+  ],
+  "s45_infectious_endocarditis_0006_q00": [
+   "s46_infectious_endocarditis_0007_q00"
+  ],
+  "s45_infectious_endocarditis_0008_q01": [
+   "s46_infectious_endocarditis_0006_q00"
+  ],
+  "s45_infectious_endocarditis_0009_q00": [
+   "s46_infectious_endocarditis_0009_q00"
+  ],
+  "s45_infectious_endocarditis_0009_q01": [
+   "s46_infectious_endocarditis_0009_q01"
+  ],
+  "s45_infectious_endocarditis_0010_q00": [
+   "s46_infectious_endocarditis_0010_q00"
+  ],
+  "s45_infectious_endocarditis_0013_q01": [
+   "s46_infectious_endocarditis_0016_q01"
+  ],
+  "s45_infectious_endocarditis_0021_q00": [
+   "s46_infectious_endocarditis_0022_q00"
+  ],
+  "s45_infectious_endocarditis_0033_q02": [
+   "s46_infectious_endocarditis_0047_q01"
+  ],
+  "s45_infectious_endocarditis_0036_q01": [
+   "s46_infectious_endocarditis_0050_q01"
+  ],
+  "s45_infectious_endocarditis_0040_q02": [
+   "s46_infectious_endocarditis_0053_q02"
+  ],
+  "s45_infectious_endocarditis_0052_q00": [
+   "s46_infectious_endocarditis_0061_q03"
+  ],
+  "s45_infectious_endocarditis_0052_q02": [
+   "s46_infectious_endocarditis_0061_q05"
+  ],
+  "s45_infectious_endocarditis_0052_q03": [
+   "s46_infectious_endocarditis_0061_q06"
+  ],
+  "s45_infectious_endocarditis_0054_q02": [
+   "s46_infectious_endocarditis_0064_q03"
+  ],
+  "s45_infectious_endocarditis_0054_q06": [
+   "s46_infectious_endocarditis_0064_q07"
+  ],
+  "s45_infectious_endocarditis_0058_q00": [
+   "s46_infectious_endocarditis_0070_q00"
+  ],
+  "s45_infectious_endocarditis_0062_q01": [
+   "s46_infectious_endocarditis_0066_q00"
+  ],
+  "s45_infectious_endocarditis_0064_q01": [
+   "s46_infectious_endocarditis_0075_q01"
+  ],
+  "s45_infectious_endocarditis_0064_q02": [
+   "s46_infectious_endocarditis_0075_q02"
+  ],
+  "s46_infectious_endocarditis_0010_q03": [
+   "s46_infectious_endocarditis_0011_q03"
+  ],
+  "s46_infectious_endocarditis_0024_q02": [
+   "s46_infectious_endocarditis_0027_q00"
+  ],
+  "s46_infectious_endocarditis_0034_q01": [
+   "s46_infectious_endocarditis_0035_q01"
+  ],
+  "s46_infectious_endocarditis_0040_q01": [
+   "s46_infectious_endocarditis_0042_q01"
+  ],
+  "s47_pericarditis_0002_q07": [
+   "s47_pericarditis_0003_q01"
+  ],
+  "s47_pericarditis_0012_q00": [
+   "s48_constrictive_pericarditis_0012_q00"
+  ],
+  "s48_constrictive_pericarditis_0010_q04": [
+   "s48_constrictive_pericarditis_0011_q03"
+  ],
+  "s48_constrictive_pericarditis_0012_q03": [
+   "s48_constrictive_pericarditis_0013_q00"
+  ],
+  "s48_constrictive_pericarditis_0028_q01": [
+   "s48_constrictive_pericarditis_0029_q01"
+  ],
+  "s48_constrictive_pericarditis_0028_q02": [
+   "s48_constrictive_pericarditis_0029_q02"
+  ],
+  "s48_constrictive_pericarditis_0028_q05": [
+   "s48_constrictive_pericarditis_0029_q04"
+  ],
+  "s48_constrictive_pericarditis_0028_q08": [
+   "s48_constrictive_pericarditis_0029_q07"
+  ],
+  "s49_management_of_cardiovascular_diseases_du_0005_q01": [
+   "s49_management_of_cardiovascular_diseases_du_0007_q02"
+  ],
+  "s49_management_of_cardiovascular_diseases_du_0007_q04": [
+   "s49_management_of_cardiovascular_diseases_du_0008_q00"
+  ],
+  "s49_management_of_cardiovascular_diseases_du_0015_q04": [
+   "s49_management_of_cardiovascular_diseases_du_0016_q01"
+  ],
+  "s49_management_of_cardiovascular_diseases_du_0045_q07": [
+   "s49_management_of_cardiovascular_diseases_du_0046_q05"
+  ],
+  "s49_management_of_cardiovascular_diseases_du_0059_q02": [
+   "s49_management_of_cardiovascular_diseases_du_0060_q03"
+  ],
+  "s49_management_of_cardiovascular_diseases_du_0075_q05": [
+   "s49_management_of_cardiovascular_diseases_du_0076_q00"
+  ],
+  "s49_management_of_cardiovascular_diseases_du_0080_q01": [
+   "s49_management_of_cardiovascular_diseases_du_0086_q00"
+  ],
+  "s49_management_of_cardiovascular_diseases_du_0080_q02": [
+   "s49_management_of_cardiovascular_diseases_du_0086_q01"
+  ],
+  "s50_cardiovascular_drugs_and_pregnancy_0017_q02": [
+   "s50_cardiovascular_drugs_and_pregnancy_0018_q05"
+  ],
+  "s51_cardiac_evaluation_before_non_cardiac_su_0011_q00": [
+   "s51_cardiac_evaluation_before_non_cardiac_su_0018_q05"
+  ]
+ },
+ "confusable": {
+  "s01_assessment_the_patients_in_emergency_roo_0009_q00": [
+   {
+    "qa_id": "s04_shock_0025_q00",
+    "q_cos": 0.937,
+    "a_cos": 0.55
+   }
+  ],
+  "s01_assessment_the_patients_in_emergency_roo_0009_q06": [
+   {
+    "qa_id": "s18_initial_management_of_chest_trauma_0010_q03",
+    "q_cos": 0.963,
+    "a_cos": 0.73
+   },
+   {
+    "qa_id": "s01_assessment_the_patients_in_emergency_roo_0016_q02",
+    "q_cos": 0.961,
+    "a_cos": 0.648
+   },
+   {
+    "qa_id": "s01_assessment_the_patients_in_emergency_roo_0027_q03",
+    "q_cos": 0.939,
+    "a_cos": 0.77
+   }
+  ],
+  "s01_assessment_the_patients_in_emergency_roo_0016_q01": [
+   {
+    "qa_id": "s34_acute_pulmonary_edema_0017_q01",
+    "q_cos": 0.948,
+    "a_cos": 0.695
+   },
+   {
+    "qa_id": "s04_shock_0025_q03",
+    "q_cos": 0.945,
+    "a_cos": 0.692
+   }
+  ],
+  "s01_assessment_the_patients_in_emergency_roo_0016_q02": [
+   {
+    "qa_id": "s18_initial_management_of_chest_trauma_0010_q03",
+    "q_cos": 0.986,
+    "a_cos": 0.683
+   },
+   {
+    "qa_id": "s01_assessment_the_patients_in_emergency_roo_0027_q03",
+    "q_cos": 0.974,
+    "a_cos": 0.743
+   },
+   {
+    "qa_id": "s01_assessment_the_patients_in_emergency_roo_0009_q06",
+    "q_cos": 0.961,
+    "a_cos": 0.648
+   }
+  ],
+  "s01_assessment_the_patients_in_emergency_roo_0017_q00": [
+   {
+    "qa_id": "s05_hemorrhagic_shock_0019_q07",
+    "q_cos": 1.0,
+    "a_cos": 0.814
+   }
+  ],
+  "s01_assessment_the_patients_in_emergency_roo_0027_q03": [
+   {
+    "qa_id": "s01_assessment_the_patients_in_emergency_roo_0016_q02",
+    "q_cos": 0.974,
+    "a_cos": 0.743
+   },
+   {
+    "qa_id": "s18_initial_management_of_chest_trauma_0010_q03",
+    "q_cos": 0.967,
+    "a_cos": 0.746
+   },
+   {
+    "qa_id": "s01_assessment_the_patients_in_emergency_roo_0009_q06",
+    "q_cos": 0.939,
+    "a_cos": 0.77
+   }
+  ],
+  "s01_assessment_the_patients_in_emergency_roo_0033_q01": [
+   {
+    "qa_id": "s14_cardiopulmonary_arrest_basic_and_advance_0007_q00",
+    "q_cos": 0.93,
+    "a_cos": 0.671
+   }
+  ],
+  "s01_assessment_the_patients_in_emergency_roo_0033_q03": [
+   {
+    "qa_id": "s01_assessment_the_patients_in_emergency_roo_0040_q05",
+    "q_cos": 0.942,
+    "a_cos": 0.543
+   }
+  ],
+  "s01_assessment_the_patients_in_emergency_roo_0033_q05": [
+   {
+    "qa_id": "s14_cardiopulmonary_arrest_basic_and_advance_0011_q07",
+    "q_cos": 0.924,
+    "a_cos": 0.615
+   }
+  ],
+  "s01_assessment_the_patients_in_emergency_roo_0038_q00": [
+   {
+    "qa_id": "s14_cardiopulmonary_arrest_basic_and_advance_0077_q00",
+    "q_cos": 0.94,
+    "a_cos": 0.542
+   }
+  ],
+  "s01_assessment_the_patients_in_emergency_roo_0040_q01": [
+   {
+    "qa_id": "s14_cardiopulmonary_arrest_basic_and_advance_0011_q03",
+    "q_cos": 0.942,
+    "a_cos": 0.717
+   }
+  ],
+  "s01_assessment_the_patients_in_emergency_roo_0040_q05": [
+   {
+    "qa_id": "s01_assessment_the_patients_in_emergency_roo_0033_q03",
+    "q_cos": 0.942,
+    "a_cos": 0.543
+   }
+  ],
+  "s02_oxygen_therapy_and_respiratory_supports_0002_q04": [
+   {
+    "qa_id": "s02_oxygen_therapy_and_respiratory_supports_0003_q04",
+    "q_cos": 0.945,
+    "a_cos": 0.896
+   }
+  ],
+  "s02_oxygen_therapy_and_respiratory_supports_0003_q03": [
+   {
+    "qa_id": "s02_oxygen_therapy_and_respiratory_supports_0025_q14",
+    "q_cos": 0.951,
+    "a_cos": 0.803
+   }
+  ],
+  "s02_oxygen_therapy_and_respiratory_supports_0003_q04": [
+   {
+    "qa_id": "s02_oxygen_therapy_and_respiratory_supports_0002_q04",
+    "q_cos": 0.945,
+    "a_cos": 0.896
+   }
+  ],
+  "s02_oxygen_therapy_and_respiratory_supports_0004_q00": [
+   {
+    "qa_id": "s34_acute_pulmonary_edema_0017_q01",
+    "q_cos": 0.929,
+    "a_cos": 0.775
+   }
+  ],
+  "s02_oxygen_therapy_and_respiratory_supports_0006_q04": [
+   {
+    "qa_id": "s02_oxygen_therapy_and_respiratory_supports_0006_q06",
+    "q_cos": 0.921,
+    "a_cos": 0.809
+   }
+  ],
+  "s02_oxygen_therapy_and_respiratory_supports_0006_q06": [
+   {
+    "qa_id": "s02_oxygen_therapy_and_respiratory_supports_0006_q04",
+    "q_cos": 0.921,
+    "a_cos": 0.809
+   }
+  ],
+  "s02_oxygen_therapy_and_respiratory_supports_0011_q00": [
+   {
+    "qa_id": "s25_severe_acute_respiratory_infection_sari__0017_q05",
+    "q_cos": 0.97,
+    "a_cos": 0.899
+   }
+  ],
+  "s02_oxygen_therapy_and_respiratory_supports_0012_q00": [
+   {
+    "qa_id": "s02_oxygen_therapy_and_respiratory_supports_0027_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.891
+   }
+  ],
+  "s02_oxygen_therapy_and_respiratory_supports_0025_q01": [
+   {
+    "qa_id": "s02_oxygen_therapy_and_respiratory_supports_0029_q04",
+    "q_cos": 0.947,
+    "a_cos": 0.863
+   }
+  ],
+  "s02_oxygen_therapy_and_respiratory_supports_0025_q10": [
+   {
+    "qa_id": "s02_oxygen_therapy_and_respiratory_supports_0026_q11",
+    "q_cos": 0.927,
+    "a_cos": 0.895
+   }
+  ],
+  "s02_oxygen_therapy_and_respiratory_supports_0025_q13": [
+   {
+    "qa_id": "s02_oxygen_therapy_and_respiratory_supports_0026_q06",
+    "q_cos": 0.988,
+    "a_cos": 0.861
+   }
+  ],
+  "s02_oxygen_therapy_and_respiratory_supports_0025_q14": [
+   {
+    "qa_id": "s02_oxygen_therapy_and_respiratory_supports_0003_q03",
+    "q_cos": 0.951,
+    "a_cos": 0.803
+   }
+  ],
+  "s02_oxygen_therapy_and_respiratory_supports_0026_q05": [
+   {
+    "qa_id": "s25_severe_acute_respiratory_infection_sari__0015_q02",
+    "q_cos": 0.951,
+    "a_cos": 0.623
+   }
+  ],
+  "s02_oxygen_therapy_and_respiratory_supports_0026_q06": [
+   {
+    "qa_id": "s02_oxygen_therapy_and_respiratory_supports_0025_q13",
+    "q_cos": 0.988,
+    "a_cos": 0.861
+   }
+  ],
+  "s02_oxygen_therapy_and_respiratory_supports_0026_q11": [
+   {
+    "qa_id": "s02_oxygen_therapy_and_respiratory_supports_0025_q10",
+    "q_cos": 0.927,
+    "a_cos": 0.895
+   }
+  ],
+  "s02_oxygen_therapy_and_respiratory_supports_0027_q00": [
+   {
+    "qa_id": "s02_oxygen_therapy_and_respiratory_supports_0012_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.891
+   }
+  ],
+  "s02_oxygen_therapy_and_respiratory_supports_0029_q04": [
+   {
+    "qa_id": "s02_oxygen_therapy_and_respiratory_supports_0025_q01",
+    "q_cos": 0.947,
+    "a_cos": 0.863
+   }
+  ],
+  "s02_oxygen_therapy_and_respiratory_supports_0034_q00": [
+   {
+    "qa_id": "s02_oxygen_therapy_and_respiratory_supports_0034_q04",
+    "q_cos": 0.926,
+    "a_cos": 0.678
+   }
+  ],
+  "s02_oxygen_therapy_and_respiratory_supports_0034_q04": [
+   {
+    "qa_id": "s02_oxygen_therapy_and_respiratory_supports_0034_q00",
+    "q_cos": 0.926,
+    "a_cos": 0.678
+   }
+  ],
+  "s03_early_warning_score_in_hospital_0014_q01": [
+   {
+    "qa_id": "s03_early_warning_score_in_hospital_0014_q02",
+    "q_cos": 0.928,
+    "a_cos": 0.788
+   }
+  ],
+  "s03_early_warning_score_in_hospital_0014_q02": [
+   {
+    "qa_id": "s03_early_warning_score_in_hospital_0014_q01",
+    "q_cos": 0.928,
+    "a_cos": 0.788
+   }
+  ],
+  "s04_shock_0003_q00": [
+   {
+    "qa_id": "s04_shock_0004_q00",
+    "q_cos": 0.924,
+    "a_cos": 0.843
+   }
+  ],
+  "s04_shock_0003_q01": [
+   {
+    "qa_id": "s05_hemorrhagic_shock_0005_q00",
+    "q_cos": 0.976,
+    "a_cos": 0.89
+   }
+  ],
+  "s04_shock_0004_q00": [
+   {
+    "qa_id": "s04_shock_0003_q00",
+    "q_cos": 0.924,
+    "a_cos": 0.843
+   }
+  ],
+  "s04_shock_0006_q03": [
+   {
+    "qa_id": "s04_shock_0011_q01",
+    "q_cos": 0.973,
+    "a_cos": 0.822
+   },
+   {
+    "qa_id": "s04_shock_0006_q05",
+    "q_cos": 0.93,
+    "a_cos": 0.77
+   }
+  ],
+  "s04_shock_0006_q05": [
+   {
+    "qa_id": "s04_shock_0011_q01",
+    "q_cos": 0.949,
+    "a_cos": 0.899
+   },
+   {
+    "qa_id": "s04_shock_0006_q03",
+    "q_cos": 0.93,
+    "a_cos": 0.77
+   }
+  ],
+  "s04_shock_0009_q00": [
+   {
+    "qa_id": "s04_shock_0012_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.786
+   }
+  ],
+  "s04_shock_0011_q01": [
+   {
+    "qa_id": "s04_shock_0006_q03",
+    "q_cos": 0.973,
+    "a_cos": 0.822
+   },
+   {
+    "qa_id": "s04_shock_0006_q05",
+    "q_cos": 0.949,
+    "a_cos": 0.899
+   }
+  ],
+  "s04_shock_0012_q00": [
+   {
+    "qa_id": "s04_shock_0009_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.786
+   }
+  ],
+  "s04_shock_0013_q00": [
+   {
+    "qa_id": "s04_shock_0034_q00",
+    "q_cos": 0.929,
+    "a_cos": 0.726
+   }
+  ],
+  "s04_shock_0014_q05": [
+   {
+    "qa_id": "s04_shock_0018_q03",
+    "q_cos": 0.947,
+    "a_cos": 0.672
+   }
+  ],
+  "s04_shock_0018_q00": [
+   {
+    "qa_id": "s25_severe_acute_respiratory_infection_sari__0019_q02",
+    "q_cos": 0.94,
+    "a_cos": 0.703
+   }
+  ],
+  "s04_shock_0018_q03": [
+   {
+    "qa_id": "s04_shock_0014_q05",
+    "q_cos": 0.947,
+    "a_cos": 0.672
+   }
+  ],
+  "s04_shock_0023_q02": [
+   {
+    "qa_id": "s18_initial_management_of_chest_trauma_0006_q01",
+    "q_cos": 0.948,
+    "a_cos": 0.582
+   }
+  ],
+  "s04_shock_0024_q06": [
+   {
+    "qa_id": "s04_shock_0029_q05",
+    "q_cos": 1.0,
+    "a_cos": 0.613
+   },
+   {
+    "qa_id": "s04_shock_0034_q01",
+    "q_cos": 0.952,
+    "a_cos": 0.672
+   }
+  ],
+  "s04_shock_0025_q00": [
+   {
+    "qa_id": "s01_assessment_the_patients_in_emergency_roo_0009_q00",
+    "q_cos": 0.937,
+    "a_cos": 0.55
+   }
+  ],
+  "s04_shock_0025_q03": [
+   {
+    "qa_id": "s01_assessment_the_patients_in_emergency_roo_0016_q01",
+    "q_cos": 0.945,
+    "a_cos": 0.692
+   }
+  ],
+  "s04_shock_0028_q00": [
+   {
+    "qa_id": "s04_shock_0030_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.851
+   }
+  ],
+  "s04_shock_0029_q05": [
+   {
+    "qa_id": "s04_shock_0024_q06",
+    "q_cos": 1.0,
+    "a_cos": 0.613
+   },
+   {
+    "qa_id": "s04_shock_0034_q01",
+    "q_cos": 0.952,
+    "a_cos": 0.589
+   }
+  ],
+  "s04_shock_0030_q00": [
+   {
+    "qa_id": "s04_shock_0028_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.851
+   }
+  ],
+  "s04_shock_0033_q03": [
+   {
+    "qa_id": "s14_cardiopulmonary_arrest_basic_and_advance_0029_q00",
+    "q_cos": 0.941,
+    "a_cos": 0.714
+   },
+   {
+    "qa_id": "s32_emergency_bradycardia_0008_q00",
+    "q_cos": 0.94,
+    "a_cos": 0.788
+   },
+   {
+    "qa_id": "s32_emergency_bradycardia_0007_q02",
+    "q_cos": 0.92,
+    "a_cos": 0.794
+   }
+  ],
+  "s04_shock_0033_q06": [
+   {
+    "qa_id": "s16_traumatism_in_adult_0016_q01",
+    "q_cos": 0.993,
+    "a_cos": 0.838
+   }
+  ],
+  "s04_shock_0034_q00": [
+   {
+    "qa_id": "s04_shock_0013_q00",
+    "q_cos": 0.929,
+    "a_cos": 0.726
+   }
+  ],
+  "s04_shock_0034_q01": [
+   {
+    "qa_id": "s04_shock_0029_q05",
+    "q_cos": 0.952,
+    "a_cos": 0.589
+   },
+   {
+    "qa_id": "s04_shock_0024_q06",
+    "q_cos": 0.952,
+    "a_cos": 0.672
+   }
+  ],
+  "s04_shock_0035_q00": [
+   {
+    "qa_id": "s08_allergic_reaction_0010_q01",
+    "q_cos": 0.932,
+    "a_cos": 0.821
+   }
+  ],
+  "s04_shock_0035_q05": [
+   {
+    "qa_id": "s08_allergic_reaction_0020_q06",
+    "q_cos": 0.99,
+    "a_cos": 0.882
+   }
+  ],
+  "s04_shock_0035_q06": [
+   {
+    "qa_id": "s08_allergic_reaction_0020_q16",
+    "q_cos": 0.965,
+    "a_cos": 0.754
+   }
+  ],
+  "s04_shock_0040_q01": [
+   {
+    "qa_id": "s29_acute_coronary_syndrome_acs_non_st_eleva_0022_q03",
+    "q_cos": 0.946,
+    "a_cos": 0.642
+   }
+  ],
+  "s05_hemorrhagic_shock_0002_q00": [
+   {
+    "qa_id": "s16_traumatism_in_adult_0006_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.703
+   }
+  ],
+  "s05_hemorrhagic_shock_0005_q00": [
+   {
+    "qa_id": "s04_shock_0003_q01",
+    "q_cos": 0.976,
+    "a_cos": 0.89
+   }
+  ],
+  "s05_hemorrhagic_shock_0008_q05": [
+   {
+    "qa_id": "s05_hemorrhagic_shock_0009_q02",
+    "q_cos": 0.941,
+    "a_cos": 0.872
+   },
+   {
+    "qa_id": "s05_hemorrhagic_shock_0009_q04",
+    "q_cos": 0.928,
+    "a_cos": 0.76
+   }
+  ],
+  "s05_hemorrhagic_shock_0009_q02": [
+   {
+    "qa_id": "s05_hemorrhagic_shock_0008_q05",
+    "q_cos": 0.941,
+    "a_cos": 0.872
+   }
+  ],
+  "s05_hemorrhagic_shock_0009_q04": [
+   {
+    "qa_id": "s05_hemorrhagic_shock_0008_q05",
+    "q_cos": 0.928,
+    "a_cos": 0.76
+   }
+  ],
+  "s05_hemorrhagic_shock_0009_q11": [
+   {
+    "qa_id": "s05_hemorrhagic_shock_0013_q00",
+    "q_cos": 0.937,
+    "a_cos": 0.678
+   }
+  ],
+  "s05_hemorrhagic_shock_0013_q00": [
+   {
+    "qa_id": "s05_hemorrhagic_shock_0009_q11",
+    "q_cos": 0.937,
+    "a_cos": 0.678
+   }
+  ],
+  "s05_hemorrhagic_shock_0014_q02": [
+   {
+    "qa_id": "s27_massive_blood_transfusion_0012_q00",
+    "q_cos": 0.94,
+    "a_cos": 0.869
+   }
+  ],
+  "s05_hemorrhagic_shock_0016_q00": [
+   {
+    "qa_id": "s05_hemorrhagic_shock_0018_q03",
+    "q_cos": 1.0,
+    "a_cos": 0.588
+   }
+  ],
+  "s05_hemorrhagic_shock_0016_q01": [
+   {
+    "qa_id": "s16_traumatism_in_adult_0015_q04",
+    "q_cos": 0.959,
+    "a_cos": 0.719
+   }
+  ],
+  "s05_hemorrhagic_shock_0018_q03": [
+   {
+    "qa_id": "s05_hemorrhagic_shock_0016_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.588
+   }
+  ],
+  "s05_hemorrhagic_shock_0018_q06": [
+   {
+    "qa_id": "s11_methamphetamines_poisoning_0018_q04",
+    "q_cos": 0.935,
+    "a_cos": 0.816
+   }
+  ],
+  "s05_hemorrhagic_shock_0019_q07": [
+   {
+    "qa_id": "s01_assessment_the_patients_in_emergency_roo_0017_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.814
+   }
+  ],
+  "s05_hemorrhagic_shock_0028_q04": [
+   {
+    "qa_id": "s27_massive_blood_transfusion_0023_q00",
+    "q_cos": 0.965,
+    "a_cos": 0.829
+   }
+  ],
+  "s06_stroke_syndrome_in_emergency_0004_q05": [
+   {
+    "qa_id": "s06_stroke_syndrome_in_emergency_0015_q04",
+    "q_cos": 0.92,
+    "a_cos": 0.608
+   }
+  ],
+  "s06_stroke_syndrome_in_emergency_0005_q00": [
+   {
+    "qa_id": "s06_stroke_syndrome_in_emergency_0034_q01",
+    "q_cos": 0.948,
+    "a_cos": 0.799
+   }
+  ],
+  "s06_stroke_syndrome_in_emergency_0015_q04": [
+   {
+    "qa_id": "s06_stroke_syndrome_in_emergency_0004_q05",
+    "q_cos": 0.92,
+    "a_cos": 0.608
+   }
+  ],
+  "s06_stroke_syndrome_in_emergency_0034_q01": [
+   {
+    "qa_id": "s06_stroke_syndrome_in_emergency_0005_q00",
+    "q_cos": 0.948,
+    "a_cos": 0.799
+   }
+  ],
+  "s06_stroke_syndrome_in_emergency_0044_q07": [
+   {
+    "qa_id": "s06_stroke_syndrome_in_emergency_0045_q00",
+    "q_cos": 0.937,
+    "a_cos": 0.663
+   },
+   {
+    "qa_id": "s06_stroke_syndrome_in_emergency_0044_q08",
+    "q_cos": 0.928,
+    "a_cos": 0.726
+   }
+  ],
+  "s06_stroke_syndrome_in_emergency_0044_q08": [
+   {
+    "qa_id": "s06_stroke_syndrome_in_emergency_0045_q00",
+    "q_cos": 0.968,
+    "a_cos": 0.856
+   },
+   {
+    "qa_id": "s06_stroke_syndrome_in_emergency_0044_q07",
+    "q_cos": 0.928,
+    "a_cos": 0.726
+   }
+  ],
+  "s06_stroke_syndrome_in_emergency_0045_q00": [
+   {
+    "qa_id": "s06_stroke_syndrome_in_emergency_0044_q08",
+    "q_cos": 0.968,
+    "a_cos": 0.856
+   },
+   {
+    "qa_id": "s06_stroke_syndrome_in_emergency_0045_q01",
+    "q_cos": 0.947,
+    "a_cos": 0.884
+   },
+   {
+    "qa_id": "s06_stroke_syndrome_in_emergency_0044_q07",
+    "q_cos": 0.937,
+    "a_cos": 0.663
+   }
+  ],
+  "s06_stroke_syndrome_in_emergency_0045_q01": [
+   {
+    "qa_id": "s06_stroke_syndrome_in_emergency_0045_q00",
+    "q_cos": 0.947,
+    "a_cos": 0.884
+   }
+  ],
+  "s07_coma_0002_q02": [
+   {
+    "qa_id": "s07_coma_0014_q04",
+    "q_cos": 0.949,
+    "a_cos": 0.782
+   }
+  ],
+  "s07_coma_0014_q04": [
+   {
+    "qa_id": "s07_coma_0002_q02",
+    "q_cos": 0.949,
+    "a_cos": 0.782
+   }
+  ],
+  "s07_coma_0014_q07": [
+   {
+    "qa_id": "s07_coma_0015_q08",
+    "q_cos": 0.943,
+    "a_cos": 0.858
+   }
+  ],
+  "s07_coma_0015_q02": [
+   {
+    "qa_id": "s07_coma_0016_q00",
+    "q_cos": 0.999,
+    "a_cos": 0.773
+   }
+  ],
+  "s07_coma_0015_q08": [
+   {
+    "qa_id": "s07_coma_0014_q07",
+    "q_cos": 0.943,
+    "a_cos": 0.858
+   }
+  ],
+  "s07_coma_0016_q00": [
+   {
+    "qa_id": "s07_coma_0015_q02",
+    "q_cos": 0.999,
+    "a_cos": 0.773
+   }
+  ],
+  "s07_coma_0016_q06": [
+   {
+    "qa_id": "s07_coma_0024_q05",
+    "q_cos": 0.96,
+    "a_cos": 0.681
+   }
+  ],
+  "s07_coma_0023_q02": [
+   {
+    "qa_id": "s07_coma_0027_q00",
+    "q_cos": 0.946,
+    "a_cos": 0.618
+   }
+  ],
+  "s07_coma_0024_q05": [
+   {
+    "qa_id": "s07_coma_0016_q06",
+    "q_cos": 0.96,
+    "a_cos": 0.681
+   }
+  ],
+  "s07_coma_0025_q00": [
+   {
+    "qa_id": "s07_coma_0026_q02",
+    "q_cos": 0.922,
+    "a_cos": 0.836
+   }
+  ],
+  "s07_coma_0026_q02": [
+   {
+    "qa_id": "s07_coma_0025_q00",
+    "q_cos": 0.922,
+    "a_cos": 0.836
+   }
+  ],
+  "s07_coma_0027_q00": [
+   {
+    "qa_id": "s07_coma_0023_q02",
+    "q_cos": 0.946,
+    "a_cos": 0.618
+   }
+  ],
+  "s08_allergic_reaction_0003_q00": [
+   {
+    "qa_id": "s08_allergic_reaction_0026_q02",
+    "q_cos": 1.0,
+    "a_cos": 0.839
+   }
+  ],
+  "s08_allergic_reaction_0009_q00": [
+   {
+    "qa_id": "s08_allergic_reaction_0011_q04",
+    "q_cos": 0.926,
+    "a_cos": 0.571
+   }
+  ],
+  "s08_allergic_reaction_0009_q03": [
+   {
+    "qa_id": "s08_allergic_reaction_0011_q05",
+    "q_cos": 0.948,
+    "a_cos": 0.777
+   }
+  ],
+  "s08_allergic_reaction_0010_q01": [
+   {
+    "qa_id": "s04_shock_0035_q00",
+    "q_cos": 0.932,
+    "a_cos": 0.821
+   }
+  ],
+  "s08_allergic_reaction_0011_q00": [
+   {
+    "qa_id": "s08_allergic_reaction_0012_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.813
+   }
+  ],
+  "s08_allergic_reaction_0011_q04": [
+   {
+    "qa_id": "s08_allergic_reaction_0009_q00",
+    "q_cos": 0.926,
+    "a_cos": 0.571
+   }
+  ],
+  "s08_allergic_reaction_0011_q05": [
+   {
+    "qa_id": "s08_allergic_reaction_0009_q03",
+    "q_cos": 0.948,
+    "a_cos": 0.777
+   }
+  ],
+  "s08_allergic_reaction_0012_q00": [
+   {
+    "qa_id": "s08_allergic_reaction_0011_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.813
+   }
+  ],
+  "s08_allergic_reaction_0016_q00": [
+   {
+    "qa_id": "s08_allergic_reaction_0021_q00",
+    "q_cos": 0.955,
+    "a_cos": 0.772
+   },
+   {
+    "qa_id": "s08_allergic_reaction_0023_q00",
+    "q_cos": 0.948,
+    "a_cos": 0.67
+   }
+  ],
+  "s08_allergic_reaction_0020_q06": [
+   {
+    "qa_id": "s04_shock_0035_q05",
+    "q_cos": 0.99,
+    "a_cos": 0.882
+   }
+  ],
+  "s08_allergic_reaction_0020_q16": [
+   {
+    "qa_id": "s04_shock_0035_q06",
+    "q_cos": 0.965,
+    "a_cos": 0.754
+   }
+  ],
+  "s08_allergic_reaction_0021_q00": [
+   {
+    "qa_id": "s08_allergic_reaction_0016_q00",
+    "q_cos": 0.955,
+    "a_cos": 0.772
+   },
+   {
+    "qa_id": "s08_allergic_reaction_0023_q00",
+    "q_cos": 0.926,
+    "a_cos": 0.642
+   }
+  ],
+  "s08_allergic_reaction_0022_q01": [
+   {
+    "qa_id": "s08_allergic_reaction_0022_q02",
+    "q_cos": 0.93,
+    "a_cos": 0.882
+   }
+  ],
+  "s08_allergic_reaction_0022_q02": [
+   {
+    "qa_id": "s08_allergic_reaction_0022_q01",
+    "q_cos": 0.93,
+    "a_cos": 0.882
+   }
+  ],
+  "s08_allergic_reaction_0023_q00": [
+   {
+    "qa_id": "s08_allergic_reaction_0016_q00",
+    "q_cos": 0.948,
+    "a_cos": 0.67
+   },
+   {
+    "qa_id": "s08_allergic_reaction_0021_q00",
+    "q_cos": 0.926,
+    "a_cos": 0.642
+   }
+  ],
+  "s08_allergic_reaction_0026_q02": [
+   {
+    "qa_id": "s08_allergic_reaction_0003_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.839
+   }
+  ],
+  "s09_general_management_of_poisoning_0011_q00": [
+   {
+    "qa_id": "s09_general_management_of_poisoning_0011_q01",
+    "q_cos": 0.953,
+    "a_cos": 0.858
+   }
+  ],
+  "s09_general_management_of_poisoning_0011_q01": [
+   {
+    "qa_id": "s09_general_management_of_poisoning_0011_q00",
+    "q_cos": 0.953,
+    "a_cos": 0.858
+   }
+  ],
+  "s09_general_management_of_poisoning_0018_q02": [
+   {
+    "qa_id": "s10_paracetamol_poisoning_0019_q01",
+    "q_cos": 0.933,
+    "a_cos": 0.587
+   }
+  ],
+  "s09_general_management_of_poisoning_0020_q01": [
+   {
+    "qa_id": "s09_general_management_of_poisoning_0021_q01",
+    "q_cos": 0.967,
+    "a_cos": 0.793
+   }
+  ],
+  "s09_general_management_of_poisoning_0021_q01": [
+   {
+    "qa_id": "s09_general_management_of_poisoning_0020_q01",
+    "q_cos": 0.967,
+    "a_cos": 0.793
+   }
+  ],
+  "s10_paracetamol_poisoning_0005_q00": [
+   {
+    "qa_id": "s10_paracetamol_poisoning_0006_q00",
+    "q_cos": 0.938,
+    "a_cos": 0.814
+   },
+   {
+    "qa_id": "s10_paracetamol_poisoning_0007_q00",
+    "q_cos": 0.938,
+    "a_cos": 0.859
+   }
+  ],
+  "s10_paracetamol_poisoning_0006_q00": [
+   {
+    "qa_id": "s10_paracetamol_poisoning_0007_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.893
+   },
+   {
+    "qa_id": "s10_paracetamol_poisoning_0005_q00",
+    "q_cos": 0.938,
+    "a_cos": 0.814
+   }
+  ],
+  "s10_paracetamol_poisoning_0006_q01": [
+   {
+    "qa_id": "s10_paracetamol_poisoning_0007_q01",
+    "q_cos": 0.94,
+    "a_cos": 0.745
+   }
+  ],
+  "s10_paracetamol_poisoning_0007_q00": [
+   {
+    "qa_id": "s10_paracetamol_poisoning_0006_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.893
+   },
+   {
+    "qa_id": "s10_paracetamol_poisoning_0005_q00",
+    "q_cos": 0.938,
+    "a_cos": 0.859
+   }
+  ],
+  "s10_paracetamol_poisoning_0007_q01": [
+   {
+    "qa_id": "s10_paracetamol_poisoning_0006_q01",
+    "q_cos": 0.94,
+    "a_cos": 0.745
+   }
+  ],
+  "s10_paracetamol_poisoning_0010_q03": [
+   {
+    "qa_id": "s10_paracetamol_poisoning_0011_q03",
+    "q_cos": 1.0,
+    "a_cos": 0.887
+   }
+  ],
+  "s10_paracetamol_poisoning_0011_q03": [
+   {
+    "qa_id": "s10_paracetamol_poisoning_0010_q03",
+    "q_cos": 1.0,
+    "a_cos": 0.887
+   }
+  ],
+  "s10_paracetamol_poisoning_0014_q00": [
+   {
+    "qa_id": "s10_paracetamol_poisoning_0016_q02",
+    "q_cos": 0.955,
+    "a_cos": 0.737
+   }
+  ],
+  "s10_paracetamol_poisoning_0016_q02": [
+   {
+    "qa_id": "s10_paracetamol_poisoning_0014_q00",
+    "q_cos": 0.955,
+    "a_cos": 0.737
+   }
+  ],
+  "s10_paracetamol_poisoning_0018_q02": [
+   {
+    "qa_id": "s10_paracetamol_poisoning_0021_q04",
+    "q_cos": 0.949,
+    "a_cos": 0.86
+   }
+  ],
+  "s10_paracetamol_poisoning_0019_q01": [
+   {
+    "qa_id": "s09_general_management_of_poisoning_0018_q02",
+    "q_cos": 0.933,
+    "a_cos": 0.587
+   }
+  ],
+  "s10_paracetamol_poisoning_0021_q04": [
+   {
+    "qa_id": "s10_paracetamol_poisoning_0018_q02",
+    "q_cos": 0.949,
+    "a_cos": 0.86
+   }
+  ],
+  "s10_paracetamol_poisoning_0022_q05": [
+   {
+    "qa_id": "s10_paracetamol_poisoning_0022_q06",
+    "q_cos": 0.939,
+    "a_cos": 0.777
+   }
+  ],
+  "s10_paracetamol_poisoning_0022_q06": [
+   {
+    "qa_id": "s10_paracetamol_poisoning_0022_q05",
+    "q_cos": 0.939,
+    "a_cos": 0.777
+   }
+  ],
+  "s11_methamphetamines_poisoning_0003_q02": [
+   {
+    "qa_id": "s11_methamphetamines_poisoning_0003_q04",
+    "q_cos": 0.922,
+    "a_cos": 0.557
+   }
+  ],
+  "s11_methamphetamines_poisoning_0003_q04": [
+   {
+    "qa_id": "s11_methamphetamines_poisoning_0003_q02",
+    "q_cos": 0.922,
+    "a_cos": 0.557
+   }
+  ],
+  "s11_methamphetamines_poisoning_0009_q04": [
+   {
+    "qa_id": "s11_methamphetamines_poisoning_0017_q01",
+    "q_cos": 0.962,
+    "a_cos": 0.674
+   },
+   {
+    "qa_id": "s11_methamphetamines_poisoning_0016_q00",
+    "q_cos": 0.938,
+    "a_cos": 0.652
+   }
+  ],
+  "s11_methamphetamines_poisoning_0016_q00": [
+   {
+    "qa_id": "s11_methamphetamines_poisoning_0009_q04",
+    "q_cos": 0.938,
+    "a_cos": 0.652
+   }
+  ],
+  "s11_methamphetamines_poisoning_0017_q01": [
+   {
+    "qa_id": "s11_methamphetamines_poisoning_0009_q04",
+    "q_cos": 0.962,
+    "a_cos": 0.674
+   }
+  ],
+  "s11_methamphetamines_poisoning_0018_q04": [
+   {
+    "qa_id": "s05_hemorrhagic_shock_0018_q06",
+    "q_cos": 0.935,
+    "a_cos": 0.816
+   }
+  ],
+  "s11_methamphetamines_poisoning_0021_q00": [
+   {
+    "qa_id": "s11_methamphetamines_poisoning_0023_q09",
+    "q_cos": 0.941,
+    "a_cos": 0.758
+   }
+  ],
+  "s11_methamphetamines_poisoning_0023_q09": [
+   {
+    "qa_id": "s11_methamphetamines_poisoning_0021_q00",
+    "q_cos": 0.941,
+    "a_cos": 0.758
+   }
+  ],
+  "s12_organophosphate_and_carbamate_insecticid_0008_q04": [
+   {
+    "qa_id": "s12_organophosphate_and_carbamate_insecticid_0009_q07",
+    "q_cos": 0.956,
+    "a_cos": 0.892
+   }
+  ],
+  "s12_organophosphate_and_carbamate_insecticid_0009_q04": [
+   {
+    "qa_id": "s12_organophosphate_and_carbamate_insecticid_0010_q05",
+    "q_cos": 0.923,
+    "a_cos": 0.761
+   }
+  ],
+  "s12_organophosphate_and_carbamate_insecticid_0009_q07": [
+   {
+    "qa_id": "s12_organophosphate_and_carbamate_insecticid_0008_q04",
+    "q_cos": 0.956,
+    "a_cos": 0.892
+   }
+  ],
+  "s12_organophosphate_and_carbamate_insecticid_0010_q05": [
+   {
+    "qa_id": "s12_organophosphate_and_carbamate_insecticid_0009_q04",
+    "q_cos": 0.923,
+    "a_cos": 0.761
+   }
+  ],
+  "s12_organophosphate_and_carbamate_insecticid_0013_q00": [
+   {
+    "qa_id": "s12_organophosphate_and_carbamate_insecticid_0014_q04",
+    "q_cos": 1.0,
+    "a_cos": 0.883
+   }
+  ],
+  "s12_organophosphate_and_carbamate_insecticid_0014_q04": [
+   {
+    "qa_id": "s12_organophosphate_and_carbamate_insecticid_0013_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.883
+   }
+  ],
+  "s12_organophosphate_and_carbamate_insecticid_0015_q01": [
+   {
+    "qa_id": "s12_organophosphate_and_carbamate_insecticid_0017_q06",
+    "q_cos": 0.967,
+    "a_cos": 0.883
+   }
+  ],
+  "s12_organophosphate_and_carbamate_insecticid_0017_q06": [
+   {
+    "qa_id": "s12_organophosphate_and_carbamate_insecticid_0015_q01",
+    "q_cos": 0.967,
+    "a_cos": 0.883
+   }
+  ],
+  "s13_methanol_and_ethylene_glycol_intoxicatio_0003_q03": [
+   {
+    "qa_id": "s13_methanol_and_ethylene_glycol_intoxicatio_0004_q00",
+    "q_cos": 0.939,
+    "a_cos": 0.678
+   }
+  ],
+  "s13_methanol_and_ethylene_glycol_intoxicatio_0004_q00": [
+   {
+    "qa_id": "s13_methanol_and_ethylene_glycol_intoxicatio_0003_q03",
+    "q_cos": 0.939,
+    "a_cos": 0.678
+   }
+  ],
+  "s13_methanol_and_ethylene_glycol_intoxicatio_0017_q00": [
+   {
+    "qa_id": "s13_methanol_and_ethylene_glycol_intoxicatio_0019_q02",
+    "q_cos": 0.965,
+    "a_cos": 0.768
+   }
+  ],
+  "s13_methanol_and_ethylene_glycol_intoxicatio_0019_q02": [
+   {
+    "qa_id": "s13_methanol_and_ethylene_glycol_intoxicatio_0017_q00",
+    "q_cos": 0.965,
+    "a_cos": 0.768
+   }
+  ],
+  "s13_methanol_and_ethylene_glycol_intoxicatio_0022_q01": [
+   {
+    "qa_id": "s13_methanol_and_ethylene_glycol_intoxicatio_0022_q06",
+    "q_cos": 0.922,
+    "a_cos": 0.822
+   }
+  ],
+  "s13_methanol_and_ethylene_glycol_intoxicatio_0022_q06": [
+   {
+    "qa_id": "s13_methanol_and_ethylene_glycol_intoxicatio_0022_q01",
+    "q_cos": 0.922,
+    "a_cos": 0.822
+   }
+  ],
+  "s14_cardiopulmonary_arrest_basic_and_advance_0007_q00": [
+   {
+    "qa_id": "s01_assessment_the_patients_in_emergency_roo_0033_q01",
+    "q_cos": 0.93,
+    "a_cos": 0.671
+   }
+  ],
+  "s14_cardiopulmonary_arrest_basic_and_advance_0011_q03": [
+   {
+    "qa_id": "s01_assessment_the_patients_in_emergency_roo_0040_q01",
+    "q_cos": 0.942,
+    "a_cos": 0.717
+   }
+  ],
+  "s14_cardiopulmonary_arrest_basic_and_advance_0011_q07": [
+   {
+    "qa_id": "s01_assessment_the_patients_in_emergency_roo_0033_q05",
+    "q_cos": 0.924,
+    "a_cos": 0.615
+   }
+  ],
+  "s14_cardiopulmonary_arrest_basic_and_advance_0014_q00": [
+   {
+    "qa_id": "s14_cardiopulmonary_arrest_basic_and_advance_0015_q02",
+    "q_cos": 0.925,
+    "a_cos": 0.708
+   }
+  ],
+  "s14_cardiopulmonary_arrest_basic_and_advance_0015_q00": [
+   {
+    "qa_id": "s14_cardiopulmonary_arrest_basic_and_advance_0030_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.729
+   }
+  ],
+  "s14_cardiopulmonary_arrest_basic_and_advance_0015_q02": [
+   {
+    "qa_id": "s14_cardiopulmonary_arrest_basic_and_advance_0014_q00",
+    "q_cos": 0.925,
+    "a_cos": 0.708
+   }
+  ],
+  "s14_cardiopulmonary_arrest_basic_and_advance_0024_q04": [
+   {
+    "qa_id": "s40_mitral_regurgitation_mr_0009_q01",
+    "q_cos": 1.0,
+    "a_cos": 0.587
+   },
+   {
+    "qa_id": "s47_pericarditis_0007_q02",
+    "q_cos": 0.97,
+    "a_cos": 0.558
+   },
+   {
+    "qa_id": "s26_snake_bites_0023_q02",
+    "q_cos": 0.93,
+    "a_cos": 0.632
+   }
+  ],
+  "s14_cardiopulmonary_arrest_basic_and_advance_0028_q01": [
+   {
+    "qa_id": "s14_cardiopulmonary_arrest_basic_and_advance_0035_q01",
+    "q_cos": 0.994,
+    "a_cos": 0.71
+   }
+  ],
+  "s14_cardiopulmonary_arrest_basic_and_advance_0029_q00": [
+   {
+    "qa_id": "s32_emergency_bradycardia_0008_q00",
+    "q_cos": 0.961,
+    "a_cos": 0.753
+   },
+   {
+    "qa_id": "s04_shock_0033_q03",
+    "q_cos": 0.941,
+    "a_cos": 0.714
+   }
+  ],
+  "s14_cardiopulmonary_arrest_basic_and_advance_0030_q00": [
+   {
+    "qa_id": "s14_cardiopulmonary_arrest_basic_and_advance_0015_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.729
+   },
+   {
+    "qa_id": "s14_cardiopulmonary_arrest_basic_and_advance_0051_q01",
+    "q_cos": 0.921,
+    "a_cos": 0.73
+   }
+  ],
+  "s14_cardiopulmonary_arrest_basic_and_advance_0035_q01": [
+   {
+    "qa_id": "s14_cardiopulmonary_arrest_basic_and_advance_0028_q01",
+    "q_cos": 0.994,
+    "a_cos": 0.71
+   }
+  ],
+  "s14_cardiopulmonary_arrest_basic_and_advance_0039_q03": [
+   {
+    "qa_id": "s14_cardiopulmonary_arrest_basic_and_advance_0040_q01",
+    "q_cos": 0.931,
+    "a_cos": 0.656
+   }
+  ],
+  "s14_cardiopulmonary_arrest_basic_and_advance_0040_q01": [
+   {
+    "qa_id": "s14_cardiopulmonary_arrest_basic_and_advance_0039_q03",
+    "q_cos": 0.931,
+    "a_cos": 0.656
+   }
+  ],
+  "s14_cardiopulmonary_arrest_basic_and_advance_0045_q00": [
+   {
+    "qa_id": "s14_cardiopulmonary_arrest_basic_and_advance_0047_q00",
+    "q_cos": 0.93,
+    "a_cos": 0.856
+   }
+  ],
+  "s14_cardiopulmonary_arrest_basic_and_advance_0047_q00": [
+   {
+    "qa_id": "s14_cardiopulmonary_arrest_basic_and_advance_0045_q00",
+    "q_cos": 0.93,
+    "a_cos": 0.856
+   }
+  ],
+  "s14_cardiopulmonary_arrest_basic_and_advance_0049_q00": [
+   {
+    "qa_id": "s14_cardiopulmonary_arrest_basic_and_advance_0051_q00",
+    "q_cos": 0.94,
+    "a_cos": 0.731
+   }
+  ],
+  "s14_cardiopulmonary_arrest_basic_and_advance_0051_q00": [
+   {
+    "qa_id": "s14_cardiopulmonary_arrest_basic_and_advance_0049_q00",
+    "q_cos": 0.94,
+    "a_cos": 0.731
+   }
+  ],
+  "s14_cardiopulmonary_arrest_basic_and_advance_0051_q01": [
+   {
+    "qa_id": "s14_cardiopulmonary_arrest_basic_and_advance_0030_q00",
+    "q_cos": 0.921,
+    "a_cos": 0.73
+   }
+  ],
+  "s14_cardiopulmonary_arrest_basic_and_advance_0057_q01": [
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0041_q02",
+    "q_cos": 0.922,
+    "a_cos": 0.615
+   }
+  ],
+  "s14_cardiopulmonary_arrest_basic_and_advance_0065_q00": [
+   {
+    "qa_id": "s14_cardiopulmonary_arrest_basic_and_advance_0066_q00",
+    "q_cos": 0.965,
+    "a_cos": 0.768
+   }
+  ],
+  "s14_cardiopulmonary_arrest_basic_and_advance_0066_q00": [
+   {
+    "qa_id": "s14_cardiopulmonary_arrest_basic_and_advance_0065_q00",
+    "q_cos": 0.965,
+    "a_cos": 0.768
+   }
+  ],
+  "s14_cardiopulmonary_arrest_basic_and_advance_0068_q02": [
+   {
+    "qa_id": "s14_cardiopulmonary_arrest_basic_and_advance_0068_q03",
+    "q_cos": 0.958,
+    "a_cos": 0.732
+   }
+  ],
+  "s14_cardiopulmonary_arrest_basic_and_advance_0068_q03": [
+   {
+    "qa_id": "s14_cardiopulmonary_arrest_basic_and_advance_0068_q02",
+    "q_cos": 0.958,
+    "a_cos": 0.732
+   }
+  ],
+  "s14_cardiopulmonary_arrest_basic_and_advance_0076_q02": [
+   {
+    "qa_id": "s14_cardiopulmonary_arrest_basic_and_advance_0076_q04",
+    "q_cos": 0.952,
+    "a_cos": 0.541
+   }
+  ],
+  "s14_cardiopulmonary_arrest_basic_and_advance_0076_q04": [
+   {
+    "qa_id": "s14_cardiopulmonary_arrest_basic_and_advance_0076_q02",
+    "q_cos": 0.952,
+    "a_cos": 0.541
+   }
+  ],
+  "s14_cardiopulmonary_arrest_basic_and_advance_0077_q00": [
+   {
+    "qa_id": "s01_assessment_the_patients_in_emergency_roo_0038_q00",
+    "q_cos": 0.94,
+    "a_cos": 0.542
+   }
+  ],
+  "s15_acute_metabolic_complication_of_diabetes_0011_q07": [
+   {
+    "qa_id": "s15_acute_metabolic_complication_of_diabetes_0011_q08",
+    "q_cos": 0.965,
+    "a_cos": 0.803
+   }
+  ],
+  "s15_acute_metabolic_complication_of_diabetes_0011_q08": [
+   {
+    "qa_id": "s15_acute_metabolic_complication_of_diabetes_0011_q07",
+    "q_cos": 0.965,
+    "a_cos": 0.803
+   }
+  ],
+  "s15_acute_metabolic_complication_of_diabetes_0013_q03": [
+   {
+    "qa_id": "s15_acute_metabolic_complication_of_diabetes_0013_q04",
+    "q_cos": 0.942,
+    "a_cos": 0.886
+   }
+  ],
+  "s15_acute_metabolic_complication_of_diabetes_0013_q04": [
+   {
+    "qa_id": "s15_acute_metabolic_complication_of_diabetes_0013_q03",
+    "q_cos": 0.942,
+    "a_cos": 0.886
+   }
+  ],
+  "s16_traumatism_in_adult_0006_q00": [
+   {
+    "qa_id": "s05_hemorrhagic_shock_0002_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.703
+   }
+  ],
+  "s16_traumatism_in_adult_0009_q07": [
+   {
+    "qa_id": "s18_initial_management_of_chest_trauma_0010_q04",
+    "q_cos": 0.96,
+    "a_cos": 0.701
+   }
+  ],
+  "s16_traumatism_in_adult_0009_q09": [
+   {
+    "qa_id": "s18_initial_management_of_chest_trauma_0010_q05",
+    "q_cos": 0.95,
+    "a_cos": 0.629
+   }
+  ],
+  "s16_traumatism_in_adult_0015_q00": [
+   {
+    "qa_id": "s18_initial_management_of_chest_trauma_0010_q00",
+    "q_cos": 0.955,
+    "a_cos": 0.649
+   },
+   {
+    "qa_id": "s17_initial_management_of_head_trauma_0010_q03",
+    "q_cos": 0.924,
+    "a_cos": 0.67
+   }
+  ],
+  "s16_traumatism_in_adult_0015_q04": [
+   {
+    "qa_id": "s05_hemorrhagic_shock_0016_q01",
+    "q_cos": 0.959,
+    "a_cos": 0.719
+   }
+  ],
+  "s16_traumatism_in_adult_0016_q01": [
+   {
+    "qa_id": "s04_shock_0033_q06",
+    "q_cos": 0.993,
+    "a_cos": 0.838
+   }
+  ],
+  "s16_traumatism_in_adult_0022_q02": [
+   {
+    "qa_id": "s26_snake_bites_0032_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.59
+   },
+   {
+    "qa_id": "s28_acute_coronary_syndrome_st_elevation_myo_0016_q01",
+    "q_cos": 0.931,
+    "a_cos": 0.67
+   },
+   {
+    "qa_id": "s19_acute_abdominal_syndrome_0020_q00",
+    "q_cos": 0.931,
+    "a_cos": 0.633
+   }
+  ],
+  "s17_initial_management_of_head_trauma_0002_q01": [
+   {
+    "qa_id": "s17_initial_management_of_head_trauma_0010_q00",
+    "q_cos": 0.97,
+    "a_cos": 0.659
+   }
+  ],
+  "s17_initial_management_of_head_trauma_0010_q00": [
+   {
+    "qa_id": "s17_initial_management_of_head_trauma_0002_q01",
+    "q_cos": 0.97,
+    "a_cos": 0.659
+   }
+  ],
+  "s17_initial_management_of_head_trauma_0010_q03": [
+   {
+    "qa_id": "s16_traumatism_in_adult_0015_q00",
+    "q_cos": 0.924,
+    "a_cos": 0.67
+   }
+  ],
+  "s17_initial_management_of_head_trauma_0011_q00": [
+   {
+    "qa_id": "s17_initial_management_of_head_trauma_0011_q02",
+    "q_cos": 0.922,
+    "a_cos": 0.863
+   }
+  ],
+  "s17_initial_management_of_head_trauma_0011_q02": [
+   {
+    "qa_id": "s17_initial_management_of_head_trauma_0011_q00",
+    "q_cos": 0.922,
+    "a_cos": 0.863
+   }
+  ],
+  "s17_initial_management_of_head_trauma_0021_q01": [
+   {
+    "qa_id": "s17_initial_management_of_head_trauma_0021_q03",
+    "q_cos": 0.923,
+    "a_cos": 0.877
+   }
+  ],
+  "s17_initial_management_of_head_trauma_0021_q03": [
+   {
+    "qa_id": "s17_initial_management_of_head_trauma_0021_q01",
+    "q_cos": 0.923,
+    "a_cos": 0.877
+   }
+  ],
+  "s18_initial_management_of_chest_trauma_0004_q00": [
+   {
+    "qa_id": "s18_initial_management_of_chest_trauma_0009_q01",
+    "q_cos": 0.944,
+    "a_cos": 0.723
+   }
+  ],
+  "s18_initial_management_of_chest_trauma_0006_q01": [
+   {
+    "qa_id": "s04_shock_0023_q02",
+    "q_cos": 0.948,
+    "a_cos": 0.582
+   }
+  ],
+  "s18_initial_management_of_chest_trauma_0009_q01": [
+   {
+    "qa_id": "s18_initial_management_of_chest_trauma_0004_q00",
+    "q_cos": 0.944,
+    "a_cos": 0.723
+   }
+  ],
+  "s18_initial_management_of_chest_trauma_0010_q00": [
+   {
+    "qa_id": "s16_traumatism_in_adult_0015_q00",
+    "q_cos": 0.955,
+    "a_cos": 0.649
+   }
+  ],
+  "s18_initial_management_of_chest_trauma_0010_q03": [
+   {
+    "qa_id": "s01_assessment_the_patients_in_emergency_roo_0016_q02",
+    "q_cos": 0.986,
+    "a_cos": 0.683
+   },
+   {
+    "qa_id": "s01_assessment_the_patients_in_emergency_roo_0027_q03",
+    "q_cos": 0.967,
+    "a_cos": 0.746
+   },
+   {
+    "qa_id": "s01_assessment_the_patients_in_emergency_roo_0009_q06",
+    "q_cos": 0.963,
+    "a_cos": 0.73
+   }
+  ],
+  "s18_initial_management_of_chest_trauma_0010_q04": [
+   {
+    "qa_id": "s16_traumatism_in_adult_0009_q07",
+    "q_cos": 0.96,
+    "a_cos": 0.701
+   }
+  ],
+  "s18_initial_management_of_chest_trauma_0010_q05": [
+   {
+    "qa_id": "s16_traumatism_in_adult_0009_q09",
+    "q_cos": 0.95,
+    "a_cos": 0.629
+   }
+  ],
+  "s18_initial_management_of_chest_trauma_0015_q06": [
+   {
+    "qa_id": "s18_initial_management_of_chest_trauma_0018_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.897
+   }
+  ],
+  "s18_initial_management_of_chest_trauma_0018_q00": [
+   {
+    "qa_id": "s18_initial_management_of_chest_trauma_0015_q06",
+    "q_cos": 1.0,
+    "a_cos": 0.897
+   }
+  ],
+  "s19_acute_abdominal_syndrome_0004_q03": [
+   {
+    "qa_id": "s19_acute_abdominal_syndrome_0004_q05",
+    "q_cos": 0.98,
+    "a_cos": 0.887
+   }
+  ],
+  "s19_acute_abdominal_syndrome_0004_q05": [
+   {
+    "qa_id": "s19_acute_abdominal_syndrome_0004_q03",
+    "q_cos": 0.98,
+    "a_cos": 0.887
+   }
+  ],
+  "s19_acute_abdominal_syndrome_0008_q02": [
+   {
+    "qa_id": "s19_acute_abdominal_syndrome_0023_q00",
+    "q_cos": 0.947,
+    "a_cos": 0.828
+   }
+  ],
+  "s19_acute_abdominal_syndrome_0012_q03": [
+   {
+    "qa_id": "s40_mitral_regurgitation_mr_0039_q00",
+    "q_cos": 0.974,
+    "a_cos": 0.812
+   },
+   {
+    "qa_id": "s37_aortic_regurgitation_ar_0018_q00",
+    "q_cos": 0.974,
+    "a_cos": 0.796
+   }
+  ],
+  "s19_acute_abdominal_syndrome_0017_q01": [
+   {
+    "qa_id": "s39_management_of_aortic_aneurysm_0007_q00",
+    "q_cos": 0.98,
+    "a_cos": 0.811
+   }
+  ],
+  "s19_acute_abdominal_syndrome_0017_q05": [
+   {
+    "qa_id": "s19_acute_abdominal_syndrome_0023_q05",
+    "q_cos": 0.975,
+    "a_cos": 0.866
+   }
+  ],
+  "s19_acute_abdominal_syndrome_0020_q00": [
+   {
+    "qa_id": "s28_acute_coronary_syndrome_st_elevation_myo_0016_q01",
+    "q_cos": 1.0,
+    "a_cos": 0.702
+   },
+   {
+    "qa_id": "s16_traumatism_in_adult_0022_q02",
+    "q_cos": 0.931,
+    "a_cos": 0.633
+   },
+   {
+    "qa_id": "s26_snake_bites_0032_q00",
+    "q_cos": 0.931,
+    "a_cos": 0.65
+   },
+   {
+    "qa_id": "s41_mitral_stenosis_ms_0027_q00",
+    "q_cos": 0.924,
+    "a_cos": 0.654
+   }
+  ],
+  "s19_acute_abdominal_syndrome_0023_q00": [
+   {
+    "qa_id": "s19_acute_abdominal_syndrome_0008_q02",
+    "q_cos": 0.947,
+    "a_cos": 0.828
+   }
+  ],
+  "s19_acute_abdominal_syndrome_0023_q05": [
+   {
+    "qa_id": "s19_acute_abdominal_syndrome_0017_q05",
+    "q_cos": 0.975,
+    "a_cos": 0.866
+   }
+  ],
+  "s20_hyperkalemia_0002_q00": [
+   {
+    "qa_id": "s21_hypokalemia_0002_q00",
+    "q_cos": 0.942,
+    "a_cos": 0.869
+   }
+  ],
+  "s20_hyperkalemia_0002_q05": [
+   {
+    "qa_id": "s21_hypokalemia_0003_q00",
+    "q_cos": 0.926,
+    "a_cos": 0.888
+   }
+  ],
+  "s20_hyperkalemia_0003_q00": [
+   {
+    "qa_id": "s20_hyperkalemia_0005_q00",
+    "q_cos": 0.973,
+    "a_cos": 0.82
+   },
+   {
+    "qa_id": "s20_hyperkalemia_0021_q04",
+    "q_cos": 0.933,
+    "a_cos": 0.754
+   }
+  ],
+  "s20_hyperkalemia_0003_q01": [
+   {
+    "qa_id": "s20_hyperkalemia_0004_q00",
+    "q_cos": 0.976,
+    "a_cos": 0.802
+   }
+  ],
+  "s20_hyperkalemia_0004_q00": [
+   {
+    "qa_id": "s20_hyperkalemia_0003_q01",
+    "q_cos": 0.976,
+    "a_cos": 0.802
+   }
+  ],
+  "s20_hyperkalemia_0005_q00": [
+   {
+    "qa_id": "s20_hyperkalemia_0003_q00",
+    "q_cos": 0.973,
+    "a_cos": 0.82
+   },
+   {
+    "qa_id": "s20_hyperkalemia_0021_q04",
+    "q_cos": 0.956,
+    "a_cos": 0.828
+   }
+  ],
+  "s20_hyperkalemia_0005_q04": [
+   {
+    "qa_id": "s20_hyperkalemia_0006_q03",
+    "q_cos": 0.961,
+    "a_cos": 0.614
+   },
+   {
+    "qa_id": "s21_hypokalemia_0012_q00",
+    "q_cos": 0.925,
+    "a_cos": 0.65
+   }
+  ],
+  "s20_hyperkalemia_0006_q03": [
+   {
+    "qa_id": "s20_hyperkalemia_0005_q04",
+    "q_cos": 0.961,
+    "a_cos": 0.614
+   }
+  ],
+  "s20_hyperkalemia_0011_q01": [
+   {
+    "qa_id": "s20_hyperkalemia_0012_q01",
+    "q_cos": 0.941,
+    "a_cos": 0.644
+   },
+   {
+    "qa_id": "s20_hyperkalemia_0018_q00",
+    "q_cos": 0.93,
+    "a_cos": 0.619
+   }
+  ],
+  "s20_hyperkalemia_0012_q01": [
+   {
+    "qa_id": "s20_hyperkalemia_0011_q01",
+    "q_cos": 0.941,
+    "a_cos": 0.644
+   }
+  ],
+  "s20_hyperkalemia_0013_q00": [
+   {
+    "qa_id": "s21_hypokalemia_0017_q02",
+    "q_cos": 0.923,
+    "a_cos": 0.839
+   }
+  ],
+  "s20_hyperkalemia_0014_q00": [
+   {
+    "qa_id": "s20_hyperkalemia_0017_q01",
+    "q_cos": 0.929,
+    "a_cos": 0.677
+   }
+  ],
+  "s20_hyperkalemia_0014_q01": [
+   {
+    "qa_id": "s20_hyperkalemia_0018_q02",
+    "q_cos": 0.954,
+    "a_cos": 0.808
+   }
+  ],
+  "s20_hyperkalemia_0016_q06": [
+   {
+    "qa_id": "s20_hyperkalemia_0017_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.678
+   }
+  ],
+  "s20_hyperkalemia_0017_q00": [
+   {
+    "qa_id": "s20_hyperkalemia_0016_q06",
+    "q_cos": 1.0,
+    "a_cos": 0.678
+   }
+  ],
+  "s20_hyperkalemia_0017_q01": [
+   {
+    "qa_id": "s20_hyperkalemia_0014_q00",
+    "q_cos": 0.929,
+    "a_cos": 0.677
+   }
+  ],
+  "s20_hyperkalemia_0018_q00": [
+   {
+    "qa_id": "s20_hyperkalemia_0011_q01",
+    "q_cos": 0.93,
+    "a_cos": 0.619
+   }
+  ],
+  "s20_hyperkalemia_0018_q02": [
+   {
+    "qa_id": "s20_hyperkalemia_0014_q01",
+    "q_cos": 0.954,
+    "a_cos": 0.808
+   }
+  ],
+  "s20_hyperkalemia_0021_q04": [
+   {
+    "qa_id": "s20_hyperkalemia_0005_q00",
+    "q_cos": 0.956,
+    "a_cos": 0.828
+   },
+   {
+    "qa_id": "s20_hyperkalemia_0003_q00",
+    "q_cos": 0.933,
+    "a_cos": 0.754
+   }
+  ],
+  "s20_hyperkalemia_0022_q04": [
+   {
+    "qa_id": "s20_hyperkalemia_0022_q05",
+    "q_cos": 0.933,
+    "a_cos": 0.737
+   }
+  ],
+  "s20_hyperkalemia_0022_q05": [
+   {
+    "qa_id": "s20_hyperkalemia_0022_q04",
+    "q_cos": 0.933,
+    "a_cos": 0.737
+   }
+  ],
+  "s21_hypokalemia_0002_q00": [
+   {
+    "qa_id": "s20_hyperkalemia_0002_q00",
+    "q_cos": 0.942,
+    "a_cos": 0.869
+   }
+  ],
+  "s21_hypokalemia_0002_q01": [
+   {
+    "qa_id": "s21_hypokalemia_0009_q03",
+    "q_cos": 0.927,
+    "a_cos": 0.779
+   }
+  ],
+  "s21_hypokalemia_0003_q00": [
+   {
+    "qa_id": "s20_hyperkalemia_0002_q05",
+    "q_cos": 0.926,
+    "a_cos": 0.888
+   }
+  ],
+  "s21_hypokalemia_0004_q00": [
+   {
+    "qa_id": "s21_hypokalemia_0004_q02",
+    "q_cos": 0.95,
+    "a_cos": 0.9
+   }
+  ],
+  "s21_hypokalemia_0004_q02": [
+   {
+    "qa_id": "s21_hypokalemia_0004_q00",
+    "q_cos": 0.95,
+    "a_cos": 0.9
+   }
+  ],
+  "s21_hypokalemia_0009_q03": [
+   {
+    "qa_id": "s21_hypokalemia_0002_q01",
+    "q_cos": 0.927,
+    "a_cos": 0.779
+   }
+  ],
+  "s21_hypokalemia_0012_q00": [
+   {
+    "qa_id": "s20_hyperkalemia_0005_q04",
+    "q_cos": 0.925,
+    "a_cos": 0.65
+   }
+  ],
+  "s21_hypokalemia_0012_q03": [
+   {
+    "qa_id": "s21_hypokalemia_0033_q00",
+    "q_cos": 0.926,
+    "a_cos": 0.787
+   }
+  ],
+  "s21_hypokalemia_0014_q06": [
+   {
+    "qa_id": "s21_hypokalemia_0015_q00",
+    "q_cos": 0.999,
+    "a_cos": 0.807
+   }
+  ],
+  "s21_hypokalemia_0015_q00": [
+   {
+    "qa_id": "s21_hypokalemia_0014_q06",
+    "q_cos": 0.999,
+    "a_cos": 0.807
+   }
+  ],
+  "s21_hypokalemia_0017_q02": [
+   {
+    "qa_id": "s20_hyperkalemia_0013_q00",
+    "q_cos": 0.923,
+    "a_cos": 0.839
+   }
+  ],
+  "s21_hypokalemia_0019_q02": [
+   {
+    "qa_id": "s21_hypokalemia_0019_q03",
+    "q_cos": 0.946,
+    "a_cos": 0.899
+   }
+  ],
+  "s21_hypokalemia_0019_q03": [
+   {
+    "qa_id": "s21_hypokalemia_0019_q02",
+    "q_cos": 0.946,
+    "a_cos": 0.899
+   }
+  ],
+  "s21_hypokalemia_0023_q05": [
+   {
+    "qa_id": "s21_hypokalemia_0025_q05",
+    "q_cos": 1.0,
+    "a_cos": 0.831
+   }
+  ],
+  "s21_hypokalemia_0025_q01": [
+   {
+    "qa_id": "s21_hypokalemia_0026_q00",
+    "q_cos": 0.943,
+    "a_cos": 0.858
+   }
+  ],
+  "s21_hypokalemia_0025_q05": [
+   {
+    "qa_id": "s21_hypokalemia_0023_q05",
+    "q_cos": 1.0,
+    "a_cos": 0.831
+   }
+  ],
+  "s21_hypokalemia_0026_q00": [
+   {
+    "qa_id": "s21_hypokalemia_0025_q01",
+    "q_cos": 0.943,
+    "a_cos": 0.858
+   }
+  ],
+  "s21_hypokalemia_0033_q00": [
+   {
+    "qa_id": "s21_hypokalemia_0012_q03",
+    "q_cos": 0.926,
+    "a_cos": 0.787
+   }
+  ],
+  "s22_hypernatremia_0002_q00": [
+   {
+    "qa_id": "s23_hyponatremia_0002_q00",
+    "q_cos": 0.948,
+    "a_cos": 0.896
+   }
+  ],
+  "s22_hypernatremia_0003_q00": [
+   {
+    "qa_id": "s22_hypernatremia_0006_q04",
+    "q_cos": 0.921,
+    "a_cos": 0.576
+   }
+  ],
+  "s22_hypernatremia_0006_q04": [
+   {
+    "qa_id": "s22_hypernatremia_0003_q00",
+    "q_cos": 0.921,
+    "a_cos": 0.576
+   }
+  ],
+  "s22_hypernatremia_0013_q04": [
+   {
+    "qa_id": "s22_hypernatremia_0014_q00",
+    "q_cos": 0.986,
+    "a_cos": 0.825
+   }
+  ],
+  "s22_hypernatremia_0014_q00": [
+   {
+    "qa_id": "s22_hypernatremia_0013_q04",
+    "q_cos": 0.986,
+    "a_cos": 0.825
+   }
+  ],
+  "s22_hypernatremia_0016_q05": [
+   {
+    "qa_id": "s23_hyponatremia_0012_q02",
+    "q_cos": 0.958,
+    "a_cos": 0.668
+   }
+  ],
+  "s23_hyponatremia_0002_q00": [
+   {
+    "qa_id": "s22_hypernatremia_0002_q00",
+    "q_cos": 0.948,
+    "a_cos": 0.896
+   },
+   {
+    "qa_id": "s23_hyponatremia_0021_q03",
+    "q_cos": 0.931,
+    "a_cos": 0.854
+   }
+  ],
+  "s23_hyponatremia_0003_q03": [
+   {
+    "qa_id": "s23_hyponatremia_0009_q03",
+    "q_cos": 0.971,
+    "a_cos": 0.841
+   }
+  ],
+  "s23_hyponatremia_0007_q03": [
+   {
+    "qa_id": "s23_hyponatremia_0009_q00",
+    "q_cos": 0.995,
+    "a_cos": 0.865
+   }
+  ],
+  "s23_hyponatremia_0008_q02": [
+   {
+    "qa_id": "s23_hyponatremia_0019_q01",
+    "q_cos": 0.933,
+    "a_cos": 0.763
+   }
+  ],
+  "s23_hyponatremia_0009_q00": [
+   {
+    "qa_id": "s23_hyponatremia_0007_q03",
+    "q_cos": 0.995,
+    "a_cos": 0.865
+   }
+  ],
+  "s23_hyponatremia_0009_q03": [
+   {
+    "qa_id": "s23_hyponatremia_0003_q03",
+    "q_cos": 0.971,
+    "a_cos": 0.841
+   }
+  ],
+  "s23_hyponatremia_0010_q00": [
+   {
+    "qa_id": "s23_hyponatremia_0026_q00",
+    "q_cos": 0.923,
+    "a_cos": 0.777
+   }
+  ],
+  "s23_hyponatremia_0011_q05": [
+   {
+    "qa_id": "s23_hyponatremia_0025_q03",
+    "q_cos": 0.926,
+    "a_cos": 0.703
+   }
+  ],
+  "s23_hyponatremia_0012_q02": [
+   {
+    "qa_id": "s22_hypernatremia_0016_q05",
+    "q_cos": 0.958,
+    "a_cos": 0.668
+   }
+  ],
+  "s23_hyponatremia_0014_q02": [
+   {
+    "qa_id": "s23_hyponatremia_0021_q07",
+    "q_cos": 0.923,
+    "a_cos": 0.776
+   }
+  ],
+  "s23_hyponatremia_0018_q02": [
+   {
+    "qa_id": "s23_hyponatremia_0019_q01",
+    "q_cos": 0.921,
+    "a_cos": 0.699
+   }
+  ],
+  "s23_hyponatremia_0019_q01": [
+   {
+    "qa_id": "s23_hyponatremia_0008_q02",
+    "q_cos": 0.933,
+    "a_cos": 0.763
+   },
+   {
+    "qa_id": "s23_hyponatremia_0018_q02",
+    "q_cos": 0.921,
+    "a_cos": 0.699
+   }
+  ],
+  "s23_hyponatremia_0021_q03": [
+   {
+    "qa_id": "s23_hyponatremia_0002_q00",
+    "q_cos": 0.931,
+    "a_cos": 0.854
+   }
+  ],
+  "s23_hyponatremia_0021_q07": [
+   {
+    "qa_id": "s23_hyponatremia_0014_q02",
+    "q_cos": 0.923,
+    "a_cos": 0.776
+   }
+  ],
+  "s23_hyponatremia_0025_q03": [
+   {
+    "qa_id": "s23_hyponatremia_0011_q05",
+    "q_cos": 0.926,
+    "a_cos": 0.703
+   }
+  ],
+  "s23_hyponatremia_0026_q00": [
+   {
+    "qa_id": "s23_hyponatremia_0010_q00",
+    "q_cos": 0.923,
+    "a_cos": 0.777
+   }
+  ],
+  "s24_sepsis_and_septic_shock_empirical_antibi_0006_q07": [
+   {
+    "qa_id": "s24_sepsis_and_septic_shock_empirical_antibi_0007_q03",
+    "q_cos": 0.961,
+    "a_cos": 0.794
+   }
+  ],
+  "s24_sepsis_and_septic_shock_empirical_antibi_0007_q03": [
+   {
+    "qa_id": "s24_sepsis_and_septic_shock_empirical_antibi_0006_q07",
+    "q_cos": 0.961,
+    "a_cos": 0.794
+   }
+  ],
+  "s24_sepsis_and_septic_shock_empirical_antibi_0012_q03": [
+   {
+    "qa_id": "s24_sepsis_and_septic_shock_empirical_antibi_0015_q04",
+    "q_cos": 0.964,
+    "a_cos": 0.726
+   }
+  ],
+  "s24_sepsis_and_septic_shock_empirical_antibi_0014_q01": [
+   {
+    "qa_id": "s24_sepsis_and_septic_shock_empirical_antibi_0023_q00",
+    "q_cos": 0.968,
+    "a_cos": 0.85
+   }
+  ],
+  "s24_sepsis_and_septic_shock_empirical_antibi_0015_q04": [
+   {
+    "qa_id": "s24_sepsis_and_septic_shock_empirical_antibi_0012_q03",
+    "q_cos": 0.964,
+    "a_cos": 0.726
+   }
+  ],
+  "s24_sepsis_and_septic_shock_empirical_antibi_0023_q00": [
+   {
+    "qa_id": "s24_sepsis_and_septic_shock_empirical_antibi_0014_q01",
+    "q_cos": 0.968,
+    "a_cos": 0.85
+   }
+  ],
+  "s25_severe_acute_respiratory_infection_sari__0002_q03": [
+   {
+    "qa_id": "s25_severe_acute_respiratory_infection_sari__0002_q04",
+    "q_cos": 0.942,
+    "a_cos": 0.864
+   }
+  ],
+  "s25_severe_acute_respiratory_infection_sari__0002_q04": [
+   {
+    "qa_id": "s25_severe_acute_respiratory_infection_sari__0002_q03",
+    "q_cos": 0.942,
+    "a_cos": 0.864
+   }
+  ],
+  "s25_severe_acute_respiratory_infection_sari__0015_q02": [
+   {
+    "qa_id": "s02_oxygen_therapy_and_respiratory_supports_0026_q05",
+    "q_cos": 0.951,
+    "a_cos": 0.623
+   }
+  ],
+  "s25_severe_acute_respiratory_infection_sari__0017_q05": [
+   {
+    "qa_id": "s02_oxygen_therapy_and_respiratory_supports_0011_q00",
+    "q_cos": 0.97,
+    "a_cos": 0.899
+   }
+  ],
+  "s25_severe_acute_respiratory_infection_sari__0019_q02": [
+   {
+    "qa_id": "s04_shock_0018_q00",
+    "q_cos": 0.94,
+    "a_cos": 0.703
+   }
+  ],
+  "s25_severe_acute_respiratory_infection_sari__0023_q07": [
+   {
+    "qa_id": "s25_severe_acute_respiratory_infection_sari__0024_q01",
+    "q_cos": 1.0,
+    "a_cos": 0.877
+   }
+  ],
+  "s25_severe_acute_respiratory_infection_sari__0024_q01": [
+   {
+    "qa_id": "s25_severe_acute_respiratory_infection_sari__0023_q07",
+    "q_cos": 1.0,
+    "a_cos": 0.877
+   }
+  ],
+  "s26_snake_bites_0019_q03": [
+   {
+    "qa_id": "s26_snake_bites_0019_q04",
+    "q_cos": 0.942,
+    "a_cos": 0.679
+   }
+  ],
+  "s26_snake_bites_0019_q04": [
+   {
+    "qa_id": "s26_snake_bites_0019_q03",
+    "q_cos": 0.942,
+    "a_cos": 0.679
+   }
+  ],
+  "s26_snake_bites_0023_q02": [
+   {
+    "qa_id": "s47_pericarditis_0007_q02",
+    "q_cos": 0.935,
+    "a_cos": 0.554
+   },
+   {
+    "qa_id": "s14_cardiopulmonary_arrest_basic_and_advance_0024_q04",
+    "q_cos": 0.93,
+    "a_cos": 0.632
+   },
+   {
+    "qa_id": "s40_mitral_regurgitation_mr_0009_q01",
+    "q_cos": 0.93,
+    "a_cos": 0.585
+   }
+  ],
+  "s26_snake_bites_0026_q01": [
+   {
+    "qa_id": "s26_snake_bites_0036_q01",
+    "q_cos": 0.94,
+    "a_cos": 0.68
+   }
+  ],
+  "s26_snake_bites_0032_q00": [
+   {
+    "qa_id": "s16_traumatism_in_adult_0022_q02",
+    "q_cos": 1.0,
+    "a_cos": 0.59
+   },
+   {
+    "qa_id": "s28_acute_coronary_syndrome_st_elevation_myo_0016_q01",
+    "q_cos": 0.931,
+    "a_cos": 0.668
+   },
+   {
+    "qa_id": "s19_acute_abdominal_syndrome_0020_q00",
+    "q_cos": 0.931,
+    "a_cos": 0.65
+   }
+  ],
+  "s26_snake_bites_0036_q01": [
+   {
+    "qa_id": "s26_snake_bites_0026_q01",
+    "q_cos": 0.94,
+    "a_cos": 0.68
+   }
+  ],
+  "s27_massive_blood_transfusion_0005_q03": [
+   {
+    "qa_id": "s27_massive_blood_transfusion_0005_q04",
+    "q_cos": 0.931,
+    "a_cos": 0.772
+   }
+  ],
+  "s27_massive_blood_transfusion_0005_q04": [
+   {
+    "qa_id": "s27_massive_blood_transfusion_0005_q03",
+    "q_cos": 0.931,
+    "a_cos": 0.772
+   }
+  ],
+  "s27_massive_blood_transfusion_0012_q00": [
+   {
+    "qa_id": "s05_hemorrhagic_shock_0014_q02",
+    "q_cos": 0.94,
+    "a_cos": 0.869
+   }
+  ],
+  "s27_massive_blood_transfusion_0013_q01": [
+   {
+    "qa_id": "s27_massive_blood_transfusion_0024_q02",
+    "q_cos": 0.97,
+    "a_cos": 0.874
+   },
+   {
+    "qa_id": "s27_massive_blood_transfusion_0025_q00",
+    "q_cos": 0.957,
+    "a_cos": 0.818
+   }
+  ],
+  "s27_massive_blood_transfusion_0015_q02": [
+   {
+    "qa_id": "s27_massive_blood_transfusion_0018_q03",
+    "q_cos": 0.979,
+    "a_cos": 0.668
+   }
+  ],
+  "s27_massive_blood_transfusion_0017_q05": [
+   {
+    "qa_id": "s27_massive_blood_transfusion_0018_q01",
+    "q_cos": 0.923,
+    "a_cos": 0.856
+   }
+  ],
+  "s27_massive_blood_transfusion_0018_q01": [
+   {
+    "qa_id": "s27_massive_blood_transfusion_0017_q05",
+    "q_cos": 0.923,
+    "a_cos": 0.856
+   }
+  ],
+  "s27_massive_blood_transfusion_0018_q03": [
+   {
+    "qa_id": "s27_massive_blood_transfusion_0015_q02",
+    "q_cos": 0.979,
+    "a_cos": 0.668
+   }
+  ],
+  "s27_massive_blood_transfusion_0023_q00": [
+   {
+    "qa_id": "s05_hemorrhagic_shock_0028_q04",
+    "q_cos": 0.965,
+    "a_cos": 0.829
+   }
+  ],
+  "s27_massive_blood_transfusion_0024_q02": [
+   {
+    "qa_id": "s27_massive_blood_transfusion_0025_q00",
+    "q_cos": 0.99,
+    "a_cos": 0.872
+   },
+   {
+    "qa_id": "s27_massive_blood_transfusion_0013_q01",
+    "q_cos": 0.97,
+    "a_cos": 0.874
+   }
+  ],
+  "s27_massive_blood_transfusion_0025_q00": [
+   {
+    "qa_id": "s27_massive_blood_transfusion_0024_q02",
+    "q_cos": 0.99,
+    "a_cos": 0.872
+   },
+   {
+    "qa_id": "s27_massive_blood_transfusion_0013_q01",
+    "q_cos": 0.957,
+    "a_cos": 0.818
+   }
+  ],
+  "s28_acute_coronary_syndrome_st_elevation_myo_0001_q00": [
+   {
+    "qa_id": "s28_acute_coronary_syndrome_st_elevation_myo_0002_q01",
+    "q_cos": 0.969,
+    "a_cos": 0.732
+   }
+  ],
+  "s28_acute_coronary_syndrome_st_elevation_myo_0002_q00": [
+   {
+    "qa_id": "s29_acute_coronary_syndrome_acs_non_st_eleva_0002_q00",
+    "q_cos": 0.967,
+    "a_cos": 0.752
+   }
+  ],
+  "s28_acute_coronary_syndrome_st_elevation_myo_0002_q01": [
+   {
+    "qa_id": "s28_acute_coronary_syndrome_st_elevation_myo_0001_q00",
+    "q_cos": 0.969,
+    "a_cos": 0.732
+   }
+  ],
+  "s28_acute_coronary_syndrome_st_elevation_myo_0008_q03": [
+   {
+    "qa_id": "s29_acute_coronary_syndrome_acs_non_st_eleva_0009_q02",
+    "q_cos": 0.928,
+    "a_cos": 0.748
+   }
+  ],
+  "s28_acute_coronary_syndrome_st_elevation_myo_0016_q01": [
+   {
+    "qa_id": "s19_acute_abdominal_syndrome_0020_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.702
+   },
+   {
+    "qa_id": "s16_traumatism_in_adult_0022_q02",
+    "q_cos": 0.931,
+    "a_cos": 0.67
+   },
+   {
+    "qa_id": "s26_snake_bites_0032_q00",
+    "q_cos": 0.931,
+    "a_cos": 0.668
+   },
+   {
+    "qa_id": "s41_mitral_stenosis_ms_0027_q00",
+    "q_cos": 0.924,
+    "a_cos": 0.709
+   }
+  ],
+  "s28_acute_coronary_syndrome_st_elevation_myo_0024_q02": [
+   {
+    "qa_id": "s28_acute_coronary_syndrome_st_elevation_myo_0026_q06",
+    "q_cos": 1.0,
+    "a_cos": 0.857
+   }
+  ],
+  "s28_acute_coronary_syndrome_st_elevation_myo_0026_q06": [
+   {
+    "qa_id": "s28_acute_coronary_syndrome_st_elevation_myo_0024_q02",
+    "q_cos": 1.0,
+    "a_cos": 0.857
+   }
+  ],
+  "s29_acute_coronary_syndrome_acs_non_st_eleva_0001_q00": [
+   {
+    "qa_id": "s29_acute_coronary_syndrome_acs_non_st_eleva_0002_q01",
+    "q_cos": 0.962,
+    "a_cos": 0.824
+   }
+  ],
+  "s29_acute_coronary_syndrome_acs_non_st_eleva_0002_q00": [
+   {
+    "qa_id": "s28_acute_coronary_syndrome_st_elevation_myo_0002_q00",
+    "q_cos": 0.967,
+    "a_cos": 0.752
+   }
+  ],
+  "s29_acute_coronary_syndrome_acs_non_st_eleva_0002_q01": [
+   {
+    "qa_id": "s29_acute_coronary_syndrome_acs_non_st_eleva_0001_q00",
+    "q_cos": 0.962,
+    "a_cos": 0.824
+   }
+  ],
+  "s29_acute_coronary_syndrome_acs_non_st_eleva_0009_q02": [
+   {
+    "qa_id": "s28_acute_coronary_syndrome_st_elevation_myo_0008_q03",
+    "q_cos": 0.928,
+    "a_cos": 0.748
+   }
+  ],
+  "s29_acute_coronary_syndrome_acs_non_st_eleva_0013_q00": [
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0041_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.781
+   },
+   {
+    "qa_id": "s41_mitral_stenosis_ms_0018_q01",
+    "q_cos": 0.978,
+    "a_cos": 0.732
+   },
+   {
+    "qa_id": "s41_mitral_stenosis_ms_0014_q03",
+    "q_cos": 0.965,
+    "a_cos": 0.72
+   },
+   {
+    "qa_id": "s32_emergency_bradycardia_0015_q01",
+    "q_cos": 0.926,
+    "a_cos": 0.744
+   }
+  ],
+  "s29_acute_coronary_syndrome_acs_non_st_eleva_0022_q03": [
+   {
+    "qa_id": "s04_shock_0040_q01",
+    "q_cos": 0.946,
+    "a_cos": 0.642
+   }
+  ],
+  "s29_acute_coronary_syndrome_acs_non_st_eleva_0023_q06": [
+   {
+    "qa_id": "s49_management_of_cardiovascular_diseases_du_0082_q02",
+    "q_cos": 1.0,
+    "a_cos": 0.63
+   }
+  ],
+  "s29_acute_coronary_syndrome_acs_non_st_eleva_0027_q04": [
+   {
+    "qa_id": "s29_acute_coronary_syndrome_acs_non_st_eleva_0027_q05",
+    "q_cos": 0.924,
+    "a_cos": 0.709
+   }
+  ],
+  "s29_acute_coronary_syndrome_acs_non_st_eleva_0027_q05": [
+   {
+    "qa_id": "s29_acute_coronary_syndrome_acs_non_st_eleva_0027_q04",
+    "q_cos": 0.924,
+    "a_cos": 0.709
+   }
+  ],
+  "s29_acute_coronary_syndrome_acs_non_st_eleva_0030_q02": [
+   {
+    "qa_id": "s29_acute_coronary_syndrome_acs_non_st_eleva_0031_q04",
+    "q_cos": 0.936,
+    "a_cos": 0.832
+   }
+  ],
+  "s29_acute_coronary_syndrome_acs_non_st_eleva_0030_q03": [
+   {
+    "qa_id": "s29_acute_coronary_syndrome_acs_non_st_eleva_0031_q05",
+    "q_cos": 0.976,
+    "a_cos": 0.898
+   }
+  ],
+  "s29_acute_coronary_syndrome_acs_non_st_eleva_0030_q04": [
+   {
+    "qa_id": "s29_acute_coronary_syndrome_acs_non_st_eleva_0031_q03",
+    "q_cos": 0.934,
+    "a_cos": 0.862
+   }
+  ],
+  "s29_acute_coronary_syndrome_acs_non_st_eleva_0031_q03": [
+   {
+    "qa_id": "s29_acute_coronary_syndrome_acs_non_st_eleva_0030_q04",
+    "q_cos": 0.934,
+    "a_cos": 0.862
+   }
+  ],
+  "s29_acute_coronary_syndrome_acs_non_st_eleva_0031_q04": [
+   {
+    "qa_id": "s29_acute_coronary_syndrome_acs_non_st_eleva_0030_q02",
+    "q_cos": 0.936,
+    "a_cos": 0.832
+   }
+  ],
+  "s29_acute_coronary_syndrome_acs_non_st_eleva_0031_q05": [
+   {
+    "qa_id": "s29_acute_coronary_syndrome_acs_non_st_eleva_0030_q03",
+    "q_cos": 0.976,
+    "a_cos": 0.898
+   }
+  ],
+  "s31_emergency_tachy_arrhythmia_0007_q00": [
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0008_q01",
+    "q_cos": 0.925,
+    "a_cos": 0.687
+   }
+  ],
+  "s31_emergency_tachy_arrhythmia_0008_q00": [
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0008_q01",
+    "q_cos": 0.951,
+    "a_cos": 0.865
+   }
+  ],
+  "s31_emergency_tachy_arrhythmia_0008_q01": [
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0008_q00",
+    "q_cos": 0.951,
+    "a_cos": 0.865
+   },
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0007_q00",
+    "q_cos": 0.925,
+    "a_cos": 0.687
+   }
+  ],
+  "s31_emergency_tachy_arrhythmia_0010_q01": [
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0023_q00",
+    "q_cos": 0.922,
+    "a_cos": 0.746
+   }
+  ],
+  "s31_emergency_tachy_arrhythmia_0010_q02": [
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0023_q00",
+    "q_cos": 0.956,
+    "a_cos": 0.753
+   }
+  ],
+  "s31_emergency_tachy_arrhythmia_0012_q01": [
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0015_q02",
+    "q_cos": 0.931,
+    "a_cos": 0.68
+   }
+  ],
+  "s31_emergency_tachy_arrhythmia_0015_q00": [
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0015_q02",
+    "q_cos": 0.94,
+    "a_cos": 0.476
+   }
+  ],
+  "s31_emergency_tachy_arrhythmia_0015_q02": [
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0015_q00",
+    "q_cos": 0.94,
+    "a_cos": 0.476
+   },
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0012_q01",
+    "q_cos": 0.931,
+    "a_cos": 0.68
+   }
+  ],
+  "s31_emergency_tachy_arrhythmia_0018_q00": [
+   {
+    "qa_id": "s46_infectious_endocarditis_0073_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.705
+   },
+   {
+    "qa_id": "s40_mitral_regurgitation_mr_0046_q01",
+    "q_cos": 1.0,
+    "a_cos": 0.645
+   }
+  ],
+  "s31_emergency_tachy_arrhythmia_0021_q04": [
+   {
+    "qa_id": "s35_hypertension_0020_q04",
+    "q_cos": 0.927,
+    "a_cos": 0.894
+   }
+  ],
+  "s31_emergency_tachy_arrhythmia_0021_q05": [
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0022_q00",
+    "q_cos": 0.993,
+    "a_cos": 0.862
+   }
+  ],
+  "s31_emergency_tachy_arrhythmia_0021_q06": [
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0022_q05",
+    "q_cos": 0.99,
+    "a_cos": 0.813
+   }
+  ],
+  "s31_emergency_tachy_arrhythmia_0022_q00": [
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0021_q05",
+    "q_cos": 0.993,
+    "a_cos": 0.862
+   }
+  ],
+  "s31_emergency_tachy_arrhythmia_0022_q05": [
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0021_q06",
+    "q_cos": 0.99,
+    "a_cos": 0.813
+   }
+  ],
+  "s31_emergency_tachy_arrhythmia_0023_q00": [
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0010_q02",
+    "q_cos": 0.956,
+    "a_cos": 0.753
+   },
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0010_q01",
+    "q_cos": 0.922,
+    "a_cos": 0.746
+   }
+  ],
+  "s31_emergency_tachy_arrhythmia_0027_q07": [
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0027_q08",
+    "q_cos": 0.925,
+    "a_cos": 0.739
+   }
+  ],
+  "s31_emergency_tachy_arrhythmia_0027_q08": [
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0027_q07",
+    "q_cos": 0.925,
+    "a_cos": 0.739
+   }
+  ],
+  "s31_emergency_tachy_arrhythmia_0029_q00": [
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0042_q00",
+    "q_cos": 0.971,
+    "a_cos": 0.746
+   },
+   {
+    "qa_id": "s32_emergency_bradycardia_0012_q00",
+    "q_cos": 0.971,
+    "a_cos": 0.641
+   }
+  ],
+  "s31_emergency_tachy_arrhythmia_0029_q02": [
+   {
+    "qa_id": "s41_mitral_stenosis_ms_0011_q03",
+    "q_cos": 0.931,
+    "a_cos": 0.712
+   }
+  ],
+  "s31_emergency_tachy_arrhythmia_0031_q00": [
+   {
+    "qa_id": "s32_emergency_bradycardia_0013_q00",
+    "q_cos": 0.95,
+    "a_cos": 0.822
+   }
+  ],
+  "s31_emergency_tachy_arrhythmia_0034_q00": [
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0037_q00",
+    "q_cos": 0.994,
+    "a_cos": 0.809
+   },
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0034_q02",
+    "q_cos": 0.923,
+    "a_cos": 0.79
+   }
+  ],
+  "s31_emergency_tachy_arrhythmia_0034_q02": [
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0034_q00",
+    "q_cos": 0.923,
+    "a_cos": 0.79
+   },
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0037_q00",
+    "q_cos": 0.921,
+    "a_cos": 0.639
+   }
+  ],
+  "s31_emergency_tachy_arrhythmia_0035_q01": [
+   {
+    "qa_id": "s36_chronic_heart_failure_0016_q03",
+    "q_cos": 0.973,
+    "a_cos": 0.896
+   }
+  ],
+  "s31_emergency_tachy_arrhythmia_0036_q01": [
+   {
+    "qa_id": "s41_mitral_stenosis_ms_0011_q04",
+    "q_cos": 0.973,
+    "a_cos": 0.86
+   },
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0042_q01",
+    "q_cos": 0.967,
+    "a_cos": 0.774
+   }
+  ],
+  "s31_emergency_tachy_arrhythmia_0037_q00": [
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0034_q00",
+    "q_cos": 0.994,
+    "a_cos": 0.809
+   },
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0034_q02",
+    "q_cos": 0.921,
+    "a_cos": 0.639
+   }
+  ],
+  "s31_emergency_tachy_arrhythmia_0039_q00": [
+   {
+    "qa_id": "s32_emergency_bradycardia_0012_q01",
+    "q_cos": 0.99,
+    "a_cos": 0.751
+   },
+   {
+    "qa_id": "s41_mitral_stenosis_ms_0016_q04",
+    "q_cos": 0.933,
+    "a_cos": 0.812
+   }
+  ],
+  "s31_emergency_tachy_arrhythmia_0039_q01": [
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0043_q00",
+    "q_cos": 0.927,
+    "a_cos": 0.63
+   },
+   {
+    "qa_id": "s32_emergency_bradycardia_0014_q00",
+    "q_cos": 0.927,
+    "a_cos": 0.674
+   }
+  ],
+  "s31_emergency_tachy_arrhythmia_0041_q00": [
+   {
+    "qa_id": "s29_acute_coronary_syndrome_acs_non_st_eleva_0013_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.781
+   },
+   {
+    "qa_id": "s41_mitral_stenosis_ms_0018_q01",
+    "q_cos": 0.978,
+    "a_cos": 0.846
+   },
+   {
+    "qa_id": "s41_mitral_stenosis_ms_0014_q03",
+    "q_cos": 0.965,
+    "a_cos": 0.818
+   },
+   {
+    "qa_id": "s32_emergency_bradycardia_0015_q01",
+    "q_cos": 0.926,
+    "a_cos": 0.784
+   }
+  ],
+  "s31_emergency_tachy_arrhythmia_0041_q02": [
+   {
+    "qa_id": "s37_aortic_regurgitation_ar_0012_q00",
+    "q_cos": 0.943,
+    "a_cos": 0.548
+   },
+   {
+    "qa_id": "s14_cardiopulmonary_arrest_basic_and_advance_0057_q01",
+    "q_cos": 0.922,
+    "a_cos": 0.615
+   }
+  ],
+  "s31_emergency_tachy_arrhythmia_0042_q00": [
+   {
+    "qa_id": "s32_emergency_bradycardia_0012_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.782
+   },
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0029_q00",
+    "q_cos": 0.971,
+    "a_cos": 0.746
+   }
+  ],
+  "s31_emergency_tachy_arrhythmia_0042_q01": [
+   {
+    "qa_id": "s41_mitral_stenosis_ms_0011_q04",
+    "q_cos": 0.988,
+    "a_cos": 0.714
+   },
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0036_q01",
+    "q_cos": 0.967,
+    "a_cos": 0.774
+   }
+  ],
+  "s31_emergency_tachy_arrhythmia_0043_q00": [
+   {
+    "qa_id": "s32_emergency_bradycardia_0014_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.742
+   },
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0039_q01",
+    "q_cos": 0.927,
+    "a_cos": 0.63
+   }
+  ],
+  "s31_emergency_tachy_arrhythmia_0043_q04": [
+   {
+    "qa_id": "s41_mitral_stenosis_ms_0013_q00",
+    "q_cos": 0.941,
+    "a_cos": 0.888
+   }
+  ],
+  "s32_emergency_bradycardia_0002_q00": [
+   {
+    "qa_id": "s49_management_of_cardiovascular_diseases_du_0017_q03",
+    "q_cos": 0.92,
+    "a_cos": 0.797
+   }
+  ],
+  "s32_emergency_bradycardia_0007_q02": [
+   {
+    "qa_id": "s04_shock_0033_q03",
+    "q_cos": 0.92,
+    "a_cos": 0.794
+   }
+  ],
+  "s32_emergency_bradycardia_0008_q00": [
+   {
+    "qa_id": "s14_cardiopulmonary_arrest_basic_and_advance_0029_q00",
+    "q_cos": 0.961,
+    "a_cos": 0.753
+   },
+   {
+    "qa_id": "s04_shock_0033_q03",
+    "q_cos": 0.94,
+    "a_cos": 0.788
+   }
+  ],
+  "s32_emergency_bradycardia_0012_q00": [
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0042_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.782
+   },
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0029_q00",
+    "q_cos": 0.971,
+    "a_cos": 0.641
+   }
+  ],
+  "s32_emergency_bradycardia_0012_q01": [
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0039_q00",
+    "q_cos": 0.99,
+    "a_cos": 0.751
+   }
+  ],
+  "s32_emergency_bradycardia_0013_q00": [
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0031_q00",
+    "q_cos": 0.95,
+    "a_cos": 0.822
+   }
+  ],
+  "s32_emergency_bradycardia_0014_q00": [
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0043_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.742
+   },
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0039_q01",
+    "q_cos": 0.927,
+    "a_cos": 0.674
+   }
+  ],
+  "s32_emergency_bradycardia_0015_q01": [
+   {
+    "qa_id": "s41_mitral_stenosis_ms_0014_q03",
+    "q_cos": 0.944,
+    "a_cos": 0.829
+   },
+   {
+    "qa_id": "s41_mitral_stenosis_ms_0018_q01",
+    "q_cos": 0.934,
+    "a_cos": 0.847
+   },
+   {
+    "qa_id": "s29_acute_coronary_syndrome_acs_non_st_eleva_0013_q00",
+    "q_cos": 0.926,
+    "a_cos": 0.744
+   },
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0041_q00",
+    "q_cos": 0.926,
+    "a_cos": 0.784
+   }
+  ],
+  "s32_emergency_bradycardia_0018_q00": [
+   {
+    "qa_id": "s41_mitral_stenosis_ms_0015_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.775
+   },
+   {
+    "qa_id": "s38_aortic_stenosis_as_0008_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.66
+   }
+  ],
+  "s32_emergency_bradycardia_0022_q00": [
+   {
+    "qa_id": "s32_emergency_bradycardia_0022_q02",
+    "q_cos": 0.94,
+    "a_cos": 0.854
+   }
+  ],
+  "s32_emergency_bradycardia_0022_q02": [
+   {
+    "qa_id": "s32_emergency_bradycardia_0022_q00",
+    "q_cos": 0.94,
+    "a_cos": 0.854
+   }
+  ],
+  "s33_pulmonary_embolism_0005_q01": [
+   {
+    "qa_id": "s34_acute_pulmonary_edema_0018_q05",
+    "q_cos": 0.939,
+    "a_cos": 0.746
+   }
+  ],
+  "s33_pulmonary_embolism_0005_q02": [
+   {
+    "qa_id": "s43_deep_venous_thrombosis_0004_q01",
+    "q_cos": 1.0,
+    "a_cos": 0.809
+   }
+  ],
+  "s33_pulmonary_embolism_0010_q01": [
+   {
+    "qa_id": "s43_deep_venous_thrombosis_0008_q01",
+    "q_cos": 1.0,
+    "a_cos": 0.874
+   }
+  ],
+  "s33_pulmonary_embolism_0010_q02": [
+   {
+    "qa_id": "s49_management_of_cardiovascular_diseases_du_0083_q04",
+    "q_cos": 1.0,
+    "a_cos": 0.791
+   }
+  ],
+  "s33_pulmonary_embolism_0013_q00": [
+   {
+    "qa_id": "s49_management_of_cardiovascular_diseases_du_0047_q05",
+    "q_cos": 0.926,
+    "a_cos": 0.707
+   }
+  ],
+  "s34_acute_pulmonary_edema_0004_q00": [
+   {
+    "qa_id": "s34_acute_pulmonary_edema_0020_q13",
+    "q_cos": 0.952,
+    "a_cos": 0.788
+   }
+  ],
+  "s34_acute_pulmonary_edema_0007_q00": [
+   {
+    "qa_id": "s36_chronic_heart_failure_0007_q02",
+    "q_cos": 0.948,
+    "a_cos": 0.816
+   }
+  ],
+  "s34_acute_pulmonary_edema_0007_q01": [
+   {
+    "qa_id": "s36_chronic_heart_failure_0009_q03",
+    "q_cos": 0.945,
+    "a_cos": 0.797
+   },
+   {
+    "qa_id": "s36_chronic_heart_failure_0002_q02",
+    "q_cos": 0.939,
+    "a_cos": 0.702
+   }
+  ],
+  "s34_acute_pulmonary_edema_0013_q00": [
+   {
+    "qa_id": "s34_acute_pulmonary_edema_0017_q00",
+    "q_cos": 0.97,
+    "a_cos": 0.707
+   }
+  ],
+  "s34_acute_pulmonary_edema_0017_q00": [
+   {
+    "qa_id": "s34_acute_pulmonary_edema_0013_q00",
+    "q_cos": 0.97,
+    "a_cos": 0.707
+   }
+  ],
+  "s34_acute_pulmonary_edema_0017_q01": [
+   {
+    "qa_id": "s01_assessment_the_patients_in_emergency_roo_0016_q01",
+    "q_cos": 0.948,
+    "a_cos": 0.695
+   },
+   {
+    "qa_id": "s02_oxygen_therapy_and_respiratory_supports_0004_q00",
+    "q_cos": 0.929,
+    "a_cos": 0.775
+   }
+  ],
+  "s34_acute_pulmonary_edema_0018_q05": [
+   {
+    "qa_id": "s33_pulmonary_embolism_0005_q01",
+    "q_cos": 0.939,
+    "a_cos": 0.746
+   }
+  ],
+  "s34_acute_pulmonary_edema_0020_q13": [
+   {
+    "qa_id": "s34_acute_pulmonary_edema_0004_q00",
+    "q_cos": 0.952,
+    "a_cos": 0.788
+   }
+  ],
+  "s35_hypertension_0002_q00": [
+   {
+    "qa_id": "s35_hypertension_0002_q01",
+    "q_cos": 0.921,
+    "a_cos": 0.883
+   }
+  ],
+  "s35_hypertension_0002_q01": [
+   {
+    "qa_id": "s35_hypertension_0002_q00",
+    "q_cos": 0.921,
+    "a_cos": 0.883
+   }
+  ],
+  "s35_hypertension_0012_q01": [
+   {
+    "qa_id": "s35_hypertension_0013_q01",
+    "q_cos": 0.935,
+    "a_cos": 0.751
+   }
+  ],
+  "s35_hypertension_0012_q05": [
+   {
+    "qa_id": "s35_hypertension_0013_q06",
+    "q_cos": 0.952,
+    "a_cos": 0.822
+   }
+  ],
+  "s35_hypertension_0013_q01": [
+   {
+    "qa_id": "s35_hypertension_0012_q01",
+    "q_cos": 0.935,
+    "a_cos": 0.751
+   }
+  ],
+  "s35_hypertension_0013_q04": [
+   {
+    "qa_id": "s35_hypertension_0014_q04",
+    "q_cos": 0.924,
+    "a_cos": 0.872
+   }
+  ],
+  "s35_hypertension_0013_q06": [
+   {
+    "qa_id": "s35_hypertension_0012_q05",
+    "q_cos": 0.952,
+    "a_cos": 0.822
+   }
+  ],
+  "s35_hypertension_0014_q04": [
+   {
+    "qa_id": "s35_hypertension_0013_q04",
+    "q_cos": 0.924,
+    "a_cos": 0.872
+   }
+  ],
+  "s35_hypertension_0020_q04": [
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0021_q04",
+    "q_cos": 0.927,
+    "a_cos": 0.894
+   }
+  ],
+  "s35_hypertension_0022_q01": [
+   {
+    "qa_id": "s35_hypertension_0026_q02",
+    "q_cos": 1.0,
+    "a_cos": 0.81
+   }
+  ],
+  "s35_hypertension_0022_q04": [
+   {
+    "qa_id": "s35_hypertension_0026_q01",
+    "q_cos": 1.0,
+    "a_cos": 0.753
+   }
+  ],
+  "s35_hypertension_0022_q05": [
+   {
+    "qa_id": "s35_hypertension_0026_q04",
+    "q_cos": 1.0,
+    "a_cos": 0.801
+   }
+  ],
+  "s35_hypertension_0022_q06": [
+   {
+    "qa_id": "s35_hypertension_0026_q03",
+    "q_cos": 1.0,
+    "a_cos": 0.827
+   },
+   {
+    "qa_id": "s35_hypertension_0040_q01",
+    "q_cos": 0.968,
+    "a_cos": 0.786
+   }
+  ],
+  "s35_hypertension_0022_q07": [
+   {
+    "qa_id": "s35_hypertension_0026_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.802
+   }
+  ],
+  "s35_hypertension_0026_q00": [
+   {
+    "qa_id": "s35_hypertension_0022_q07",
+    "q_cos": 1.0,
+    "a_cos": 0.802
+   }
+  ],
+  "s35_hypertension_0026_q01": [
+   {
+    "qa_id": "s35_hypertension_0022_q04",
+    "q_cos": 1.0,
+    "a_cos": 0.753
+   }
+  ],
+  "s35_hypertension_0026_q02": [
+   {
+    "qa_id": "s35_hypertension_0022_q01",
+    "q_cos": 1.0,
+    "a_cos": 0.81
+   }
+  ],
+  "s35_hypertension_0026_q03": [
+   {
+    "qa_id": "s35_hypertension_0022_q06",
+    "q_cos": 1.0,
+    "a_cos": 0.827
+   },
+   {
+    "qa_id": "s35_hypertension_0040_q01",
+    "q_cos": 0.968,
+    "a_cos": 0.807
+   }
+  ],
+  "s35_hypertension_0026_q04": [
+   {
+    "qa_id": "s35_hypertension_0022_q05",
+    "q_cos": 1.0,
+    "a_cos": 0.801
+   }
+  ],
+  "s35_hypertension_0040_q01": [
+   {
+    "qa_id": "s35_hypertension_0026_q03",
+    "q_cos": 0.968,
+    "a_cos": 0.807
+   },
+   {
+    "qa_id": "s35_hypertension_0022_q06",
+    "q_cos": 0.968,
+    "a_cos": 0.786
+   }
+  ],
+  "s35_hypertension_0041_q02": [
+   {
+    "qa_id": "s35_hypertension_0042_q00",
+    "q_cos": 0.986,
+    "a_cos": 0.798
+   }
+  ],
+  "s35_hypertension_0042_q00": [
+   {
+    "qa_id": "s35_hypertension_0041_q02",
+    "q_cos": 0.986,
+    "a_cos": 0.798
+   }
+  ],
+  "s36_chronic_heart_failure_0002_q02": [
+   {
+    "qa_id": "s36_chronic_heart_failure_0009_q03",
+    "q_cos": 0.992,
+    "a_cos": 0.791
+   },
+   {
+    "qa_id": "s34_acute_pulmonary_edema_0007_q01",
+    "q_cos": 0.939,
+    "a_cos": 0.702
+   }
+  ],
+  "s36_chronic_heart_failure_0003_q00": [
+   {
+    "qa_id": "s36_chronic_heart_failure_0013_q02",
+    "q_cos": 0.945,
+    "a_cos": 0.808
+   }
+  ],
+  "s36_chronic_heart_failure_0007_q02": [
+   {
+    "qa_id": "s34_acute_pulmonary_edema_0007_q00",
+    "q_cos": 0.948,
+    "a_cos": 0.816
+   }
+  ],
+  "s36_chronic_heart_failure_0009_q03": [
+   {
+    "qa_id": "s36_chronic_heart_failure_0002_q02",
+    "q_cos": 0.992,
+    "a_cos": 0.791
+   },
+   {
+    "qa_id": "s34_acute_pulmonary_edema_0007_q01",
+    "q_cos": 0.945,
+    "a_cos": 0.797
+   }
+  ],
+  "s36_chronic_heart_failure_0013_q02": [
+   {
+    "qa_id": "s36_chronic_heart_failure_0003_q00",
+    "q_cos": 0.945,
+    "a_cos": 0.808
+   }
+  ],
+  "s36_chronic_heart_failure_0016_q02": [
+   {
+    "qa_id": "s40_mitral_regurgitation_mr_0021_q07",
+    "q_cos": 0.973,
+    "a_cos": 0.893
+   }
+  ],
+  "s36_chronic_heart_failure_0016_q03": [
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0035_q01",
+    "q_cos": 0.973,
+    "a_cos": 0.896
+   }
+  ],
+  "s36_chronic_heart_failure_0016_q05": [
+   {
+    "qa_id": "s36_chronic_heart_failure_0019_q05",
+    "q_cos": 0.932,
+    "a_cos": 0.737
+   },
+   {
+    "qa_id": "s41_mitral_stenosis_ms_0016_q04",
+    "q_cos": 0.927,
+    "a_cos": 0.569
+   }
+  ],
+  "s36_chronic_heart_failure_0016_q06": [
+   {
+    "qa_id": "s40_mitral_regurgitation_mr_0021_q03",
+    "q_cos": 1.0,
+    "a_cos": 0.864
+   }
+  ],
+  "s36_chronic_heart_failure_0018_q00": [
+   {
+    "qa_id": "s40_mitral_regurgitation_mr_0021_q02",
+    "q_cos": 0.941,
+    "a_cos": 0.849
+   }
+  ],
+  "s36_chronic_heart_failure_0019_q05": [
+   {
+    "qa_id": "s36_chronic_heart_failure_0016_q05",
+    "q_cos": 0.932,
+    "a_cos": 0.737
+   }
+  ],
+  "s36_chronic_heart_failure_0022_q01": [
+   {
+    "qa_id": "s36_chronic_heart_failure_0038_q00",
+    "q_cos": 0.947,
+    "a_cos": 0.847
+   }
+  ],
+  "s36_chronic_heart_failure_0025_q01": [
+   {
+    "qa_id": "s36_chronic_heart_failure_0027_q00",
+    "q_cos": 0.937,
+    "a_cos": 0.847
+   },
+   {
+    "qa_id": "s36_chronic_heart_failure_0025_q04",
+    "q_cos": 0.936,
+    "a_cos": 0.758
+   }
+  ],
+  "s36_chronic_heart_failure_0025_q03": [
+   {
+    "qa_id": "s36_chronic_heart_failure_0025_q04",
+    "q_cos": 0.949,
+    "a_cos": 0.758
+   },
+   {
+    "qa_id": "s36_chronic_heart_failure_0027_q00",
+    "q_cos": 0.932,
+    "a_cos": 0.763
+   }
+  ],
+  "s36_chronic_heart_failure_0025_q04": [
+   {
+    "qa_id": "s36_chronic_heart_failure_0027_q00",
+    "q_cos": 0.976,
+    "a_cos": 0.855
+   },
+   {
+    "qa_id": "s36_chronic_heart_failure_0025_q03",
+    "q_cos": 0.949,
+    "a_cos": 0.758
+   },
+   {
+    "qa_id": "s36_chronic_heart_failure_0025_q01",
+    "q_cos": 0.936,
+    "a_cos": 0.758
+   }
+  ],
+  "s36_chronic_heart_failure_0027_q00": [
+   {
+    "qa_id": "s36_chronic_heart_failure_0025_q04",
+    "q_cos": 0.976,
+    "a_cos": 0.855
+   },
+   {
+    "qa_id": "s36_chronic_heart_failure_0025_q01",
+    "q_cos": 0.937,
+    "a_cos": 0.847
+   },
+   {
+    "qa_id": "s36_chronic_heart_failure_0025_q03",
+    "q_cos": 0.932,
+    "a_cos": 0.763
+   }
+  ],
+  "s36_chronic_heart_failure_0032_q01": [
+   {
+    "qa_id": "s36_chronic_heart_failure_0033_q09",
+    "q_cos": 0.961,
+    "a_cos": 0.892
+   }
+  ],
+  "s36_chronic_heart_failure_0033_q09": [
+   {
+    "qa_id": "s36_chronic_heart_failure_0032_q01",
+    "q_cos": 0.961,
+    "a_cos": 0.892
+   }
+  ],
+  "s36_chronic_heart_failure_0035_q00": [
+   {
+    "qa_id": "s36_chronic_heart_failure_0035_q01",
+    "q_cos": 0.947,
+    "a_cos": 0.749
+   }
+  ],
+  "s36_chronic_heart_failure_0035_q01": [
+   {
+    "qa_id": "s36_chronic_heart_failure_0035_q00",
+    "q_cos": 0.947,
+    "a_cos": 0.749
+   }
+  ],
+  "s36_chronic_heart_failure_0038_q00": [
+   {
+    "qa_id": "s36_chronic_heart_failure_0022_q01",
+    "q_cos": 0.947,
+    "a_cos": 0.847
+   }
+  ],
+  "s36_chronic_heart_failure_0042_q01": [
+   {
+    "qa_id": "s36_chronic_heart_failure_0043_q03",
+    "q_cos": 0.972,
+    "a_cos": 0.756
+   }
+  ],
+  "s36_chronic_heart_failure_0043_q03": [
+   {
+    "qa_id": "s36_chronic_heart_failure_0042_q01",
+    "q_cos": 0.972,
+    "a_cos": 0.756
+   }
+  ],
+  "s37_aortic_regurgitation_ar_0002_q00": [
+   {
+    "qa_id": "s37_aortic_regurgitation_ar_0007_q01",
+    "q_cos": 0.923,
+    "a_cos": 0.784
+   }
+  ],
+  "s37_aortic_regurgitation_ar_0007_q01": [
+   {
+    "qa_id": "s37_aortic_regurgitation_ar_0002_q00",
+    "q_cos": 0.923,
+    "a_cos": 0.784
+   }
+  ],
+  "s37_aortic_regurgitation_ar_0010_q00": [
+   {
+    "qa_id": "s37_aortic_regurgitation_ar_0016_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.831
+   },
+   {
+    "qa_id": "s37_aortic_regurgitation_ar_0017_q00",
+    "q_cos": 0.926,
+    "a_cos": 0.568
+   }
+  ],
+  "s37_aortic_regurgitation_ar_0011_q01": [
+   {
+    "qa_id": "s37_aortic_regurgitation_ar_0015_q09",
+    "q_cos": 0.945,
+    "a_cos": 0.755
+   }
+  ],
+  "s37_aortic_regurgitation_ar_0012_q00": [
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0041_q02",
+    "q_cos": 0.943,
+    "a_cos": 0.548
+   }
+  ],
+  "s37_aortic_regurgitation_ar_0015_q09": [
+   {
+    "qa_id": "s37_aortic_regurgitation_ar_0011_q01",
+    "q_cos": 0.945,
+    "a_cos": 0.755
+   }
+  ],
+  "s37_aortic_regurgitation_ar_0016_q00": [
+   {
+    "qa_id": "s37_aortic_regurgitation_ar_0010_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.831
+   },
+   {
+    "qa_id": "s37_aortic_regurgitation_ar_0017_q00",
+    "q_cos": 0.926,
+    "a_cos": 0.573
+   }
+  ],
+  "s37_aortic_regurgitation_ar_0017_q00": [
+   {
+    "qa_id": "s37_aortic_regurgitation_ar_0010_q00",
+    "q_cos": 0.926,
+    "a_cos": 0.568
+   },
+   {
+    "qa_id": "s37_aortic_regurgitation_ar_0016_q00",
+    "q_cos": 0.926,
+    "a_cos": 0.573
+   }
+  ],
+  "s37_aortic_regurgitation_ar_0018_q00": [
+   {
+    "qa_id": "s40_mitral_regurgitation_mr_0039_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.894
+   },
+   {
+    "qa_id": "s19_acute_abdominal_syndrome_0012_q03",
+    "q_cos": 0.974,
+    "a_cos": 0.796
+   }
+  ],
+  "s37_aortic_regurgitation_ar_0020_q02": [
+   {
+    "qa_id": "s38_aortic_stenosis_as_0021_q03",
+    "q_cos": 0.964,
+    "a_cos": 0.883
+   }
+  ],
+  "s37_aortic_regurgitation_ar_0020_q06": [
+   {
+    "qa_id": "s37_aortic_regurgitation_ar_0025_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.808
+   },
+   {
+    "qa_id": "s37_aortic_regurgitation_ar_0022_q00",
+    "q_cos": 0.936,
+    "a_cos": 0.709
+   }
+  ],
+  "s37_aortic_regurgitation_ar_0020_q07": [
+   {
+    "qa_id": "s41_mitral_stenosis_ms_0025_q04",
+    "q_cos": 0.983,
+    "a_cos": 0.824
+   }
+  ],
+  "s37_aortic_regurgitation_ar_0022_q00": [
+   {
+    "qa_id": "s37_aortic_regurgitation_ar_0020_q06",
+    "q_cos": 0.936,
+    "a_cos": 0.709
+   },
+   {
+    "qa_id": "s37_aortic_regurgitation_ar_0025_q00",
+    "q_cos": 0.936,
+    "a_cos": 0.797
+   }
+  ],
+  "s37_aortic_regurgitation_ar_0025_q00": [
+   {
+    "qa_id": "s37_aortic_regurgitation_ar_0020_q06",
+    "q_cos": 1.0,
+    "a_cos": 0.808
+   },
+   {
+    "qa_id": "s37_aortic_regurgitation_ar_0022_q00",
+    "q_cos": 0.936,
+    "a_cos": 0.797
+   }
+  ],
+  "s37_aortic_regurgitation_ar_0027_q02": [
+   {
+    "qa_id": "s41_mitral_stenosis_ms_0035_q01",
+    "q_cos": 0.946,
+    "a_cos": 0.854
+   }
+  ],
+  "s38_aortic_stenosis_as_0007_q01": [
+   {
+    "qa_id": "s38_aortic_stenosis_as_0011_q01",
+    "q_cos": 0.947,
+    "a_cos": 0.78
+   },
+   {
+    "qa_id": "s38_aortic_stenosis_as_0020_q00",
+    "q_cos": 0.924,
+    "a_cos": 0.658
+   }
+  ],
+  "s38_aortic_stenosis_as_0008_q00": [
+   {
+    "qa_id": "s41_mitral_stenosis_ms_0015_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.777
+   },
+   {
+    "qa_id": "s32_emergency_bradycardia_0018_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.66
+   }
+  ],
+  "s38_aortic_stenosis_as_0009_q05": [
+   {
+    "qa_id": "s41_mitral_stenosis_ms_0018_q01",
+    "q_cos": 0.926,
+    "a_cos": 0.595
+   }
+  ],
+  "s38_aortic_stenosis_as_0011_q01": [
+   {
+    "qa_id": "s38_aortic_stenosis_as_0007_q01",
+    "q_cos": 0.947,
+    "a_cos": 0.78
+   }
+  ],
+  "s38_aortic_stenosis_as_0020_q00": [
+   {
+    "qa_id": "s38_aortic_stenosis_as_0007_q01",
+    "q_cos": 0.924,
+    "a_cos": 0.658
+   }
+  ],
+  "s38_aortic_stenosis_as_0021_q00": [
+   {
+    "qa_id": "s38_aortic_stenosis_as_0021_q06",
+    "q_cos": 0.951,
+    "a_cos": 0.864
+   }
+  ],
+  "s38_aortic_stenosis_as_0021_q03": [
+   {
+    "qa_id": "s37_aortic_regurgitation_ar_0020_q02",
+    "q_cos": 0.964,
+    "a_cos": 0.883
+   }
+  ],
+  "s38_aortic_stenosis_as_0021_q06": [
+   {
+    "qa_id": "s38_aortic_stenosis_as_0021_q00",
+    "q_cos": 0.951,
+    "a_cos": 0.864
+   }
+  ],
+  "s39_management_of_aortic_aneurysm_0004_q00": [
+   {
+    "qa_id": "s39_management_of_aortic_aneurysm_0006_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.785
+   }
+  ],
+  "s39_management_of_aortic_aneurysm_0006_q00": [
+   {
+    "qa_id": "s39_management_of_aortic_aneurysm_0004_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.785
+   }
+  ],
+  "s39_management_of_aortic_aneurysm_0007_q00": [
+   {
+    "qa_id": "s19_acute_abdominal_syndrome_0017_q01",
+    "q_cos": 0.98,
+    "a_cos": 0.811
+   }
+  ],
+  "s39_management_of_aortic_aneurysm_0009_q03": [
+   {
+    "qa_id": "s39_management_of_aortic_aneurysm_0011_q00",
+    "q_cos": 0.94,
+    "a_cos": 0.868
+   }
+  ],
+  "s39_management_of_aortic_aneurysm_0009_q10": [
+   {
+    "qa_id": "s39_management_of_aortic_aneurysm_0010_q09",
+    "q_cos": 0.949,
+    "a_cos": 0.803
+   }
+  ],
+  "s39_management_of_aortic_aneurysm_0010_q09": [
+   {
+    "qa_id": "s39_management_of_aortic_aneurysm_0009_q10",
+    "q_cos": 0.949,
+    "a_cos": 0.803
+   }
+  ],
+  "s39_management_of_aortic_aneurysm_0011_q00": [
+   {
+    "qa_id": "s39_management_of_aortic_aneurysm_0009_q03",
+    "q_cos": 0.94,
+    "a_cos": 0.868
+   }
+  ],
+  "s39_management_of_aortic_aneurysm_0012_q05": [
+   {
+    "qa_id": "s39_management_of_aortic_aneurysm_0012_q06",
+    "q_cos": 0.941,
+    "a_cos": 0.844
+   }
+  ],
+  "s39_management_of_aortic_aneurysm_0012_q06": [
+   {
+    "qa_id": "s39_management_of_aortic_aneurysm_0012_q05",
+    "q_cos": 0.941,
+    "a_cos": 0.844
+   }
+  ],
+  "s40_mitral_regurgitation_mr_0002_q00": [
+   {
+    "qa_id": "s40_mitral_regurgitation_mr_0004_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.87
+   }
+  ],
+  "s40_mitral_regurgitation_mr_0004_q00": [
+   {
+    "qa_id": "s40_mitral_regurgitation_mr_0002_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.87
+   }
+  ],
+  "s40_mitral_regurgitation_mr_0009_q01": [
+   {
+    "qa_id": "s14_cardiopulmonary_arrest_basic_and_advance_0024_q04",
+    "q_cos": 1.0,
+    "a_cos": 0.587
+   },
+   {
+    "qa_id": "s47_pericarditis_0007_q02",
+    "q_cos": 0.97,
+    "a_cos": 0.586
+   },
+   {
+    "qa_id": "s26_snake_bites_0023_q02",
+    "q_cos": 0.93,
+    "a_cos": 0.585
+   }
+  ],
+  "s40_mitral_regurgitation_mr_0013_q00": [
+   {
+    "qa_id": "s40_mitral_regurgitation_mr_0016_q01",
+    "q_cos": 1.0,
+    "a_cos": 0.874
+   }
+  ],
+  "s40_mitral_regurgitation_mr_0016_q01": [
+   {
+    "qa_id": "s40_mitral_regurgitation_mr_0013_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.874
+   }
+  ],
+  "s40_mitral_regurgitation_mr_0016_q02": [
+   {
+    "qa_id": "s40_mitral_regurgitation_mr_0018_q02",
+    "q_cos": 1.0,
+    "a_cos": 0.867
+   },
+   {
+    "qa_id": "s40_mitral_regurgitation_mr_0016_q03",
+    "q_cos": 0.947,
+    "a_cos": 0.825
+   }
+  ],
+  "s40_mitral_regurgitation_mr_0016_q03": [
+   {
+    "qa_id": "s40_mitral_regurgitation_mr_0016_q02",
+    "q_cos": 0.947,
+    "a_cos": 0.825
+   },
+   {
+    "qa_id": "s40_mitral_regurgitation_mr_0018_q02",
+    "q_cos": 0.947,
+    "a_cos": 0.78
+   }
+  ],
+  "s40_mitral_regurgitation_mr_0018_q02": [
+   {
+    "qa_id": "s40_mitral_regurgitation_mr_0016_q02",
+    "q_cos": 1.0,
+    "a_cos": 0.867
+   },
+   {
+    "qa_id": "s40_mitral_regurgitation_mr_0016_q03",
+    "q_cos": 0.947,
+    "a_cos": 0.78
+   }
+  ],
+  "s40_mitral_regurgitation_mr_0019_q01": [
+   {
+    "qa_id": "s40_mitral_regurgitation_mr_0019_q05",
+    "q_cos": 0.929,
+    "a_cos": 0.729
+   }
+  ],
+  "s40_mitral_regurgitation_mr_0019_q04": [
+   {
+    "qa_id": "s40_mitral_regurgitation_mr_0020_q01",
+    "q_cos": 0.994,
+    "a_cos": 0.887
+   }
+  ],
+  "s40_mitral_regurgitation_mr_0019_q05": [
+   {
+    "qa_id": "s40_mitral_regurgitation_mr_0019_q01",
+    "q_cos": 0.929,
+    "a_cos": 0.729
+   }
+  ],
+  "s40_mitral_regurgitation_mr_0020_q01": [
+   {
+    "qa_id": "s40_mitral_regurgitation_mr_0019_q04",
+    "q_cos": 0.994,
+    "a_cos": 0.887
+   }
+  ],
+  "s40_mitral_regurgitation_mr_0021_q00": [
+   {
+    "qa_id": "s40_mitral_regurgitation_mr_0023_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.869
+   }
+  ],
+  "s40_mitral_regurgitation_mr_0021_q02": [
+   {
+    "qa_id": "s36_chronic_heart_failure_0018_q00",
+    "q_cos": 0.941,
+    "a_cos": 0.849
+   }
+  ],
+  "s40_mitral_regurgitation_mr_0021_q03": [
+   {
+    "qa_id": "s36_chronic_heart_failure_0016_q06",
+    "q_cos": 1.0,
+    "a_cos": 0.864
+   }
+  ],
+  "s40_mitral_regurgitation_mr_0021_q07": [
+   {
+    "qa_id": "s36_chronic_heart_failure_0016_q02",
+    "q_cos": 0.973,
+    "a_cos": 0.893
+   }
+  ],
+  "s40_mitral_regurgitation_mr_0023_q00": [
+   {
+    "qa_id": "s40_mitral_regurgitation_mr_0021_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.869
+   }
+  ],
+  "s40_mitral_regurgitation_mr_0039_q00": [
+   {
+    "qa_id": "s37_aortic_regurgitation_ar_0018_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.894
+   },
+   {
+    "qa_id": "s19_acute_abdominal_syndrome_0012_q03",
+    "q_cos": 0.974,
+    "a_cos": 0.812
+   }
+  ],
+  "s40_mitral_regurgitation_mr_0040_q02": [
+   {
+    "qa_id": "s40_mitral_regurgitation_mr_0041_q06",
+    "q_cos": 0.959,
+    "a_cos": 0.789
+   }
+  ],
+  "s40_mitral_regurgitation_mr_0041_q06": [
+   {
+    "qa_id": "s40_mitral_regurgitation_mr_0040_q02",
+    "q_cos": 0.959,
+    "a_cos": 0.789
+   },
+   {
+    "qa_id": "s40_mitral_regurgitation_mr_0042_q00",
+    "q_cos": 0.935,
+    "a_cos": 0.578
+   }
+  ],
+  "s40_mitral_regurgitation_mr_0042_q00": [
+   {
+    "qa_id": "s40_mitral_regurgitation_mr_0041_q06",
+    "q_cos": 0.935,
+    "a_cos": 0.578
+   }
+  ],
+  "s40_mitral_regurgitation_mr_0046_q01": [
+   {
+    "qa_id": "s46_infectious_endocarditis_0073_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.716
+   },
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0018_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.645
+   }
+  ],
+  "s41_mitral_stenosis_ms_0004_q02": [
+   {
+    "qa_id": "s41_mitral_stenosis_ms_0004_q04",
+    "q_cos": 0.925,
+    "a_cos": 0.607
+   }
+  ],
+  "s41_mitral_stenosis_ms_0004_q04": [
+   {
+    "qa_id": "s41_mitral_stenosis_ms_0004_q02",
+    "q_cos": 0.925,
+    "a_cos": 0.607
+   }
+  ],
+  "s41_mitral_stenosis_ms_0004_q06": [
+   {
+    "qa_id": "s41_mitral_stenosis_ms_0004_q08",
+    "q_cos": 0.936,
+    "a_cos": 0.765
+   }
+  ],
+  "s41_mitral_stenosis_ms_0004_q08": [
+   {
+    "qa_id": "s41_mitral_stenosis_ms_0004_q06",
+    "q_cos": 0.936,
+    "a_cos": 0.765
+   }
+  ],
+  "s41_mitral_stenosis_ms_0009_q00": [
+   {
+    "qa_id": "s41_mitral_stenosis_ms_0009_q01",
+    "q_cos": 0.926,
+    "a_cos": 0.773
+   }
+  ],
+  "s41_mitral_stenosis_ms_0009_q01": [
+   {
+    "qa_id": "s41_mitral_stenosis_ms_0009_q00",
+    "q_cos": 0.926,
+    "a_cos": 0.773
+   }
+  ],
+  "s41_mitral_stenosis_ms_0011_q03": [
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0029_q02",
+    "q_cos": 0.931,
+    "a_cos": 0.712
+   }
+  ],
+  "s41_mitral_stenosis_ms_0011_q04": [
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0042_q01",
+    "q_cos": 0.988,
+    "a_cos": 0.714
+   },
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0036_q01",
+    "q_cos": 0.973,
+    "a_cos": 0.86
+   }
+  ],
+  "s41_mitral_stenosis_ms_0012_q00": [
+   {
+    "qa_id": "s41_mitral_stenosis_ms_0016_q04",
+    "q_cos": 0.985,
+    "a_cos": 0.788
+   },
+   {
+    "qa_id": "s41_mitral_stenosis_ms_0015_q01",
+    "q_cos": 0.94,
+    "a_cos": 0.545
+   }
+  ],
+  "s41_mitral_stenosis_ms_0013_q00": [
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0043_q04",
+    "q_cos": 0.941,
+    "a_cos": 0.888
+   }
+  ],
+  "s41_mitral_stenosis_ms_0014_q03": [
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0041_q00",
+    "q_cos": 0.965,
+    "a_cos": 0.818
+   },
+   {
+    "qa_id": "s29_acute_coronary_syndrome_acs_non_st_eleva_0013_q00",
+    "q_cos": 0.965,
+    "a_cos": 0.72
+   },
+   {
+    "qa_id": "s32_emergency_bradycardia_0015_q01",
+    "q_cos": 0.944,
+    "a_cos": 0.829
+   },
+   {
+    "qa_id": "s41_mitral_stenosis_ms_0018_q01",
+    "q_cos": 0.94,
+    "a_cos": 0.883
+   }
+  ],
+  "s41_mitral_stenosis_ms_0015_q00": [
+   {
+    "qa_id": "s38_aortic_stenosis_as_0008_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.777
+   },
+   {
+    "qa_id": "s32_emergency_bradycardia_0018_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.775
+   }
+  ],
+  "s41_mitral_stenosis_ms_0015_q01": [
+   {
+    "qa_id": "s41_mitral_stenosis_ms_0016_q04",
+    "q_cos": 0.951,
+    "a_cos": 0.519
+   },
+   {
+    "qa_id": "s41_mitral_stenosis_ms_0012_q00",
+    "q_cos": 0.94,
+    "a_cos": 0.545
+   }
+  ],
+  "s41_mitral_stenosis_ms_0016_q04": [
+   {
+    "qa_id": "s41_mitral_stenosis_ms_0012_q00",
+    "q_cos": 0.985,
+    "a_cos": 0.788
+   },
+   {
+    "qa_id": "s41_mitral_stenosis_ms_0015_q01",
+    "q_cos": 0.951,
+    "a_cos": 0.519
+   },
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0039_q00",
+    "q_cos": 0.933,
+    "a_cos": 0.812
+   },
+   {
+    "qa_id": "s36_chronic_heart_failure_0016_q05",
+    "q_cos": 0.927,
+    "a_cos": 0.569
+   }
+  ],
+  "s41_mitral_stenosis_ms_0018_q01": [
+   {
+    "qa_id": "s29_acute_coronary_syndrome_acs_non_st_eleva_0013_q00",
+    "q_cos": 0.978,
+    "a_cos": 0.732
+   },
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0041_q00",
+    "q_cos": 0.978,
+    "a_cos": 0.846
+   },
+   {
+    "qa_id": "s41_mitral_stenosis_ms_0014_q03",
+    "q_cos": 0.94,
+    "a_cos": 0.883
+   },
+   {
+    "qa_id": "s32_emergency_bradycardia_0015_q01",
+    "q_cos": 0.934,
+    "a_cos": 0.847
+   },
+   {
+    "qa_id": "s38_aortic_stenosis_as_0009_q05",
+    "q_cos": 0.926,
+    "a_cos": 0.595
+   }
+  ],
+  "s41_mitral_stenosis_ms_0019_q00": [
+   {
+    "qa_id": "s41_mitral_stenosis_ms_0022_q00",
+    "q_cos": 0.934,
+    "a_cos": 0.842
+   }
+  ],
+  "s41_mitral_stenosis_ms_0022_q00": [
+   {
+    "qa_id": "s41_mitral_stenosis_ms_0022_q01",
+    "q_cos": 0.981,
+    "a_cos": 0.793
+   },
+   {
+    "qa_id": "s41_mitral_stenosis_ms_0019_q00",
+    "q_cos": 0.934,
+    "a_cos": 0.842
+   }
+  ],
+  "s41_mitral_stenosis_ms_0022_q01": [
+   {
+    "qa_id": "s41_mitral_stenosis_ms_0022_q00",
+    "q_cos": 0.981,
+    "a_cos": 0.793
+   }
+  ],
+  "s41_mitral_stenosis_ms_0025_q04": [
+   {
+    "qa_id": "s37_aortic_regurgitation_ar_0020_q07",
+    "q_cos": 0.983,
+    "a_cos": 0.824
+   }
+  ],
+  "s41_mitral_stenosis_ms_0027_q00": [
+   {
+    "qa_id": "s19_acute_abdominal_syndrome_0020_q00",
+    "q_cos": 0.924,
+    "a_cos": 0.654
+   },
+   {
+    "qa_id": "s28_acute_coronary_syndrome_st_elevation_myo_0016_q01",
+    "q_cos": 0.924,
+    "a_cos": 0.709
+   }
+  ],
+  "s41_mitral_stenosis_ms_0035_q01": [
+   {
+    "qa_id": "s37_aortic_regurgitation_ar_0027_q02",
+    "q_cos": 0.946,
+    "a_cos": 0.854
+   }
+  ],
+  "s42_management_and_surveillance_of_prostheti_0004_q06": [
+   {
+    "qa_id": "s42_management_and_surveillance_of_prostheti_0015_q07",
+    "q_cos": 0.93,
+    "a_cos": 0.647
+   }
+  ],
+  "s42_management_and_surveillance_of_prostheti_0005_q02": [
+   {
+    "qa_id": "s42_management_and_surveillance_of_prostheti_0005_q03",
+    "q_cos": 0.937,
+    "a_cos": 0.711
+   }
+  ],
+  "s42_management_and_surveillance_of_prostheti_0005_q03": [
+   {
+    "qa_id": "s42_management_and_surveillance_of_prostheti_0005_q02",
+    "q_cos": 0.937,
+    "a_cos": 0.711
+   }
+  ],
+  "s42_management_and_surveillance_of_prostheti_0015_q07": [
+   {
+    "qa_id": "s42_management_and_surveillance_of_prostheti_0004_q06",
+    "q_cos": 0.93,
+    "a_cos": 0.647
+   }
+  ],
+  "s43_deep_venous_thrombosis_0002_q02": [
+   {
+    "qa_id": "s44_prevention_of_deep_venous_thrombosis_0011_q01",
+    "q_cos": 0.971,
+    "a_cos": 0.694
+   },
+   {
+    "qa_id": "s44_prevention_of_deep_venous_thrombosis_0002_q01",
+    "q_cos": 0.956,
+    "a_cos": 0.864
+   },
+   {
+    "qa_id": "s44_prevention_of_deep_venous_thrombosis_0002_q03",
+    "q_cos": 0.928,
+    "a_cos": 0.805
+   }
+  ],
+  "s43_deep_venous_thrombosis_0004_q01": [
+   {
+    "qa_id": "s33_pulmonary_embolism_0005_q02",
+    "q_cos": 1.0,
+    "a_cos": 0.809
+   }
+  ],
+  "s43_deep_venous_thrombosis_0004_q06": [
+   {
+    "qa_id": "s49_management_of_cardiovascular_diseases_du_0085_q04",
+    "q_cos": 0.939,
+    "a_cos": 0.694
+   }
+  ],
+  "s43_deep_venous_thrombosis_0008_q00": [
+   {
+    "qa_id": "s44_prevention_of_deep_venous_thrombosis_0012_q00",
+    "q_cos": 0.939,
+    "a_cos": 0.732
+   }
+  ],
+  "s43_deep_venous_thrombosis_0008_q01": [
+   {
+    "qa_id": "s33_pulmonary_embolism_0010_q01",
+    "q_cos": 1.0,
+    "a_cos": 0.874
+   }
+  ],
+  "s43_deep_venous_thrombosis_0011_q02": [
+   {
+    "qa_id": "s43_deep_venous_thrombosis_0011_q03",
+    "q_cos": 0.946,
+    "a_cos": 0.602
+   }
+  ],
+  "s43_deep_venous_thrombosis_0011_q03": [
+   {
+    "qa_id": "s43_deep_venous_thrombosis_0011_q02",
+    "q_cos": 0.946,
+    "a_cos": 0.602
+   }
+  ],
+  "s43_deep_venous_thrombosis_0012_q01": [
+   {
+    "qa_id": "s44_prevention_of_deep_venous_thrombosis_0012_q01",
+    "q_cos": 0.945,
+    "a_cos": 0.858
+   }
+  ],
+  "s43_deep_venous_thrombosis_0012_q02": [
+   {
+    "qa_id": "s44_prevention_of_deep_venous_thrombosis_0012_q03",
+    "q_cos": 0.941,
+    "a_cos": 0.818
+   }
+  ],
+  "s44_prevention_of_deep_venous_thrombosis_0002_q01": [
+   {
+    "qa_id": "s43_deep_venous_thrombosis_0002_q02",
+    "q_cos": 0.956,
+    "a_cos": 0.864
+   },
+   {
+    "qa_id": "s44_prevention_of_deep_venous_thrombosis_0002_q03",
+    "q_cos": 0.938,
+    "a_cos": 0.8
+   },
+   {
+    "qa_id": "s44_prevention_of_deep_venous_thrombosis_0011_q01",
+    "q_cos": 0.936,
+    "a_cos": 0.68
+   }
+  ],
+  "s44_prevention_of_deep_venous_thrombosis_0002_q03": [
+   {
+    "qa_id": "s44_prevention_of_deep_venous_thrombosis_0002_q01",
+    "q_cos": 0.938,
+    "a_cos": 0.8
+   },
+   {
+    "qa_id": "s43_deep_venous_thrombosis_0002_q02",
+    "q_cos": 0.928,
+    "a_cos": 0.805
+   },
+   {
+    "qa_id": "s44_prevention_of_deep_venous_thrombosis_0011_q01",
+    "q_cos": 0.924,
+    "a_cos": 0.696
+   }
+  ],
+  "s44_prevention_of_deep_venous_thrombosis_0010_q06": [
+   {
+    "qa_id": "s44_prevention_of_deep_venous_thrombosis_0012_q11",
+    "q_cos": 0.926,
+    "a_cos": 0.744
+   }
+  ],
+  "s44_prevention_of_deep_venous_thrombosis_0011_q01": [
+   {
+    "qa_id": "s43_deep_venous_thrombosis_0002_q02",
+    "q_cos": 0.971,
+    "a_cos": 0.694
+   },
+   {
+    "qa_id": "s44_prevention_of_deep_venous_thrombosis_0002_q01",
+    "q_cos": 0.936,
+    "a_cos": 0.68
+   },
+   {
+    "qa_id": "s44_prevention_of_deep_venous_thrombosis_0002_q03",
+    "q_cos": 0.924,
+    "a_cos": 0.696
+   }
+  ],
+  "s44_prevention_of_deep_venous_thrombosis_0012_q00": [
+   {
+    "qa_id": "s43_deep_venous_thrombosis_0008_q00",
+    "q_cos": 0.939,
+    "a_cos": 0.732
+   }
+  ],
+  "s44_prevention_of_deep_venous_thrombosis_0012_q01": [
+   {
+    "qa_id": "s43_deep_venous_thrombosis_0012_q01",
+    "q_cos": 0.945,
+    "a_cos": 0.858
+   }
+  ],
+  "s44_prevention_of_deep_venous_thrombosis_0012_q03": [
+   {
+    "qa_id": "s43_deep_venous_thrombosis_0012_q02",
+    "q_cos": 0.941,
+    "a_cos": 0.818
+   }
+  ],
+  "s44_prevention_of_deep_venous_thrombosis_0012_q11": [
+   {
+    "qa_id": "s44_prevention_of_deep_venous_thrombosis_0010_q06",
+    "q_cos": 0.926,
+    "a_cos": 0.744
+   }
+  ],
+  "s45_infectious_endocarditis_0005_q03": [
+   {
+    "qa_id": "s46_infectious_endocarditis_0005_q04",
+    "q_cos": 0.927,
+    "a_cos": 0.802
+   }
+  ],
+  "s45_infectious_endocarditis_0005_q04": [
+   {
+    "qa_id": "s46_infectious_endocarditis_0005_q02",
+    "q_cos": 0.951,
+    "a_cos": 0.863
+   }
+  ],
+  "s45_infectious_endocarditis_0013_q03": [
+   {
+    "qa_id": "s45_infectious_endocarditis_0013_q08",
+    "q_cos": 0.938,
+    "a_cos": 0.874
+   }
+  ],
+  "s45_infectious_endocarditis_0013_q08": [
+   {
+    "qa_id": "s45_infectious_endocarditis_0013_q03",
+    "q_cos": 0.938,
+    "a_cos": 0.874
+   }
+  ],
+  "s45_infectious_endocarditis_0014_q03": [
+   {
+    "qa_id": "s45_infectious_endocarditis_0046_q04",
+    "q_cos": 0.935,
+    "a_cos": 0.861
+   }
+  ],
+  "s45_infectious_endocarditis_0014_q04": [
+   {
+    "qa_id": "s45_infectious_endocarditis_0045_q02",
+    "q_cos": 1.0,
+    "a_cos": 0.885
+   },
+   {
+    "qa_id": "s45_infectious_endocarditis_0049_q06",
+    "q_cos": 1.0,
+    "a_cos": 0.84
+   }
+  ],
+  "s45_infectious_endocarditis_0014_q05": [
+   {
+    "qa_id": "s45_infectious_endocarditis_0050_q04",
+    "q_cos": 1.0,
+    "a_cos": 0.86
+   },
+   {
+    "qa_id": "s46_infectious_endocarditis_0021_q00",
+    "q_cos": 0.986,
+    "a_cos": 0.869
+   }
+  ],
+  "s45_infectious_endocarditis_0015_q00": [
+   {
+    "qa_id": "s45_infectious_endocarditis_0049_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.814
+   }
+  ],
+  "s45_infectious_endocarditis_0015_q01": [
+   {
+    "qa_id": "s45_infectious_endocarditis_0033_q00",
+    "q_cos": 0.941,
+    "a_cos": 0.843
+   }
+  ],
+  "s45_infectious_endocarditis_0015_q02": [
+   {
+    "qa_id": "s45_infectious_endocarditis_0033_q02",
+    "q_cos": 1.0,
+    "a_cos": 0.816
+   }
+  ],
+  "s45_infectious_endocarditis_0016_q03": [
+   {
+    "qa_id": "s46_infectious_endocarditis_0014_q02",
+    "q_cos": 1.0,
+    "a_cos": 0.755
+   }
+  ],
+  "s45_infectious_endocarditis_0016_q04": [
+   {
+    "qa_id": "s46_infectious_endocarditis_0014_q03",
+    "q_cos": 1.0,
+    "a_cos": 0.737
+   }
+  ],
+  "s45_infectious_endocarditis_0017_q00": [
+   {
+    "qa_id": "s45_infectious_endocarditis_0049_q01",
+    "q_cos": 1.0,
+    "a_cos": 0.796
+   }
+  ],
+  "s45_infectious_endocarditis_0021_q01": [
+   {
+    "qa_id": "s46_infectious_endocarditis_0022_q01",
+    "q_cos": 0.934,
+    "a_cos": 0.853
+   }
+  ],
+  "s45_infectious_endocarditis_0022_q00": [
+   {
+    "qa_id": "s45_infectious_endocarditis_0024_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.87
+   }
+  ],
+  "s45_infectious_endocarditis_0024_q00": [
+   {
+    "qa_id": "s45_infectious_endocarditis_0022_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.87
+   }
+  ],
+  "s45_infectious_endocarditis_0024_q01": [
+   {
+    "qa_id": "s46_infectious_endocarditis_0025_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.9
+   }
+  ],
+  "s45_infectious_endocarditis_0024_q02": [
+   {
+    "qa_id": "s46_infectious_endocarditis_0048_q01",
+    "q_cos": 1.0,
+    "a_cos": 0.788
+   }
+  ],
+  "s45_infectious_endocarditis_0029_q01": [
+   {
+    "qa_id": "s46_infectious_endocarditis_0036_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.893
+   }
+  ],
+  "s45_infectious_endocarditis_0030_q00": [
+   {
+    "qa_id": "s45_infectious_endocarditis_0044_q01",
+    "q_cos": 0.921,
+    "a_cos": 0.862
+   }
+  ],
+  "s45_infectious_endocarditis_0033_q00": [
+   {
+    "qa_id": "s46_infectious_endocarditis_0018_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.841
+   },
+   {
+    "qa_id": "s45_infectious_endocarditis_0015_q01",
+    "q_cos": 0.941,
+    "a_cos": 0.843
+   }
+  ],
+  "s45_infectious_endocarditis_0033_q02": [
+   {
+    "qa_id": "s45_infectious_endocarditis_0015_q02",
+    "q_cos": 1.0,
+    "a_cos": 0.816
+   }
+  ],
+  "s45_infectious_endocarditis_0039_q00": [
+   {
+    "qa_id": "s45_infectious_endocarditis_0042_q00",
+    "q_cos": 0.942,
+    "a_cos": 0.891
+   }
+  ],
+  "s45_infectious_endocarditis_0039_q02": [
+   {
+    "qa_id": "s46_infectious_endocarditis_0052_q02",
+    "q_cos": 1.0,
+    "a_cos": 0.852
+   }
+  ],
+  "s45_infectious_endocarditis_0040_q02": [
+   {
+    "qa_id": "s45_infectious_endocarditis_0042_q00",
+    "q_cos": 0.925,
+    "a_cos": 0.89
+   }
+  ],
+  "s45_infectious_endocarditis_0042_q00": [
+   {
+    "qa_id": "s45_infectious_endocarditis_0039_q00",
+    "q_cos": 0.942,
+    "a_cos": 0.891
+   },
+   {
+    "qa_id": "s45_infectious_endocarditis_0040_q02",
+    "q_cos": 0.925,
+    "a_cos": 0.89
+   }
+  ],
+  "s45_infectious_endocarditis_0044_q01": [
+   {
+    "qa_id": "s45_infectious_endocarditis_0030_q00",
+    "q_cos": 0.921,
+    "a_cos": 0.862
+   }
+  ],
+  "s45_infectious_endocarditis_0045_q02": [
+   {
+    "qa_id": "s45_infectious_endocarditis_0049_q06",
+    "q_cos": 1.0,
+    "a_cos": 0.865
+   },
+   {
+    "qa_id": "s45_infectious_endocarditis_0014_q04",
+    "q_cos": 1.0,
+    "a_cos": 0.885
+   }
+  ],
+  "s45_infectious_endocarditis_0046_q04": [
+   {
+    "qa_id": "s45_infectious_endocarditis_0014_q03",
+    "q_cos": 0.935,
+    "a_cos": 0.861
+   }
+  ],
+  "s45_infectious_endocarditis_0048_q03": [
+   {
+    "qa_id": "s46_infectious_endocarditis_0052_q02",
+    "q_cos": 0.923,
+    "a_cos": 0.783
+   }
+  ],
+  "s45_infectious_endocarditis_0049_q00": [
+   {
+    "qa_id": "s45_infectious_endocarditis_0015_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.814
+   }
+  ],
+  "s45_infectious_endocarditis_0049_q01": [
+   {
+    "qa_id": "s45_infectious_endocarditis_0017_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.796
+   }
+  ],
+  "s45_infectious_endocarditis_0049_q06": [
+   {
+    "qa_id": "s45_infectious_endocarditis_0045_q02",
+    "q_cos": 1.0,
+    "a_cos": 0.865
+   },
+   {
+    "qa_id": "s45_infectious_endocarditis_0014_q04",
+    "q_cos": 1.0,
+    "a_cos": 0.84
+   }
+  ],
+  "s45_infectious_endocarditis_0050_q04": [
+   {
+    "qa_id": "s45_infectious_endocarditis_0014_q05",
+    "q_cos": 1.0,
+    "a_cos": 0.86
+   },
+   {
+    "qa_id": "s46_infectious_endocarditis_0021_q00",
+    "q_cos": 0.986,
+    "a_cos": 0.831
+   }
+  ],
+  "s45_infectious_endocarditis_0057_q01": [
+   {
+    "qa_id": "s46_infectious_endocarditis_0071_q00",
+    "q_cos": 0.958,
+    "a_cos": 0.832
+   },
+   {
+    "qa_id": "s45_infectious_endocarditis_0060_q01",
+    "q_cos": 0.942,
+    "a_cos": 0.682
+   }
+  ],
+  "s45_infectious_endocarditis_0059_q01": [
+   {
+    "qa_id": "s46_infectious_endocarditis_0072_q02",
+    "q_cos": 0.925,
+    "a_cos": 0.758
+   }
+  ],
+  "s45_infectious_endocarditis_0060_q00": [
+   {
+    "qa_id": "s46_infectious_endocarditis_0065_q03",
+    "q_cos": 0.943,
+    "a_cos": 0.694
+   }
+  ],
+  "s45_infectious_endocarditis_0060_q01": [
+   {
+    "qa_id": "s46_infectious_endocarditis_0071_q00",
+    "q_cos": 0.943,
+    "a_cos": 0.686
+   },
+   {
+    "qa_id": "s45_infectious_endocarditis_0057_q01",
+    "q_cos": 0.942,
+    "a_cos": 0.682
+   }
+  ],
+  "s46_infectious_endocarditis_0005_q02": [
+   {
+    "qa_id": "s45_infectious_endocarditis_0005_q04",
+    "q_cos": 0.951,
+    "a_cos": 0.863
+   }
+  ],
+  "s46_infectious_endocarditis_0005_q04": [
+   {
+    "qa_id": "s45_infectious_endocarditis_0005_q03",
+    "q_cos": 0.927,
+    "a_cos": 0.802
+   }
+  ],
+  "s46_infectious_endocarditis_0012_q04": [
+   {
+    "qa_id": "s46_infectious_endocarditis_0012_q10",
+    "q_cos": 0.93,
+    "a_cos": 0.888
+   }
+  ],
+  "s46_infectious_endocarditis_0012_q10": [
+   {
+    "qa_id": "s46_infectious_endocarditis_0012_q04",
+    "q_cos": 0.93,
+    "a_cos": 0.888
+   }
+  ],
+  "s46_infectious_endocarditis_0014_q02": [
+   {
+    "qa_id": "s45_infectious_endocarditis_0016_q03",
+    "q_cos": 1.0,
+    "a_cos": 0.755
+   }
+  ],
+  "s46_infectious_endocarditis_0014_q03": [
+   {
+    "qa_id": "s45_infectious_endocarditis_0016_q04",
+    "q_cos": 1.0,
+    "a_cos": 0.737
+   }
+  ],
+  "s46_infectious_endocarditis_0018_q00": [
+   {
+    "qa_id": "s45_infectious_endocarditis_0033_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.841
+   }
+  ],
+  "s46_infectious_endocarditis_0021_q00": [
+   {
+    "qa_id": "s45_infectious_endocarditis_0050_q04",
+    "q_cos": 0.986,
+    "a_cos": 0.831
+   },
+   {
+    "qa_id": "s45_infectious_endocarditis_0014_q05",
+    "q_cos": 0.986,
+    "a_cos": 0.869
+   }
+  ],
+  "s46_infectious_endocarditis_0022_q01": [
+   {
+    "qa_id": "s45_infectious_endocarditis_0021_q01",
+    "q_cos": 0.934,
+    "a_cos": 0.853
+   }
+  ],
+  "s46_infectious_endocarditis_0022_q02": [
+   {
+    "qa_id": "s46_infectious_endocarditis_0064_q01",
+    "q_cos": 0.948,
+    "a_cos": 0.884
+   }
+  ],
+  "s46_infectious_endocarditis_0022_q03": [
+   {
+    "qa_id": "s46_infectious_endocarditis_0064_q02",
+    "q_cos": 0.968,
+    "a_cos": 0.81
+   }
+  ],
+  "s46_infectious_endocarditis_0025_q00": [
+   {
+    "qa_id": "s45_infectious_endocarditis_0024_q01",
+    "q_cos": 1.0,
+    "a_cos": 0.9
+   }
+  ],
+  "s46_infectious_endocarditis_0036_q00": [
+   {
+    "qa_id": "s45_infectious_endocarditis_0029_q01",
+    "q_cos": 1.0,
+    "a_cos": 0.893
+   }
+  ],
+  "s46_infectious_endocarditis_0036_q04": [
+   {
+    "qa_id": "s46_infectious_endocarditis_0041_q02",
+    "q_cos": 0.979,
+    "a_cos": 0.887
+   }
+  ],
+  "s46_infectious_endocarditis_0039_q01": [
+   {
+    "qa_id": "s46_infectious_endocarditis_0040_q01",
+    "q_cos": 1.0,
+    "a_cos": 0.88
+   }
+  ],
+  "s46_infectious_endocarditis_0040_q01": [
+   {
+    "qa_id": "s46_infectious_endocarditis_0039_q01",
+    "q_cos": 1.0,
+    "a_cos": 0.88
+   }
+  ],
+  "s46_infectious_endocarditis_0041_q02": [
+   {
+    "qa_id": "s46_infectious_endocarditis_0036_q04",
+    "q_cos": 0.979,
+    "a_cos": 0.887
+   }
+  ],
+  "s46_infectious_endocarditis_0048_q01": [
+   {
+    "qa_id": "s45_infectious_endocarditis_0024_q02",
+    "q_cos": 1.0,
+    "a_cos": 0.788
+   }
+  ],
+  "s46_infectious_endocarditis_0052_q02": [
+   {
+    "qa_id": "s45_infectious_endocarditis_0039_q02",
+    "q_cos": 1.0,
+    "a_cos": 0.852
+   },
+   {
+    "qa_id": "s45_infectious_endocarditis_0048_q03",
+    "q_cos": 0.923,
+    "a_cos": 0.783
+   }
+  ],
+  "s46_infectious_endocarditis_0064_q01": [
+   {
+    "qa_id": "s46_infectious_endocarditis_0022_q02",
+    "q_cos": 0.948,
+    "a_cos": 0.884
+   }
+  ],
+  "s46_infectious_endocarditis_0064_q02": [
+   {
+    "qa_id": "s46_infectious_endocarditis_0022_q03",
+    "q_cos": 0.968,
+    "a_cos": 0.81
+   }
+  ],
+  "s46_infectious_endocarditis_0065_q03": [
+   {
+    "qa_id": "s45_infectious_endocarditis_0060_q00",
+    "q_cos": 0.943,
+    "a_cos": 0.694
+   }
+  ],
+  "s46_infectious_endocarditis_0067_q03": [
+   {
+    "qa_id": "s46_infectious_endocarditis_0067_q05",
+    "q_cos": 0.967,
+    "a_cos": 0.844
+   }
+  ],
+  "s46_infectious_endocarditis_0067_q05": [
+   {
+    "qa_id": "s46_infectious_endocarditis_0067_q03",
+    "q_cos": 0.967,
+    "a_cos": 0.844
+   }
+  ],
+  "s46_infectious_endocarditis_0071_q00": [
+   {
+    "qa_id": "s45_infectious_endocarditis_0057_q01",
+    "q_cos": 0.958,
+    "a_cos": 0.832
+   },
+   {
+    "qa_id": "s45_infectious_endocarditis_0060_q01",
+    "q_cos": 0.943,
+    "a_cos": 0.686
+   }
+  ],
+  "s46_infectious_endocarditis_0071_q02": [
+   {
+    "qa_id": "s46_infectious_endocarditis_0071_q04",
+    "q_cos": 0.94,
+    "a_cos": 0.777
+   }
+  ],
+  "s46_infectious_endocarditis_0071_q04": [
+   {
+    "qa_id": "s46_infectious_endocarditis_0071_q02",
+    "q_cos": 0.94,
+    "a_cos": 0.777
+   }
+  ],
+  "s46_infectious_endocarditis_0072_q02": [
+   {
+    "qa_id": "s45_infectious_endocarditis_0059_q01",
+    "q_cos": 0.925,
+    "a_cos": 0.758
+   }
+  ],
+  "s46_infectious_endocarditis_0073_q00": [
+   {
+    "qa_id": "s40_mitral_regurgitation_mr_0046_q01",
+    "q_cos": 1.0,
+    "a_cos": 0.716
+   },
+   {
+    "qa_id": "s31_emergency_tachy_arrhythmia_0018_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.705
+   }
+  ],
+  "s47_pericarditis_0002_q08": [
+   {
+    "qa_id": "s47_pericarditis_0003_q02",
+    "q_cos": 0.936,
+    "a_cos": 0.884
+   }
+  ],
+  "s47_pericarditis_0003_q02": [
+   {
+    "qa_id": "s47_pericarditis_0002_q08",
+    "q_cos": 0.936,
+    "a_cos": 0.884
+   }
+  ],
+  "s47_pericarditis_0005_q01": [
+   {
+    "qa_id": "s47_pericarditis_0006_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.895
+   }
+  ],
+  "s47_pericarditis_0006_q00": [
+   {
+    "qa_id": "s47_pericarditis_0005_q01",
+    "q_cos": 1.0,
+    "a_cos": 0.895
+   }
+  ],
+  "s47_pericarditis_0007_q02": [
+   {
+    "qa_id": "s14_cardiopulmonary_arrest_basic_and_advance_0024_q04",
+    "q_cos": 0.97,
+    "a_cos": 0.558
+   },
+   {
+    "qa_id": "s40_mitral_regurgitation_mr_0009_q01",
+    "q_cos": 0.97,
+    "a_cos": 0.586
+   },
+   {
+    "qa_id": "s26_snake_bites_0023_q02",
+    "q_cos": 0.935,
+    "a_cos": 0.554
+   }
+  ],
+  "s47_pericarditis_0012_q01": [
+   {
+    "qa_id": "s48_constrictive_pericarditis_0012_q01",
+    "q_cos": 1.0,
+    "a_cos": 0.899
+   }
+  ],
+  "s47_pericarditis_0012_q02": [
+   {
+    "qa_id": "s48_constrictive_pericarditis_0012_q03",
+    "q_cos": 0.962,
+    "a_cos": 0.876
+   },
+   {
+    "qa_id": "s48_constrictive_pericarditis_0012_q04",
+    "q_cos": 0.945,
+    "a_cos": 0.84
+   }
+  ],
+  "s48_constrictive_pericarditis_0009_q01": [
+   {
+    "qa_id": "s48_constrictive_pericarditis_0014_q00",
+    "q_cos": 0.983,
+    "a_cos": 0.878
+   }
+  ],
+  "s48_constrictive_pericarditis_0012_q01": [
+   {
+    "qa_id": "s47_pericarditis_0012_q01",
+    "q_cos": 1.0,
+    "a_cos": 0.899
+   }
+  ],
+  "s48_constrictive_pericarditis_0012_q03": [
+   {
+    "qa_id": "s47_pericarditis_0012_q02",
+    "q_cos": 0.962,
+    "a_cos": 0.876
+   }
+  ],
+  "s48_constrictive_pericarditis_0012_q04": [
+   {
+    "qa_id": "s47_pericarditis_0012_q02",
+    "q_cos": 0.945,
+    "a_cos": 0.84
+   }
+  ],
+  "s48_constrictive_pericarditis_0014_q00": [
+   {
+    "qa_id": "s48_constrictive_pericarditis_0009_q01",
+    "q_cos": 0.983,
+    "a_cos": 0.878
+   }
+  ],
+  "s48_constrictive_pericarditis_0020_q03": [
+   {
+    "qa_id": "s48_constrictive_pericarditis_0025_q01",
+    "q_cos": 0.952,
+    "a_cos": 0.818
+   },
+   {
+    "qa_id": "s48_constrictive_pericarditis_0022_q01",
+    "q_cos": 0.933,
+    "a_cos": 0.848
+   }
+  ],
+  "s48_constrictive_pericarditis_0022_q01": [
+   {
+    "qa_id": "s48_constrictive_pericarditis_0020_q03",
+    "q_cos": 0.933,
+    "a_cos": 0.848
+   }
+  ],
+  "s48_constrictive_pericarditis_0025_q01": [
+   {
+    "qa_id": "s48_constrictive_pericarditis_0020_q03",
+    "q_cos": 0.952,
+    "a_cos": 0.818
+   }
+  ],
+  "s49_management_of_cardiovascular_diseases_du_0004_q00": [
+   {
+    "qa_id": "s49_management_of_cardiovascular_diseases_du_0006_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.79
+   }
+  ],
+  "s49_management_of_cardiovascular_diseases_du_0005_q01": [
+   {
+    "qa_id": "s49_management_of_cardiovascular_diseases_du_0006_q02",
+    "q_cos": 1.0,
+    "a_cos": 0.795
+   }
+  ],
+  "s49_management_of_cardiovascular_diseases_du_0006_q00": [
+   {
+    "qa_id": "s49_management_of_cardiovascular_diseases_du_0004_q00",
+    "q_cos": 1.0,
+    "a_cos": 0.79
+   }
+  ],
+  "s49_management_of_cardiovascular_diseases_du_0006_q02": [
+   {
+    "qa_id": "s49_management_of_cardiovascular_diseases_du_0005_q01",
+    "q_cos": 1.0,
+    "a_cos": 0.795
+   }
+  ],
+  "s49_management_of_cardiovascular_diseases_du_0015_q02": [
+   {
+    "qa_id": "s49_management_of_cardiovascular_diseases_du_0016_q00",
+    "q_cos": 0.956,
+    "a_cos": 0.591
+   },
+   {
+    "qa_id": "s49_management_of_cardiovascular_diseases_du_0015_q03",
+    "q_cos": 0.924,
+    "a_cos": 0.551
+   }
+  ],
+  "s49_management_of_cardiovascular_diseases_du_0015_q03": [
+   {
+    "qa_id": "s49_management_of_cardiovascular_diseases_du_0016_q00",
+    "q_cos": 0.948,
+    "a_cos": 0.894
+   },
+   {
+    "qa_id": "s49_management_of_cardiovascular_diseases_du_0015_q02",
+    "q_cos": 0.924,
+    "a_cos": 0.551
+   }
+  ],
+  "s49_management_of_cardiovascular_diseases_du_0016_q00": [
+   {
+    "qa_id": "s49_management_of_cardiovascular_diseases_du_0015_q02",
+    "q_cos": 0.956,
+    "a_cos": 0.591
+   },
+   {
+    "qa_id": "s49_management_of_cardiovascular_diseases_du_0015_q03",
+    "q_cos": 0.948,
+    "a_cos": 0.894
+   }
+  ],
+  "s49_management_of_cardiovascular_diseases_du_0017_q00": [
+   {
+    "qa_id": "s49_management_of_cardiovascular_diseases_du_0062_q00",
+    "q_cos": 0.929,
+    "a_cos": 0.697
+   }
+  ],
+  "s49_management_of_cardiovascular_diseases_du_0017_q03": [
+   {
+    "qa_id": "s32_emergency_bradycardia_0002_q00",
+    "q_cos": 0.92,
+    "a_cos": 0.797
+   }
+  ],
+  "s49_management_of_cardiovascular_diseases_du_0027_q06": [
+   {
+    "qa_id": "s49_management_of_cardiovascular_diseases_du_0027_q07",
+    "q_cos": 0.925,
+    "a_cos": 0.56
+   }
+  ],
+  "s49_management_of_cardiovascular_diseases_du_0027_q07": [
+   {
+    "qa_id": "s49_management_of_cardiovascular_diseases_du_0027_q06",
+    "q_cos": 0.925,
+    "a_cos": 0.56
+   }
+  ],
+  "s49_management_of_cardiovascular_diseases_du_0032_q01": [
+   {
+    "qa_id": "s49_management_of_cardiovascular_diseases_du_0046_q03",
+    "q_cos": 0.931,
+    "a_cos": 0.715
+   }
+  ],
+  "s49_management_of_cardiovascular_diseases_du_0045_q01": [
+   {
+    "qa_id": "s49_management_of_cardiovascular_diseases_du_0067_q01",
+    "q_cos": 0.921,
+    "a_cos": 0.594
+   }
+  ],
+  "s49_management_of_cardiovascular_diseases_du_0045_q03": [
+   {
+    "qa_id": "s50_cardiovascular_drugs_and_pregnancy_0007_q01",
+    "q_cos": 0.933,
+    "a_cos": 0.7
+   }
+  ],
+  "s49_management_of_cardiovascular_diseases_du_0046_q03": [
+   {
+    "qa_id": "s49_management_of_cardiovascular_diseases_du_0032_q01",
+    "q_cos": 0.931,
+    "a_cos": 0.715
+   }
+  ],
+  "s49_management_of_cardiovascular_diseases_du_0047_q05": [
+   {
+    "qa_id": "s49_management_of_cardiovascular_diseases_du_0084_q08",
+    "q_cos": 0.93,
+    "a_cos": 0.814
+   },
+   {
+    "qa_id": "s33_pulmonary_embolism_0013_q00",
+    "q_cos": 0.926,
+    "a_cos": 0.707
+   }
+  ],
+  "s49_management_of_cardiovascular_diseases_du_0061_q04": [
+   {
+    "qa_id": "s49_management_of_cardiovascular_diseases_du_0068_q04",
+    "q_cos": 0.953,
+    "a_cos": 0.88
+   }
+  ],
+  "s49_management_of_cardiovascular_diseases_du_0062_q00": [
+   {
+    "qa_id": "s49_management_of_cardiovascular_diseases_du_0017_q00",
+    "q_cos": 0.929,
+    "a_cos": 0.697
+   }
+  ],
+  "s49_management_of_cardiovascular_diseases_du_0064_q01": [
+   {
+    "qa_id": "s49_management_of_cardiovascular_diseases_du_0065_q01",
+    "q_cos": 0.953,
+    "a_cos": 0.792
+   }
+  ],
+  "s49_management_of_cardiovascular_diseases_du_0065_q01": [
+   {
+    "qa_id": "s49_management_of_cardiovascular_diseases_du_0064_q01",
+    "q_cos": 0.953,
+    "a_cos": 0.792
+   }
+  ],
+  "s49_management_of_cardiovascular_diseases_du_0067_q01": [
+   {
+    "qa_id": "s49_management_of_cardiovascular_diseases_du_0045_q01",
+    "q_cos": 0.921,
+    "a_cos": 0.594
+   }
+  ],
+  "s49_management_of_cardiovascular_diseases_du_0068_q04": [
+   {
+    "qa_id": "s49_management_of_cardiovascular_diseases_du_0061_q04",
+    "q_cos": 0.953,
+    "a_cos": 0.88
+   }
+  ],
+  "s49_management_of_cardiovascular_diseases_du_0076_q01": [
+   {
+    "qa_id": "s49_management_of_cardiovascular_diseases_du_0076_q05",
+    "q_cos": 0.931,
+    "a_cos": 0.522
+   }
+  ],
+  "s49_management_of_cardiovascular_diseases_du_0076_q05": [
+   {
+    "qa_id": "s49_management_of_cardiovascular_diseases_du_0076_q01",
+    "q_cos": 0.931,
+    "a_cos": 0.522
+   }
+  ],
+  "s49_management_of_cardiovascular_diseases_du_0080_q01": [
+   {
+    "qa_id": "s49_management_of_cardiovascular_diseases_du_0081_q04",
+    "q_cos": 0.939,
+    "a_cos": 0.872
+   }
+  ],
+  "s49_management_of_cardiovascular_diseases_du_0081_q04": [
+   {
+    "qa_id": "s49_management_of_cardiovascular_diseases_du_0080_q01",
+    "q_cos": 0.939,
+    "a_cos": 0.872
+   }
+  ],
+  "s49_management_of_cardiovascular_diseases_du_0082_q02": [
+   {
+    "qa_id": "s29_acute_coronary_syndrome_acs_non_st_eleva_0023_q06",
+    "q_cos": 1.0,
+    "a_cos": 0.63
+   }
+  ],
+  "s49_management_of_cardiovascular_diseases_du_0083_q04": [
+   {
+    "qa_id": "s33_pulmonary_embolism_0010_q02",
+    "q_cos": 1.0,
+    "a_cos": 0.791
+   }
+  ],
+  "s49_management_of_cardiovascular_diseases_du_0083_q05": [
+   {
+    "qa_id": "s49_management_of_cardiovascular_diseases_du_0083_q06",
+    "q_cos": 0.99,
+    "a_cos": 0.705
+   }
+  ],
+  "s49_management_of_cardiovascular_diseases_du_0083_q06": [
+   {
+    "qa_id": "s49_management_of_cardiovascular_diseases_du_0083_q05",
+    "q_cos": 0.99,
+    "a_cos": 0.705
+   }
+  ],
+  "s49_management_of_cardiovascular_diseases_du_0084_q08": [
+   {
+    "qa_id": "s49_management_of_cardiovascular_diseases_du_0047_q05",
+    "q_cos": 0.93,
+    "a_cos": 0.814
+   }
+  ],
+  "s49_management_of_cardiovascular_diseases_du_0085_q04": [
+   {
+    "qa_id": "s43_deep_venous_thrombosis_0004_q06",
+    "q_cos": 0.939,
+    "a_cos": 0.694
+   }
+  ],
+  "s50_cardiovascular_drugs_and_pregnancy_0007_q01": [
+   {
+    "qa_id": "s49_management_of_cardiovascular_diseases_du_0045_q03",
+    "q_cos": 0.933,
+    "a_cos": 0.7
+   }
+  ],
+  "s50_cardiovascular_drugs_and_pregnancy_0018_q00": [
+   {
+    "qa_id": "s50_cardiovascular_drugs_and_pregnancy_0019_q04",
+    "q_cos": 0.979,
+    "a_cos": 0.869
+   }
+  ],
+  "s50_cardiovascular_drugs_and_pregnancy_0019_q04": [
+   {
+    "qa_id": "s50_cardiovascular_drugs_and_pregnancy_0018_q00",
+    "q_cos": 0.979,
+    "a_cos": 0.869
+   }
+  ]
+ },
+ "new_items": [
+  "s01_assessment_the_patients_in_emergency_roo_0011_q00",
+  "s01_assessment_the_patients_in_emergency_roo_0011_q01",
+  "s01_assessment_the_patients_in_emergency_roo_0011_q02",
+  "s01_assessment_the_patients_in_emergency_roo_0011_q03",
+  "s01_assessment_the_patients_in_emergency_roo_0011_q04",
+  "s01_assessment_the_patients_in_emergency_roo_0011_q05",
+  "s01_assessment_the_patients_in_emergency_roo_0011_q06",
+  "s01_assessment_the_patients_in_emergency_roo_0011_q07",
+  "s01_assessment_the_patients_in_emergency_roo_0030_q00",
+  "s01_assessment_the_patients_in_emergency_roo_0030_q01",
+  "s01_assessment_the_patients_in_emergency_roo_0030_q02",
+  "s01_assessment_the_patients_in_emergency_roo_0030_q03",
+  "s01_assessment_the_patients_in_emergency_roo_0030_q04",
+  "s01_assessment_the_patients_in_emergency_roo_0030_q05",
+  "s01_assessment_the_patients_in_emergency_roo_0030_q06",
+  "s01_assessment_the_patients_in_emergency_roo_0030_q08",
+  "s01_assessment_the_patients_in_emergency_roo_0030_q09",
+  "s01_assessment_the_patients_in_emergency_roo_0030_q10",
+  "s01_assessment_the_patients_in_emergency_roo_0030_q11",
+  "s02_oxygen_therapy_and_respiratory_supports_0007_q00",
+  "s02_oxygen_therapy_and_respiratory_supports_0007_q01",
+  "s02_oxygen_therapy_and_respiratory_supports_0007_q02",
+  "s02_oxygen_therapy_and_respiratory_supports_0007_q04",
+  "s02_oxygen_therapy_and_respiratory_supports_0007_q05",
+  "s02_oxygen_therapy_and_respiratory_supports_0009_q00",
+  "s02_oxygen_therapy_and_respiratory_supports_0009_q01",
+  "s02_oxygen_therapy_and_respiratory_supports_0009_q03",
+  "s02_oxygen_therapy_and_respiratory_supports_0009_q04",
+  "s02_oxygen_therapy_and_respiratory_supports_0009_q05",
+  "s02_oxygen_therapy_and_respiratory_supports_0009_q07",
+  "s02_oxygen_therapy_and_respiratory_supports_0009_q08",
+  "s02_oxygen_therapy_and_respiratory_supports_0024_q00",
+  "s02_oxygen_therapy_and_respiratory_supports_0024_q01",
+  "s02_oxygen_therapy_and_respiratory_supports_0024_q02",
+  "s02_oxygen_therapy_and_respiratory_supports_0024_q03",
+  "s02_oxygen_therapy_and_respiratory_supports_0024_q04",
+  "s02_oxygen_therapy_and_respiratory_supports_0024_q05",
+  "s02_oxygen_therapy_and_respiratory_supports_0024_q07",
+  "s02_oxygen_therapy_and_respiratory_supports_0024_q08",
+  "s02_oxygen_therapy_and_respiratory_supports_0024_q09",
+  "s02_oxygen_therapy_and_respiratory_supports_0024_q10",
+  "s03_early_warning_score_in_hospital_0024_q00",
+  "s03_early_warning_score_in_hospital_0024_q01",
+  "s03_early_warning_score_in_hospital_0024_q02",
+  "s03_early_warning_score_in_hospital_0024_q03",
+  "s03_early_warning_score_in_hospital_0024_q04",
+  "s03_early_warning_score_in_hospital_0024_q05",
+  "s03_early_warning_score_in_hospital_0024_q06",
+  "s03_early_warning_score_in_hospital_0024_q07",
+  "s03_early_warning_score_in_hospital_0024_q08",
+  "s04_shock_0024_q00",
+  "s04_shock_0024_q01",
+  "s04_shock_0024_q02",
+  "s04_shock_0024_q03",
+  "s04_shock_0024_q04",
+  "s04_shock_0024_q05",
+  "s04_shock_0024_q06",
+  "s04_shock_0024_q07",
+  "s04_shock_0024_q08",
+  "s04_shock_0024_q09",
+  "s04_shock_0025_q00",
+  "s04_shock_0025_q01",
+  "s04_shock_0025_q02",
+  "s04_shock_0025_q03",
+  "s04_shock_0025_q04",
+  "s04_shock_0025_q05",
+  "s04_shock_0025_q06",
+  "s04_shock_0025_q07",
+  "s04_shock_0038_q00",
+  "s04_shock_0038_q01",
+  "s04_shock_0038_q02",
+  "s04_shock_0038_q03",
+  "s05_hemorrhagic_shock_0011_q00",
+  "s05_hemorrhagic_shock_0011_q01",
+  "s05_hemorrhagic_shock_0011_q02",
+  "s05_hemorrhagic_shock_0011_q03",
+  "s05_hemorrhagic_shock_0011_q04",
+  "s05_hemorrhagic_shock_0011_q05",
+  "s05_hemorrhagic_shock_0011_q06",
+  "s05_hemorrhagic_shock_0011_q07",
+  "s05_hemorrhagic_shock_0018_q00",
+  "s05_hemorrhagic_shock_0018_q02",
+  "s05_hemorrhagic_shock_0018_q03",
+  "s05_hemorrhagic_shock_0018_q04",
+  "s05_hemorrhagic_shock_0018_q05",
+  "s05_hemorrhagic_shock_0018_q06",
+  "s05_hemorrhagic_shock_0018_q07",
+  "s05_hemorrhagic_shock_0018_q09",
+  "s05_hemorrhagic_shock_0018_q10",
+  "s05_hemorrhagic_shock_0030_q00",
+  "s05_hemorrhagic_shock_0030_q01",
+  "s05_hemorrhagic_shock_0030_q02",
+  "s05_hemorrhagic_shock_0030_q03",
+  "s05_hemorrhagic_shock_0030_q04",
+  "s05_hemorrhagic_shock_0030_q05",
+  "s05_hemorrhagic_shock_0030_q06",
+  "s05_hemorrhagic_shock_0030_q07",
+  "s05_hemorrhagic_shock_0032_q00",
+  "s05_hemorrhagic_shock_0032_q01",
+  "s05_hemorrhagic_shock_0032_q02",
+  "s05_hemorrhagic_shock_0032_q03",
+  "s05_hemorrhagic_shock_0032_q04",
+  "s05_hemorrhagic_shock_0032_q05",
+  "s05_hemorrhagic_shock_0032_q06",
+  "s05_hemorrhagic_shock_0032_q07",
+  "s06_stroke_syndrome_in_emergency_0004_q00",
+  "s06_stroke_syndrome_in_emergency_0004_q01",
+  "s06_stroke_syndrome_in_emergency_0004_q02",
+  "s06_stroke_syndrome_in_emergency_0004_q03",
+  "s06_stroke_syndrome_in_emergency_0004_q04",
+  "s06_stroke_syndrome_in_emergency_0004_q05",
+  "s06_stroke_syndrome_in_emergency_0004_q06",
+  "s06_stroke_syndrome_in_emergency_0037_q00",
+  "s06_stroke_syndrome_in_emergency_0037_q01",
+  "s06_stroke_syndrome_in_emergency_0037_q02",
+  "s06_stroke_syndrome_in_emergency_0037_q03",
+  "s06_stroke_syndrome_in_emergency_0037_q04",
+  "s06_stroke_syndrome_in_emergency_0037_q05",
+  "s06_stroke_syndrome_in_emergency_0043_q00",
+  "s06_stroke_syndrome_in_emergency_0043_q01",
+  "s06_stroke_syndrome_in_emergency_0043_q02",
+  "s06_stroke_syndrome_in_emergency_0043_q03",
+  "s06_stroke_syndrome_in_emergency_0043_q04",
+  "s06_stroke_syndrome_in_emergency_0043_q05",
+  "s07_coma_0005_q00",
+  "s07_coma_0005_q01",
+  "s07_coma_0005_q02",
+  "s07_coma_0005_q03",
+  "s07_coma_0005_q04",
+  "s07_coma_0005_q05",
+  "s07_coma_0005_q06",
+  "s07_coma_0005_q07",
+  "s07_coma_0005_q08",
+  "s07_coma_0015_q00",
+  "s07_coma_0015_q01",
+  "s07_coma_0015_q02",
+  "s07_coma_0015_q03",
+  "s07_coma_0015_q04",
+  "s07_coma_0015_q05",
+  "s07_coma_0015_q06",
+  "s07_coma_0015_q08",
+  "s07_coma_0015_q09",
+  "s09_general_management_of_poisoning_0010_q00",
+  "s09_general_management_of_poisoning_0010_q01",
+  "s09_general_management_of_poisoning_0010_q02",
+  "s09_general_management_of_poisoning_0010_q04",
+  "s09_general_management_of_poisoning_0010_q05",
+  "s09_general_management_of_poisoning_0010_q06",
+  "s09_general_management_of_poisoning_0010_q07",
+  "s09_general_management_of_poisoning_0010_q08",
+  "s09_general_management_of_poisoning_0010_q10",
+  "s09_general_management_of_poisoning_0019_q00",
+  "s09_general_management_of_poisoning_0019_q01",
+  "s09_general_management_of_poisoning_0019_q02",
+  "s09_general_management_of_poisoning_0019_q03",
+  "s09_general_management_of_poisoning_0019_q04",
+  "s09_general_management_of_poisoning_0019_q05",
+  "s09_general_management_of_poisoning_0019_q06",
+  "s09_general_management_of_poisoning_0019_q07",
+  "s09_general_management_of_poisoning_0019_q08",
+  "s09_general_management_of_poisoning_0025_q00",
+  "s09_general_management_of_poisoning_0025_q01",
+  "s09_general_management_of_poisoning_0025_q02",
+  "s09_general_management_of_poisoning_0025_q03",
+  "s09_general_management_of_poisoning_0025_q05",
+  "s09_general_management_of_poisoning_0025_q06",
+  "s09_general_management_of_poisoning_0025_q07",
+  "s09_general_management_of_poisoning_0025_q08",
+  "s09_general_management_of_poisoning_0026_q00",
+  "s09_general_management_of_poisoning_0026_q01",
+  "s09_general_management_of_poisoning_0026_q02",
+  "s09_general_management_of_poisoning_0026_q03",
+  "s09_general_management_of_poisoning_0026_q04",
+  "s09_general_management_of_poisoning_0026_q06",
+  "s09_general_management_of_poisoning_0026_q07",
+  "s09_general_management_of_poisoning_0026_q08",
+  "s09_general_management_of_poisoning_0026_q09",
+  "s09_general_management_of_poisoning_0030_q00",
+  "s09_general_management_of_poisoning_0030_q02",
+  "s09_general_management_of_poisoning_0030_q03",
+  "s09_general_management_of_poisoning_0030_q04",
+  "s09_general_management_of_poisoning_0030_q05",
+  "s09_general_management_of_poisoning_0030_q06",
+  "s11_methamphetamines_poisoning_0018_q00",
+  "s11_methamphetamines_poisoning_0018_q01",
+  "s11_methamphetamines_poisoning_0018_q02",
+  "s11_methamphetamines_poisoning_0018_q03",
+  "s11_methamphetamines_poisoning_0018_q04",
+  "s11_methamphetamines_poisoning_0018_q05",
+  "s11_methamphetamines_poisoning_0018_q07",
+  "s12_organophosphate_and_carbamate_insecticid_0015_q00",
+  "s12_organophosphate_and_carbamate_insecticid_0015_q01",
+  "s12_organophosphate_and_carbamate_insecticid_0015_q02",
+  "s12_organophosphate_and_carbamate_insecticid_0015_q03",
+  "s12_organophosphate_and_carbamate_insecticid_0015_q04",
+  "s12_organophosphate_and_carbamate_insecticid_0015_q05",
+  "s12_organophosphate_and_carbamate_insecticid_0015_q06",
+  "s12_organophosphate_and_carbamate_insecticid_0015_q07",
+  "s12_organophosphate_and_carbamate_insecticid_0015_q08",
+  "s12_organophosphate_and_carbamate_insecticid_0015_q09",
+  "s12_organophosphate_and_carbamate_insecticid_0015_q10",
+  "s12_organophosphate_and_carbamate_insecticid_0016_q00",
+  "s12_organophosphate_and_carbamate_insecticid_0016_q01",
+  "s12_organophosphate_and_carbamate_insecticid_0016_q02",
+  "s12_organophosphate_and_carbamate_insecticid_0016_q03",
+  "s12_organophosphate_and_carbamate_insecticid_0016_q04",
+  "s12_organophosphate_and_carbamate_insecticid_0016_q05",
+  "s12_organophosphate_and_carbamate_insecticid_0016_q08",
+  "s13_methanol_and_ethylene_glycol_intoxicatio_0015_q00",
+  "s13_methanol_and_ethylene_glycol_intoxicatio_0015_q01",
+  "s13_methanol_and_ethylene_glycol_intoxicatio_0015_q02",
+  "s13_methanol_and_ethylene_glycol_intoxicatio_0015_q03",
+  "s13_methanol_and_ethylene_glycol_intoxicatio_0015_q04",
+  "s13_methanol_and_ethylene_glycol_intoxicatio_0015_q05",
+  "s13_methanol_and_ethylene_glycol_intoxicatio_0015_q06",
+  "s13_methanol_and_ethylene_glycol_intoxicatio_0015_q07",
+  "s13_methanol_and_ethylene_glycol_intoxicatio_0015_q08",
+  "s13_methanol_and_ethylene_glycol_intoxicatio_0015_q09",
+  "s14_cardiopulmonary_arrest_basic_and_advance_0017_q00",
+  "s14_cardiopulmonary_arrest_basic_and_advance_0017_q01",
+  "s14_cardiopulmonary_arrest_basic_and_advance_0017_q02",
+  "s14_cardiopulmonary_arrest_basic_and_advance_0017_q03",
+  "s14_cardiopulmonary_arrest_basic_and_advance_0017_q04",
+  "s14_cardiopulmonary_arrest_basic_and_advance_0017_q05",
+  "s14_cardiopulmonary_arrest_basic_and_advance_0017_q06",
+  "s14_cardiopulmonary_arrest_basic_and_advance_0017_q07",
+  "s14_cardiopulmonary_arrest_basic_and_advance_0038_q00",
+  "s14_cardiopulmonary_arrest_basic_and_advance_0038_q01",
+  "s14_cardiopulmonary_arrest_basic_and_advance_0038_q02",
+  "s14_cardiopulmonary_arrest_basic_and_advance_0038_q03",
+  "s14_cardiopulmonary_arrest_basic_and_advance_0038_q04",
+  "s14_cardiopulmonary_arrest_basic_and_advance_0038_q05",
+  "s14_cardiopulmonary_arrest_basic_and_advance_0040_q00",
+  "s14_cardiopulmonary_arrest_basic_and_advance_0040_q01",
+  "s14_cardiopulmonary_arrest_basic_and_advance_0040_q02",
+  "s14_cardiopulmonary_arrest_basic_and_advance_0040_q04",
+  "s14_cardiopulmonary_arrest_basic_and_advance_0040_q05",
+  "s14_cardiopulmonary_arrest_basic_and_advance_0049_q00",
+  "s14_cardiopulmonary_arrest_basic_and_advance_0049_q01",
+  "s14_cardiopulmonary_arrest_basic_and_advance_0049_q02",
+  "s14_cardiopulmonary_arrest_basic_and_advance_0049_q03",
+  "s14_cardiopulmonary_arrest_basic_and_advance_0049_q04",
+  "s14_cardiopulmonary_arrest_basic_and_advance_0049_q05",
+  "s14_cardiopulmonary_arrest_basic_and_advance_0049_q06",
+  "s14_cardiopulmonary_arrest_basic_and_advance_0049_q08",
+  "s15_acute_metabolic_complication_of_diabetes_0011_q00",
+  "s15_acute_metabolic_complication_of_diabetes_0011_q02",
+  "s15_acute_metabolic_complication_of_diabetes_0011_q03",
+  "s15_acute_metabolic_complication_of_diabetes_0011_q04",
+  "s15_acute_metabolic_complication_of_diabetes_0011_q06",
+  "s15_acute_metabolic_complication_of_diabetes_0011_q07",
+  "s15_acute_metabolic_complication_of_diabetes_0011_q08",
+  "s15_acute_metabolic_complication_of_diabetes_0011_q09",
+  "s15_acute_metabolic_complication_of_diabetes_0011_q11",
+  "s15_acute_metabolic_complication_of_diabetes_0011_q13",
+  "s15_acute_metabolic_complication_of_diabetes_0013_q00",
+  "s15_acute_metabolic_complication_of_diabetes_0013_q01",
+  "s15_acute_metabolic_complication_of_diabetes_0013_q02",
+  "s15_acute_metabolic_complication_of_diabetes_0013_q03",
+  "s15_acute_metabolic_complication_of_diabetes_0013_q04",
+  "s15_acute_metabolic_complication_of_diabetes_0013_q05",
+  "s15_acute_metabolic_complication_of_diabetes_0013_q06",
+  "s15_acute_metabolic_complication_of_diabetes_0013_q07",
+  "s15_acute_metabolic_complication_of_diabetes_0013_q08",
+  "s15_acute_metabolic_complication_of_diabetes_0014_q00",
+  "s15_acute_metabolic_complication_of_diabetes_0014_q01",
+  "s15_acute_metabolic_complication_of_diabetes_0014_q02",
+  "s15_acute_metabolic_complication_of_diabetes_0014_q03",
+  "s15_acute_metabolic_complication_of_diabetes_0014_q04",
+  "s15_acute_metabolic_complication_of_diabetes_0014_q05",
+  "s15_acute_metabolic_complication_of_diabetes_0014_q06",
+  "s15_acute_metabolic_complication_of_diabetes_0014_q07",
+  "s15_acute_metabolic_complication_of_diabetes_0014_q08",
+  "s15_acute_metabolic_complication_of_diabetes_0014_q09",
+  "s15_acute_metabolic_complication_of_diabetes_0015_q00",
+  "s15_acute_metabolic_complication_of_diabetes_0015_q01",
+  "s15_acute_metabolic_complication_of_diabetes_0015_q02",
+  "s15_acute_metabolic_complication_of_diabetes_0015_q03",
+  "s15_acute_metabolic_complication_of_diabetes_0015_q04",
+  "s15_acute_metabolic_complication_of_diabetes_0015_q05",
+  "s15_acute_metabolic_complication_of_diabetes_0015_q06",
+  "s15_acute_metabolic_complication_of_diabetes_0015_q07",
+  "s15_acute_metabolic_complication_of_diabetes_0015_q08",
+  "s15_acute_metabolic_complication_of_diabetes_0016_q00",
+  "s15_acute_metabolic_complication_of_diabetes_0016_q01",
+  "s15_acute_metabolic_complication_of_diabetes_0016_q02",
+  "s15_acute_metabolic_complication_of_diabetes_0016_q03",
+  "s15_acute_metabolic_complication_of_diabetes_0016_q04",
+  "s15_acute_metabolic_complication_of_diabetes_0016_q05",
+  "s15_acute_metabolic_complication_of_diabetes_0016_q07",
+  "s15_acute_metabolic_complication_of_diabetes_0016_q08",
+  "s15_acute_metabolic_complication_of_diabetes_0016_q09",
+  "s16_traumatism_in_adult_0002_q00",
+  "s16_traumatism_in_adult_0002_q01",
+  "s16_traumatism_in_adult_0002_q02",
+  "s16_traumatism_in_adult_0002_q03",
+  "s16_traumatism_in_adult_0008_q00",
+  "s16_traumatism_in_adult_0008_q01",
+  "s16_traumatism_in_adult_0008_q02",
+  "s16_traumatism_in_adult_0008_q03",
+  "s16_traumatism_in_adult_0008_q04",
+  "s16_traumatism_in_adult_0008_q05",
+  "s16_traumatism_in_adult_0008_q06",
+  "s16_traumatism_in_adult_0008_q07",
+  "s16_traumatism_in_adult_0009_q00",
+  "s16_traumatism_in_adult_0009_q01",
+  "s16_traumatism_in_adult_0009_q02",
+  "s16_traumatism_in_adult_0009_q03",
+  "s16_traumatism_in_adult_0009_q04",
+  "s16_traumatism_in_adult_0009_q07",
+  "s16_traumatism_in_adult_0009_q08",
+  "s16_traumatism_in_adult_0009_q09",
+  "s16_traumatism_in_adult_0012_q00",
+  "s16_traumatism_in_adult_0012_q01",
+  "s16_traumatism_in_adult_0012_q02",
+  "s16_traumatism_in_adult_0012_q03",
+  "s16_traumatism_in_adult_0012_q04",
+  "s16_traumatism_in_adult_0012_q05",
+  "s16_traumatism_in_adult_0012_q06",
+  "s16_traumatism_in_adult_0012_q07",
+  "s16_traumatism_in_adult_0012_q08",
+  "s16_traumatism_in_adult_0017_q00",
+  "s16_traumatism_in_adult_0017_q01",
+  "s16_traumatism_in_adult_0017_q02",
+  "s16_traumatism_in_adult_0017_q03",
+  "s16_traumatism_in_adult_0017_q04",
+  "s16_traumatism_in_adult_0017_q06",
+  "s16_traumatism_in_adult_0017_q08",
+  "s18_initial_management_of_chest_trauma_0010_q00",
+  "s18_initial_management_of_chest_trauma_0010_q01",
+  "s18_initial_management_of_chest_trauma_0010_q02",
+  "s18_initial_management_of_chest_trauma_0010_q03",
+  "s18_initial_management_of_chest_trauma_0010_q04",
+  "s18_initial_management_of_chest_trauma_0010_q05",
+  "s18_initial_management_of_chest_trauma_0010_q06",
+  "s18_initial_management_of_chest_trauma_0010_q07",
+  "s18_initial_management_of_chest_trauma_0010_q08",
+  "s18_initial_management_of_chest_trauma_0010_q09",
+  "s18_initial_management_of_chest_trauma_0020_q00",
+  "s18_initial_management_of_chest_trauma_0020_q01",
+  "s18_initial_management_of_chest_trauma_0020_q02",
+  "s18_initial_management_of_chest_trauma_0020_q03",
+  "s18_initial_management_of_chest_trauma_0020_q04",
+  "s20_hyperkalemia_0014_q00",
+  "s20_hyperkalemia_0014_q01",
+  "s20_hyperkalemia_0014_q02",
+  "s20_hyperkalemia_0014_q03",
+  "s20_hyperkalemia_0014_q04",
+  "s20_hyperkalemia_0014_q05",
+  "s20_hyperkalemia_0014_q06",
+  "s20_hyperkalemia_0014_q07",
+  "s20_hyperkalemia_0016_q00",
+  "s20_hyperkalemia_0016_q01",
+  "s20_hyperkalemia_0016_q02",
+  "s20_hyperkalemia_0016_q03",
+  "s20_hyperkalemia_0016_q04",
+  "s20_hyperkalemia_0016_q05",
+  "s20_hyperkalemia_0016_q06",
+  "s20_hyperkalemia_0016_q07",
+  "s20_hyperkalemia_0017_q00",
+  "s20_hyperkalemia_0017_q01",
+  "s20_hyperkalemia_0017_q02",
+  "s20_hyperkalemia_0017_q03",
+  "s20_hyperkalemia_0017_q04",
+  "s21_hypokalemia_0026_q00",
+  "s21_hypokalemia_0026_q01",
+  "s21_hypokalemia_0026_q02",
+  "s21_hypokalemia_0026_q03",
+  "s21_hypokalemia_0026_q04",
+  "s21_hypokalemia_0026_q07",
+  "s22_hypernatremia_0014_q00",
+  "s22_hypernatremia_0014_q01",
+  "s22_hypernatremia_0014_q02",
+  "s22_hypernatremia_0014_q04",
+  "s22_hypernatremia_0014_q05",
+  "s22_hypernatremia_0014_q06",
+  "s22_hypernatremia_0014_q07",
+  "s22_hypernatremia_0014_q08",
+  "s22_hypernatremia_0014_q09",
+  "s23_hyponatremia_0015_q00",
+  "s23_hyponatremia_0015_q01",
+  "s23_hyponatremia_0015_q02",
+  "s23_hyponatremia_0015_q03",
+  "s23_hyponatremia_0015_q04",
+  "s23_hyponatremia_0015_q05",
+  "s23_hyponatremia_0021_q00",
+  "s23_hyponatremia_0021_q01",
+  "s23_hyponatremia_0021_q02",
+  "s23_hyponatremia_0021_q03",
+  "s23_hyponatremia_0021_q04",
+  "s23_hyponatremia_0021_q05",
+  "s23_hyponatremia_0021_q06",
+  "s23_hyponatremia_0021_q07",
+  "s23_hyponatremia_0022_q00",
+  "s23_hyponatremia_0022_q01",
+  "s23_hyponatremia_0022_q02",
+  "s23_hyponatremia_0022_q03",
+  "s23_hyponatremia_0022_q04",
+  "s23_hyponatremia_0022_q05",
+  "s24_sepsis_and_septic_shock_empirical_antibi_0005_q00",
+  "s24_sepsis_and_septic_shock_empirical_antibi_0005_q01",
+  "s24_sepsis_and_septic_shock_empirical_antibi_0005_q02",
+  "s24_sepsis_and_septic_shock_empirical_antibi_0005_q04",
+  "s24_sepsis_and_septic_shock_empirical_antibi_0005_q05",
+  "s24_sepsis_and_septic_shock_empirical_antibi_0005_q06",
+  "s24_sepsis_and_septic_shock_empirical_antibi_0010_q00",
+  "s24_sepsis_and_septic_shock_empirical_antibi_0010_q01",
+  "s24_sepsis_and_septic_shock_empirical_antibi_0010_q06",
+  "s24_sepsis_and_septic_shock_empirical_antibi_0014_q00",
+  "s24_sepsis_and_septic_shock_empirical_antibi_0014_q01",
+  "s24_sepsis_and_septic_shock_empirical_antibi_0014_q02",
+  "s24_sepsis_and_septic_shock_empirical_antibi_0014_q03",
+  "s24_sepsis_and_septic_shock_empirical_antibi_0014_q04",
+  "s24_sepsis_and_septic_shock_empirical_antibi_0014_q05",
+  "s24_sepsis_and_septic_shock_empirical_antibi_0014_q06",
+  "s24_sepsis_and_septic_shock_empirical_antibi_0014_q07",
+  "s24_sepsis_and_septic_shock_empirical_antibi_0014_q08",
+  "s24_sepsis_and_septic_shock_empirical_antibi_0014_q09",
+  "s24_sepsis_and_septic_shock_empirical_antibi_0015_q00",
+  "s24_sepsis_and_septic_shock_empirical_antibi_0015_q01",
+  "s24_sepsis_and_septic_shock_empirical_antibi_0015_q02",
+  "s24_sepsis_and_septic_shock_empirical_antibi_0015_q03",
+  "s24_sepsis_and_septic_shock_empirical_antibi_0015_q04",
+  "s24_sepsis_and_septic_shock_empirical_antibi_0015_q05",
+  "s24_sepsis_and_septic_shock_empirical_antibi_0015_q06",
+  "s25_severe_acute_respiratory_infection_sari__0023_q00",
+  "s25_severe_acute_respiratory_infection_sari__0023_q01",
+  "s25_severe_acute_respiratory_infection_sari__0023_q03",
+  "s25_severe_acute_respiratory_infection_sari__0023_q04",
+  "s25_severe_acute_respiratory_infection_sari__0023_q06",
+  "s25_severe_acute_respiratory_infection_sari__0023_q07",
+  "s25_severe_acute_respiratory_infection_sari__0023_q08",
+  "s25_severe_acute_respiratory_infection_sari__0023_q09",
+  "s25_severe_acute_respiratory_infection_sari__0024_q00",
+  "s25_severe_acute_respiratory_infection_sari__0024_q01",
+  "s25_severe_acute_respiratory_infection_sari__0024_q02",
+  "s25_severe_acute_respiratory_infection_sari__0024_q03",
+  "s25_severe_acute_respiratory_infection_sari__0024_q04",
+  "s25_severe_acute_respiratory_infection_sari__0024_q05",
+  "s25_severe_acute_respiratory_infection_sari__0024_q06",
+  "s25_severe_acute_respiratory_infection_sari__0024_q07",
+  "s25_severe_acute_respiratory_infection_sari__0025_q00",
+  "s25_severe_acute_respiratory_infection_sari__0025_q01",
+  "s25_severe_acute_respiratory_infection_sari__0025_q02",
+  "s25_severe_acute_respiratory_infection_sari__0025_q03",
+  "s25_severe_acute_respiratory_infection_sari__0025_q04",
+  "s25_severe_acute_respiratory_infection_sari__0025_q05",
+  "s26_snake_bites_0026_q00",
+  "s26_snake_bites_0026_q01",
+  "s26_snake_bites_0026_q02",
+  "s26_snake_bites_0026_q03",
+  "s26_snake_bites_0026_q04",
+  "s26_snake_bites_0026_q05",
+  "s26_snake_bites_0026_q06",
+  "s26_snake_bites_0026_q07",
+  "s26_snake_bites_0031_q00",
+  "s26_snake_bites_0031_q01",
+  "s26_snake_bites_0031_q02",
+  "s26_snake_bites_0031_q03",
+  "s26_snake_bites_0031_q04",
+  "s26_snake_bites_0031_q05",
+  "s26_snake_bites_0031_q06",
+  "s26_snake_bites_0031_q07",
+  "s26_snake_bites_0031_q08",
+  "s26_snake_bites_0031_q09",
+  "s26_snake_bites_0031_q10",
+  "s27_massive_blood_transfusion_0002_q00",
+  "s27_massive_blood_transfusion_0002_q01",
+  "s27_massive_blood_transfusion_0002_q02",
+  "s27_massive_blood_transfusion_0002_q03",
+  "s27_massive_blood_transfusion_0002_q04",
+  "s27_massive_blood_transfusion_0002_q05",
+  "s27_massive_blood_transfusion_0002_q06",
+  "s27_massive_blood_transfusion_0002_q08",
+  "s27_massive_blood_transfusion_0002_q09",
+  "s27_massive_blood_transfusion_0011_q00",
+  "s27_massive_blood_transfusion_0011_q01",
+  "s27_massive_blood_transfusion_0011_q02",
+  "s27_massive_blood_transfusion_0011_q03",
+  "s27_massive_blood_transfusion_0011_q04",
+  "s27_massive_blood_transfusion_0011_q05",
+  "s27_massive_blood_transfusion_0011_q06",
+  "s27_massive_blood_transfusion_0011_q07",
+  "s27_massive_blood_transfusion_0011_q08",
+  "s28_acute_coronary_syndrome_st_elevation_myo_0025_q00",
+  "s28_acute_coronary_syndrome_st_elevation_myo_0025_q01",
+  "s28_acute_coronary_syndrome_st_elevation_myo_0025_q02",
+  "s28_acute_coronary_syndrome_st_elevation_myo_0025_q03",
+  "s28_acute_coronary_syndrome_st_elevation_myo_0025_q04",
+  "s28_acute_coronary_syndrome_st_elevation_myo_0025_q05",
+  "s28_acute_coronary_syndrome_st_elevation_myo_0026_q00",
+  "s28_acute_coronary_syndrome_st_elevation_myo_0026_q01",
+  "s28_acute_coronary_syndrome_st_elevation_myo_0026_q02",
+  "s28_acute_coronary_syndrome_st_elevation_myo_0026_q03",
+  "s28_acute_coronary_syndrome_st_elevation_myo_0026_q04",
+  "s28_acute_coronary_syndrome_st_elevation_myo_0026_q05",
+  "s28_acute_coronary_syndrome_st_elevation_myo_0026_q06",
+  "s28_acute_coronary_syndrome_st_elevation_myo_0026_q07",
+  "s28_acute_coronary_syndrome_st_elevation_myo_0026_q08",
+  "s29_acute_coronary_syndrome_acs_non_st_eleva_0017_q00",
+  "s29_acute_coronary_syndrome_acs_non_st_eleva_0017_q01",
+  "s29_acute_coronary_syndrome_acs_non_st_eleva_0017_q02",
+  "s29_acute_coronary_syndrome_acs_non_st_eleva_0017_q04",
+  "s29_acute_coronary_syndrome_acs_non_st_eleva_0017_q05",
+  "s29_acute_coronary_syndrome_acs_non_st_eleva_0017_q06",
+  "s31_emergency_tachy_arrhythmia_0022_q00",
+  "s31_emergency_tachy_arrhythmia_0022_q01",
+  "s31_emergency_tachy_arrhythmia_0022_q02",
+  "s31_emergency_tachy_arrhythmia_0022_q03",
+  "s31_emergency_tachy_arrhythmia_0022_q04",
+  "s31_emergency_tachy_arrhythmia_0022_q05",
+  "s31_emergency_tachy_arrhythmia_0022_q07",
+  "s31_emergency_tachy_arrhythmia_0022_q08",
+  "s31_emergency_tachy_arrhythmia_0022_q09",
+  "s31_emergency_tachy_arrhythmia_0041_q00",
+  "s31_emergency_tachy_arrhythmia_0041_q01",
+  "s31_emergency_tachy_arrhythmia_0041_q02",
+  "s31_emergency_tachy_arrhythmia_0041_q03",
+  "s31_emergency_tachy_arrhythmia_0041_q04",
+  "s31_emergency_tachy_arrhythmia_0041_q05",
+  "s31_emergency_tachy_arrhythmia_0041_q06",
+  "s31_emergency_tachy_arrhythmia_0041_q07",
+  "s32_emergency_bradycardia_0007_q00",
+  "s32_emergency_bradycardia_0007_q01",
+  "s32_emergency_bradycardia_0007_q02",
+  "s32_emergency_bradycardia_0007_q03",
+  "s32_emergency_bradycardia_0007_q04",
+  "s32_emergency_bradycardia_0007_q05",
+  "s34_acute_pulmonary_edema_0002_q00",
+  "s34_acute_pulmonary_edema_0002_q01",
+  "s34_acute_pulmonary_edema_0002_q02",
+  "s34_acute_pulmonary_edema_0002_q03",
+  "s34_acute_pulmonary_edema_0002_q04",
+  "s34_acute_pulmonary_edema_0002_q05",
+  "s34_acute_pulmonary_edema_0002_q06",
+  "s34_acute_pulmonary_edema_0002_q07",
+  "s34_acute_pulmonary_edema_0002_q08",
+  "s34_acute_pulmonary_edema_0012_q00",
+  "s34_acute_pulmonary_edema_0012_q01",
+  "s34_acute_pulmonary_edema_0012_q02",
+  "s34_acute_pulmonary_edema_0012_q03",
+  "s34_acute_pulmonary_edema_0012_q04",
+  "s34_acute_pulmonary_edema_0012_q05",
+  "s34_acute_pulmonary_edema_0012_q06",
+  "s34_acute_pulmonary_edema_0012_q07",
+  "s34_acute_pulmonary_edema_0013_q00",
+  "s34_acute_pulmonary_edema_0013_q01",
+  "s34_acute_pulmonary_edema_0013_q02",
+  "s34_acute_pulmonary_edema_0013_q03",
+  "s34_acute_pulmonary_edema_0013_q04",
+  "s34_acute_pulmonary_edema_0013_q05",
+  "s34_acute_pulmonary_edema_0013_q06",
+  "s34_acute_pulmonary_edema_0013_q07",
+  "s34_acute_pulmonary_edema_0014_q00",
+  "s34_acute_pulmonary_edema_0014_q01",
+  "s34_acute_pulmonary_edema_0014_q02",
+  "s34_acute_pulmonary_edema_0014_q03",
+  "s34_acute_pulmonary_edema_0014_q04",
+  "s34_acute_pulmonary_edema_0014_q05",
+  "s34_acute_pulmonary_edema_0014_q06",
+  "s34_acute_pulmonary_edema_0014_q09",
+  "s34_acute_pulmonary_edema_0014_q10",
+  "s34_acute_pulmonary_edema_0014_q11",
+  "s35_hypertension_0014_q00",
+  "s35_hypertension_0014_q02",
+  "s35_hypertension_0014_q03",
+  "s35_hypertension_0014_q04",
+  "s35_hypertension_0014_q05",
+  "s35_hypertension_0014_q07",
+  "s35_hypertension_0014_q08",
+  "s35_hypertension_0014_q09",
+  "s35_hypertension_0022_q00",
+  "s35_hypertension_0022_q01",
+  "s35_hypertension_0022_q02",
+  "s35_hypertension_0022_q03",
+  "s35_hypertension_0022_q04",
+  "s35_hypertension_0022_q05",
+  "s35_hypertension_0022_q06",
+  "s35_hypertension_0022_q07",
+  "s35_hypertension_0022_q08",
+  "s35_hypertension_0022_q09",
+  "s35_hypertension_0030_q00",
+  "s35_hypertension_0030_q01",
+  "s35_hypertension_0030_q02",
+  "s35_hypertension_0030_q03",
+  "s35_hypertension_0030_q04",
+  "s35_hypertension_0030_q05",
+  "s35_hypertension_0030_q06",
+  "s35_hypertension_0030_q07",
+  "s35_hypertension_0030_q08",
+  "s35_hypertension_0038_q00",
+  "s35_hypertension_0038_q01",
+  "s35_hypertension_0038_q02",
+  "s35_hypertension_0038_q03",
+  "s35_hypertension_0038_q04",
+  "s35_hypertension_0038_q05",
+  "s35_hypertension_0038_q06",
+  "s35_hypertension_0038_q07",
+  "s35_hypertension_0038_q08",
+  "s35_hypertension_0038_q09",
+  "s36_chronic_heart_failure_0013_q00",
+  "s36_chronic_heart_failure_0013_q02",
+  "s36_chronic_heart_failure_0013_q05",
+  "s36_chronic_heart_failure_0013_q06",
+  "s36_chronic_heart_failure_0013_q07",
+  "s36_chronic_heart_failure_0013_q08",
+  "s36_chronic_heart_failure_0023_q00",
+  "s36_chronic_heart_failure_0023_q01",
+  "s36_chronic_heart_failure_0023_q02",
+  "s36_chronic_heart_failure_0023_q03",
+  "s36_chronic_heart_failure_0023_q04",
+  "s36_chronic_heart_failure_0023_q06",
+  "s36_chronic_heart_failure_0023_q07",
+  "s36_chronic_heart_failure_0023_q08",
+  "s36_chronic_heart_failure_0023_q09",
+  "s36_chronic_heart_failure_0036_q00",
+  "s36_chronic_heart_failure_0036_q01",
+  "s36_chronic_heart_failure_0036_q02",
+  "s36_chronic_heart_failure_0036_q03",
+  "s36_chronic_heart_failure_0036_q04",
+  "s36_chronic_heart_failure_0036_q05",
+  "s36_chronic_heart_failure_0036_q06",
+  "s36_chronic_heart_failure_0036_q07",
+  "s36_chronic_heart_failure_0038_q00",
+  "s36_chronic_heart_failure_0038_q01",
+  "s36_chronic_heart_failure_0038_q02",
+  "s36_chronic_heart_failure_0038_q03",
+  "s36_chronic_heart_failure_0038_q04",
+  "s36_chronic_heart_failure_0038_q05",
+  "s36_chronic_heart_failure_0038_q06",
+  "s36_chronic_heart_failure_0038_q08",
+  "s36_chronic_heart_failure_0038_q09",
+  "s36_chronic_heart_failure_0042_q00",
+  "s36_chronic_heart_failure_0042_q01",
+  "s36_chronic_heart_failure_0042_q02",
+  "s36_chronic_heart_failure_0042_q03",
+  "s36_chronic_heart_failure_0042_q04",
+  "s36_chronic_heart_failure_0042_q05",
+  "s36_chronic_heart_failure_0042_q07",
+  "s36_chronic_heart_failure_0042_q08",
+  "s36_chronic_heart_failure_0043_q00",
+  "s36_chronic_heart_failure_0043_q01",
+  "s36_chronic_heart_failure_0043_q02",
+  "s36_chronic_heart_failure_0043_q03",
+  "s36_chronic_heart_failure_0043_q04",
+  "s36_chronic_heart_failure_0043_q05",
+  "s36_chronic_heart_failure_0043_q06",
+  "s36_chronic_heart_failure_0043_q07",
+  "s38_aortic_stenosis_as_0009_q00",
+  "s38_aortic_stenosis_as_0009_q01",
+  "s38_aortic_stenosis_as_0009_q02",
+  "s38_aortic_stenosis_as_0009_q03",
+  "s38_aortic_stenosis_as_0009_q04",
+  "s38_aortic_stenosis_as_0009_q05",
+  "s38_aortic_stenosis_as_0021_q00",
+  "s38_aortic_stenosis_as_0021_q01",
+  "s38_aortic_stenosis_as_0021_q02",
+  "s38_aortic_stenosis_as_0021_q03",
+  "s38_aortic_stenosis_as_0021_q04",
+  "s38_aortic_stenosis_as_0021_q05",
+  "s38_aortic_stenosis_as_0021_q06",
+  "s39_management_of_aortic_aneurysm_0003_q00",
+  "s39_management_of_aortic_aneurysm_0003_q01",
+  "s39_management_of_aortic_aneurysm_0003_q02",
+  "s39_management_of_aortic_aneurysm_0003_q04",
+  "s39_management_of_aortic_aneurysm_0003_q05",
+  "s39_management_of_aortic_aneurysm_0003_q06",
+  "s39_management_of_aortic_aneurysm_0003_q07",
+  "s39_management_of_aortic_aneurysm_0009_q00",
+  "s39_management_of_aortic_aneurysm_0009_q01",
+  "s39_management_of_aortic_aneurysm_0009_q03",
+  "s39_management_of_aortic_aneurysm_0009_q05",
+  "s39_management_of_aortic_aneurysm_0009_q06",
+  "s39_management_of_aortic_aneurysm_0009_q07",
+  "s39_management_of_aortic_aneurysm_0009_q08",
+  "s39_management_of_aortic_aneurysm_0009_q09",
+  "s39_management_of_aortic_aneurysm_0009_q10",
+  "s39_management_of_aortic_aneurysm_0010_q00",
+  "s39_management_of_aortic_aneurysm_0010_q01",
+  "s39_management_of_aortic_aneurysm_0010_q02",
+  "s39_management_of_aortic_aneurysm_0010_q03",
+  "s39_management_of_aortic_aneurysm_0010_q04",
+  "s39_management_of_aortic_aneurysm_0010_q05",
+  "s39_management_of_aortic_aneurysm_0010_q08",
+  "s39_management_of_aortic_aneurysm_0010_q09",
+  "s39_management_of_aortic_aneurysm_0011_q00",
+  "s39_management_of_aortic_aneurysm_0011_q02",
+  "s39_management_of_aortic_aneurysm_0011_q03",
+  "s39_management_of_aortic_aneurysm_0011_q05",
+  "s39_management_of_aortic_aneurysm_0011_q06",
+  "s39_management_of_aortic_aneurysm_0011_q07",
+  "s39_management_of_aortic_aneurysm_0011_q09",
+  "s39_management_of_aortic_aneurysm_0011_q10",
+  "s40_mitral_regurgitation_mr_0002_q00",
+  "s40_mitral_regurgitation_mr_0002_q01",
+  "s40_mitral_regurgitation_mr_0002_q02",
+  "s40_mitral_regurgitation_mr_0002_q03",
+  "s40_mitral_regurgitation_mr_0002_q04",
+  "s40_mitral_regurgitation_mr_0002_q06",
+  "s40_mitral_regurgitation_mr_0002_q07",
+  "s40_mitral_regurgitation_mr_0021_q00",
+  "s40_mitral_regurgitation_mr_0021_q01",
+  "s40_mitral_regurgitation_mr_0021_q02",
+  "s40_mitral_regurgitation_mr_0021_q03",
+  "s40_mitral_regurgitation_mr_0021_q04",
+  "s40_mitral_regurgitation_mr_0021_q05",
+  "s40_mitral_regurgitation_mr_0021_q06",
+  "s40_mitral_regurgitation_mr_0021_q07",
+  "s40_mitral_regurgitation_mr_0021_q08",
+  "s40_mitral_regurgitation_mr_0021_q09",
+  "s40_mitral_regurgitation_mr_0021_q10",
+  "s40_mitral_regurgitation_mr_0041_q00",
+  "s40_mitral_regurgitation_mr_0041_q01",
+  "s40_mitral_regurgitation_mr_0041_q02",
+  "s40_mitral_regurgitation_mr_0041_q03",
+  "s40_mitral_regurgitation_mr_0041_q04",
+  "s40_mitral_regurgitation_mr_0041_q05",
+  "s40_mitral_regurgitation_mr_0041_q06",
+  "s40_mitral_regurgitation_mr_0041_q07",
+  "s41_mitral_stenosis_ms_0004_q00",
+  "s41_mitral_stenosis_ms_0004_q01",
+  "s41_mitral_stenosis_ms_0004_q02",
+  "s41_mitral_stenosis_ms_0004_q03",
+  "s41_mitral_stenosis_ms_0004_q04",
+  "s41_mitral_stenosis_ms_0004_q05",
+  "s41_mitral_stenosis_ms_0004_q06",
+  "s41_mitral_stenosis_ms_0004_q07",
+  "s41_mitral_stenosis_ms_0004_q08",
+  "s41_mitral_stenosis_ms_0004_q09",
+  "s41_mitral_stenosis_ms_0026_q00",
+  "s41_mitral_stenosis_ms_0026_q01",
+  "s41_mitral_stenosis_ms_0026_q02",
+  "s41_mitral_stenosis_ms_0026_q03",
+  "s41_mitral_stenosis_ms_0026_q04",
+  "s41_mitral_stenosis_ms_0026_q05",
+  "s41_mitral_stenosis_ms_0026_q06",
+  "s41_mitral_stenosis_ms_0026_q07",
+  "s41_mitral_stenosis_ms_0026_q08",
+  "s41_mitral_stenosis_ms_0026_q09",
+  "s42_management_and_surveillance_of_prostheti_0003_q00",
+  "s42_management_and_surveillance_of_prostheti_0003_q02",
+  "s42_management_and_surveillance_of_prostheti_0003_q03",
+  "s42_management_and_surveillance_of_prostheti_0003_q04",
+  "s42_management_and_surveillance_of_prostheti_0003_q06",
+  "s42_management_and_surveillance_of_prostheti_0003_q07",
+  "s42_management_and_surveillance_of_prostheti_0003_q08",
+  "s42_management_and_surveillance_of_prostheti_0015_q00",
+  "s42_management_and_surveillance_of_prostheti_0015_q01",
+  "s42_management_and_surveillance_of_prostheti_0015_q02",
+  "s42_management_and_surveillance_of_prostheti_0015_q03",
+  "s42_management_and_surveillance_of_prostheti_0015_q04",
+  "s42_management_and_surveillance_of_prostheti_0015_q05",
+  "s42_management_and_surveillance_of_prostheti_0015_q06",
+  "s42_management_and_surveillance_of_prostheti_0015_q07",
+  "s43_deep_venous_thrombosis_0004_q00",
+  "s43_deep_venous_thrombosis_0004_q01",
+  "s43_deep_venous_thrombosis_0004_q02",
+  "s43_deep_venous_thrombosis_0004_q03",
+  "s43_deep_venous_thrombosis_0004_q04",
+  "s43_deep_venous_thrombosis_0004_q05",
+  "s43_deep_venous_thrombosis_0004_q06",
+  "s43_deep_venous_thrombosis_0014_q00",
+  "s43_deep_venous_thrombosis_0014_q01",
+  "s43_deep_venous_thrombosis_0014_q02",
+  "s43_deep_venous_thrombosis_0014_q03",
+  "s43_deep_venous_thrombosis_0014_q04",
+  "s43_deep_venous_thrombosis_0014_q05",
+  "s43_deep_venous_thrombosis_0014_q06",
+  "s45_infectious_endocarditis_0020_q02",
+  "s45_infectious_endocarditis_0046_q00",
+  "s45_infectious_endocarditis_0046_q02",
+  "s45_infectious_endocarditis_0046_q03",
+  "s45_infectious_endocarditis_0046_q04",
+  "s45_infectious_endocarditis_0046_q05",
+  "s46_infectious_endocarditis_0012_q00",
+  "s46_infectious_endocarditis_0012_q02",
+  "s46_infectious_endocarditis_0012_q04",
+  "s46_infectious_endocarditis_0012_q05",
+  "s46_infectious_endocarditis_0012_q06",
+  "s46_infectious_endocarditis_0012_q07",
+  "s46_infectious_endocarditis_0012_q08",
+  "s46_infectious_endocarditis_0012_q10",
+  "s46_infectious_endocarditis_0016_q00",
+  "s46_infectious_endocarditis_0016_q01",
+  "s46_infectious_endocarditis_0016_q02",
+  "s46_infectious_endocarditis_0016_q03",
+  "s46_infectious_endocarditis_0016_q04",
+  "s46_infectious_endocarditis_0061_q00",
+  "s46_infectious_endocarditis_0061_q01",
+  "s46_infectious_endocarditis_0061_q02",
+  "s46_infectious_endocarditis_0061_q03",
+  "s46_infectious_endocarditis_0061_q04",
+  "s46_infectious_endocarditis_0061_q05",
+  "s46_infectious_endocarditis_0061_q06",
+  "s46_infectious_endocarditis_0061_q07",
+  "s48_constrictive_pericarditis_0013_q00",
+  "s48_constrictive_pericarditis_0013_q02",
+  "s48_constrictive_pericarditis_0013_q03",
+  "s48_constrictive_pericarditis_0013_q04",
+  "s48_constrictive_pericarditis_0013_q05",
+  "s48_constrictive_pericarditis_0013_q06",
+  "s48_constrictive_pericarditis_0013_q08",
+  "s49_management_of_cardiovascular_diseases_du_0013_q00",
+  "s49_management_of_cardiovascular_diseases_du_0013_q01",
+  "s49_management_of_cardiovascular_diseases_du_0013_q02",
+  "s49_management_of_cardiovascular_diseases_du_0013_q03",
+  "s49_management_of_cardiovascular_diseases_du_0013_q04",
+  "s49_management_of_cardiovascular_diseases_du_0013_q05",
+  "s49_management_of_cardiovascular_diseases_du_0013_q06",
+  "s49_management_of_cardiovascular_diseases_du_0013_q07",
+  "s49_management_of_cardiovascular_diseases_du_0013_q08",
+  "s49_management_of_cardiovascular_diseases_du_0013_q09",
+  "s49_management_of_cardiovascular_diseases_du_0027_q00",
+  "s49_management_of_cardiovascular_diseases_du_0027_q01",
+  "s49_management_of_cardiovascular_diseases_du_0027_q02",
+  "s49_management_of_cardiovascular_diseases_du_0027_q03",
+  "s49_management_of_cardiovascular_diseases_du_0027_q04",
+  "s49_management_of_cardiovascular_diseases_du_0027_q05",
+  "s49_management_of_cardiovascular_diseases_du_0027_q06",
+  "s49_management_of_cardiovascular_diseases_du_0027_q07",
+  "s49_management_of_cardiovascular_diseases_du_0027_q08",
+  "s49_management_of_cardiovascular_diseases_du_0043_q00",
+  "s49_management_of_cardiovascular_diseases_du_0043_q01",
+  "s49_management_of_cardiovascular_diseases_du_0043_q02",
+  "s49_management_of_cardiovascular_diseases_du_0043_q03",
+  "s49_management_of_cardiovascular_diseases_du_0043_q04",
+  "s49_management_of_cardiovascular_diseases_du_0043_q05",
+  "s49_management_of_cardiovascular_diseases_du_0043_q06",
+  "s49_management_of_cardiovascular_diseases_du_0043_q07",
+  "s49_management_of_cardiovascular_diseases_du_0057_q00",
+  "s49_management_of_cardiovascular_diseases_du_0057_q01",
+  "s49_management_of_cardiovascular_diseases_du_0057_q02",
+  "s49_management_of_cardiovascular_diseases_du_0057_q03",
+  "s49_management_of_cardiovascular_diseases_du_0057_q04",
+  "s49_management_of_cardiovascular_diseases_du_0057_q05",
+  "s49_management_of_cardiovascular_diseases_du_0057_q06",
+  "s49_management_of_cardiovascular_diseases_du_0057_q07",
+  "s49_management_of_cardiovascular_diseases_du_0074_q00",
+  "s49_management_of_cardiovascular_diseases_du_0074_q01",
+  "s49_management_of_cardiovascular_diseases_du_0074_q02",
+  "s49_management_of_cardiovascular_diseases_du_0074_q03",
+  "s49_management_of_cardiovascular_diseases_du_0074_q04",
+  "s49_management_of_cardiovascular_diseases_du_0074_q05",
+  "s49_management_of_cardiovascular_diseases_du_0074_q06",
+  "s49_management_of_cardiovascular_diseases_du_0074_q07",
+  "s49_management_of_cardiovascular_diseases_du_0076_q00",
+  "s49_management_of_cardiovascular_diseases_du_0076_q01",
+  "s49_management_of_cardiovascular_diseases_du_0076_q02",
+  "s49_management_of_cardiovascular_diseases_du_0076_q03",
+  "s49_management_of_cardiovascular_diseases_du_0076_q04",
+  "s49_management_of_cardiovascular_diseases_du_0076_q05",
+  "s49_management_of_cardiovascular_diseases_du_0076_q06",
+  "s49_management_of_cardiovascular_diseases_du_0077_q00",
+  "s49_management_of_cardiovascular_diseases_du_0077_q01",
+  "s49_management_of_cardiovascular_diseases_du_0077_q02",
+  "s49_management_of_cardiovascular_diseases_du_0077_q03",
+  "s49_management_of_cardiovascular_diseases_du_0077_q04",
+  "s49_management_of_cardiovascular_diseases_du_0077_q05",
+  "s49_management_of_cardiovascular_diseases_du_0081_q00",
+  "s49_management_of_cardiovascular_diseases_du_0081_q01",
+  "s49_management_of_cardiovascular_diseases_du_0081_q02",
+  "s49_management_of_cardiovascular_diseases_du_0081_q03",
+  "s49_management_of_cardiovascular_diseases_du_0081_q04",
+  "s49_management_of_cardiovascular_diseases_du_0081_q06"
+ ]
+}

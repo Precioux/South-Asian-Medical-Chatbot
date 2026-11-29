@@ -1,0 +1,18 @@
+{
+ "chunks": 1626,
+ "generated": 9995,
+ "dropped_evidence": 1535,
+ "dropped_answer_number": 107,
+ "chunks_empty": 56,
+ "judged_out": 184,
+ "km_ok": 7442,
+ "km_total": 7729,
+ "lo_ok": 7496,
+ "lo_total": 7729,
+ "vi_ok": 7679,
+ "vi_total": 7729,
+ "kept": 7729,
+ "complete": 7729,
+ "duplicates": 413,
+ "inconsistent": 27
+}

@@ -15,7 +15,6 @@ out/translation_agent/
 out/reverse_mt/
 out/pipeline/stage2_extract/unified_output.jsonl
 out/pipeline/stage3_verify/
-out/pipeline/stage4_chunk/chunks_*.jsonl
 out/pipeline/stage5_validate/chunks_preview.html
 out/*.html
 out/*_shard*.jsonl
@@ -34,3 +33,11 @@ test_logs/
 logs/
 # local model weights (Sailor2 etc., ~24 GB)
 models/
+
+# --- offline mode: local only / too large for git ---
+out/offline/report/
+out/offline/**/*.npz
+out/offline/**/*.npy
+out/offline/**/*.pkl
+out/offline/search/model.*/
+out/offline/_tests/

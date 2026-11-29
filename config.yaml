@@ -1,5 +1,23 @@
-# Settings for run_pipeline.py. Paths are relative to the project root (this file's folder), so the same
-# file works on the login node (/mnt/__STORAGE__/scratch/__USERNAME__/ml) and in runai (/mnt/__USERNAME__/ml).
+# Settings for run_pipeline.py (and the paths used by scripts/ and jobs/). Relative paths are resolved against the
+# project root (this file's folder), so the same file works on the login node and inside a container.
+
+# Machine-specific paths. REQUIRED: there are no defaults. Whatever needs an empty key stops with
+# "config.yaml: set env.<key>". Relative paths are fine (resolved against the project root).
+env:
+  hf_home: /scratch/__USERNAME__/cache/huggingface   # Hugging Face cache; models are loaded offline from here
+  python:                  # python with pymupdf + transformers (the senv conda env), used by jobs/run_*.sh
+  models_dir: /scratch/__USERNAME__/models         # local model copies: Qwen3-VL-8B-Instruct, qwen2-vl-72b (scripts/extract_*.py, fill_gaps.py)
+  tesseract:               # tesseract binary (scripts/tess_glossary.py)
+  docling_pythonpath:      # PYTHONPATH with docling installed (jobs/run_docling.sh)
+  mmore_pythonpath:        # PYTHONPATH with mmore installed (jobs/run_mmore.sh)
+  offline_python: /scratch/__USERNAME__/miniconda3/envs/medbot/bin/python   # vLLM env for offline/ (translation, Q&A)
+  # GPU jobs (runai)
+  submit_script:           # login-node wrapper, called as: <submit_script> <node-pool> <job> "<script + args>" <gpus> <cpus>
+  container_project_dir:   # this repo as seen inside the container (absolute)
+  runai_pvc:               # PVC mount for runai submit --pvc, e.g. "<pvc-name>:/mnt/"
+  runai_uid:               # --run-as-uid / --run-as-gid / --supplemental-groups (jobs/submit_mmore.sh)
+  runai_gid:
+  runai_groups:
 
 output_root: out/pipeline          # stage folders are created under here
 
@@ -13,8 +31,6 @@ inputs:
   image_descriptions: out/image_descriptions.jsonl
   image_descriptions_skipped: out/image_descriptions_skipped.jsonl
   mmore_build: out/unified_output.mmore.jsonl      # source of the Chandra algorithm blocks
-
-hf_home: ../hf_cache               # shared HF cache (models are loaded offline from here)
 
 translate:
   model: facebook/nllb-200-1.3B
@@ -102,3 +118,7 @@ validate:
   random_chunks: 20
   seed: 0
   preview_pages: [43, 59, 96, 253, 273, 287]
+
+# Offline mode (offline/): translated chunks + generated Q&A bank. Outputs in out/offline/.
+offline:
+  chunks: out/pipeline/stage4_chunk/chunks_256.jsonl

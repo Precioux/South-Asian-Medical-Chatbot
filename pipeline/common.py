@@ -14,10 +14,25 @@ class StageFailed(RuntimeError):
     """A stage's own check failed: the pipeline stops."""
 
 
-def load_config(path=None):
+def read_config(path=None):
+    """config.yaml as a dict, no side effects."""
     import yaml
-    cfg = yaml.safe_load(open(path or os.path.join(ROOT, "config.yaml")))
-    os.environ.setdefault("HF_HOME", p(cfg["hf_home"]))
+    return yaml.safe_load(open(path or os.path.join(ROOT, "config.yaml")))
+
+
+def env(key, cfg=None):
+    """Machine-specific setting from the `env:` section of config.yaml. No defaults: stops if it is empty.
+    Paths are resolved against the project root, except container_* / runai_* values (taken as written)."""
+    v = ((cfg if cfg is not None else read_config()).get("env") or {}).get(key)
+    if v is None or str(v).strip() == "":
+        raise SystemExit(f"config.yaml: set env.{key} (machine-specific, no default)")
+    v = str(v)
+    return v if key.startswith(("container_", "runai_")) else p(os.path.expanduser(v))
+
+
+def load_config(path=None):
+    cfg = read_config(path)
+    os.environ.setdefault("HF_HOME", env("hf_home", cfg))
     os.environ.setdefault("USE_TF", "0")                 # senv quirk: transformers must not import TF
     os.environ.setdefault("HF_HUB_OFFLINE", "1")         # models are in the shared cache
     return cfg

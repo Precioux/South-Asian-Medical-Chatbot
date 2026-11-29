@@ -1,0 +1,105 @@
+{
+ "pairs": 1149,
+ "same_answer_pairs": 733,
+ "different_answer_pairs": 416,
+ "cross_chunk_pairs": 1136,
+ "items_involved": 792,
+ "examples_different": [
+  {
+   "q1": "What should you do to assess breathing?",
+   "a1": "Look, listen, and feel to see if the patient is breathing. Assess if breathing is very fast, very slow, or very shallow.",
+   "c1": "s01_assessment_the_patients_in_emergency_roo_0009",
+   "q2": "What should I look for when assessing breathing?",
+   "a2": "Look for cyanosis, asymmetric chest movement, abnormal movements, use of accessory muscles, and absent abdominal respiration.",
+   "c2": "s01_assessment_the_patients_in_emergency_roo_0016"
+  },
+  {
+   "q1": "What should I look for when assessing breathing?",
+   "a1": "Look for cyanosis, asymmetric chest movement, abnormal movements, use of accessory muscles, and absent abdominal respiration.",
+   "c1": "s01_assessment_the_patients_in_emergency_roo_0016",
+   "q2": "When assessing breathing, what should I observe?",
+   "a2": "Observe general breathing, note if the patient is using accessory muscles or showing general respiratory effort.",
+   "c2": "s01_assessment_the_patients_in_emergency_roo_0027"
+  },
+  {
+   "q1": "What is the target urine output?",
+   "a1": "The target urine output is 0.5 mL/kg/h.",
+   "c1": "s01_assessment_the_patients_in_emergency_roo_0017",
+   "q2": "What is the target urine output?",
+   "a2": "Maintain urine output at 50 ml/h.",
+   "c2": "s05_hemorrhagic_shock_0019"
+  },
+  {
+   "q1": "What does this section cover?",
+   "a1": "This section covers oxygen therapy and respiratory supports.",
+   "c1": "s02_oxygen_therapy_and_respiratory_supports_0001",
+   "q2": "What does this section cover?",
+   "a2": "This section covers the general management of poisoning.",
+   "c2": "s09_general_management_of_poisoning_0001"
+  },
+  {
+   "q1": "What does this section cover?",
+   "a1": "This section covers oxygen therapy and respiratory supports.",
+   "c1": "s02_oxygen_therapy_and_respiratory_supports_0001",
+   "q2": "What does this section cover?",
+   "a2": "This section covers traumatism in adults.",
+   "c2": "s16_traumatism_in_adult_0001"
+  },
+  {
+   "q1": "What does this section cover?",
+   "a1": "This section covers oxygen therapy and respiratory supports.",
+   "c1": "s02_oxygen_therapy_and_respiratory_supports_0001",
+   "q2": "What does this section cover?",
+   "a2": "This section covers the initial management of head trauma.",
+   "c2": "s17_initial_management_of_head_trauma_0001"
+  },
+  {
+   "q1": "What does this section cover?",
+   "a1": "This section covers oxygen therapy and respiratory supports.",
+   "c1": "s02_oxygen_therapy_and_respiratory_supports_0001",
+   "q2": "What does this section cover?",
+   "a2": "This section covers the initial management of chest trauma.",
+   "c2": "s18_initial_management_of_chest_trauma_0001"
+  },
+  {
+   "q1": "What does this section cover?",
+   "a1": "This section covers oxygen therapy and respiratory supports.",
+   "c1": "s02_oxygen_therapy_and_respiratory_supports_0001",
+   "q2": "What does this section cover?",
+   "a2": "This section covers sepsis and septic shock, specifically focusing on empirical antibiotherapy.",
+   "c2": "s24_sepsis_and_septic_shock_empirical_antibi_0001"
+  },
+  {
+   "q1": "What does this section cover?",
+   "a1": "This section covers oxygen therapy and respiratory supports.",
+   "c1": "s02_oxygen_therapy_and_respiratory_supports_0001",
+   "q2": "What does this section cover?",
+   "a2": "This section covers Acute Coronary Syndrome, specifically Non-ST Elevation Myocardial Infarction (NSTEMI).",
+   "c2": "s29_acute_coronary_syndrome_acs_non_st_eleva_0001"
+  },
+  {
+   "q1": "What does this section cover?",
+   "a1": "This section covers oxygen therapy and respiratory supports.",
+   "c1": "s02_oxygen_therapy_and_respiratory_supports_0001",
+   "q2": "What does this section cover?",
+   "a2": "This section covers cardiovascular drugs and pregnancy.",
+   "c2": "s50_cardiovascular_drugs_and_pregnancy_0001"
+  },
+  {
+   "q1": "What is the range for FiO2?",
+   "a1": "The fraction of inspired oxygen (FiO2) can range from 0.21–1.0 (21–100%).",
+   "c1": "s02_oxygen_therapy_and_respiratory_supports_0003",
+   "q2": "What is the overall FiO2 range possible?",
+   "a2": "The FiO2 range is 0.21-1.0.",
+   "c2": "s02_oxygen_therapy_and_respiratory_supports_0025"
+  },
+  {
+   "q1": "What does NIV stand for?",
+   "a1": "NIV stands for non-invasive ventilation. It uses a mask to deliver continuous positive airway pressure (CPAP) or bilevel positive airway pressure (BiPAP).",
+   "c1": "s02_oxygen_therapy_and_respiratory_supports_0011",
+   "q2": "What is NIV?",
+   "a2": "NIV stands for Non-invasive ventilation and can use an ICU-ventilator, or a standalone CPAP machine.",
+   "c2": "s25_severe_acute_respiratory_infection_sari__0017"
+  }
+ ]
+}

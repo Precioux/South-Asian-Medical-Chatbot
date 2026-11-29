@@ -110,13 +110,15 @@ this; only stage 2 onward reruns, no GPU needed.
 ## Running it
 
 **Environment.** The conda env `senv` (`../environment.yml`); Python 3.10, PyMuPDF, transformers, sacrebleu, PyYAML.
-Models are loaded from the shared Hugging Face cache (`config.yaml: hf_home`, offline). Run as
-`../miniconda3/envs/senv/bin/python run_pipeline.py`.
+**First fill in the `env:` section of `config.yaml`** (HF cache, python, model folder, runai submit script and
+container paths). It has no defaults; anything that needs an empty key stops with `config.yaml: set env.<key>`.
+Python scripts read it via `pipeline.common.env()`, shell scripts in `jobs/` via `jobs/env.sh`.
+Models are loaded from the Hugging Face cache (`env.hf_home`, offline). Run as `<env.python> run_pipeline.py`.
 
 **GPU (stage 1, benchmarks).** On the GPU cluster, jobs go through runai:
 
 ```bash
-bash ../config/submit_H.sh h200 pipeline-translate "/mnt/__USERNAME__/ml/run_pipeline.py --to translate" 1 8
+bash <env.submit_script> h200 pipeline-translate "<env.container_project_dir>/run_pipeline.py --to translate" 1 8
 runai logs pipeline-translate -f
 ```
 
@@ -133,14 +135,14 @@ The frozen upstream artifacts the pipeline reads are listed under `inputs:` in `
 
 | Script / notebook | What it tests | Results |
 |---|---|---|
-| `nllb_full_benchmark.ipynb` | NLLB-200 600M vs 1.3B: FLORES-200 Khmer/Lao/Vietnamese → English, query and document translation for retrieval | `out/nllb_benchmark_results.json` |
+| `notebooks/nllb_full_benchmark.ipynb` | NLLB-200 600M vs 1.3B: FLORES-200 Khmer/Lao/Vietnamese → English, query and document translation for retrieval | `out/nllb_benchmark_results.json` |
 | `mt_safety_test.py` | EN → Khmer/Lao/Vietnamese with NLLB-1.3B on 50 guideline chunks: numbers, negations, drug names, units, back-translation (`--variant fixed` adds the pre/post-processing the pipeline uses) | `out/mt_safety/REPORT.md` |
-| `build_glossary.py`, `glossary_mt.py`, `ocr_glossary.py`, `tess_glossary.py` | OCR of the MOH English–Lao medical glossary; NLLB with glossary terms and drug names protected by placeholders | `out/glossary_mt/`, `out/mt_safety/` |
-| `translation_agent.py` | NLLB-1.3B vs small LLMs as translation agents (Llama-2-7B, Llama-3.1-8B, Gemma-3-4B, Qwen3-VL-8B text-only, SEA-LION-v4-27B): BLEU, chrF++, COMET, numbers kept, loops, speed | `out/translation_agent_report.md`, `out/translation_agent_results.json`, `out/translation_agent_bleu.png` |
-| `reverse_translation.py` | EN -> Khmer/Lao/Vietnamese on 100 random guideline chunks: NLLB-1.3B vs Qwen3-VL-8B vs SEA-LION-v4-27B; checks (numbers, negation, drugs, units, script, loops) + round-trip chrF++/COMET with NLLB and SEA-LION as back-translators | `out/reverse_mt_report.md`, `out/reverse_mt_results.json`, `out/reverse_mt.png`, `out/reverse_mt/` |
-| `translation_results.ipynb` | **All translation results in one place**: sections 1–7 above plus a final NLLB vs Qwen3-VL-8B vs SEA-LION comparison in both directions (reads saved results only, runs on the login node) | `out/translation_final_comparison.png` |
-| `crosslingual_*.ipynb` | Cross-lingual retrieval with BGE-M3 and other embedders, Khmer medical questions vs English answers | `out/xling_*` |
-| `fill_gaps.py`, `extract_pages.py`, `describe_images.py`, `merge_sources.py` | Earlier extraction steps: VLM gap filling, page/table extraction, Qwen3-VL figure descriptions, the mmore-based merge | `out/` |
+| `scripts/build_glossary.py`, `scripts/glossary_mt.py`, `scripts/ocr_glossary.py`, `scripts/tess_glossary.py` | OCR of the MOH English–Lao medical glossary; NLLB with glossary terms and drug names protected by placeholders | `out/glossary_mt/`, `out/mt_safety/` |
+| `scripts/translation_agent.py` | NLLB-1.3B vs small LLMs as translation agents (Llama-2-7B, Llama-3.1-8B, Gemma-3-4B, Qwen3-VL-8B text-only, SEA-LION-v4-27B): BLEU, chrF++, COMET, numbers kept, loops, speed | `out/translation_agent_report.md`, `out/translation_agent_results.json`, `out/translation_agent_bleu.png` |
+| `scripts/reverse_translation.py` | EN -> Khmer/Lao/Vietnamese on 100 random guideline chunks: NLLB-1.3B vs Qwen3-VL-8B vs SEA-LION-v4-27B; checks (numbers, negation, drugs, units, script, loops) + round-trip chrF++/COMET with NLLB and SEA-LION as back-translators | `out/reverse_mt_report.md`, `out/reverse_mt_results.json`, `out/reverse_mt.png`, `out/reverse_mt/` |
+| `notebooks/translation_results.ipynb` | **All translation results in one place**: sections 1–7 above plus a final NLLB vs Qwen3-VL-8B vs SEA-LION comparison in both directions (reads saved results only, runs on the login node) | `out/translation_final_comparison.png` |
+| `notebooks/crosslingual_*.ipynb` | Cross-lingual retrieval with BGE-M3 and other embedders, Khmer medical questions vs English answers | `out/xling_*` |
+| `scripts/fill_gaps.py`, `scripts/extract_pages.py`, `scripts/describe_images.py`, `merge_sources.py` | Earlier extraction steps: VLM gap filling, page/table extraction, Qwen3-VL figure descriptions, the mmore-based merge | `out/` |
 
 
 ## Repository layout
@@ -150,6 +152,12 @@ run_pipeline.py        entry point            config.yaml       all settings
 pipeline/              stage code: translate.py, extract.py, verify.py, chunk.py, validate.py, report.py, common.py
 build_unified.py       stage 2 builder        verify_output.py  stage 3 checker (shared with stage 5)
 merge_sources.py       TOC, Chandra/mmore helpers used by build_unified
+mt_safety_test.py      MT checks + fixed NLLB pre/post-processing (used by stage 1)
+scripts/               standalone experiments and earlier extraction steps (run from anywhere; paths resolve to the project root)
+jobs/                  runai submit / job shell scripts
+notebooks/             analysis notebooks (they chdir to the project root in their first cell)
+data/                  source PDF, glossaries (only medical_glossary.json is in git)
 out/pipeline/          stage outputs + pipeline_report.md (large files not in git)
+out/figures/           figures that used to sit in the repo root
 out/                   other results and reports
 ```

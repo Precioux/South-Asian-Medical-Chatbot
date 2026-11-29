@@ -13,7 +13,7 @@ Stages (folders under config.output_root, default out/pipeline/):
   4 chunk      stage4_chunk/      chunks_256.jsonl, chunks_512.jsonl, excluded.jsonl, sections.json
   5 validate   stage5_validate/   checks on the chunks + chunks_preview.html
 A stage is skipped when its _done.json fingerprint (its inputs, its code and its config section) is unchanged;
---force reruns the selected stages anyway. Python: ../miniconda3/envs/senv/bin/python (pymupdf, transformers).
+--force reruns the selected stages anyway. Python: env.python in config.yaml (pymupdf, transformers).
 """
 import argparse, datetime, hashlib, importlib, json, os, sys, time, traceback
 

@@ -1,0 +1,970 @@
+{
+ "en": {
+  "base_sec": {
+   "in_bank": 0.009282399143163157,
+   "in_bank_nllb": 0.03784362727597287,
+   "new_sealion": 0.011544011544011544,
+   "new_nllb": 0.025974025974025976,
+   "neg_expert": 0.04,
+   "neg_offtopic": 0.46875
+  },
+  "ft_sec": {
+   "in_bank": 0.01035344519814352,
+   "in_bank_nllb": 0.043555872902534806,
+   "new_sealion": 0.046176046176046176,
+   "new_nllb": 0.0735930735930736,
+   "neg_expert": 0.4,
+   "neg_offtopic": 0.625
+  },
+  "ft_item": {
+   "in_bank": 0.01035344519814352,
+   "in_bank_nllb": 0.042841842199214566,
+   "new_sealion": 0.04184704184704185,
+   "new_nllb": 0.0735930735930736,
+   "neg_expert": 0.36,
+   "neg_offtopic": 0.625
+  },
+  "ft_dense": {
+   "in_bank": 0.011781506604784006,
+   "in_bank_nllb": 0.04462691895751517,
+   "new_sealion": 0.06926406926406926,
+   "new_nllb": 0.09090909090909091,
+   "neg_expert": 0.36,
+   "neg_offtopic": 0.625
+  },
+  "base_dense": {
+   "in_bank": 0.010710460549803642,
+   "in_bank_nllb": 0.043555872902534806,
+   "new_sealion": 0.031746031746031744,
+   "new_nllb": 0.05194805194805195,
+   "neg_expert": 0.2,
+   "neg_offtopic": 0.59375
+  },
+  "rr": {
+   "in_bank": 0.006426276329882185,
+   "in_bank_nllb": 0.04426990360585505,
+   "new_sealion": 0.01443001443001443,
+   "new_nllb": 0.04184704184704185,
+   "neg_expert": 0.28,
+   "neg_offtopic": 0.71875
+  },
+  "clf": {
+   "in_bank": 0.012138521956444126,
+   "in_bank_nllb": 0.01785076758300607,
+   "new_sealion": 0.010101010101010102,
+   "new_nllb": 0.023088023088023088,
+   "neg_expert": 0.28,
+   "neg_offtopic": 0.625
+  },
+  "base_sec+ft_sec": {
+   "in_bank": 0.009639414494823277,
+   "in_bank_nllb": 0.047483041770796146,
+   "new_sealion": 0.027417027417027416,
+   "new_nllb": 0.06060606060606061,
+   "neg_expert": 0.32,
+   "neg_offtopic": 0.59375
+  },
+  "base_sec+ft_item": {
+   "in_bank": 0.01035344519814352,
+   "in_bank_nllb": 0.0467690110674759,
+   "new_sealion": 0.02886002886002886,
+   "new_nllb": 0.05483405483405483,
+   "neg_expert": 0.28,
+   "neg_offtopic": 0.59375
+  },
+  "base_sec+ft_dense": {
+   "in_bank": 0.009996429846483398,
+   "in_bank_nllb": 0.04498393430917529,
+   "new_sealion": 0.04329004329004329,
+   "new_nllb": 0.06349206349206349,
+   "neg_expert": 0.24,
+   "neg_offtopic": 0.59375
+  },
+  "base_sec+base_dense": {
+   "in_bank": 0.01285255265976437,
+   "in_bank_nllb": 0.0417707961442342,
+   "new_sealion": 0.025974025974025976,
+   "new_nllb": 0.04184704184704185,
+   "neg_expert": 0.16,
+   "neg_offtopic": 0.46875
+  },
+  "base_sec+rr": {
+   "in_bank": 0.008925383791503035,
+   "in_bank_nllb": 0.04534094966083541,
+   "new_sealion": 0.01875901875901876,
+   "new_nllb": 0.04040404040404041,
+   "neg_expert": 0.04,
+   "neg_offtopic": 0.6875
+  },
+  "base_sec+clf": {
+   "in_bank": 0.013209568011424491,
+   "in_bank_nllb": 0.0367725812209925,
+   "new_sealion": 0.011544011544011544,
+   "new_nllb": 0.027417027417027416,
+   "neg_expert": 0.28,
+   "neg_offtopic": 0.625
+  },
+  "ft_sec+ft_item": {
+   "in_bank": 0.011424491253123885,
+   "in_bank_nllb": 0.047840057122456266,
+   "new_sealion": 0.046176046176046176,
+   "new_nllb": 0.0735930735930736,
+   "neg_expert": 0.36,
+   "neg_offtopic": 0.625
+  },
+  "ft_sec+ft_dense": {
+   "in_bank": 0.011424491253123885,
+   "in_bank_nllb": 0.04426990360585505,
+   "new_sealion": 0.05194805194805195,
+   "new_nllb": 0.08513708513708514,
+   "neg_expert": 0.36,
+   "neg_offtopic": 0.65625
+  },
+  "ft_sec+base_dense": {
+   "in_bank": 0.009996429846483398,
+   "in_bank_nllb": 0.04426990360585505,
+   "new_sealion": 0.03318903318903319,
+   "new_nllb": 0.06493506493506493,
+   "neg_expert": 0.32,
+   "neg_offtopic": 0.59375
+  },
+  "ft_sec+rr": {
+   "in_bank": 0.008568368439842914,
+   "in_bank_nllb": 0.04391288825419493,
+   "new_sealion": 0.030303030303030304,
+   "new_nllb": 0.06493506493506493,
+   "neg_expert": 0.32,
+   "neg_offtopic": 0.6875
+  },
+  "ft_sec+clf": {
+   "in_bank": 0.012495537308104248,
+   "in_bank_nllb": 0.03641556586933238,
+   "new_sealion": 0.021645021645021644,
+   "new_nllb": 0.05627705627705628,
+   "neg_expert": 0.48,
+   "neg_offtopic": 0.75
+  },
+  "ft_item+ft_dense": {
+   "in_bank": 0.012138521956444126,
+   "in_bank_nllb": 0.04426990360585505,
+   "new_sealion": 0.06060606060606061,
+   "new_nllb": 0.08802308802308802,
+   "neg_expert": 0.32,
+   "neg_offtopic": 0.625
+  },
+  "ft_item+base_dense": {
+   "in_bank": 0.010710460549803642,
+   "in_bank_nllb": 0.04391288825419493,
+   "new_sealion": 0.031746031746031744,
+   "new_nllb": 0.06204906204906205,
+   "neg_expert": 0.32,
+   "neg_offtopic": 0.59375
+  },
+  "ft_item+rr": {
+   "in_bank": 0.008568368439842914,
+   "in_bank_nllb": 0.0417707961442342,
+   "new_sealion": 0.030303030303030304,
+   "new_nllb": 0.06060606060606061,
+   "neg_expert": 0.28,
+   "neg_offtopic": 0.65625
+  },
+  "ft_item+clf": {
+   "in_bank": 0.011067475901463763,
+   "in_bank_nllb": 0.03320242770439129,
+   "new_sealion": 0.023088023088023088,
+   "new_nllb": 0.044733044733044736,
+   "neg_expert": 0.52,
+   "neg_offtopic": 0.75
+  },
+  "ft_dense+base_dense": {
+   "in_bank": 0.011424491253123885,
+   "in_bank_nllb": 0.04141378079257408,
+   "new_sealion": 0.047619047619047616,
+   "new_nllb": 0.0707070707070707,
+   "neg_expert": 0.32,
+   "neg_offtopic": 0.625
+  },
+  "ft_dense+rr": {
+   "in_bank": 0.008925383791503035,
+   "in_bank_nllb": 0.0417707961442342,
+   "new_sealion": 0.044733044733044736,
+   "new_nllb": 0.0707070707070707,
+   "neg_expert": 0.28,
+   "neg_offtopic": 0.71875
+  },
+  "ft_dense+clf": {
+   "in_bank": 0.011424491253123885,
+   "in_bank_nllb": 0.03248839700107105,
+   "new_sealion": 0.027417027417027416,
+   "new_nllb": 0.05339105339105339,
+   "neg_expert": 0.44,
+   "neg_offtopic": 0.71875
+  },
+  "base_dense+rr": {
+   "in_bank": 0.008925383791503035,
+   "in_bank_nllb": 0.04105676544091396,
+   "new_sealion": 0.023088023088023088,
+   "new_nllb": 0.046176046176046176,
+   "neg_expert": 0.2,
+   "neg_offtopic": 0.65625
+  },
+  "base_dense+clf": {
+   "in_bank": 0.01285255265976437,
+   "in_bank_nllb": 0.033916458407711535,
+   "new_sealion": 0.015873015873015872,
+   "new_nllb": 0.03607503607503607,
+   "neg_expert": 0.4,
+   "neg_offtopic": 0.71875
+  },
+  "rr+clf": {
+   "in_bank": 0.010710460549803642,
+   "in_bank_nllb": 0.03213138164941092,
+   "new_sealion": 0.010101010101010102,
+   "new_nllb": 0.03751803751803752,
+   "neg_expert": 0.28,
+   "neg_offtopic": 0.8125
+  },
+  "base_sec+ft_sec+rr": {
+   "in_bank": 0.008568368439842914,
+   "in_bank_nllb": 0.0467690110674759,
+   "new_sealion": 0.030303030303030304,
+   "new_nllb": 0.06637806637806638,
+   "neg_expert": 0.24,
+   "neg_offtopic": 0.65625
+  },
+  "clf+ft_sec+rr": {
+   "in_bank": 0.01035344519814352,
+   "in_bank_nllb": 0.0367725812209925,
+   "new_sealion": 0.023088023088023088,
+   "new_nllb": 0.05339105339105339,
+   "neg_expert": 0.44,
+   "neg_offtopic": 0.75
+  }
+ },
+ "km": {
+  "base_sec": {
+   "in_bank": 0.005355230274901821,
+   "in_bank_nllb": 0.03570153516601214,
+   "new_sealion": 0.005772005772005772,
+   "new_nllb": 0.046176046176046176,
+   "neg_expert": 0.0,
+   "neg_offtopic": 0.125
+  },
+  "ft_sec": {
+   "in_bank": 0.004998214923241699,
+   "in_bank_nllb": 0.03641556586933238,
+   "new_sealion": 0.027417027417027416,
+   "new_nllb": 0.10101010101010101,
+   "neg_expert": 0.24,
+   "neg_offtopic": 0.34375
+  },
+  "ft_item": {
+   "in_bank": 0.005355230274901821,
+   "in_bank_nllb": 0.034630489111031774,
+   "new_sealion": 0.025974025974025976,
+   "new_nllb": 0.10101010101010101,
+   "neg_expert": 0.12,
+   "neg_offtopic": 0.375
+  },
+  "ft_dense": {
+   "in_bank": 0.005712245626561942,
+   "in_bank_nllb": 0.03248839700107105,
+   "new_sealion": 0.030303030303030304,
+   "new_nllb": 0.09812409812409813,
+   "neg_expert": 0.08,
+   "neg_offtopic": 0.34375
+  },
+  "base_dense": {
+   "in_bank": 0.004998214923241699,
+   "in_bank_nllb": 0.03355944305605141,
+   "new_sealion": 0.010101010101010102,
+   "new_nllb": 0.06204906204906205,
+   "neg_expert": 0.08,
+   "neg_offtopic": 0.0625
+  },
+  "rr": {
+   "in_bank": 0.0046411995715815784,
+   "in_bank_nllb": 0.03355944305605141,
+   "new_sealion": 0.004329004329004329,
+   "new_nllb": 0.04329004329004329,
+   "neg_expert": 0.08,
+   "neg_offtopic": 0.25
+  },
+  "clf": {
+   "in_bank": 0.018564798286326314,
+   "in_bank_nllb": 0.01820778293466619,
+   "new_sealion": 0.021645021645021644,
+   "new_nllb": 0.015873015873015872,
+   "neg_expert": 0.32,
+   "neg_offtopic": 0.5625
+  },
+  "base_sec+ft_sec": {
+   "in_bank": 0.0046411995715815784,
+   "in_bank_nllb": 0.034273473759371655,
+   "new_sealion": 0.01875901875901876,
+   "new_nllb": 0.0707070707070707,
+   "neg_expert": 0.08,
+   "neg_offtopic": 0.3125
+  },
+  "base_sec+ft_item": {
+   "in_bank": 0.005355230274901821,
+   "in_bank_nllb": 0.03820064262763299,
+   "new_sealion": 0.01875901875901876,
+   "new_nllb": 0.07936507936507936,
+   "neg_expert": 0.08,
+   "neg_offtopic": 0.3125
+  },
+  "base_sec+ft_dense": {
+   "in_bank": 0.004998214923241699,
+   "in_bank_nllb": 0.034987504462691894,
+   "new_sealion": 0.021645021645021644,
+   "new_nllb": 0.05916305916305916,
+   "neg_expert": 0.08,
+   "neg_offtopic": 0.25
+  },
+  "base_sec+base_dense": {
+   "in_bank": 0.0046411995715815784,
+   "in_bank_nllb": 0.03605855051767226,
+   "new_sealion": 0.007215007215007215,
+   "new_nllb": 0.049062049062049064,
+   "neg_expert": 0.04,
+   "neg_offtopic": 0.09375
+  },
+  "base_sec+rr": {
+   "in_bank": 0.004284184219921457,
+   "in_bank_nllb": 0.03320242770439129,
+   "new_sealion": 0.004329004329004329,
+   "new_nllb": 0.04184704184704185,
+   "neg_expert": 0.04,
+   "neg_offtopic": 0.21875
+  },
+  "base_sec+clf": {
+   "in_bank": 0.007497322384862549,
+   "in_bank_nllb": 0.02034987504462692,
+   "new_sealion": 0.012987012987012988,
+   "new_nllb": 0.03896103896103896,
+   "neg_expert": 0.2,
+   "neg_offtopic": 0.53125
+  },
+  "ft_sec+ft_item": {
+   "in_bank": 0.005355230274901821,
+   "in_bank_nllb": 0.03355944305605141,
+   "new_sealion": 0.030303030303030304,
+   "new_nllb": 0.09956709956709957,
+   "neg_expert": 0.24,
+   "neg_offtopic": 0.34375
+  },
+  "ft_sec+ft_dense": {
+   "in_bank": 0.004998214923241699,
+   "in_bank_nllb": 0.03284541235273117,
+   "new_sealion": 0.030303030303030304,
+   "new_nllb": 0.09235209235209235,
+   "neg_expert": 0.24,
+   "neg_offtopic": 0.34375
+  },
+  "ft_sec+base_dense": {
+   "in_bank": 0.005355230274901821,
+   "in_bank_nllb": 0.03355944305605141,
+   "new_sealion": 0.021645021645021644,
+   "new_nllb": 0.07503607503607504,
+   "neg_expert": 0.08,
+   "neg_offtopic": 0.28125
+  },
+  "ft_sec+rr": {
+   "in_bank": 0.004998214923241699,
+   "in_bank_nllb": 0.03141735094609068,
+   "new_sealion": 0.01875901875901876,
+   "new_nllb": 0.07503607503607504,
+   "neg_expert": 0.12,
+   "neg_offtopic": 0.34375
+  },
+  "ft_sec+clf": {
+   "in_bank": 0.009282399143163157,
+   "in_bank_nllb": 0.018921813637986434,
+   "new_sealion": 0.017316017316017316,
+   "new_nllb": 0.049062049062049064,
+   "neg_expert": 0.28,
+   "neg_offtopic": 0.53125
+  },
+  "ft_item+ft_dense": {
+   "in_bank": 0.005712245626561942,
+   "in_bank_nllb": 0.0317743662977508,
+   "new_sealion": 0.02886002886002886,
+   "new_nllb": 0.09812409812409813,
+   "neg_expert": 0.12,
+   "neg_offtopic": 0.34375
+  },
+  "ft_item+base_dense": {
+   "in_bank": 0.006069260978222063,
+   "in_bank_nllb": 0.03748661192431275,
+   "new_sealion": 0.021645021645021644,
+   "new_nllb": 0.08658008658008658,
+   "neg_expert": 0.08,
+   "neg_offtopic": 0.3125
+  },
+  "ft_item+rr": {
+   "in_bank": 0.005355230274901821,
+   "in_bank_nllb": 0.03355944305605141,
+   "new_sealion": 0.017316017316017316,
+   "new_nllb": 0.0735930735930736,
+   "neg_expert": 0.12,
+   "neg_offtopic": 0.34375
+  },
+  "ft_item+clf": {
+   "in_bank": 0.009639414494823277,
+   "in_bank_nllb": 0.01820778293466619,
+   "new_sealion": 0.017316017316017316,
+   "new_nllb": 0.05339105339105339,
+   "neg_expert": 0.24,
+   "neg_offtopic": 0.53125
+  },
+  "ft_dense+base_dense": {
+   "in_bank": 0.005355230274901821,
+   "in_bank_nllb": 0.03320242770439129,
+   "new_sealion": 0.024531024531024532,
+   "new_nllb": 0.06637806637806638,
+   "neg_expert": 0.08,
+   "neg_offtopic": 0.21875
+  },
+  "ft_dense+rr": {
+   "in_bank": 0.0046411995715815784,
+   "in_bank_nllb": 0.029632274187790075,
+   "new_sealion": 0.021645021645021644,
+   "new_nllb": 0.06349206349206349,
+   "neg_expert": 0.12,
+   "neg_offtopic": 0.3125
+  },
+  "ft_dense+clf": {
+   "in_bank": 0.008211353088182792,
+   "in_bank_nllb": 0.016422706176365584,
+   "new_sealion": 0.01443001443001443,
+   "new_nllb": 0.049062049062049064,
+   "neg_expert": 0.28,
+   "neg_offtopic": 0.53125
+  },
+  "base_dense+rr": {
+   "in_bank": 0.003570153516601214,
+   "in_bank_nllb": 0.03141735094609068,
+   "new_sealion": 0.007215007215007215,
+   "new_nllb": 0.046176046176046176,
+   "neg_expert": 0.04,
+   "neg_offtopic": 0.21875
+  },
+  "base_dense+clf": {
+   "in_bank": 0.008568368439842914,
+   "in_bank_nllb": 0.019992859692966797,
+   "new_sealion": 0.01443001443001443,
+   "new_nllb": 0.03896103896103896,
+   "neg_expert": 0.2,
+   "neg_offtopic": 0.5
+  },
+  "rr+clf": {
+   "in_bank": 0.008568368439842914,
+   "in_bank_nllb": 0.01570867547304534,
+   "new_sealion": 0.01443001443001443,
+   "new_nllb": 0.01875901875901876,
+   "neg_expert": 0.2,
+   "neg_offtopic": 0.53125
+  },
+  "base_sec+ft_sec+rr": {
+   "in_bank": 0.004284184219921457,
+   "in_bank_nllb": 0.03284541235273117,
+   "new_sealion": 0.01443001443001443,
+   "new_nllb": 0.05483405483405483,
+   "neg_expert": 0.12,
+   "neg_offtopic": 0.3125
+  },
+  "clf+ft_sec+rr": {
+   "in_bank": 0.007497322384862549,
+   "in_bank_nllb": 0.019635844341306677,
+   "new_sealion": 0.010101010101010102,
+   "new_nllb": 0.03896103896103896,
+   "neg_expert": 0.24,
+   "neg_offtopic": 0.4375
+  }
+ },
+ "lo": {
+  "base_sec": {
+   "in_bank": 0.009282399143163157,
+   "in_bank_nllb": 0.03641556586933238,
+   "new_sealion": 0.01443001443001443,
+   "new_nllb": 0.027417027417027416,
+   "neg_expert": 0.0,
+   "neg_offtopic": 0.28125
+  },
+  "ft_sec": {
+   "in_bank": 0.009282399143163157,
+   "in_bank_nllb": 0.04212781149589433,
+   "new_sealion": 0.04329004329004329,
+   "new_nllb": 0.07936507936507936,
+   "neg_expert": 0.32,
+   "neg_offtopic": 0.625
+  },
+  "ft_item": {
+   "in_bank": 0.006069260978222063,
+   "in_bank_nllb": 0.047483041770796146,
+   "new_sealion": 0.050505050505050504,
+   "new_nllb": 0.09668109668109669,
+   "neg_expert": 0.2,
+   "neg_offtopic": 0.5
+  },
+  "ft_dense": {
+   "in_bank": 0.00785433773652267,
+   "in_bank_nllb": 0.03784362727597287,
+   "new_sealion": 0.05194805194805195,
+   "new_nllb": 0.1038961038961039,
+   "neg_expert": 0.2,
+   "neg_offtopic": 0.53125
+  },
+  "base_dense": {
+   "in_bank": 0.008211353088182792,
+   "in_bank_nllb": 0.04248482684755445,
+   "new_sealion": 0.025974025974025976,
+   "new_nllb": 0.05627705627705628,
+   "neg_expert": 0.12,
+   "neg_offtopic": 0.28125
+  },
+  "rr": {
+   "in_bank": 0.008925383791503035,
+   "in_bank_nllb": 0.03784362727597287,
+   "new_sealion": 0.017316017316017316,
+   "new_nllb": 0.025974025974025976,
+   "neg_expert": 0.0,
+   "neg_offtopic": 0.46875
+  },
+  "clf": {
+   "in_bank": 0.021063905747947163,
+   "in_bank_nllb": 0.02534808996786862,
+   "new_sealion": 0.01875901875901876,
+   "new_nllb": 0.012987012987012988,
+   "neg_expert": 0.36,
+   "neg_offtopic": 0.6875
+  },
+  "base_sec+ft_sec": {
+   "in_bank": 0.007497322384862549,
+   "in_bank_nllb": 0.043198857550874686,
+   "new_sealion": 0.031746031746031744,
+   "new_nllb": 0.06637806637806638,
+   "neg_expert": 0.2,
+   "neg_offtopic": 0.53125
+  },
+  "base_sec+ft_item": {
+   "in_bank": 0.006783291681542306,
+   "in_bank_nllb": 0.04391288825419493,
+   "new_sealion": 0.03896103896103896,
+   "new_nllb": 0.06637806637806638,
+   "neg_expert": 0.12,
+   "neg_offtopic": 0.4375
+  },
+  "base_sec+ft_dense": {
+   "in_bank": 0.00785433773652267,
+   "in_bank_nllb": 0.039985719385933594,
+   "new_sealion": 0.03318903318903319,
+   "new_nllb": 0.06060606060606061,
+   "neg_expert": 0.12,
+   "neg_offtopic": 0.40625
+  },
+  "base_sec+base_dense": {
+   "in_bank": 0.009639414494823277,
+   "in_bank_nllb": 0.043555872902534806,
+   "new_sealion": 0.020202020202020204,
+   "new_nllb": 0.047619047619047616,
+   "neg_expert": 0.04,
+   "neg_offtopic": 0.25
+  },
+  "base_sec+rr": {
+   "in_bank": 0.008211353088182792,
+   "in_bank_nllb": 0.039628704034273474,
+   "new_sealion": 0.01443001443001443,
+   "new_nllb": 0.03318903318903319,
+   "neg_expert": 0.0,
+   "neg_offtopic": 0.46875
+  },
+  "base_sec+clf": {
+   "in_bank": 0.011067475901463763,
+   "in_bank_nllb": 0.03355944305605141,
+   "new_sealion": 0.015873015873015872,
+   "new_nllb": 0.021645021645021644,
+   "neg_expert": 0.2,
+   "neg_offtopic": 0.65625
+  },
+  "ft_sec+ft_item": {
+   "in_bank": 0.008925383791503035,
+   "in_bank_nllb": 0.04569796501249554,
+   "new_sealion": 0.05339105339105339,
+   "new_nllb": 0.09379509379509379,
+   "neg_expert": 0.32,
+   "neg_offtopic": 0.5625
+  },
+  "ft_sec+ft_dense": {
+   "in_bank": 0.008568368439842914,
+   "in_bank_nllb": 0.0467690110674759,
+   "new_sealion": 0.05772005772005772,
+   "new_nllb": 0.09812409812409813,
+   "neg_expert": 0.36,
+   "neg_offtopic": 0.5625
+  },
+  "ft_sec+base_dense": {
+   "in_bank": 0.006426276329882185,
+   "in_bank_nllb": 0.04462691895751517,
+   "new_sealion": 0.03751803751803752,
+   "new_nllb": 0.07792207792207792,
+   "neg_expert": 0.2,
+   "neg_offtopic": 0.53125
+  },
+  "ft_sec+rr": {
+   "in_bank": 0.006426276329882185,
+   "in_bank_nllb": 0.039271688682613354,
+   "new_sealion": 0.02886002886002886,
+   "new_nllb": 0.05772005772005772,
+   "neg_expert": 0.2,
+   "neg_offtopic": 0.5625
+  },
+  "ft_sec+clf": {
+   "in_bank": 0.009996429846483398,
+   "in_bank_nllb": 0.035344519814352014,
+   "new_sealion": 0.031746031746031744,
+   "new_nllb": 0.05194805194805195,
+   "neg_expert": 0.36,
+   "neg_offtopic": 0.75
+  },
+  "ft_item+ft_dense": {
+   "in_bank": 0.006426276329882185,
+   "in_bank_nllb": 0.043555872902534806,
+   "new_sealion": 0.05772005772005772,
+   "new_nllb": 0.09956709956709957,
+   "neg_expert": 0.2,
+   "neg_offtopic": 0.46875
+  },
+  "ft_item+base_dense": {
+   "in_bank": 0.005712245626561942,
+   "in_bank_nllb": 0.04534094966083541,
+   "new_sealion": 0.044733044733044736,
+   "new_nllb": 0.08080808080808081,
+   "neg_expert": 0.12,
+   "neg_offtopic": 0.4375
+  },
+  "ft_item+rr": {
+   "in_bank": 0.006069260978222063,
+   "in_bank_nllb": 0.04069975008925384,
+   "new_sealion": 0.04040404040404041,
+   "new_nllb": 0.06349206349206349,
+   "neg_expert": 0.12,
+   "neg_offtopic": 0.53125
+  },
+  "ft_item+clf": {
+   "in_bank": 0.009639414494823277,
+   "in_bank_nllb": 0.03570153516601214,
+   "new_sealion": 0.04040404040404041,
+   "new_nllb": 0.05194805194805195,
+   "neg_expert": 0.32,
+   "neg_offtopic": 0.75
+  },
+  "ft_dense+base_dense": {
+   "in_bank": 0.006783291681542306,
+   "in_bank_nllb": 0.04605498036415566,
+   "new_sealion": 0.04184704184704185,
+   "new_nllb": 0.07647907647907648,
+   "neg_expert": 0.12,
+   "neg_offtopic": 0.4375
+  },
+  "ft_dense+rr": {
+   "in_bank": 0.006783291681542306,
+   "in_bank_nllb": 0.03641556586933238,
+   "new_sealion": 0.03463203463203463,
+   "new_nllb": 0.05483405483405483,
+   "neg_expert": 0.12,
+   "neg_offtopic": 0.53125
+  },
+  "ft_dense+clf": {
+   "in_bank": 0.01035344519814352,
+   "in_bank_nllb": 0.03070332024277044,
+   "new_sealion": 0.03318903318903319,
+   "new_nllb": 0.044733044733044736,
+   "neg_expert": 0.32,
+   "neg_offtopic": 0.75
+  },
+  "base_dense+rr": {
+   "in_bank": 0.007497322384862549,
+   "in_bank_nllb": 0.0417707961442342,
+   "new_sealion": 0.017316017316017316,
+   "new_nllb": 0.046176046176046176,
+   "neg_expert": 0.0,
+   "neg_offtopic": 0.4375
+  },
+  "base_dense+clf": {
+   "in_bank": 0.01035344519814352,
+   "in_bank_nllb": 0.03355944305605141,
+   "new_sealion": 0.020202020202020204,
+   "new_nllb": 0.031746031746031744,
+   "neg_expert": 0.2,
+   "neg_offtopic": 0.625
+  },
+  "rr+clf": {
+   "in_bank": 0.009639414494823277,
+   "in_bank_nllb": 0.028561228132809712,
+   "new_sealion": 0.012987012987012988,
+   "new_nllb": 0.017316017316017316,
+   "neg_expert": 0.2,
+   "neg_offtopic": 0.6875
+  },
+  "base_sec+ft_sec+rr": {
+   "in_bank": 0.006069260978222063,
+   "in_bank_nllb": 0.0417707961442342,
+   "new_sealion": 0.025974025974025976,
+   "new_nllb": 0.049062049062049064,
+   "neg_expert": 0.16,
+   "neg_offtopic": 0.53125
+  },
+  "clf+ft_sec+rr": {
+   "in_bank": 0.008568368439842914,
+   "in_bank_nllb": 0.034630489111031774,
+   "new_sealion": 0.023088023088023088,
+   "new_nllb": 0.03896103896103896,
+   "neg_expert": 0.28,
+   "neg_offtopic": 0.75
+  }
+ },
+ "vi": {
+  "base_sec": {
+   "in_bank": 0.008925383791503035,
+   "in_bank_nllb": 0.039628704034273474,
+   "new_sealion": 0.011544011544011544,
+   "new_nllb": 0.030303030303030304,
+   "neg_expert": 0.0,
+   "neg_offtopic": 0.375
+  },
+  "ft_sec": {
+   "in_bank": 0.011067475901463763,
+   "in_bank_nllb": 0.04069975008925384,
+   "new_sealion": 0.049062049062049064,
+   "new_nllb": 0.09956709956709957,
+   "neg_expert": 0.4,
+   "neg_offtopic": 0.6875
+  },
+  "ft_item": {
+   "in_bank": 0.01035344519814352,
+   "in_bank_nllb": 0.03712959657265263,
+   "new_sealion": 0.050505050505050504,
+   "new_nllb": 0.09956709956709957,
+   "neg_expert": 0.36,
+   "neg_offtopic": 0.65625
+  },
+  "ft_dense": {
+   "in_bank": 0.011067475901463763,
+   "in_bank_nllb": 0.03748661192431275,
+   "new_sealion": 0.06493506493506493,
+   "new_nllb": 0.10966810966810966,
+   "neg_expert": 0.36,
+   "neg_offtopic": 0.625
+  },
+  "base_dense": {
+   "in_bank": 0.007140307033202428,
+   "in_bank_nllb": 0.0467690110674759,
+   "new_sealion": 0.012987012987012988,
+   "new_nllb": 0.06204906204906205,
+   "neg_expert": 0.08,
+   "neg_offtopic": 0.40625
+  },
+  "rr": {
+   "in_bank": 0.006069260978222063,
+   "in_bank_nllb": 0.03605855051767226,
+   "new_sealion": 0.011544011544011544,
+   "new_nllb": 0.04329004329004329,
+   "neg_expert": 0.12,
+   "neg_offtopic": 0.625
+  },
+  "clf": {
+   "in_bank": 0.016779721528025704,
+   "in_bank_nllb": 0.017493752231345947,
+   "new_sealion": 0.023088023088023088,
+   "new_nllb": 0.021645021645021644,
+   "neg_expert": 0.36,
+   "neg_offtopic": 0.5625
+  },
+  "base_sec+ft_sec": {
+   "in_bank": 0.009639414494823277,
+   "in_bank_nllb": 0.04212781149589433,
+   "new_sealion": 0.030303030303030304,
+   "new_nllb": 0.07503607503607504,
+   "neg_expert": 0.28,
+   "neg_offtopic": 0.625
+  },
+  "base_sec+ft_item": {
+   "in_bank": 0.009282399143163157,
+   "in_bank_nllb": 0.043198857550874686,
+   "new_sealion": 0.03607503607503607,
+   "new_nllb": 0.0836940836940837,
+   "neg_expert": 0.2,
+   "neg_offtopic": 0.59375
+  },
+  "base_sec+ft_dense": {
+   "in_bank": 0.01035344519814352,
+   "in_bank_nllb": 0.04141378079257408,
+   "new_sealion": 0.04184704184704185,
+   "new_nllb": 0.08513708513708514,
+   "neg_expert": 0.24,
+   "neg_offtopic": 0.5
+  },
+  "base_sec+base_dense": {
+   "in_bank": 0.008211353088182792,
+   "in_bank_nllb": 0.04248482684755445,
+   "new_sealion": 0.010101010101010102,
+   "new_nllb": 0.044733044733044736,
+   "neg_expert": 0.0,
+   "neg_offtopic": 0.375
+  },
+  "base_sec+rr": {
+   "in_bank": 0.008568368439842914,
+   "in_bank_nllb": 0.039628704034273474,
+   "new_sealion": 0.012987012987012988,
+   "new_nllb": 0.046176046176046176,
+   "neg_expert": 0.08,
+   "neg_offtopic": 0.59375
+  },
+  "base_sec+clf": {
+   "in_bank": 0.013209568011424491,
+   "in_bank_nllb": 0.03355944305605141,
+   "new_sealion": 0.017316017316017316,
+   "new_nllb": 0.031746031746031744,
+   "neg_expert": 0.28,
+   "neg_offtopic": 0.625
+  },
+  "ft_sec+ft_item": {
+   "in_bank": 0.01035344519814352,
+   "in_bank_nllb": 0.039271688682613354,
+   "new_sealion": 0.050505050505050504,
+   "new_nllb": 0.10101010101010101,
+   "neg_expert": 0.36,
+   "neg_offtopic": 0.65625
+  },
+  "ft_sec+ft_dense": {
+   "in_bank": 0.009996429846483398,
+   "in_bank_nllb": 0.0367725812209925,
+   "new_sealion": 0.05194805194805195,
+   "new_nllb": 0.09090909090909091,
+   "neg_expert": 0.36,
+   "neg_offtopic": 0.65625
+  },
+  "ft_sec+base_dense": {
+   "in_bank": 0.009639414494823277,
+   "in_bank_nllb": 0.047483041770796146,
+   "new_sealion": 0.031746031746031744,
+   "new_nllb": 0.08225108225108226,
+   "neg_expert": 0.28,
+   "neg_offtopic": 0.625
+  },
+  "ft_sec+rr": {
+   "in_bank": 0.009639414494823277,
+   "in_bank_nllb": 0.04212781149589433,
+   "new_sealion": 0.02886002886002886,
+   "new_nllb": 0.08080808080808081,
+   "neg_expert": 0.36,
+   "neg_offtopic": 0.71875
+  },
+  "ft_sec+clf": {
+   "in_bank": 0.01570867547304534,
+   "in_bank_nllb": 0.034987504462691894,
+   "new_sealion": 0.03607503607503607,
+   "new_nllb": 0.0707070707070707,
+   "neg_expert": 0.48,
+   "neg_offtopic": 0.75
+  },
+  "ft_item+ft_dense": {
+   "in_bank": 0.009639414494823277,
+   "in_bank_nllb": 0.03641556586933238,
+   "new_sealion": 0.050505050505050504,
+   "new_nllb": 0.10533910533910534,
+   "neg_expert": 0.32,
+   "neg_offtopic": 0.65625
+  },
+  "ft_item+base_dense": {
+   "in_bank": 0.009639414494823277,
+   "in_bank_nllb": 0.048197072474116386,
+   "new_sealion": 0.03751803751803752,
+   "new_nllb": 0.09235209235209235,
+   "neg_expert": 0.2,
+   "neg_offtopic": 0.59375
+  },
+  "ft_item+rr": {
+   "in_bank": 0.009996429846483398,
+   "in_bank_nllb": 0.043198857550874686,
+   "new_sealion": 0.03463203463203463,
+   "new_nllb": 0.08946608946608947,
+   "neg_expert": 0.28,
+   "neg_offtopic": 0.6875
+  },
+  "ft_item+clf": {
+   "in_bank": 0.013566583363084613,
+   "in_bank_nllb": 0.03355944305605141,
+   "new_sealion": 0.03463203463203463,
+   "new_nllb": 0.07215007215007214,
+   "neg_expert": 0.4,
+   "neg_offtopic": 0.75
+  },
+  "ft_dense+base_dense": {
+   "in_bank": 0.009639414494823277,
+   "in_bank_nllb": 0.04498393430917529,
+   "new_sealion": 0.04184704184704185,
+   "new_nllb": 0.09090909090909091,
+   "neg_expert": 0.24,
+   "neg_offtopic": 0.53125
+  },
+  "ft_dense+rr": {
+   "in_bank": 0.01035344519814352,
+   "in_bank_nllb": 0.04105676544091396,
+   "new_sealion": 0.03896103896103896,
+   "new_nllb": 0.09090909090909091,
+   "neg_expert": 0.32,
+   "neg_offtopic": 0.65625
+  },
+  "ft_dense+clf": {
+   "in_bank": 0.01606569082470546,
+   "in_bank_nllb": 0.03284541235273117,
+   "new_sealion": 0.046176046176046176,
+   "new_nllb": 0.07936507936507936,
+   "neg_expert": 0.48,
+   "neg_offtopic": 0.71875
+  },
+  "base_dense+rr": {
+   "in_bank": 0.008211353088182792,
+   "in_bank_nllb": 0.04462691895751517,
+   "new_sealion": 0.01443001443001443,
+   "new_nllb": 0.05483405483405483,
+   "neg_expert": 0.08,
+   "neg_offtopic": 0.59375
+  },
+  "base_dense+clf": {
+   "in_bank": 0.013923598714744734,
+   "in_bank_nllb": 0.039628704034273474,
+   "new_sealion": 0.020202020202020204,
+   "new_nllb": 0.046176046176046176,
+   "neg_expert": 0.28,
+   "neg_offtopic": 0.625
+  },
+  "rr+clf": {
+   "in_bank": 0.012495537308104248,
+   "in_bank_nllb": 0.03034630489111032,
+   "new_sealion": 0.01875901875901876,
+   "new_nllb": 0.03751803751803752,
+   "neg_expert": 0.32,
+   "neg_offtopic": 0.75
+  },
+  "base_sec+ft_sec+rr": {
+   "in_bank": 0.008925383791503035,
+   "in_bank_nllb": 0.0417707961442342,
+   "new_sealion": 0.02886002886002886,
+   "new_nllb": 0.06926406926406926,
+   "neg_expert": 0.2,
+   "neg_offtopic": 0.65625
+  },
+  "clf+ft_sec+rr": {
+   "in_bank": 0.012495537308104248,
+   "in_bank_nllb": 0.03712959657265263,
+   "new_sealion": 0.030303030303030304,
+   "new_nllb": 0.0707070707070707,
+   "neg_expert": 0.4,
+   "neg_offtopic": 0.78125
+  }
+ }
+}

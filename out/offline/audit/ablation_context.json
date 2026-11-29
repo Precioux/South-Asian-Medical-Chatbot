@@ -1,0 +1,97 @@
+{
+ "km|A": {
+  "n": 150,
+  "fails": {
+   "units": 4,
+   "added_content": 9,
+   "numbers": 7,
+   "script": 1,
+   "drugs": 1
+  },
+  "mean_len_ratio": 1.3226864732361976
+ },
+ "km|B": {
+  "n": 150,
+  "fails": {
+   "added_content": 5,
+   "script": 1,
+   "drugs": 5,
+   "numbers": 4,
+   "units": 2
+  },
+  "mean_len_ratio": 1.2895536913820136
+ },
+ "km|C": {
+  "n": 150,
+  "fails": {
+   "added_content": 4,
+   "script": 1,
+   "units": 4,
+   "drugs": 4,
+   "numbers": 4
+  },
+  "mean_len_ratio": 1.2542617256597655
+ },
+ "lo|A": {
+  "n": 150,
+  "fails": {
+   "added_content": 6,
+   "script": 3,
+   "units": 3,
+   "numbers": 3,
+   "drugs": 1
+  },
+  "mean_len_ratio": 1.1859938045927996
+ },
+ "lo|B": {
+  "n": 150,
+  "fails": {
+   "script": 3,
+   "units": 4,
+   "drugs": 2,
+   "added_content": 3,
+   "numbers": 4,
+   "loop": 1,
+   "cut_off": 1
+  },
+  "mean_len_ratio": 1.1683973649793002
+ },
+ "lo|C": {
+  "n": 150,
+  "fails": {
+   "drugs": 4,
+   "added_content": 4,
+   "script": 3,
+   "units": 4,
+   "numbers": 3
+  },
+  "mean_len_ratio": 1.1286664703248275
+ },
+ "vi|A": {
+  "n": 150,
+  "fails": {
+   "added_content": 5,
+   "script": 5,
+   "numbers": 6
+  },
+  "mean_len_ratio": 1.1861895452037996
+ },
+ "vi|B": {
+  "n": 150,
+  "fails": {
+   "added_content": 3,
+   "script": 4,
+   "numbers": 6
+  },
+  "mean_len_ratio": 1.1378231274810153
+ },
+ "vi|C": {
+  "n": 150,
+  "fails": {
+   "added_content": 3,
+   "script": 4,
+   "numbers": 6
+  },
+  "mean_len_ratio": 1.1216252147101453
+ }
+}
