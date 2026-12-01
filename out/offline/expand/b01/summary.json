@@ -1,0 +1,40 @@
+{
+ "batch": 1,
+ "chunks": 500,
+ "generated": 1245,
+ "accepted": 592,
+ "rewritten": 21,
+ "drops": {
+  "gen_evidence": 203,
+  "gen_meta_answer": 7,
+  "gen_meta_question": 12,
+  "gen_answer_number": 35,
+  "gen_repeats_listed": 36,
+  "judge_not_supported": 39,
+  "judge_not_useful": 2,
+  "judge_not_self_contained": 2,
+  "duplicate_of_pool": 66,
+  "confusable_pick_failed": 17,
+  "confusable_noop": 5,
+  "confusable_number_leak": 1,
+  "inconsistent_yes_no": 0,
+  "translate_km": 21,
+  "meaning_km": 131,
+  "translate_lo": 3,
+  "meaning_lo": 45,
+  "translate_vi": 1,
+  "meaning_vi": 27
+ },
+ "pool_after": 7874,
+ "types": {
+  "overview": 64,
+  "dosing": 35,
+  "scenario": 83,
+  "management": 35,
+  "next_step": 50,
+  "definition": 177,
+  "threshold": 44,
+  "diagnosis": 30,
+  "red_flag": 74
+ }
+}

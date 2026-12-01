@@ -11,6 +11,7 @@ env:
   docling_pythonpath:      # PYTHONPATH with docling installed (jobs/run_docling.sh)
   mmore_pythonpath:        # PYTHONPATH with mmore installed (jobs/run_mmore.sh)
   offline_python: /scratch/__USERNAME__/miniconda3/envs/medbot/bin/python   # vLLM env for offline/ (translation, Q&A)
+  emb_python: /scratch/__USERNAME__/miniconda3/envs/emb/bin/python        # sentence-transformers env for offline/ search + BGE-M3 checks
   # GPU jobs (runai)
   submit_script:           # login-node wrapper, called as: <submit_script> <node-pool> <job> "<script + args>" <gpus> <cpus>
   container_project_dir:   # this repo as seen inside the container (absolute)

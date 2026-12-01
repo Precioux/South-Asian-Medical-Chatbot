@@ -1,0 +1,479 @@
+{
+ "s46_infectious_endocarditis_0009_b01q01": {
+  "accepted": false,
+  "why": "pick_failed",
+  "question": "For infective endocarditis, what phase I IgG antibody titre is needed with a single positive blood culture for Coxiella burnetii?",
+  "paraphrases": [
+   "IE Coxiella burnetii single culture titre?",
+   "What IgG phase I antibody level suggests infective endocarditis with one positive Coxiella burnetii culture?"
+  ]
+ },
+ "s46_infectious_endocarditis_0009_b01q02": {
+  "accepted": true,
+  "why": null,
+  "question": "If blood cultures are continuously positive, how many positive samples drawn at different times are needed to suggest infective endocarditis?",
+  "paraphrases": [
+   "Continuous +ve cultures - how many for IE?",
+   "What number of continuously positive blood cultures suggests infective endocarditis?"
+  ]
+ },
+ "s46_infectious_endocarditis_0019_b01q00": {
+  "accepted": true,
+  "why": null,
+  "question": "Infective endocarditis: what is the IV amoxicillin dose?",
+  "paraphrases": [
+   "amoxicillin dose IE?",
+   "What is the intravenous amoxicillin dose for infective endocarditis?"
+  ]
+ },
+ "s29_acute_coronary_syndrome_acs_non_st_eleva_0007_b01q00": {
+  "accepted": false,
+  "why": "pick_failed",
+  "question": "What does NSTEMI stand for in the context of Acute Coronary Syndrome?",
+  "paraphrases": [
+   "NSTEMI meaning ACS?",
+   "Define NSTEMI in ACS."
+  ]
+ },
+ "s46_infectious_endocarditis_0050_b01q01": {
+  "accepted": true,
+  "why": null,
+  "question": "What is the total daily dose and dosing schedule for cloxacillin in adults being treated for infective endocarditis caused by methicillin-resistant staphylococci?",
+  "paraphrases": [
+   "cloxacillin dose IE adult schedule?",
+   "What is the total daily dose and how often should cloxacillin be given to an adult with infective endocarditis caused by methicillin-resistant staphylococci?"
+  ]
+ },
+ "s46_infectious_endocarditis_0050_b01q02": {
+  "accepted": true,
+  "why": null,
+  "question": "What is the total daily dose and dosing schedule for ceftaroline in adults being treated for infective endocarditis caused by methicillin-resistant staphylococci?",
+  "paraphrases": [
+   "ceftaroline dose IE adult?",
+   "What is the ceftaroline dosing schedule and total daily dose for an adult with infective endocarditis due to methicillin-resistant staphylococci?"
+  ]
+ },
+ "s45_infectious_endocarditis_0041_b01q01": {
+  "accepted": true,
+  "why": null,
+  "question": "For non-HLAR Enterococcus native valve endocarditis, how long is ampicillin or amoxicillin combined with gentamicin recommended?",
+  "paraphrases": [
+   "Non-HLAR Enterococcus IE: ampicillin/gentamicin duration?",
+   "How long should treatment with ampicillin or amoxicillin plus gentamicin last for non-HLAR Enterococcus native valve endocarditis?"
+  ]
+ },
+ "s45_infectious_endocarditis_0046_b01q00": {
+  "accepted": true,
+  "why": null,
+  "question": "Infective endocarditis: what is the total daily intravenous dose of ampicillin for adults?",
+  "paraphrases": [
+   "Ampicillin dose IE?",
+   "What is the daily IV ampicillin dose in infective endocarditis?"
+  ]
+ },
+ "s46_infectious_endocarditis_0023_b01q00": {
+  "accepted": false,
+  "why": "noop",
+  "question": "For infective endocarditis caused by methicillin-susceptible staphylococci, what antibiotics are recommended?",
+  "paraphrases": [
+   "cloxacillin or cefazolin IE adult?",
+   "What antibiotics should be used for methicillin-susceptible staphylococcal infective endocarditis?"
+  ]
+ },
+ "s49_management_of_cardiovascular_diseases_du_0040_b01q00": {
+  "accepted": false,
+  "why": "pick_failed",
+  "question": "In a pregnant woman with a bicuspid aortic valve, what aortic diameter should prompt advising against pregnancy?",
+  "paraphrases": [
+   "Bicuspid valve, aorta size, pregnancy advice?",
+   "What aortic diameter in a pregnant woman with a bicuspid aortic valve should lead to discussion about pregnancy risks?"
+  ]
+ },
+ "s14_cardiopulmonary_arrest_basic_and_advance_0007_b01q01": {
+  "accepted": true,
+  "why": null,
+  "question": "What is the purpose of this diagram in basic life support?",
+  "paraphrases": [
+   "BLS diagram: what for?",
+   "What does this picture show for BLS?"
+  ]
+ },
+ "s45_infectious_endocarditis_0042_b01q01": {
+  "accepted": false,
+  "why": "pick_failed",
+  "question": "What is the total daily intravenous dose and schedule of ampicillin for an adult with infective endocarditis?",
+  "paraphrases": [
+   "Ampicillin dose IE?",
+   "How much ampicillin daily, divided doses, for infective endocarditis?"
+  ]
+ },
+ "s31_emergency_tachy_arrhythmia_0039_b01q00": {
+  "accepted": true,
+  "why": null,
+  "question": "What is considered a normal QRS complex duration in tachy-arrhythmia?",
+  "paraphrases": [
+   "Normal QRS duration tachy?",
+   "What QRS duration is normal in tachy-arrhythmia?"
+  ]
+ },
+ "s37_aortic_regurgitation_ar_0014_b01q00": {
+  "accepted": true,
+  "why": null,
+  "question": "What does 'Unconfirmed' mean on an ECG report for aortic regurgitation?",
+  "paraphrases": [
+   "ECG 'Unconfirmed' AR?",
+   "If an ECG is labelled 'Unconfirmed' in a patient with aortic regurgitation, what does that indicate?"
+  ]
+ },
+ "s26_snake_bites_0004_b01q00": {
+  "accepted": true,
+  "why": null,
+  "question": "What are the common names for Naja kaouthia snakes?",
+  "paraphrases": [
+   "Naja kaouthia names?",
+   "What are the common names of the Naja kaouthia?"
+  ]
+ },
+ "s26_snake_bites_0004_b01q02": {
+  "accepted": true,
+  "why": null,
+  "question": "What is the common name for Bungarus candidus in Cambodia?",
+  "paraphrases": [
+   "Banded krait name?",
+   "What is Bungarus candidus commonly called in Cambodia?"
+  ]
+ },
+ "s26_snake_bites_0004_b01q03": {
+  "accepted": true,
+  "why": null,
+  "question": "What is the common name for Bungarus flaviceps in snake bites?",
+  "paraphrases": [
+   "Bungarus flaviceps name (snake bite)?",
+   "What is Bungarus flaviceps usually called when someone is bitten by a snake?"
+  ]
+ },
+ "s48_constrictive_pericarditis_0016_b01q01": {
+  "accepted": false,
+  "why": "pick_failed",
+  "question": "If you suspect constrictive pericarditis, what is the first step in the diagnostic process?",
+  "paraphrases": [
+   "constrictive pericarditis - first step in diagnosis?",
+   "What is the initial step to take when you suspect constrictive pericarditis and need to diagnose it?"
+  ]
+ },
+ "s30_chronic_coronary_syndrome_0018_b01q00": {
+  "accepted": true,
+  "why": null,
+  "question": "What are the goals of treatment for chronic coronary syndrome regarding risk reduction and lifestyle?",
+  "paraphrases": [
+   "CCS treatment: risk & lifestyle?",
+   "What is the aim of CCS treatment for long-term health?"
+  ]
+ },
+ "s29_acute_coronary_syndrome_acs_non_st_eleva_0011_b01q00": {
+  "accepted": true,
+  "why": null,
+  "question": "What ECG pattern suggests atrial fibrillation with ventricular rate control in NSTEMI?",
+  "paraphrases": [
+   "NSTEMI - AFib ECG?",
+   "What ECG findings are seen with atrial fibrillation with ventricular rate control in the context of NSTEMI?"
+  ]
+ },
+ "s29_acute_coronary_syndrome_acs_non_st_eleva_0011_b01q01": {
+  "accepted": true,
+  "why": null,
+  "question": "Besides atrial fibrillation with ventricular rate control, what else might an ECG show in NSTEMI?",
+  "paraphrases": [
+   "ECG AFib + what else?",
+   "What other findings on an ECG could suggest atrial fibrillation with ventricular rate control in the context of NSTEMI?"
+  ]
+ },
+ "s20_hyperkalemia_0009_b01q01": {
+  "accepted": false,
+  "why": "pick_failed",
+  "question": "What ECG changes might you see specifically in hypokalemia?",
+  "paraphrases": [
+   "ECG hypokalemia?",
+   "What ECG findings suggest low potassium?"
+  ]
+ },
+ "s29_acute_coronary_syndrome_acs_non_st_eleva_0025_b01q02": {
+  "accepted": false,
+  "why": "pick_failed",
+  "question": "What eGFR cut-off defines intermediate risk in NSTEMI?",
+  "paraphrases": [
+   "NSTEMI intermediate risk eGFR?",
+   "What eGFR value indicates intermediate risk specifically for NSTEMI?"
+  ]
+ },
+ "s48_constrictive_pericarditis_0008_b01q01": {
+  "accepted": false,
+  "why": "pick_failed",
+  "question": "In a patient suspected of having constrictive pericarditis, what is the first step to confirm the diagnosis?",
+  "paraphrases": [
+   "CP diagnosis - first step?",
+   "How do you confirm constrictive pericarditis?"
+  ]
+ },
+ "s46_infectious_endocarditis_0048_b01q00": {
+  "accepted": false,
+  "why": "noop",
+  "question": "What antibiotics are recommended for infective endocarditis caused by methicillin-resistant staphylococci?",
+  "paraphrases": [
+   "Vancomycin + rifampin IE MRSA?",
+   "What is the antibiotic regimen for infective endocarditis due to methicillin-resistant staphylococci?"
+  ]
+ },
+ "s46_infectious_endocarditis_0012_b01q02": {
+  "accepted": false,
+  "why": "pick_failed",
+  "question": "What is the recommended duration of treatment for non-complicated NVE due to oral streptococci and S. gallolyticus?",
+  "paraphrases": [
+   "NVE duration oral strep (duration)?",
+   "How long should treatment last for non-complicated native valve endocarditis caused by oral streptococci and S. gallolyticus?"
+  ]
+ },
+ "s45_infectious_endocarditis_0039_b01q00": {
+  "accepted": true,
+  "why": null,
+  "question": "For native valve endocarditis due to non-HLAR Enterococcus, how long should gentamicin be given with ampicillin or amoxicillin and ceftriaxone?",
+  "paraphrases": [
+   "Gentamicin duration with ampicillin/amox + ceftriaxone, non-HLAR Enterococcus IE?",
+   "How long to give gentamicin alongside ampicillin/amox and ceftriaxone for non-HLAR Enterococcus native valve endocarditis?"
+  ]
+ },
+ "s46_infectious_endocarditis_0013_b01q01": {
+  "accepted": false,
+  "why": "pick_failed",
+  "question": "What are possible causes of bacteremia without valvular vegetation?",
+  "paraphrases": [
+   "bacteremia no vegetation causes?",
+   "What causes bacteremia if there's no valve infection?"
+  ]
+ },
+ "s20_hyperkalemia_0003_b01q02": {
+  "accepted": true,
+  "why": null,
+  "question": "What kidney problems are linked to hyperkalemia in chronic kidney disease?",
+  "paraphrases": [
+   "CKD & high K?",
+   "How does chronic kidney disease relate to hyperkalemia?"
+  ]
+ },
+ "s38_aortic_stenosis_as_0012_b01q01": {
+  "accepted": true,
+  "why": null,
+  "question": "What type of image is shown in the top-left panel for aortic stenosis?",
+  "paraphrases": [
+   "AS top-left image type?",
+   "Can you describe the image in the top-left panel when diagnosing aortic stenosis?"
+  ]
+ },
+ "s46_infectious_endocarditis_0021_b01q01": {
+  "accepted": true,
+  "why": null,
+  "question": "What is the intravenous gentamicin dosage for children with infectious endocarditis?",
+  "paraphrases": [
+   "Gentamicin dose IE child IV?",
+   "What's the gentamicin IV dose for a child with infectious endocarditis?"
+  ]
+ },
+ "s46_infectious_endocarditis_0059_b01q02": {
+  "accepted": false,
+  "why": "noop",
+  "question": "What is the gentamicin dosage for a child with infective endocarditis caused by beta-lactam resistant Enterococcus faecium?",
+  "paraphrases": [
+   "Gentamicin dose child beta-lactam resistant E. faecium IE?",
+   "Paediatric gentamicin dose for beta-lactam resistant E. faecium infective endocarditis?"
+  ]
+ },
+ "s28_acute_coronary_syndrome_st_elevation_myo_0029_b01q00": {
+  "accepted": true,
+  "why": null,
+  "question": "What is important to consider when managing a patient with STEMI and a concurrent medical condition?",
+  "paraphrases": [
+   "STEMI + other illness - what to do?",
+   "How should I approach a patient with both STEMI and another health problem?"
+  ]
+ },
+ "s33_pulmonary_embolism_0008_b01q00": {
+  "accepted": false,
+  "why": "pick_failed",
+  "question": "What symptoms might make you suspect pulmonary embolism in an adult?",
+  "paraphrases": [
+   "PE symptoms adult?",
+   "What signs and symptoms can indicate a possible pulmonary embolism in an adult?"
+  ]
+ },
+ "s01_assessment_the_patients_in_emergency_roo_0014_b01q00": {
+  "accepted": true,
+  "why": null,
+  "question": "What are the five main categories of the initial ABCDE assessment?",
+  "paraphrases": [
+   "ABCDE - what does it cover?",
+   "What five things does ABCDE stand for in initial patient assessment?"
+  ]
+ },
+ "s04_shock_0012_b01q00": {
+  "accepted": false,
+  "why": "noop",
+  "question": "What happens to blood vessels specifically in distributive shock?",
+  "paraphrases": [
+   "distributive shock vessels?",
+   "How do blood vessels change specifically in distributive shock?"
+  ]
+ },
+ "s46_infectious_endocarditis_0016_b01q00": {
+  "accepted": false,
+  "why": "number_leak",
+  "question": "For uncomplicated native valve endocarditis due to oral streptococci or S. gallolyticus with normal kidney function, what antibiotic combination is recommended for a 2-week treatment?",
+  "paraphrases": [
+   "NVE oral strep/S. gallolyticus 2wk tx?",
+   "What is the recommended antibiotic regimen for 2 weeks for uncomplicated native valve endocarditis from oral streptococci or S. gallolyticus if the kidneys are normal?"
+  ]
+ },
+ "s29_acute_coronary_syndrome_acs_non_st_eleva_0012_b01q01": {
+  "accepted": true,
+  "why": null,
+  "question": "What QRS complex duration indicates normal ventricular conduction in NSTEMI?",
+  "paraphrases": [
+   "Normal QRS in NSTEMI?",
+   "What's the upper limit of normal QRS duration for a patient with NSTEMI?"
+  ]
+ },
+ "s31_emergency_tachy_arrhythmia_0016_b01q03": {
+  "accepted": true,
+  "why": null,
+  "question": "What is adenosine used for in suspected supraventricular tachycardia?",
+  "paraphrases": [
+   "adenosine for SVT?",
+   "How is adenosine used in a patient with a fast heart rate?"
+  ]
+ },
+ "s31_emergency_tachy_arrhythmia_0017_b01q02": {
+  "accepted": true,
+  "why": null,
+  "question": "What is a defining characteristic of polymorphic ventricular tachycardia?",
+  "paraphrases": [
+   "Polymorphic VT - what's it include?",
+   "What does polymorphic ventricular tachycardia include?"
+  ]
+ },
+ "s38_aortic_stenosis_as_0018_b01q02": {
+  "accepted": true,
+  "why": null,
+  "question": "If a chest X-ray shows increased opacity in the anterior mediastinum in aortic stenosis, what is the next step?",
+  "paraphrases": [
+   "AS opacity mediastinum next?",
+   "What investigations follow mediastinal opacity on X-ray in aortic stenosis?"
+  ]
+ },
+ "s16_traumatism_in_adult_0014_b01q02": {
+  "accepted": true,
+  "why": null,
+  "question": "What are the goals of initial management in trauma?",
+  "paraphrases": [
+   "Trauma management goals?",
+   "What should we aim for when first treating a trauma patient?"
+  ]
+ },
+ "s20_hyperkalemia_0023_b01q00": {
+  "accepted": true,
+  "why": null,
+  "question": "What potassium level defines severe hyperkalemia?",
+  "paraphrases": [
+   "Severe hyperkalemia K+?",
+   "What potassium level is considered dangerously high in hyperkalemia?"
+  ]
+ },
+ "s32_emergency_bradycardia_0013_b01q00": {
+  "accepted": true,
+  "why": null,
+  "question": "What does the ECG suggest overall in emergency bradycardia?",
+  "paraphrases": [
+   "ECG in bradycardia?",
+   "How to interpret ECG in emergency bradycardia?"
+  ]
+ },
+ "s37_aortic_regurgitation_ar_0003_b01q01": {
+  "accepted": false,
+  "why": "noop",
+  "question": "What are the common causes of aortic regurgitation?",
+  "paraphrases": [
+   "Causes of AR?",
+   "What conditions lead to aortic regurgitation?"
+  ]
+ },
+ "s14_cardiopulmonary_arrest_basic_and_advance_0057_b01q00": {
+  "accepted": true,
+  "why": null,
+  "question": "What is one common cause of cardiac arrest in adults?",
+  "paraphrases": [
+   "Cardiac arrest causes - adult?",
+   "What condition can lead to cardiac arrest in an adult?"
+  ]
+ },
+ "s14_cardiopulmonary_arrest_basic_and_advance_0057_b01q01": {
+  "accepted": false,
+  "why": "pick_failed",
+  "question": "A patient has just had a cardiac arrest and is suspected of having an acute myocardial infarction. What should I do if the 12-lead ECG shows ST-segment elevation?",
+  "paraphrases": [
+   "Cardiac arrest + ST elevation: what's next?",
+   "Post-arrest ECG shows ST elevation - what action is needed?"
+  ]
+ },
+ "s45_infectious_endocarditis_0009_b01q01": {
+  "accepted": false,
+  "why": "pick_failed",
+  "question": "For infective endocarditis diagnosis, what phase I IgG antibody titre is required with a single positive blood culture for Coxiella burnetii?",
+  "paraphrases": [
+   "Coxiella burnetii +ve culture, what IgG titre for IE?",
+   "What phase I IgG level is significant if only one culture is positive for Coxiella burnetii in a patient being evaluated for infective endocarditis?"
+  ]
+ },
+ "s14_cardiopulmonary_arrest_basic_and_advance_0079_b01q02": {
+  "accepted": true,
+  "why": null,
+  "question": "What does atropine treat in a patient with symptomatic bradycardia?",
+  "paraphrases": [
+   "Atropine for slow heart rate?",
+   "When do you give atropine?"
+  ]
+ },
+ "s19_acute_abdominal_syndrome_0021_b01q01": {
+  "accepted": false,
+  "why": "pick_failed",
+  "question": "What imaging is recommended for suspected gynecologic problems in acute abdominal syndrome?",
+  "paraphrases": [
+   "ultrasound gynecology AAS?",
+   "imaging for gynecologic pain in acute abdomen?"
+  ]
+ },
+ "s36_chronic_heart_failure_0035_b01q01": {
+  "accepted": false,
+  "why": "pick_failed",
+  "question": "For a patient with chronic heart failure, sinus rhythm and LBBB, is CRT-P/O an option with a QRS duration of 145ms?",
+  "paraphrases": [
+   "CRT-P/O - HF, LBBB, QRS 145ms?",
+   "In chronic heart failure, can CRT-P/O be considered for a patient with LBBB and a QRS duration of 145ms?"
+  ]
+ },
+ "s03_early_warning_score_in_hospital_0022_b01q02": {
+  "accepted": false,
+  "why": "pick_failed",
+  "question": "What is the initial fluid bolus for a patient showing signs of shock requiring early recognition and management?",
+  "paraphrases": [
+   "Early warning shock fluid?",
+   "Fluid bolus for deteriorating patient?"
+  ]
+ },
+ "s35_hypertension_0005_b01q01": {
+  "accepted": false,
+  "why": "pick_failed",
+  "question": "According to the pathophysiology of hypertension, what two changes occur in the body?",
+  "paraphrases": [
+   "hypertension pathophysiology changes?",
+   "What bodily changes happen with hypertension?"
+  ]
+ }
+}
