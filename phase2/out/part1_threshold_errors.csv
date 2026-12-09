@@ -1,0 +1,82 @@
+file (under ml/out/),kind,id,pdf_page,field,language,where,printed_threshold,stored_as,context
+pipeline/stage4_chunk/chunks_256.jsonl,chunk,s35_hypertension_0003,333,text_en,en,chunk text / metadata,≥180,symbol >, | 100-109 | | Hypertension Grade<br>3 (Severe) | >180 | and/or | >110 | |
+pipeline/stage4_chunk/chunks_256.jsonl,chunk,s35_hypertension_0003,333,text_en,en,chunk text / metadata,≥110,symbol >,ypertension Grade<br>3 (Severe) | >180 | and/or | >110 | | Isolated systol
+pipeline/stage4_chunk/chunks_256.jsonl,chunk,s35_hypertension_0003,333,text_en,en,chunk text / metadata,≥140,symbol >,nd/or | >110 | | Isolated systolic hypertension | >140 | and | <90 |
+pipeline/stage4_chunk/chunks_256.jsonl,chunk,s35_hypertension_0003,333,embed_text_en,en,chunk text / metadata,≥180,symbol >, | 100-109 | | Hypertension Grade<br>3 (Severe) | >180 | and/or | >110 | |
+pipeline/stage4_chunk/chunks_256.jsonl,chunk,s35_hypertension_0003,333,embed_text_en,en,chunk text / metadata,≥110,symbol >,ypertension Grade<br>3 (Severe) | >180 | and/or | >110 | | Isolated systol
+pipeline/stage4_chunk/chunks_256.jsonl,chunk,s35_hypertension_0003,333,embed_text_en,en,chunk text / metadata,≥140,symbol >,nd/or | >110 | | Isolated systolic hypertension | >140 | and | <90 |
+pipeline/stage4_chunk/chunks_256.jsonl,chunk,s35_hypertension_0011,335,text_en,en,chunk text / metadata,≥4,symbol >,"ablished<br>disease) | Established CVD, CKD grade >4, or diabetes mellit"
+pipeline/stage4_chunk/chunks_256.jsonl,chunk,s35_hypertension_0011,335,embed_text_en,en,chunk text / metadata,≥4,symbol >,"ablished<br>disease) | Established CVD, CKD grade >4, or diabetes mellit"
+pipeline/stage4_chunk/chunks_512.jsonl,chunk,s35_hypertension_0002,333,text_en,en,chunk text / metadata,≥180,symbol >, | 100-109 | | Hypertension Grade<br>3 (Severe) | >180 | and/or | >110 | |
+pipeline/stage4_chunk/chunks_512.jsonl,chunk,s35_hypertension_0002,333,text_en,en,chunk text / metadata,≥110,symbol >,ypertension Grade<br>3 (Severe) | >180 | and/or | >110 | | Isolated systol
+pipeline/stage4_chunk/chunks_512.jsonl,chunk,s35_hypertension_0002,333,text_en,en,chunk text / metadata,≥140,symbol >,nd/or | >110 | | Isolated systolic hypertension | >140 | and | <90 |
+pipeline/stage4_chunk/chunks_512.jsonl,chunk,s35_hypertension_0002,333,embed_text_en,en,chunk text / metadata,≥180,symbol >, | 100-109 | | Hypertension Grade<br>3 (Severe) | >180 | and/or | >110 | |
+pipeline/stage4_chunk/chunks_512.jsonl,chunk,s35_hypertension_0002,333,embed_text_en,en,chunk text / metadata,≥110,symbol >,ypertension Grade<br>3 (Severe) | >180 | and/or | >110 | | Isolated systol
+pipeline/stage4_chunk/chunks_512.jsonl,chunk,s35_hypertension_0002,333,embed_text_en,en,chunk text / metadata,≥140,symbol >,nd/or | >110 | | Isolated systolic hypertension | >140 | and | <90 |
+pipeline/stage4_chunk/chunks_512.jsonl,chunk,s35_hypertension_0008,335,text_en,en,chunk text / metadata,≥4,symbol >,"ablished<br>disease) | Established CVD, CKD grade >4, or diabetes mellit"
+pipeline/stage4_chunk/chunks_512.jsonl,chunk,s35_hypertension_0008,335,embed_text_en,en,chunk text / metadata,≥4,symbol >,"ablished<br>disease) | Established CVD, CKD grade >4, or diabetes mellit"
+offline/chunks_256.translated.jsonl,chunk,s35_hypertension_0003,333,text_en,en,chunk text / metadata,≥180,symbol >, | 100-109 | | Hypertension Grade<br>3 (Severe) | >180 | and/or | >110 | |
+offline/chunks_256.translated.jsonl,chunk,s35_hypertension_0003,333,text_en,en,chunk text / metadata,≥110,symbol >,ypertension Grade<br>3 (Severe) | >180 | and/or | >110 | | Isolated systol
+offline/chunks_256.translated.jsonl,chunk,s35_hypertension_0003,333,text_en,en,chunk text / metadata,≥140,symbol >,nd/or | >110 | | Isolated systolic hypertension | >140 | and | <90 |
+offline/chunks_256.translated.jsonl,chunk,s35_hypertension_0003,333,text_km,km,chunk text / metadata,≥180,symbol >,br>3 (ធ្ងន់) [Hypertension Grade<br>3 (Severe)] | >180 | និង/ឬ [and/or] | 
+offline/chunks_256.translated.jsonl,chunk,s35_hypertension_0003,333,text_km,km,chunk text / metadata,≥110,symbol >,on Grade<br>3 (Severe)] | >180 | និង/ឬ [and/or] | >110 | | ភាពតPressure ខ្
+offline/chunks_256.translated.jsonl,chunk,s35_hypertension_0003,333,text_km,km,chunk text / metadata,≥140,symbol >,Systolic តែមួយ [Isolated systolic hypertension] | >140 | និង [and] | <90 |
+offline/chunks_256.translated.jsonl,chunk,s35_hypertension_0003,333,text_lo,lo,chunk text / metadata,≥180,symbol >,100-109 | | ຄວາມດັນເລືອດສູງ ລະດັບ<br>3 (ຮຸນແຮງ) | >180 | ແລະ/ຫຼື | >110 | 
+offline/chunks_256.translated.jsonl,chunk,s35_hypertension_0003,333,text_lo,lo,chunk text / metadata,≥110,symbol >,ັນເລືອດສູງ ລະດັບ<br>3 (ຮຸນແຮງ) | >180 | ແລະ/ຫຼື | >110 | | ຄວາມດັນເລືອດສູງ
+offline/chunks_256.translated.jsonl,chunk,s35_hypertension_0003,333,text_lo,lo,chunk text / metadata,≥140,symbol >,| >110 | | ຄວາມດັນເລືອດສູງແບບໂດດດ່ຽວ (systolic) | >140 | ແລະ | <90 |
+offline/chunks_256.translated.jsonl,chunk,s35_hypertension_0003,333,text_vi,vi,chunk text / metadata,≥180,symbol >, áp độ 3 (Nặng) [Hypertension Grade 3 (Severe)] | >180 | và/hoặc [and/or] 
+offline/chunks_256.translated.jsonl,chunk,s35_hypertension_0003,333,text_vi,vi,chunk text / metadata,≥110,symbol >,ion Grade 3 (Severe)] | >180 | và/hoặc [and/or] | >110 | | Tăng huyết áp t
+offline/chunks_256.translated.jsonl,chunk,s35_hypertension_0003,333,text_vi,vi,chunk text / metadata,≥140,symbol >,âm thu đơn độc [Isolated systolic hypertension] | >140 | và | <90 |
+offline/chunks_256.translated.jsonl,chunk,s35_hypertension_0003,333,embed_text_en,en,chunk text / metadata,≥180,symbol >, | 100-109 | | Hypertension Grade<br>3 (Severe) | >180 | and/or | >110 | |
+offline/chunks_256.translated.jsonl,chunk,s35_hypertension_0003,333,embed_text_en,en,chunk text / metadata,≥110,symbol >,ypertension Grade<br>3 (Severe) | >180 | and/or | >110 | | Isolated systol
+offline/chunks_256.translated.jsonl,chunk,s35_hypertension_0003,333,embed_text_en,en,chunk text / metadata,≥140,symbol >,nd/or | >110 | | Isolated systolic hypertension | >140 | and | <90 |
+offline/chunks_256.translated.jsonl,chunk,s35_hypertension_0011,335,text_en,en,chunk text / metadata,≥4,symbol >,"ablished<br>disease) | Established CVD, CKD grade >4, or diabetes mellit"
+offline/chunks_256.translated.jsonl,chunk,s35_hypertension_0011,335,text_km,km,chunk text / metadata,≥4,symbol >,"ងឺដែល<br>បានបង្កើត) | CVD ដែលបានបង្កើត, CKD grade >4, ឬជំងឺទឹកថ្នាំជាមួយ"
+offline/chunks_256.translated.jsonl,chunk,s35_hypertension_0011,335,text_lo,lo,chunk text / metadata,≥4,symbol >,"ວໃຈ ແລະ ຫຼອດເລືອດ] ທີ່ສ້າງຕັ້ງຂຶ້ນແລ້ວ, CKD grade >4, ຫຼື ເບົາຫວານ type "
+offline/chunks_256.translated.jsonl,chunk,s35_hypertension_0011,335,text_vi,vi,chunk text / metadata,≥4,symbol >,"ch [CVD] đã xác định, Bệnh thận mạn tính [CKD] độ >4, hoặc tiểu đường có"
+offline/chunks_256.translated.jsonl,chunk,s35_hypertension_0011,335,embed_text_en,en,chunk text / metadata,≥4,symbol >,"ablished<br>disease) | Established CVD, CKD grade >4, or diabetes mellit"
+unified_output.jsonl,block,chunk_00929,333,content,en,chunk text / metadata,≥180,symbol >, | 100-109 | | Hypertension Grade<br>3 (Severe) | >180 | and/or | >110 | |
+unified_output.jsonl,block,chunk_00929,333,content,en,chunk text / metadata,≥110,symbol >,ypertension Grade<br>3 (Severe) | >180 | and/or | >110 | | Isolated systol
+unified_output.jsonl,block,chunk_00929,333,content,en,chunk text / metadata,≥140,symbol >,nd/or | >110 | | Isolated systolic hypertension | >140 | and | <90 |
+unified_output.jsonl,block,chunk_00929,333,metadata.docling_grid.cells[24].text,en,chunk text / metadata,≥180,symbol >,>180
+unified_output.jsonl,block,chunk_00929,333,metadata.docling_grid.cells[26].text,en,chunk text / metadata,≥110,symbol >,>110
+unified_output.jsonl,block,chunk_00929,333,metadata.docling_grid.cells[28].text,en,chunk text / metadata,≥140,symbol >,>140
+unified_output.jsonl,block,chunk_00935,335,content,en,chunk text / metadata,≥4,symbol >,"ablished<br>disease) | Established CVD, CKD grade >4, or diabetes mellit"
+unified_output.jsonl,block,chunk_00935,335,metadata.docling_grid.cells[31].text,en,chunk text / metadata,≥4,symbol >,"Established CVD, CKD grade >4, or diabetes mellit"
+unified_output.jsonl,block,chunk_00935,335,metadata.cells_corrected_from_pdf_text[6].now,en,chunk text / metadata,≥4,symbol >,"Established CVD, CKD grade >4, or diabetes mellit"
+pipeline/stage2_extract/unified_output.jsonl,block,chunk_00929,333,content,en,chunk text / metadata,≥180,symbol >, | 100-109 | | Hypertension Grade<br>3 (Severe) | >180 | and/or | >110 | |
+pipeline/stage2_extract/unified_output.jsonl,block,chunk_00929,333,content,en,chunk text / metadata,≥110,symbol >,ypertension Grade<br>3 (Severe) | >180 | and/or | >110 | | Isolated systol
+pipeline/stage2_extract/unified_output.jsonl,block,chunk_00929,333,content,en,chunk text / metadata,≥140,symbol >,nd/or | >110 | | Isolated systolic hypertension | >140 | and | <90 |
+pipeline/stage2_extract/unified_output.jsonl,block,chunk_00929,333,metadata.docling_grid.cells[24].text,en,chunk text / metadata,≥180,symbol >,>180
+pipeline/stage2_extract/unified_output.jsonl,block,chunk_00929,333,metadata.docling_grid.cells[26].text,en,chunk text / metadata,≥110,symbol >,>110
+pipeline/stage2_extract/unified_output.jsonl,block,chunk_00929,333,metadata.docling_grid.cells[28].text,en,chunk text / metadata,≥140,symbol >,>140
+pipeline/stage2_extract/unified_output.jsonl,block,chunk_00935,335,content,en,chunk text / metadata,≥4,symbol >,"ablished<br>disease) | Established CVD, CKD grade >4, or diabetes mellit"
+pipeline/stage2_extract/unified_output.jsonl,block,chunk_00935,335,metadata.docling_grid.cells[31].text,en,chunk text / metadata,≥4,symbol >,"Established CVD, CKD grade >4, or diabetes mellit"
+pipeline/stage2_extract/unified_output.jsonl,block,chunk_00935,335,metadata.cells_corrected_from_pdf_text[6].now,en,chunk text / metadata,≥4,symbol >,"Established CVD, CKD grade >4, or diabetes mellit"
+pipeline/stage3_verify/unified_output.verified.jsonl,block,chunk_00929,333,content,en,chunk text / metadata,≥180,symbol >, | 100-109 | | Hypertension Grade<br>3 (Severe) | >180 | and/or | >110 | |
+pipeline/stage3_verify/unified_output.verified.jsonl,block,chunk_00929,333,content,en,chunk text / metadata,≥110,symbol >,ypertension Grade<br>3 (Severe) | >180 | and/or | >110 | | Isolated systol
+pipeline/stage3_verify/unified_output.verified.jsonl,block,chunk_00929,333,content,en,chunk text / metadata,≥140,symbol >,nd/or | >110 | | Isolated systolic hypertension | >140 | and | <90 |
+pipeline/stage3_verify/unified_output.verified.jsonl,block,chunk_00929,333,metadata.docling_grid.cells[24].text,en,chunk text / metadata,≥180,symbol >,>180
+pipeline/stage3_verify/unified_output.verified.jsonl,block,chunk_00929,333,metadata.docling_grid.cells[26].text,en,chunk text / metadata,≥110,symbol >,>110
+pipeline/stage3_verify/unified_output.verified.jsonl,block,chunk_00929,333,metadata.docling_grid.cells[28].text,en,chunk text / metadata,≥140,symbol >,>140
+pipeline/stage3_verify/unified_output.verified.jsonl,block,chunk_00935,335,content,en,chunk text / metadata,≥4,symbol >,"ablished<br>disease) | Established CVD, CKD grade >4, or diabetes mellit"
+pipeline/stage3_verify/unified_output.verified.jsonl,block,chunk_00935,335,metadata.docling_grid.cells[31].text,en,chunk text / metadata,≥4,symbol >,"Established CVD, CKD grade >4, or diabetes mellit"
+pipeline/stage3_verify/unified_output.verified.jsonl,block,chunk_00935,335,metadata.cells_corrected_from_pdf_text[6].now,en,chunk text / metadata,≥4,symbol >,"Established CVD, CKD grade >4, or diabetes mellit"
+offline/qa_bank.jsonl,qa,s35_hypertension_0003_q03,333,answer.en,en,answer,≥140,"words ""greater than""",ertension is defined as a systolic blood pressure greater than 140 mmHg and a diastoli
+offline/qa_bank.jsonl,qa,s35_hypertension_0003_q03,333,answer.km,km,answer,≥140,"words ""greater than""",ិកដែលផ្តាច់មុខត្រូវបានកំណត់ថាជាសម្ពាធឈាមស៊ីស្តូលិកខ្ពស់ជាង 140 mmHg និងសម្ពាធឈាមឌី
+offline/qa_bank.jsonl,qa,s35_hypertension_0003_q03,333,answer.lo,lo,answer,≥140,"words ""greater than""",ດວ່າເປັນຄວາມດັນເລືອດສູງ (systolic blood pressure) ສູງກວ່າ 140 mmHg ແລະ ຄວາມດັນເລື
+offline/qa_bank.jsonl,qa,s35_hypertension_0003_q03,333,answer.vi,vi,answer,≥140,"words ""greater than""",m thu đơn độc được định nghĩa là huyết áp tâm thu lớn hơn 140 mmHg và huyết áp tâ
+offline/qa_bank.jsonl,qa,s35_hypertension_0003_q03,333,evidence_en,en,evidence quote,≥140,symbol >,Isolated systolic hypertension >140 and <90
+offline/qa_bank.jsonl,qa,s35_hypertension_0011_q00,335,evidence_en,en,evidence quote,≥4,symbol >,"established disease) | Established CVD, CKD grade >4, or diabetes mellit"
+offline/qa_bank.clean.jsonl,qa,s35_hypertension_0003_q03,333,answer.en,en,answer,≥140,"words ""greater than""",ertension is defined as a systolic blood pressure greater than 140 mmHg and a diastoli
+offline/qa_bank.clean.jsonl,qa,s35_hypertension_0003_q03,333,answer.km,km,answer,≥140,"words ""greater than""",ិកដែលផ្តាច់មុខត្រូវបានកំណត់ថាជាសម្ពាធឈាមស៊ីស្តូលិកខ្ពស់ជាង 140 mmHg និងសម្ពាធឈាមឌី
+offline/qa_bank.clean.jsonl,qa,s35_hypertension_0003_q03,333,answer.lo,lo,answer,≥140,"words ""greater than""",ດວ່າເປັນຄວາມດັນເລືອດສູງ (systolic blood pressure) ສູງກວ່າ 140 mmHg ແລະ ຄວາມດັນເລື
+offline/qa_bank.clean.jsonl,qa,s35_hypertension_0003_q03,333,answer.vi,vi,answer,≥140,"words ""greater than""",m thu đơn độc được định nghĩa là huyết áp tâm thu lớn hơn 140 mmHg và huyết áp tâ
+offline/qa_bank.clean.jsonl,qa,s35_hypertension_0003_q03,333,evidence_en,en,evidence quote,≥140,symbol >,Isolated systolic hypertension >140 and <90
+offline/qa_bank.clean.jsonl,qa,s35_hypertension_0011_q00,335,evidence_en,en,evidence quote,≥4,symbol >,"established disease) | Established CVD, CKD grade >4, or diabetes mellit"
+offline/qa_bank.expanded.jsonl,qa,s35_hypertension_0003_q03,333,answer.en,en,answer,≥140,"words ""greater than""",ertension is defined as a systolic blood pressure greater than 140 mmHg and a diastoli
+offline/qa_bank.expanded.jsonl,qa,s35_hypertension_0003_q03,333,answer.km,km,answer,≥140,"words ""greater than""",ិកដែលផ្តាច់មុខត្រូវបានកំណត់ថាជាសម្ពាធឈាមស៊ីស្តូលិកខ្ពស់ជាង 140 mmHg និងសម្ពាធឈាមឌី
+offline/qa_bank.expanded.jsonl,qa,s35_hypertension_0003_q03,333,answer.lo,lo,answer,≥140,"words ""greater than""",ດວ່າເປັນຄວາມດັນເລືອດສູງ (systolic blood pressure) ສູງກວ່າ 140 mmHg ແລະ ຄວາມດັນເລື
+offline/qa_bank.expanded.jsonl,qa,s35_hypertension_0003_q03,333,answer.vi,vi,answer,≥140,"words ""greater than""",m thu đơn độc được định nghĩa là huyết áp tâm thu lớn hơn 140 mmHg và huyết áp tâ
+offline/qa_bank.expanded.jsonl,qa,s35_hypertension_0003_q03,333,evidence_en,en,evidence quote,≥140,symbol >,Isolated systolic hypertension >140 and <90
+offline/qa_bank.expanded.jsonl,qa,s35_hypertension_0011_q00,335,evidence_en,en,evidence quote,≥4,symbol >,"established disease) | Established CVD, CKD grade >4, or diabetes mellit"

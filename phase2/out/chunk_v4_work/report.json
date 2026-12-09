@@ -1,0 +1,1393 @@
+{
+ "regions_not_in_any_chunk": [],
+ "excluded_or_unknown_regions_in_chunks": [],
+ "text_region_words_total": 96366,
+ "text_region_words_missing_from_chunks": 0,
+ "missing_examples": [],
+ "table_cells_missing": [
+  [
+   466,
+   9275,
+   15,
+   6,
+   "image-only: not in search_text"
+  ],
+  [
+   466,
+   9275,
+   16,
+   0,
+   "image-only: not in search_text"
+  ],
+  [
+   466,
+   9275,
+   17,
+   0,
+   "image-only: not in search_text"
+  ],
+  [
+   466,
+   9275,
+   17,
+   1,
+   "image-only: not in search_text"
+  ],
+  [
+   466,
+   9275,
+   17,
+   4,
+   "image-only: not in search_text"
+  ],
+  [
+   466,
+   9275,
+   17,
+   5,
+   "image-only: not in search_text"
+  ],
+  [
+   466,
+   9275,
+   18,
+   1,
+   "image-only: not in search_text"
+  ],
+  [
+   466,
+   9275,
+   18,
+   2,
+   "image-only: not in search_text"
+  ],
+  [
+   466,
+   9275,
+   18,
+   3,
+   "image-only: not in search_text"
+  ],
+  [
+   466,
+   9275,
+   18,
+   4,
+   "image-only: not in search_text"
+  ],
+  [
+   466,
+   9275,
+   18,
+   5,
+   "image-only: not in search_text"
+  ],
+  [
+   466,
+   9275,
+   18,
+   6,
+   "image-only: not in search_text"
+  ],
+  [
+   466,
+   9275,
+   18,
+   7,
+   "image-only: not in search_text"
+  ]
+ ],
+ "table_cells_missing_n": 13,
+ "cells_of_show_image_only_tables_in_search_text_only": 153,
+ "words_outside_cells_regions": [
+  6871,
+  8423
+ ],
+ "over_max": [],
+ "embed_over_max": [
+  [
+   "s02_oxygen_therapy_respiratory_0004",
+   "table",
+   394
+  ],
+  [
+   "s02_oxygen_therapy_respiratory_0019",
+   "figure",
+   468
+  ],
+  [
+   "s08_allergic_reaction_0018",
+   "figure",
+   404
+  ],
+  [
+   "s09_general_management_poisoning_0008",
+   "table",
+   385
+  ],
+  [
+   "s09_general_management_poisoning_0018",
+   "table",
+   386
+  ],
+  [
+   "s14_cardiopulmonary_arrest_basic_0052",
+   "table",
+   386
+  ],
+  [
+   "s14_cardiopulmonary_arrest_basic_0047",
+   "table",
+   400
+  ],
+  [
+   "s14_cardiopulmonary_arrest_basic_0048",
+   "table",
+   385
+  ],
+  [
+   "s15_acute_metabolic_complication_0016",
+   "figure",
+   511
+  ],
+  [
+   "s25_severe_acute_respiratory_0017",
+   "figure",
+   511
+  ],
+  [
+   "s28_acute_coronary_syndrome_0005",
+   "table",
+   390
+  ],
+  [
+   "s29_acute_coronary_syndrome_0027",
+   "figure",
+   394
+  ],
+  [
+   "s34_acute_pulmonary_edema_0014",
+   "figure",
+   511
+  ],
+  [
+   "s35_hypertension_0007",
+   "table",
+   391
+  ],
+  [
+   "s35_hypertension_0008",
+   "figure",
+   397
+  ],
+  [
+   "s35_hypertension_0015",
+   "figure",
+   391
+  ],
+  [
+   "s36_chronic_heart_failure_0010",
+   "figure",
+   509
+  ],
+  [
+   "s36_chronic_heart_failure_0017",
+   "table",
+   385
+  ],
+  [
+   "s37_aortic_regurgitation_ar_0009",
+   "figure",
+   422
+  ],
+  [
+   "s45_infectious_endocarditis_0020",
+   "table",
+   396
+  ],
+  [
+   "s45_infectious_endocarditis_0029",
+   "table",
+   395
+  ],
+  [
+   "s45_infectious_endocarditis_0032",
+   "table",
+   395
+  ],
+  [
+   "s45_infectious_endocarditis_0034",
+   "table",
+   397
+  ],
+  [
+   "s46_infectious_endocarditis_0012",
+   "table",
+   391
+  ],
+  [
+   "s46_infectious_endocarditis_0019",
+   "table",
+   396
+  ],
+  [
+   "s46_infectious_endocarditis_0028",
+   "table",
+   395
+  ],
+  [
+   "s46_infectious_endocarditis_0031",
+   "table",
+   395
+  ],
+  [
+   "s46_infectious_endocarditis_0033",
+   "table",
+   397
+  ],
+  [
+   "s46_infectious_endocarditis_0037",
+   "figure",
+   442
+  ],
+  [
+   "s49_management_cardiovascular_diseases_0006",
+   "table",
+   396
+  ],
+  [
+   "s49_management_cardiovascular_diseases_0009",
+   "figure",
+   412
+  ],
+  [
+   "s50_cardiovascular_drugs_pregnancy_0008",
+   "table",
+   509
+  ],
+  [
+   "s50_cardiovascular_drugs_pregnancy_0010",
+   "table",
+   395
+  ],
+  [
+   "s50_cardiovascular_drugs_pregnancy_0012",
+   "table",
+   387
+  ],
+  [
+   "s51_cardiac_evaluation_before_0006",
+   "figure",
+   504
+  ]
+ ],
+ "chunks_crossing_a_section": [],
+ "chunks_with_more_than_one_table_or_figure": [],
+ "text_chunks_with_table_or_picture_regions": [],
+ "by_type": {
+  "text": 779,
+  "table": 260,
+  "figure": 171
+ },
+ "by_section": {
+  "Abbreviation": {
+   "text": 5
+  },
+  "Introduction": {
+   "text": 5
+  },
+  "1. Assessment the Patients in Emergency Room": {
+   "text": 26,
+   "table": 4,
+   "figure": 4
+  },
+  "2. Oxygen Therapy and Respiratory Supports": {
+   "text": 21,
+   "table": 4,
+   "figure": 9
+  },
+  "3. Early Warning Score in Hospital": {
+   "text": 12,
+   "table": 6
+  },
+  "4. Shock": {
+   "text": 21,
+   "table": 12,
+   "figure": 3
+  },
+  "5. Hemorrhagic Shock": {
+   "text": 28,
+   "figure": 1
+  },
+  "6. Stroke Syndrome in Emergency": {
+   "text": 29,
+   "figure": 4,
+   "table": 3
+  },
+  "7. Coma": {
+   "text": 15,
+   "table": 7,
+   "figure": 1
+  },
+  "8. Allergic Reaction": {
+   "text": 20,
+   "table": 2,
+   "figure": 1
+  },
+  "9. General Management of Poisoning": {
+   "text": 20,
+   "table": 11,
+   "figure": 1
+  },
+  "10. Paracetamol Poisoning": {
+   "text": 17,
+   "figure": 3
+  },
+  "11. Methamphetamines Poisoning": {
+   "text": 16,
+   "table": 1,
+   "figure": 1
+  },
+  "12. Organophosphate and Carbamate Insecticides Poisoning": {
+   "text": 18,
+   "figure": 1
+  },
+  "13. Methanol And Ethylene Glycol Intoxication": {
+   "text": 20,
+   "figure": 2
+  },
+  "14. Cardiopulmonary Arrest Basic and Advance Cardiac Life Support": {
+   "text": 21,
+   "figure": 20,
+   "table": 13
+  },
+  "15. Acute Metabolic Complication of Diabetes Mellitus, Hyperosmolar Hyperglycemia State": {
+   "text": 15,
+   "table": 2,
+   "figure": 1
+  },
+  "16. Traumatism In Adult": {
+   "text": 22,
+   "table": 1,
+   "figure": 1
+  },
+  "17. Initial Management of Head Trauma": {
+   "text": 16,
+   "table": 2,
+   "figure": 2
+  },
+  "18. Initial Management of chest Trauma": {
+   "text": 13,
+   "figure": 8
+  },
+  "19. Acute Abdominal Syndrome": {
+   "text": 19,
+   "table": 3,
+   "figure": 1
+  },
+  "20. Hyperkalemia": {
+   "text": 16,
+   "figure": 2
+  },
+  "21. Hypokalemia": {
+   "text": 18,
+   "figure": 2
+  },
+  "22. Hypernatremia": {
+   "text": 15,
+   "figure": 1
+  },
+  "23. Hyponatremia": {
+   "text": 16,
+   "figure": 2
+  },
+  "24. Sepsis and Septic Shock, Empirical Antibiotherapy": {
+   "text": 17,
+   "table": 3,
+   "figure": 1
+  },
+  "25. Severe Acute Respiratory infection (SARI) And Influenza": {
+   "text": 20,
+   "table": 2,
+   "figure": 1
+  },
+  "26. Snake Bites": {
+   "text": 20,
+   "table": 3,
+   "figure": 10
+  },
+  "27. Massive blood Transfusion": {
+   "text": 17,
+   "table": 5
+  },
+  "28. Acute Coronary Syndrome St-elevation Myocardial Infarction (STEMI)": {
+   "text": 12,
+   "figure": 4,
+   "table": 6
+  },
+  "29. Acute Coronary Syndrome (ACS)NON-ST Elevation Myocardial Infarction (NSTEMI)": {
+   "text": 10,
+   "figure": 3,
+   "table": 17
+  },
+  "30. Chronic Coronary Syndrome": {
+   "text": 8,
+   "table": 2
+  },
+  "31. Emergency Tachy-Arrhythmia": {
+   "text": 9,
+   "figure": 9,
+   "table": 2
+  },
+  "32. Emergency Bradycardia": {
+   "text": 8,
+   "table": 1,
+   "figure": 5
+  },
+  "33. Pulmonary Embolism": {
+   "text": 8,
+   "figure": 2,
+   "table": 9
+  },
+  "34. Acute Pulmonary Edema": {
+   "text": 9,
+   "table": 4,
+   "figure": 3
+  },
+  "35. Hypertension": {
+   "text": 7,
+   "table": 13,
+   "figure": 4
+  },
+  "36. Chronic Heart failure": {
+   "text": 16,
+   "figure": 6,
+   "table": 3
+  },
+  "37. Aortic regurgitation (AR)": {
+   "text": 10,
+   "figure": 6
+  },
+  "38. Aortic Stenosis (AS)": {
+   "text": 9,
+   "figure": 5
+  },
+  "39. Management of Aortic Aneurysm": {
+   "text": 12
+  },
+  "40. Mitral Regurgitation (MR)": {
+   "text": 11,
+   "figure": 11,
+   "table": 1
+  },
+  "41. Mitral Stenosis (MS)": {
+   "text": 11,
+   "figure": 9,
+   "table": 1
+  },
+  "42. Management And Surveillance of Prosthetic Valves": {
+   "text": 8,
+   "table": 4,
+   "figure": 1
+  },
+  "43. Deep Venous Thrombosis": {
+   "text": 8,
+   "table": 7,
+   "figure": 1
+  },
+  "44. Prevention Of Deep Venous Thrombosis": {
+   "text": 5,
+   "table": 7
+  },
+  "45. Infectious Endocarditis": {
+   "text": 12,
+   "table": 35,
+   "figure": 2
+  },
+  "46. Infectious Endocarditis": {
+   "text": 10,
+   "table": 35,
+   "figure": 2
+  },
+  "47. Pericarditis": {
+   "text": 6,
+   "table": 3,
+   "figure": 1
+  },
+  "48. Constrictive Pericarditis": {
+   "text": 13,
+   "figure": 6,
+   "table": 2
+  },
+  "49. Management of Cardiovascular Diseases During Pregnancy": {
+   "text": 42,
+   "figure": 6,
+   "table": 11
+  },
+  "50. Cardiovascular Drugs and Pregnancy": {
+   "text": 5,
+   "table": 11
+  },
+  "51. Cardiac Evaluation before NON-Cardiac Surgery (NCS)": {
+   "text": 12,
+   "table": 2,
+   "figure": 2
+  }
+ },
+ "tokens_text": {
+  "n": 779,
+  "min": 33,
+  "p10": 181,
+  "p25": 222,
+  "median": 253,
+  "p75": 275,
+  "p90": 286,
+  "max": 338,
+  "mean": 242.3
+ },
+ "tokens_table": {
+  "n": 260,
+  "min": 5,
+  "p10": 103,
+  "p25": 148,
+  "median": 223,
+  "p75": 339,
+  "p90": 366,
+  "max": 384,
+  "mean": 230.3
+ },
+ "tokens_figure": {
+  "n": 171,
+  "min": 2,
+  "p10": 8,
+  "p25": 13,
+  "median": 18,
+  "p75": 23,
+  "p90": 31,
+  "max": 205,
+  "mean": 23.1
+ },
+ "embed_tokens_all": {
+  "n": 1210,
+  "min": 15,
+  "p10": 115,
+  "p25": 194,
+  "median": 258,
+  "p75": 289,
+  "p90": 316,
+  "max": 511,
+  "mean": 237.6
+ },
+ "text_chunks_under_40_tokens": 2,
+ "overlap": {
+  "chunks_with_overlap": 699,
+  "text_chunks": 779,
+  "tokens": {
+   "n": 699,
+   "min": 1,
+   "p10": 15,
+   "p25": 23,
+   "median": 31,
+   "p75": 37,
+   "p90": 44,
+   "max": 64,
+   "mean": 30.4
+  },
+  "share_of_chunk": 0.127
+ },
+ "flags": {
+  "figure_class": 171,
+  "generic_caption": 79,
+  "nested_in": 6,
+  "shown_text_from_children": 40,
+  "search_text_capped": 6,
+  "print_misaligned": 5,
+  "caption_transcribed_from_image": 3,
+  "row group split": 22
+ },
+ "show_image_only_chunks": [
+  [
+   "s17_initial_management_head_0008",
+   3797
+  ],
+  [
+   "s17_initial_management_head_0009",
+   3799
+  ],
+  [
+   "s29_acute_coronary_syndrome_0019",
+   6043
+  ],
+  [
+   "s29_acute_coronary_syndrome_0025",
+   6051
+  ],
+  [
+   "s50_cardiovascular_drugs_pregnancy_0008",
+   9275
+  ]
+ ],
+ "errata_linked_chunks": 72,
+ "errata_ids_unmatched": [],
+ "errata_rows_with_chunks": {
+  "E01": 2,
+  "E02": 2,
+  "E03": 1,
+  "E04": 3,
+  "E05": 6,
+  "E30": 2,
+  "E06": 1,
+  "E07": 2,
+  "E09": 1,
+  "E31": 1,
+  "E10": 1,
+  "E32": 1,
+  "E11": 1,
+  "E12": 1,
+  "E34": 2,
+  "E35": 2,
+  "E36": 2,
+  "E29": 1,
+  "E13": 6,
+  "E14": 2,
+  "E16": 1,
+  "E15": 4,
+  "E17": 7,
+  "E18": 7,
+  "E19": 7,
+  "E20": 7,
+  "E21": 7,
+  "E23": 1,
+  "E22": 4,
+  "E24": 7,
+  "E25": 7,
+  "E26": 7,
+  "E27": 2,
+  "E33": 1,
+  "E28": 1
+ },
+ "verified": {
+  "('text', 'auto')": 779,
+  "('table', 'false')": 97,
+  "('figure', 'auto')": 129,
+  "('table', 'reviewed')": 162,
+  "('figure', 'false')": 42,
+  "('table', 'auto')": 1
+ },
+ "unique_ids": true,
+ "regions_in_several_chunks": 1134,
+ "text_chunks_ending_with_a_heading": [],
+ "text_chunks_ending_with_a_lead_in_colon": [],
+ "continues_from_pairs_in_different_chunks": [],
+ "partial_region_chunks_not_ending_a_sentence": [],
+ "partial_region_chunks_not_ending_a_sentence_n": 0,
+ "reference_regions_in_chunks": [],
+ "figure_child_regions_not_in_text_or_search_text": [],
+ "figure_child_regions_shown": 121,
+ "row_span_cells_crossing_a_part_boundary": [
+  [
+   9382,
+   3,
+   2,
+   9
+  ],
+  [
+   9382,
+   3,
+   3,
+   9
+  ],
+  [
+   8274,
+   9,
+   2,
+   11
+  ],
+  [
+   8274,
+   9,
+   3,
+   11
+  ],
+  [
+   8274,
+   26,
+   2,
+   9
+  ],
+  [
+   8274,
+   26,
+   3,
+   9
+  ],
+  [
+   8276,
+   6,
+   2,
+   9
+  ],
+  [
+   8276,
+   6,
+   3,
+   9
+  ],
+  [
+   8280,
+   2,
+   2,
+   10
+  ],
+  [
+   8280,
+   2,
+   3,
+   10
+  ],
+  [
+   8280,
+   12,
+   2,
+   11
+  ],
+  [
+   8280,
+   12,
+   3,
+   11
+  ],
+  [
+   9383,
+   1,
+   2,
+   9
+  ],
+  [
+   9383,
+   1,
+   3,
+   9
+  ],
+  [
+   9383,
+   11,
+   2,
+   7
+  ],
+  [
+   9383,
+   11,
+   3,
+   7
+  ],
+  [
+   9383,
+   19,
+   2,
+   13
+  ],
+  [
+   9383,
+   19,
+   3,
+   13
+  ],
+  [
+   9383,
+   19,
+   2,
+   13
+  ],
+  [
+   9383,
+   19,
+   3,
+   13
+  ],
+  [
+   8427,
+   9,
+   2,
+   11
+  ],
+  [
+   8427,
+   9,
+   3,
+   11
+  ],
+  [
+   8427,
+   26,
+   2,
+   9
+  ],
+  [
+   8427,
+   26,
+   3,
+   9
+  ],
+  [
+   8429,
+   6,
+   2,
+   9
+  ],
+  [
+   8429,
+   6,
+   3,
+   9
+  ],
+  [
+   8432,
+   2,
+   2,
+   10
+  ],
+  [
+   8432,
+   2,
+   3,
+   10
+  ],
+  [
+   8432,
+   12,
+   2,
+   11
+  ],
+  [
+   8432,
+   12,
+   3,
+   11
+  ],
+  [
+   9384,
+   1,
+   2,
+   9
+  ],
+  [
+   9384,
+   1,
+   3,
+   9
+  ],
+  [
+   9384,
+   11,
+   2,
+   7
+  ],
+  [
+   9384,
+   11,
+   3,
+   7
+  ],
+  [
+   9384,
+   19,
+   2,
+   13
+  ],
+  [
+   9384,
+   19,
+   3,
+   13
+  ],
+  [
+   9384,
+   19,
+   2,
+   13
+  ],
+  [
+   9384,
+   19,
+   3,
+   13
+  ],
+  [
+   9273,
+   2,
+   0,
+   4
+  ],
+  [
+   9273,
+   2,
+   3,
+   4
+  ],
+  [
+   9273,
+   2,
+   4,
+   4
+  ],
+  [
+   9273,
+   2,
+   5,
+   4
+  ],
+  [
+   9273,
+   2,
+   6,
+   4
+  ],
+  [
+   9273,
+   2,
+   7,
+   4
+  ],
+  [
+   9277,
+   13,
+   0,
+   4
+  ],
+  [
+   9277,
+   13,
+   3,
+   4
+  ],
+  [
+   9277,
+   13,
+   4,
+   4
+  ],
+  [
+   9277,
+   13,
+   5,
+   4
+  ],
+  [
+   9277,
+   13,
+   6,
+   4
+  ],
+  [
+   9277,
+   13,
+   7,
+   4
+  ]
+ ],
+ "row_lines_repeated_in_several_parts_of_a_table": [
+  [
+   9382,
+   "| Penicillin G | 12–18 million^c U/day i.v. either in 4–6 do"
+  ],
+  [
+   9382,
+   "| Standard treatment: 4-week duration in NVE or 6-week durat"
+  ],
+  [
+   9382,
+   "| Ceftriaxone | 2 g/day i.v. in 1 dose | I | B |"
+  ],
+  [
+   9382,
+   "| Adult antibiotic dosage and route |  | I | B |"
+  ],
+  [
+   9382,
+   "| Amoxicillin | 100–200 mg/kg/day i.v. in 4–6 doses | I | B "
+  ],
+  [
+   8269,
+   "| Vancomycin^e | 30 mg/kg/day i.v. in 2 doses^e | I | C |"
+  ],
+  [
+   8269,
+   "| Adult antibiotic dosage and route |  | I | C |"
+  ],
+  [
+   8269,
+   "| Allergy to beta-lactams |  |  |  |"
+  ],
+  [
+   8269,
+   "| Paediatric antibiotic dosage and route |  | I | C |"
+  ],
+  [
+   8269,
+   "| Ceftriaxone | 2 g/day i.v. in 1 dose | I | B |"
+  ],
+  [
+   8269,
+   "| Oral streptococci and Streptococcus gallolyticus group sus"
+  ],
+  [
+   8269,
+   "| Penicillin G | 24 million U/day i.v. either in 4–6 doses o"
+  ],
+  [
+   8269,
+   "| Adult antibiotic dosage and route |  | I | B |"
+  ],
+  [
+   8269,
+   "| Amoxicillin | 12 g/day i.v. in 6 doses | I | B |"
+  ],
+  [
+   8274,
+   "| Paediatric antibiotic dosage and route |  | I | B |"
+  ],
+  [
+   8274,
+   "| Adult antibiotic dosage and route |  | I | B |"
+  ],
+  [
+   8274,
+   "| (Flu)cloxacillin^c | 200–300 mg/kg/day i.v. in 4–6 equally"
+  ],
+  [
+   8274,
+   "| (Flu)cloxacillin^c | 12 g/day i.v. in 4–6 doses | I | B |"
+  ],
+  [
+   8274,
+   "| Cefazolin^e | 300–600 mg/kg/day in 3–4 doses | I | B |"
+  ],
+  [
+   8274,
+   "| Cefazolin^e | 6 g/day i.v. in 3 doses | I | B |"
+  ],
+  [
+   8274,
+   "| Rifampin | 900 mg/day i.v. or orally in 3 equally divided "
+  ],
+  [
+   8274,
+   "| Gentamicin^d | 3 mg/kg/day i.v. or i.m. in 1 (preferred) o"
+  ],
+  [
+   8274,
+   "| Rifampin | 20 mg/kg/day i.v. or orally in 3 equally divide"
+  ],
+  [
+   8274,
+   "| Allergy to beta-lactams |  |  |  |"
+  ],
+  [
+   8274,
+   "| Adult antibiotic dosage and route |  | IIb | C |"
+  ],
+  [
+   8274,
+   "| Daptomycin | 10 mg/kg/day i.v. in 1 dose | IIb | C |"
+  ],
+  [
+   8274,
+   "| Ceftaroline^f OR Fosfomycin^g | 1800 mg/day i.v. in 3 dose"
+  ],
+  [
+   8276,
+   "| Paediatric antibiotic dosage and route |  | I | B |"
+  ],
+  [
+   8276,
+   "| Vancomycin^h | 30 mg/kg/day i.v. in 2–3 equally divided do"
+  ],
+  [
+   8276,
+   "| Gentamicin^d | 3 mg/kg/day i.v. or i.m. in 1 (preferred) o"
+  ],
+  [
+   8280,
+   "| Ampicillin | 12 g/day i.v. in 4–6 doses | I | B |"
+  ],
+  [
+   8280,
+   "| Paediatric antibiotic dosage and route |  | I | B |"
+  ],
+  [
+   8280,
+   "| Ampicillin | 300 mg/kg/day i.v. in 4–6 equally divided dos"
+  ],
+  [
+   8280,
+   "| Amoxicillin | 200 mg/kg/day i.v. in 4–6 doses | I | B |"
+  ],
+  [
+   8280,
+   "| Ceftriaxone | 4 g/day i.v. in 2 doses | I | B |"
+  ],
+  [
+   8280,
+   "| Adult antibiotic dosage and route |  | I | B |"
+  ],
+  [
+   8280,
+   "| Gentamicin^c | 3 mg/kg/day i.v. or i.m. in 1 dose | I | B "
+  ],
+  [
+   8280,
+   "| Gentamicin^c | 3 mg/kg/day i.v. or i.m. in 3 equally divid"
+  ],
+  [
+   9383,
+   "| Beta-lactam resistant Enterococcus spp. (E. faecium)^e |  "
+  ],
+  [
+   9383,
+   "| Gentamicin | 3 mg/kg/day i.v. or i.m. in 1 dose | I | C |"
+  ],
+  [
+   9383,
+   "| Adult antibiotic dosage and route |  | I | C |"
+  ],
+  [
+   9383,
+   "| Paediatric antibiotic dosage and route |  | I | C |"
+  ],
+  [
+   9383,
+   "| Vancomycin-resistant Enterococcus spp.^f |  |  |  |"
+  ],
+  [
+   9383,
+   "| Ampicillin | 300 mg/kg/day i.v. in 4–6 equally divided dos"
+  ],
+  [
+   8420,
+   "| Penicillin G | 12–18 million^c U/day i.v. either in 4–6 do"
+  ],
+  [
+   8420,
+   "| Ceftriaxone | 2 g/day i.v. in 1 dose | I | B |"
+  ],
+  [
+   8420,
+   "| Adult antibiotic dosage and route |  | I | B |"
+  ],
+  [
+   8420,
+   "| Amoxicillin | 100–200 mg/kg/day i.v. in 4–6 doses | I | B "
+  ],
+  [
+   8423,
+   "| Vancomycin^e | 30 mg/kg/day i.v. in 2 doses^e | I | C |"
+  ],
+  [
+   8423,
+   "| Adult antibiotic dosage and route |  | I | C |"
+  ],
+  [
+   8423,
+   "| Allergy to beta-lactams |  |  |  |"
+  ],
+  [
+   8423,
+   "| Paediatric antibiotic dosage and route |  | I | C |"
+  ],
+  [
+   8423,
+   "| Ceftriaxone | 2 g/day i.v. in 1 dose | I | B |"
+  ],
+  [
+   8423,
+   "| Oral streptococci and Streptococcus gallolyticus group sus"
+  ],
+  [
+   8423,
+   "| Penicillin G | 24 million U/day i.v. either in 4–6 doses o"
+  ],
+  [
+   8423,
+   "| Adult antibiotic dosage and route |  | I | B |"
+  ],
+  [
+   8423,
+   "| Amoxicillin | 12 g/day i.v. in 6 doses | I | B |"
+  ],
+  [
+   8427,
+   "| Paediatric antibiotic dosage and route |  | I | B |"
+  ],
+  [
+   8427,
+   "| Adult antibiotic dosage and route |  | I | B |"
+  ],
+  [
+   8427,
+   "| (Flu)cloxacillin^c | 200–300 mg/kg/day i.v. in 4–6 equally"
+  ],
+  [
+   8427,
+   "| (Flu)cloxacillin^c | 12 g/day i.v. in 4–6 doses | I | B |"
+  ],
+  [
+   8427,
+   "| Cefazolin^e | 300–600 mg/kg/day in 3–4 doses | I | B |"
+  ],
+  [
+   8427,
+   "| Cefazolin^e | 6 g/day i.v. in 3 doses | I | B |"
+  ],
+  [
+   8427,
+   "| Rifampin | 900 mg/day i.v. or orally in 3 equally divided "
+  ],
+  [
+   8427,
+   "| Gentamicin^d | 3 mg/kg/day i.v. or i.m. in 1 (preferred) o"
+  ],
+  [
+   8427,
+   "| Rifampin | 20 mg/kg/day i.v. or orally in 3 equally divide"
+  ],
+  [
+   8427,
+   "| Allergy to beta-lactams |  |  |  |"
+  ],
+  [
+   8427,
+   "| Adult antibiotic dosage and route |  | IIb | C |"
+  ],
+  [
+   8427,
+   "| Daptomycin | 10 mg/kg/day i.v. in 1 dose | IIb | C |"
+  ],
+  [
+   8427,
+   "| Ceftaroline^f OR Fosfomycin^g | 1800 mg/day i.v. in 3 dose"
+  ],
+  [
+   8429,
+   "| Paediatric antibiotic dosage and route |  | I | B |"
+  ],
+  [
+   8429,
+   "| Vancomycin^h | 30 mg/kg/day i.v. in 2–3 equally divided do"
+  ],
+  [
+   8429,
+   "| Gentamicin^d | 3 mg/kg/day i.v. or i.m. in 1 (preferred) o"
+  ],
+  [
+   8432,
+   "| Ampicillin | 12 g/day i.v. in 4–6 doses | I | B |"
+  ],
+  [
+   8432,
+   "| Paediatric antibiotic dosage and route |  | I | B |"
+  ],
+  [
+   8432,
+   "| Ampicillin | 300 mg/kg/day i.v. in 4–6 equally divided dos"
+  ],
+  [
+   8432,
+   "| Amoxicillin | 200 mg/kg/day i.v. in 4–6 doses | I | B |"
+  ],
+  [
+   8432,
+   "| Ceftriaxone | 4 g/day i.v. in 2 doses | I | B |"
+  ],
+  [
+   8432,
+   "| Adult antibiotic dosage and route |  | I | B |"
+  ],
+  [
+   8432,
+   "| Gentamicin^c | 3 mg/kg/day i.v. or i.m. in 1 dose | I | B "
+  ],
+  [
+   8432,
+   "| Gentamicin^c | 3 mg/kg/day i.v. or i.m. in 3 equally divid"
+  ],
+  [
+   9384,
+   "| Beta-lactam resistant Enterococcus spp. (E. faecium)^e |  "
+  ],
+  [
+   9384,
+   "| Gentamicin | 3 mg/kg/day i.v. or i.m. in 1 dose | I | C |"
+  ],
+  [
+   9384,
+   "| Adult antibiotic dosage and route |  | I | C |"
+  ],
+  [
+   9384,
+   "| Paediatric antibiotic dosage and route |  | I | C |"
+  ],
+  [
+   9384,
+   "| Vancomycin-resistant Enterococcus spp.^f |  |  |  |"
+  ],
+  [
+   9384,
+   "| Ampicillin | 300 mg/kg/day i.v. in 4–6 equally divided dos"
+  ],
+  [
+   8630,
+   "| plus |  |  |  |"
+  ],
+  [
+   9277,
+   "| Antiarrhythmics |  |  |  |  |  |  |  |"
+  ]
+ ],
+ "embed_over_512": [],
+ "headings_directly_above_a_table_or_picture_in_another_chunk": [],
+ "abbreviation_chunks_printed_pages": [
+  [
+   "s00_abbreviation_0000",
+   [
+    "vii"
+   ]
+  ],
+  [
+   "s00_abbreviation_0001",
+   [
+    "vii",
+    "viii"
+   ]
+  ],
+  [
+   "s00_abbreviation_0002",
+   [
+    "viii"
+   ]
+  ],
+  [
+   "s00_abbreviation_0003",
+   [
+    "ix",
+    "viii"
+   ]
+  ],
+  [
+   "s00_abbreviation_0004",
+   [
+    "ix"
+   ]
+  ]
+ ],
+ "chunks_without_printed_pages": [],
+ "id_map": {
+  "unchanged": 996,
+  "modified": 195,
+  "new chunk": 19,
+  "removed": 22
+ },
+ "old_ids_kept": 1191,
+ "old_ids_total": 1213,
+ "new_ids_collide_with_old_ids_of_other_chunks": []
+}

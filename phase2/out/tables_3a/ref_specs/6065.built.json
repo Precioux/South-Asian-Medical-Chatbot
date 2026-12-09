@@ -1,0 +1,19 @@
+{
+ "rid": 6065,
+ "page": 299,
+ "nrows": 1,
+ "ncols": 1,
+ "header_rows": 0,
+ "cells": [
+  {
+   "r": 0,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Symptoms of acute coronary syndrome | - Focused history and physical exam - Assess vitals - Obtain IV access | Obtain serial EKG, Serial Troponin and Chest X-ray | - ST depression - T wave inversion - Normal | NSTEMI (troponin +) | Unstable Angina (troponin -) | Immediate medical therapy upon diagnosis of NSTEMI/UA • Aspirin 250mg (Load) • P2YQ12 inhibitor load (Consider delaying if coronary anatomy not known and early invasive management planned) • Anticoagulant | Very High risk | High risk | Intermediate risk | Low risk | Optimize medical therapy | Immediate Invasive (<2H) | Early Invasive (<2H) | Delayed Invasive (<72H) | Ischemia-guided strategy | Refractory angina Cardiogenic shock Heart Failure VT/VF Rise in troponin EKG change | Stress test or Cardiac CTA | Inducible ischemia or critical stenosis | PCI or CABG | Optimize medical therapy DAPT for1 year followed by lifelong Aspirin monotherapy Betablockers: within 24h if no contra-indication ACE/ARB: within 24H if no contra-indication Aldosterone antagonist if no contra-indication High-intensity statin (goal LDL reduction 50%) Smoking cessation"
+  }
+ ],
+ "image_table": true,
+ "notes": "NOT a table: p299 '7. Algorithm' ACS (NSTEMI/UA) flowchart with boxes and arrows, no grid. Single cell = all box texts in reading order separated by ' | '. Box checklist glyphs in the bottom box are unprintable squares (rendered as missing-glyph boxes), omitted; heading '7. Algorithm' above the chart not included.",
+ "mode": "typed"
+}

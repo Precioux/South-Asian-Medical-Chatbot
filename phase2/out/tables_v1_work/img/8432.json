@@ -1,0 +1,317 @@
+{
+ "rid": 8432,
+ "is_table": true,
+ "header_rows": 1,
+ "continuation": false,
+ "cells": [
+  {
+   "r": 0,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "Recommendations"
+  },
+  {
+   "r": 0,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "Class^a"
+  },
+  {
+   "r": 0,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "Level^b"
+  },
+  {
+   "r": 1,
+   "c": 0,
+   "rs": 1,
+   "cs": 4,
+   "text": "Beta-lactam and gentamicin-susceptible strains"
+  },
+  {
+   "r": 2,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "In patients with NVE due to non-HLAR Enterococcus spp., the combination of ampicillin or amoxicillin with ceftriaxone for 6 weeks or with gentamicin for 2 weeks is recommended using the following doses:^355,360,361"
+  },
+  {
+   "r": 3,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "Adult antibiotic dosage and route"
+  },
+  {
+   "r": 4,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Amoxicillin"
+  },
+  {
+   "r": 4,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "200 mg/kg/day i.v. in 4–6 doses"
+  },
+  {
+   "r": 5,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Ampicillin"
+  },
+  {
+   "r": 5,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "12 g/day i.v. in 4–6 doses"
+  },
+  {
+   "r": 6,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Ceftriaxone"
+  },
+  {
+   "r": 6,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "4 g/day i.v. in 2 doses"
+  },
+  {
+   "r": 7,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Gentamicin^c"
+  },
+  {
+   "r": 7,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "3 mg/kg/day i.v. or i.m. in 1 dose"
+  },
+  {
+   "r": 8,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "Paediatric antibiotic dosage and route"
+  },
+  {
+   "r": 9,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Ampicillin"
+  },
+  {
+   "r": 9,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "300 mg/kg/day i.v. in 4–6 equally divided doses"
+  },
+  {
+   "r": 10,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Ceftriaxone"
+  },
+  {
+   "r": 10,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "100 mg/kg i.v. in 2 doses"
+  },
+  {
+   "r": 11,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Gentamicin^c"
+  },
+  {
+   "r": 11,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "3 mg/kg/day i.v. or i.m. in 3 equally divided doses"
+  },
+  {
+   "r": 2,
+   "c": 2,
+   "rs": 10,
+   "cs": 1,
+   "text": "I"
+  },
+  {
+   "r": 2,
+   "c": 3,
+   "rs": 10,
+   "cs": 1,
+   "text": "B"
+  },
+  {
+   "r": 12,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "In patients with PVE and patients with complicated NVE or >3 months of symptoms due to non-HLAR Enterococcus spp., the combination of ampicillin or amoxicillin with ceftriaxone for 6 weeks or with gentamicin for 2 weeks is recommended using the following doses:^355,360,361"
+  },
+  {
+   "r": 13,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "Adult antibiotic dosage and route"
+  },
+  {
+   "r": 14,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Amoxicillin"
+  },
+  {
+   "r": 14,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "200 mg/kg/day i.v. in 4–6 doses"
+  },
+  {
+   "r": 15,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Ampicillin"
+  },
+  {
+   "r": 15,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "12 g/day i.v. in 4–6 doses"
+  },
+  {
+   "r": 16,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Ceftriaxone"
+  },
+  {
+   "r": 16,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "4 g/day i.v. in 2 doses"
+  },
+  {
+   "r": 17,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Gentamicin^c"
+  },
+  {
+   "r": 17,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "3 mg/kg/day i.v. or i.m. in 1 dose"
+  },
+  {
+   "r": 18,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "Paediatric antibiotic dosage and route"
+  },
+  {
+   "r": 19,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Ampicillin"
+  },
+  {
+   "r": 19,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "300 mg/kg/day i.v. in 4–6 equally divided doses"
+  },
+  {
+   "r": 20,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Amoxicillin"
+  },
+  {
+   "r": 20,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "100–200 mg/kg/day i.v. in 4–6 doses"
+  },
+  {
+   "r": 21,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Ceftriaxone"
+  },
+  {
+   "r": 21,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "100 mg/kg/day i.v. in 2 doses"
+  },
+  {
+   "r": 22,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Gentamicin^c"
+  },
+  {
+   "r": 22,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "3 mg/kg/day i.v. or i.m. in 3 equally divided doses"
+  },
+  {
+   "r": 12,
+   "c": 2,
+   "rs": 11,
+   "cs": 1,
+   "text": "I"
+  },
+  {
+   "r": 12,
+   "c": 3,
+   "rs": 11,
+   "cs": 1,
+   "text": "B"
+  }
+ ],
+ "notes": "Printed as is: first paediatric Ceftriaxone says '100 mg/kg i.v.' (no '/day'), the second '100 mg/kg/day'."
+}

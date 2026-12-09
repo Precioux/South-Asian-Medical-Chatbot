@@ -1,0 +1,309 @@
+{
+ "seed": 7,
+ "tables": [
+  {
+   "region_id": 2303,
+   "page": 115,
+   "kind_selected": "must",
+   "type": "table",
+   "bbox": [
+    71.54,
+    119.366,
+    540.606,
+    697.877
+   ]
+  },
+  {
+   "region_id": 2305,
+   "page": 116,
+   "kind_selected": "must",
+   "type": "table",
+   "bbox": [
+    71.67,
+    71.531,
+    540.632,
+    136.901
+   ]
+  },
+  {
+   "region_id": 2309,
+   "page": 116,
+   "kind_selected": "must",
+   "type": "table",
+   "bbox": [
+    71.551,
+    234.76,
+    549.714,
+    350.345
+   ]
+  },
+  {
+   "region_id": 5717,
+   "page": 282,
+   "kind_selected": "must",
+   "type": "table",
+   "bbox": [
+    71.438,
+    365.361,
+    549.587,
+    503.403
+   ]
+  },
+  {
+   "region_id": 6815,
+   "page": 340,
+   "kind_selected": "must",
+   "type": "picture",
+   "bbox": [
+    0.4,
+    85.571,
+    611.6,
+    690.411
+   ]
+  },
+  {
+   "region_id": 6871,
+   "page": 341,
+   "kind_selected": "must",
+   "type": "table",
+   "bbox": [
+    51.969,
+    85.658,
+    562.142,
+    683.976
+   ]
+  },
+  {
+   "region_id": 8117,
+   "page": 405,
+   "kind_selected": "must",
+   "type": "table",
+   "bbox": [
+    137.451,
+    153.212,
+    518.164,
+    326.128
+   ]
+  },
+  {
+   "region_id": 8423,
+   "page": 421,
+   "kind_selected": "must",
+   "type": "table",
+   "bbox": [
+    73.995,
+    72.524,
+    541.853,
+    593.559
+   ]
+  },
+  {
+   "region_id": 3297,
+   "page": 169,
+   "kind_selected": "must",
+   "type": "picture",
+   "bbox": [
+    44.3,
+    533.0,
+    554.35,
+    774.9
+   ]
+  },
+  {
+   "region_id": 6462,
+   "page": 323,
+   "kind_selected": "merged",
+   "type": "table",
+   "bbox": [
+    72.118,
+    269.914,
+    523.604,
+    328.194
+   ]
+  },
+  {
+   "region_id": 5886,
+   "page": 289,
+   "kind_selected": "merged",
+   "type": "table",
+   "bbox": [
+    120.57,
+    315.775,
+    469.149,
+    430.718
+   ]
+  },
+  {
+   "region_id": 8034,
+   "page": 398,
+   "kind_selected": "merged",
+   "type": "table",
+   "bbox": [
+    71.407,
+    649.075,
+    523.571,
+    750.191
+   ]
+  },
+  {
+   "region_id": 1959,
+   "page": 93,
+   "kind_selected": "merged",
+   "type": "table",
+   "bbox": [
+    71.653,
+    140.381,
+    540.327,
+    198.175
+   ]
+  },
+  {
+   "region_id": 1716,
+   "page": 80,
+   "kind_selected": "simple",
+   "type": "table",
+   "bbox": [
+    65.298,
+    321.682,
+    546.486,
+    409.654
+   ]
+  },
+  {
+   "region_id": 9136,
+   "page": 458,
+   "kind_selected": "simple",
+   "type": "table",
+   "bbox": [
+    65.621,
+    293.659,
+    534.852,
+    392.931
+   ]
+  },
+  {
+   "region_id": 1989,
+   "page": 95,
+   "kind_selected": "continued",
+   "type": "table",
+   "bbox": [
+    71.378,
+    98.595,
+    540.631,
+    700.465
+   ]
+  },
+  {
+   "region_id": 3797,
+   "page": 191,
+   "kind_selected": "continued",
+   "type": "table",
+   "bbox": [
+    107.612,
+    505.669,
+    540.53,
+    717.517
+   ]
+  },
+  {
+   "region_id": 6041,
+   "page": 296,
+   "kind_selected": "continued",
+   "type": "table",
+   "bbox": [
+    99.327,
+    664.111,
+    494.335,
+    773.58
+   ]
+  },
+  {
+   "region_id": 1882,
+   "page": 89,
+   "kind_selected": "noline",
+   "type": "table",
+   "bbox": [
+    71.294,
+    385.012,
+    391.914,
+    538.117
+   ]
+  },
+  {
+   "region_id": 1961,
+   "page": 93,
+   "kind_selected": "noline",
+   "type": "table",
+   "bbox": [
+    75.904,
+    238.398,
+    539.672,
+    467.029
+   ]
+  },
+  {
+   "region_id": 7101,
+   "page": 353,
+   "kind_selected": "inpicture",
+   "type": "picture",
+   "bbox": [
+    2.734,
+    70.48,
+    591.484,
+    390.222
+   ],
+   "replaced": 5513,
+   "replaced_reason": "flowchart, not a table"
+  },
+  {
+   "region_id": 6155,
+   "page": 302,
+   "kind_selected": "merged",
+   "type": "table",
+   "bbox": [
+    71.637,
+    188.305,
+    518.375,
+    359.594
+   ],
+   "replaced": 6065,
+   "replaced_reason": "flowchart, not a table"
+  },
+  {
+   "region_id": 7127,
+   "page": 353,
+   "kind_selected": "image",
+   "type": "table",
+   "bbox": [
+    2.756,
+    418.138,
+    593.648,
+    722.944
+   ]
+  },
+  {
+   "region_id": 866,
+   "page": 34,
+   "kind_selected": "image",
+   "type": "table",
+   "bbox": [
+    85.155,
+    72.526,
+    479.043,
+    116.282
+   ]
+  },
+  {
+   "region_id": 1031,
+   "page": 47,
+   "kind_selected": "image",
+   "type": "table",
+   "bbox": [
+    82.332,
+    93.024,
+    525.349,
+    320.375
+   ]
+  }
+ ]
+}

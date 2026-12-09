@@ -1,0 +1,1046 @@
+
+## T389 p17 s1 n=1 top=495 hf=None s01..0003
+  PRE: ['Figure 1: Emergency Department Triage and Acuity Scale colour scheme'] 
+  HDR: |  |  |  |
+   ^388 list_it   gap=14  ▪ Triage Level V - Non-urgent.
+   ^387 list_it   gap=28  ▪ Triage Level IV - Less Urgent.
+   ^386 list_it   gap=42  ▪ Triage Level III - Urgent.
+   ^385 list_it   gap=55  ▪ Triage Level II - Emergent.
+
+## T451 p19 s1 n=1 top=292 hf=None s01..0007
+  PRE: ['Figure 2: Acute Life-Threatening Conditions'] 
+  HDR: | A | B | C | D | E |
+   ^450 list_it   gap=4  ▪ A problem discovered (A-B-C-D-E) must be addressed immediately before moving on to the next step.
+   ^449 list_it   gap=32  ▪ It is an initial, rapid, A-B-C-D-E (airway, breathing, and circulation, neurologic disability and 
+   ^448 list_it   gap=73  ▪ Primary assessment is meant to identify life-threatening conditions and treated early, in order of
+   ^447 section B gap=101  1. Primary Assessment:
+
+## T9380 p21 s1 n=2 top=71 hf=None s01..0012
+  PRE: ['Figure 4: The ABCDE Approach'] 
+  HDR: |  | LOOK | FEEL | LISTEN | MEASSURE | DO |
+
+## T795 p31 s2 n=1 top=161 hf=None s02..0004
+  PRE: ['**A. Oxygen delivery devices**', 'a. In adult'] 
+  HDR: | Non-invasive O2 delivery devices (merged: same for 5 rows) |  | O2 flow | FiO2 |
+   ^794 section   gap=11  a. In adult
+   ^793 section B gap=25  A. Oxygen delivery devices
+   ^792 text   gap=52  severe (e.g., in ARDS with PaO2/FiO2 <150), often, only invasive mechanical ventilation may help. No
+
+## T798 p31 s2 n=1 top=364 hf=None s02..0005
+  PRE: - 
+  HDR: | Age of child | Nasal canula size | Maximal oxygen flow rates |
+   ^797 text   gap=0  Nasal cannula is the preferred method of delivering oxygen to infants and children < 5 years of age 
+   ^796 section   gap=27  b. In children
+   ^794 section   gap=213  a. In adult
+   ^793 section B gap=227  A. Oxygen delivery devices
+
+## T866 p34 s2 n=1 top=73 hf=None s02..0016
+  PRE: - 
+  HDR: |  |  |  |  |  |  |
+
+## T867 p34 s2 n=1 top=373 hf=None s02..0017
+  PRE: - 
+  HDR: |  | D | E | F | G | J |
+
+## T965 p43 s3 n=2 top=95 hf=None s03..0003
+  PRE: ['**NATIONAL EARLY WARNING SCORE 2 (NEWS-2)**'] 
+  HDR: | Physiological parameter (merged: same for 2 rows) | SCORE (merged: same for 7 columns) |
+
+## T971 p43 s3 n=1 top=562 hf=None s03..0006
+  PRE: ['The grade of risk of deterioration following NEWS-2 Score and type of response:'] 
+  HDR: | New Score | Clinical Risk | Response |
+   ^969 list_it   gap=19  • Clinical response to the NEWS should be recorded. This will provide a continuous record of actions
+   ^968 list_it   gap=61  • In identifying patients with sepsis (sepsis-3) outside of ICU, qSOFA_ (three criteria: altered men
+   ^967 list_it   gap=131  • Sepsis should be considered in any patient with a known infection, signs or symptoms of infection,
+   ^966 list_it   gap=160  • The chart has a dedicated section (SpO2 Scale 2) for use in patients with hypercapnic respiratory 
+
+## T974 p44 s3 n=1 top=104 hf=None s03..0007
+  PRE: ['The increase of NEWS score range, implied the scaleup of patient assessment frequency and '] 
+  HDR: | New score | Frequency of monitoring | Clinical response |
+
+## T1031 p47 s3 n=2 top=93 hf=None s03..0014
+  PRE: ['**Vital Signs Direct Treatment (VSDT)**'] 
+  HDR: |  |  | Danger | Ab-normal | Normal | Ab-normal | Danger | Treatment if danger signs |
+
+## T1068 p49 s4 n=1 top=398 hf=None s04..0002
+  PRE: ['1. Hypovolemic Shock'] 
+  HDR: | Hemorrhagic | Non-hemorrhagic |
+   ^1067 section   gap=1  1. Hypovolemic Shock
+   ^1066 text   gap=15  Four types of shock are recognized: hypovolemic, distributive, cardiogenic and obstructive.
+   ^1065 section B gap=42  III. TIOLOGY
+   ^1064 text   gap=68  Shock affects about one-third of patients admitted to the intensive care unit (ICU). Distributive sh
+
+## T1070 p49 s4 n=1 top=605 hf=None s04..0003
+  PRE: ['2. Distributive Shock'] 
+  HDR: | Septic | Non-septic |
+   ^1069 section   gap=1  2. Distributive Shock
+   ^1067 section   gap=208  1. Hypovolemic Shock
+   ^1066 text   gap=222  Four types of shock are recognized: hypovolemic, distributive, cardiogenic and obstructive.
+   ^1065 section B gap=249  III. TIOLOGY
+
+## T1072 p50 s4 n=1 top=63 hf=None s04..0004
+  PRE: - 
+  HDR: |  |  |
+
+## T1074 p50 s4 n=1 top=309 hf=None s04..0005
+  PRE: ['3. Cardiogenic Shock'] 
+  HDR: |  |  |
+   ^1073 section   gap=1  3. Cardiogenic Shock
+
+## T1145 p53 s4 n=2 top=400 hf=None s04..0016
+  PRE: ['**ii. Evaluation**', 'Patients who have sepsis have organ dysfunction that can be identified by using the Sequen'] 
+  HDR: | Variable (merged: same for 2 rows) | SOFA Score (merged: same for 5 columns) | SOFA Scor
+   ^1144 text   gap=1  Patients who have sepsis have organ dysfunction that can be identified by using the Sequential Organ
+   ^1143 section   gap=31  ii. Evaluation
+   ^1142 text   gap=46  Septic Shock is defined as sepsis that has circulatory, cellular, and metabolic abnormalities. Clini
+   ^1141 text   gap=105  Sepsis is defined as life-threatening organ dysfunction caused by a dysregulated host response to in
+
+## T1147 p54 s4 n=1 top=71 hf=None s04..0018
+  PRE: - 
+  HDR: | Maximum SOFA Score | Mortality |
+
+## T1215 p56 s4 n=2 top=139 hf=None s04..0024
+  PRE: ['**6. Treatment Adjustment**', 'A. Hypovolemic Shock'] 
+  HDR: | Supportive Treatment | Etiologic Treatment |
+   ^1214 section   gap=1  A. Hypovolemic Shock
+   ^1213 section   gap=15  6. Treatment Adjustment
+   ^1212 list_it   gap=41  ▪ Hemorrhagic shock: new concept in early intervention is to stop the bleeding source and early tran
+
+## T1220 p56 s4 n=1 top=630 hf=None s04..0026
+  PRE: ['**B. Distributive Shock**', 'i. Septic shock'] 
+  HDR: | Supportive Treatment | Etiologic Treatment |
+   ^1219 section   gap=1  i. Septic shock
+   ^1218 section   gap=15  B. Distributive Shock
+   ^1214 section   gap=492  A. Hypovolemic Shock
+   ^1213 section   gap=506  6. Treatment Adjustment
+
+## T1222 p57 s4 n=1 top=64 hf=None s04..0027
+  PRE: - 
+  HDR: |  |  |
+
+## T1231 p57 s4 n=1 top=401 hf=None s04..0029
+  PRE: ['C. Cardiogenic Shock'] 
+  HDR: | Supportive Treatment | Etiologic Treatment |
+   ^1230 section   gap=1  C. Cardiogenic Shock
+   ^1229 list_it   gap=27  iii. aphylactic shock (See Algorithm 2)
+   ^1228 list_it   gap=41  ▪ Methylprednisolone IV (1-2mg/kg IV within 8 hours)
+   ^1227 list_it   gap=55  ▪ Bradycardia: Atropine 0.5mg IV (Every 5mn, Total dose: 3mg)
+
+## T1714 p80 s6 n=1 top=212 hf=None s06..0013
+  PRE: ['Hunt & Hess Clinical classification of subarachnoid hemorrhage'] 
+  HDR: | Grade | Neurologic Status |
+   ^1712 text   gap=38  At the time of presentation, the severity of subarachnoid hemorrhage (SAH) is scored by Hunt & Hess 
+   ^1711 text   gap=82  It is composed of 11 items. A score of 0 indicates normal function and the higher score indicates im
+   ^1710 section B gap=127  The National Institutes of Health stroke scale (NIHSS) for Ischemic stroke
+
+## T1716 p80 s6 n=1 top=322 hf=None s06..0014
+  PRE: ['The World federation of neurosurgical surgeon (WFNS).'] 
+  HDR: |  |  |  |
+   ^1712 text   gap=147  At the time of presentation, the severity of subarachnoid hemorrhage (SAH) is scored by Hunt & Hess 
+   ^1711 text   gap=192  It is composed of 11 items. A score of 0 indicates normal function and the higher score indicates im
+   ^1710 section B gap=236  The National Institutes of Health stroke scale (NIHSS) for Ischemic stroke
+
+## T1730 p81 s6 n=1 top=86 hf=None s06..0016
+  PRE: ['Intracerebral hemorrhage (ICH) score'] 
+  HDR: |  |  |
+
+## T1882 p89 s7 n=1 top=385 hf=None s07..0002
+  PRE: - 
+  HDR: | Etiology | N (%) |
+   ^1881 text   gap=14  In a study by Keun Tae Kim et al., in South Korea 2022, among patient in ED 80.738 they found 2028 p
+   ^1880 section B gap=69  II. EPIDEMIOLOGY
+   ^1879 text   gap=97  Coma is characterized by failure of both arousal and content functions of consciousness. A coma is t
+   ^1878 text   gap=124  Altered mental status and coma are broad clinical categories used to describe disorders of arousal (
+
+## T1949 p92 s7 n=1 top=112 hf=None s07..0007
+  PRE: ['Table 2_ Glasgow com scale; Glasgow Coma Scale (GCS)'] 
+  HDR: |  |  |
+
+## T1959 p93 s7 n=1 top=140 hf=None s07..0010
+  PRE: - 
+  HDR: |  |  |  |  |
+   ^1958 text   gap=14  Dementia is a chronic, major neurocognitive disorder entailing a gradual loss of mental capacity. Ex
+
+## T1961 p93 s7 n=1 top=238 hf=None s07..0011
+  PRE: ['Compare Delirium with Dementia'] 
+  HDR: |  | Delirium | Dementia |
+   ^1958 text   gap=112  Dementia is a chronic, major neurocognitive disorder entailing a gradual loss of mental capacity. Ex
+
+## T1989 p95 s7 n=2 top=99 hf=None s07..0016
+  PRE: ['6. Treatment adjustment'] 
+  HDR: | Problem | Management |
+   ^1988 section   gap=13  6. Treatment adjustment
+
+## T1991 p96 s7 n=1 top=71 hf={'region_id': 1989, 'header_rows': 1} s07..0018
+  PRE: ['6. Treatment adjustment (continued)'] 
+  HDR: | Problem | Management |
+
+## T2067 p101 s8 n=1 top=71 hf=None s08..0006
+  PRE: ['**Clinical manifestations of anaphylaxis**'] 
+  HDR: | System | Signs and symptoms |
+
+## T2090 p102 s8 n=1 top=192 hf=None s08..0010
+  PRE: ['VI. DIFFERENTIAL DIAGNOSIS'] 
+  HDR: | Differential Diagnosis of Anaphylaxis (merged: applies to all columns) | Differential Di
+   ^2089 section B gap=9  VI. DIFFERENTIAL DIAGNOSIS
+   ^2088 list_it   gap=36  • Challenge or provocation tests can be performed but should be done with caution in a facility that
+   ^2087 list_it   gap=65  • Skin prick tests and allergen-specific serum IgE levels can be performed by the allergy specialist
+   ^2086 list_it   gap=93  ▪ When present, the degree of rise in tryptase does correlate with severity of the symptoms, but a r
+
+## T2244 p110 s9 n=3 top=65 hf=None s09..0007
+  PRE: ['Table-1_ Common toxidrome'] 
+  HDR: | Toxidrome physical exam | Cholinergic | Anti- cholinergic | Sympatho- mimetic | opioid |
+
+## T2258 p111 s9 n=1 top=319 hf=None s09..0011
+  PRE: ['Table 2: Severity grade of poisoning, for stimulant and depressant substances', '**Physiologic grading of poisoning severity**'] 
+  HDR: | Severity | Stimulant poisoning | Depressant poisoning |
+   ^2256 text   gap=32  The severity grading of poisoning depends on whether the poison is stimulant or depressant. Coma and
+   ^2255 section   gap=73  2. Critical signs
+   ^2254 list_it   gap=102  • Preventive treatment for recurrence poisoning.
+   ^2253 list_it   gap=116  • Supportive treatment (hypotension, respiratory failure, renal failure)
+
+## T2298 p114 s9 n=2 top=119 hf=None s09..0018
+  PRE: ['Table 3_ common antidotes; CHEMICALS AND SPECIFIC ANTIDOTES'] 
+  HDR: | Agent / condition | Antidotes |
+
+## T2303 p115 s9 n=3 top=119 hf=None s09..0020
+  PRE: ['Table-4_ Posology of antidotes use for acute poisoning; Common Antidotes used in Resuscita'] 
+  HDR: | Antidote | Initial pediatric dose | Initial adult Dose | indication |
+
+## T2305 p116 s9 n=1 top=72 hf={'region_id': 2303, 'header_rows': 1} s09..0023
+  PRE: ['Table-4_ Posology of antidotes use for acute poisoning; Common Antidotes used in Resuscita'] 
+  HDR: | Antidote | Initial pediatric dose | Initial adult Dose | indication |
+
+## T2309 p116 s9 n=1 top=235 hf=None s09..0024
+  PRE: ['Table-5_ Indication of extracorporeal Support, dialysis and hemoperfusion'] 
+  HDR: | Hemodialysis | Hemoperfusion | Plasmapheresis | ECMO |
+   ^2307 text   gap=32  According to its molecular properties, some substances can be removed from the body by different mod
+   ^2306 section   gap=70  E. Other treatments procedures
+
+## T2504 p130 s11 n=1 top=163 hf=None s11..0004
+  PRE: ['Pharmacokinetic of Methamphetamine'] 
+  HDR: | Route of exposure | Onset of action | Peak Action | Duration of Action |
+   ^2502 text   gap=23  Methamphetamine is an indirect sympathomimetic, it increased arousal and decreased fatigue. On cardi
+   ^2501 section B gap=78  IV. PATHOPHYSIOLOGY
+
+## T3155 p156 s14 n=1 top=603 hf=None s14..0008
+  PRE: - 
+  HDR: |  |  |
+   ^3154 text   gap=30  BLS for adults focuses on doing several tasks simultaneously. In many situations, more than one pers
+   ^3153 section B gap=121  Basic life support (BLS) for adult
+   ^3150 list_it   gap=314  o Being aged 45-60 years old.
+   ^3149 list_it   gap=328  o Higher lactate and presence of PEA or asystole.
+
+## T3157 p157 s14 n=1 top=71 hf=None s14..0009
+  PRE: - 
+  HDR: |  |  |
+
+## T3164 p158 s14 n=1 top=71 hf=None s14..0011
+  PRE: - 
+  HDR: |  |  |
+
+## T3189 p159 s14 n=6 top=128 hf=None s14..0017
+  PRE: ['**6. Treatment adjustment A) Pharmacological tools**', '**Doses, Routes, and Uses of Common Drug**'] 
+  HDR: | DRUG | MAIN ACLS USE | DOSE/ROUTE | NOTES |
+   ^3188 section B gap=29  6. Treatment adjustment A) Pharmacological tools
+
+## T9379 p169 s14 n=1 top=533 hf=None s14..0046
+  PRE: ['d. Pregnancy related cause of maternal cardiopulmonary arrest'] 
+  HDR: | Pregnancy-Related Causes of Maternal Cardiopulmonary Arrest (merged: applies to all colu
+   ^3296 section B gap=19  d. Pregnancy related cause of maternal cardiopulmonary arrest
+   ^3294 text   gap=297  According to current advance life support guidelines, Perform defibrillation at recommended adult do
+   ^3293 text   gap=324  Cardiopulmonary arrest in pregnancy is broken down in 2 categories: Before and after fetal viability
+   ^3292 section B gap=449  c. CPR and defibrillation in pregnancy
+
+## T3300 p170 s14 n=3 top=95 hf=None s14..0047
+  PRE: ['e. Medication in pregnancy', '**Medications Used During Resuscitation: Considerations in Pregnancy**'] 
+  HDR: | Drug | Indications | Pregnancy Risk Category |
+   ^3299 section B gap=11  e. Medication in pregnancy
+
+## T3445 p175 s15 n=2 top=129 hf=None s15..0008
+  PRE: ['Differentiate HHS from DKA'] 
+  HDR: | DKA | HHS |
+   ^3444 list_it   gap=13  • Differentiate HHS from DKA
+   ^3443 list_it   gap=28  • Mixed disorder of HHS and DKA present in up to 33% of patients
+   ^3442 list_it   gap=43  • Metabolic encephalopathy
+
+## T3577 p181 s16 n=1 top=146 hf=None s16..0003
+  PRE: ['Table 1: Classification of the degree of hemorrhage', '**Classification of hemorrhage based on Estimated blood loss at initial presentation.**'] 
+  HDR: |  | Class I | Class II | Class III | Class IV |
+   ^3575 text   gap=32  Any hypotensive trauma patient is at risk for development of hemorrhagic shock, a common cause of po
+   ^3574 list_it   gap=59  • falls greater than 6m.
+
+## T3797 p191 s17 n=1 top=506 hf=None s17..0008
+  PRE: ['Table 1: Glasgow Coma Scale', 'See the table image.'] 
+  HDR: 
+   ^3795 text   gap=20  The goals of the acute neurologic assessment of head trauma patients include detection of life- thre
+   ^3794 text   gap=89  Acute Neurologic Examination:
+   ^3793 text   gap=103  In the setting of head trauma and suspected brain injury, management should be guided by the princip
+   ^3792 section B gap=172  Physical examination:
+
+## T3799 p192 s17 n=1 top=71 hf={'region_id': 3797, 'header_rows': 2} s17..0009
+  PRE: ['Table 1: Glasgow Coma Scale (continued)', 'Mild TBI: GCS of 13-15, Moderate TBI: GCS of 9-12 and Severe TBI: GCS of 3-8', 'See the table image.'] 
+  HDR: 
+
+## T4069 p206 s19 n=1 top=439 hf=None s19..0002
+  PRE: ['**III. ETIOLOGY**', '1. Surgical causes:'] 
+  HDR: | Cause | Diagnostic clue |
+   ^4068 list_it   gap=0  1. Surgical causes:
+   ^4067 section B gap=14  III. ETIOLOGY
+   ^4066 text   gap=41  The incidence and Prevalence of acute abdominal pain accounts for approximately 5–10% of emergency d
+   ^4065 text   gap=124  Acute abdominal syndrome is a common presentation in emergency departments worldwide, representing a
+
+## T4071 p207 s19 n=1 top=30 hf={'region_id': 4069, 'header_rows': 1} s19..0003
+  PRE: ['1. Surgical causes: (continued)'] 
+  HDR: | Cause | Diagnostic clue |
+
+## T4073 p207 s19 n=1 top=462 hf=None s19..0004
+  PRE: ['2. Gynecological causes:'] 
+  HDR: |  |  |
+   ^4072 section   gap=0  2. Gynecological causes:
+
+## T5039 p252 s24 n=2 top=94 hf=None s24..0008
+  PRE: ['**National Early Warning Score-2 (NEWS-2)**'] 
+  HDR: | Physiological parameter (merged: same for 2 rows) | Score (merged: same for 7 columns) |
+
+## T5041 p252 s24 n=1 top=403 hf=None s24..0010
+  PRE: - 
+  HDR: |  |  |
+   ^5040 text   gap=9  The (Quick Sequential [Sepsis-related] Organ Failure Assessment) qSOFA ≥ 2 The qSOFA score is a beds
+
+## T5169 p257 s25 n=1 top=248 hf=None s25..0001
+  PRE: - 
+  HDR: | Clinical syndrome | Definition |
+   ^5168 text   gap=13  Patients with acute respiratory infection who have history of fever (or measured fever of = 38 °C), 
+   ^5167 section B gap=55  I. CASE DEFINITION
+   ^5166 text   gap=84  Prof. Ass TAING Sovanna, Dr. PEN Phallkun, Dr. HUN Vanasola, Dr. PHY Sopheak, Dr. NGETH Sopanha, Dr.
+   ^5165 text   gap=118  Prof. CHHUOY Meng, Prof. CHHOR Nareth, Dr. SOEU Khemry, Dr. KROUCH Sophallyda,
+
+## T5283 p261 s25 n=1 top=252 hf=None s25..0013
+  PRE: - 
+  HDR: | CURB-65 score: one point for each feature present | Total points |
+   ^5282 text   gap=13  Patient with non-complicate influenza-like infection (ILI) and non-complicate acute respiratory infe
+   ^5281 section   gap=96  4. Outpatient Management
+   ^5280 checkbo   gap=109  • Young children (< 59 months).
+   ^5279 checkbo   gap=124  • Smoking.
+
+## T5363 p266 s26 n=1 top=310 hf=None s26..0002
+  PRE: ['Common venomous snakes in Cambodia'] 
+  HDR: | Latin name | English name | Cambodian name |
+   ^5361 text   gap=41  In Cambodia, among more than 86 known species, 17 species were known to be venomous. There are 11 sp
+   ^5360 section B gap=152  I. OVERVIEW
+   ^5359 text   gap=178  Dr. TES Sovannara, Dr. OEUR Sovanratha, Prof. CHHUOY Meng, Prof. CHHOR Nareth, Prof. Ass TAING Sovan
+   ^5358 section B gap=225  SNAKE BITES
+
+## T5392 p269 s26 n=1 top=195 hf=None s26..0010
+  PRE: - 
+  HDR: |  |  |  |
+   ^5391 list_it   gap=14  • Category 2: secondary medical importance – highly venomous snake capable of causing morbidity, mor
+   ^5390 list_it   gap=83  • Category 1: Highest medical importance – highly venomous snakes which are common or widespread and
+
+## T5501 p273 s26 n=1 top=388 hf=None s26..0027
+  PRE: - 
+  HDR: | English name | Antivenoms | Appropriate average initial dose |
+   ^5500 list_it   gap=14  • Guide to initial dosage for some antivenoms for treating bites by medically-important snakes in So
+   ^5499 list_it   gap=55  • The initial dose is usually empiric and varies with species and with the clinical severity
+   ^5498 list_it   gap=83  • No test needed prior to injection, but be prepared the emergency treatment of anaphylactic reactio
+   ^5497 list_it   gap=124  • The route of administration is intra venously
+
+## T5598 p277 s27 n=3 top=98 hf=None s27..0003
+  PRE: ['III. BLOOD PRODUCTS IN CLINICAL USE'] 
+  HDR: | Component | Content | Indication and dose |
+   ^5597 section B gap=13  III. BLOOD PRODUCTS IN CLINICAL USE
+
+## T5600 p278 s27 n=1 top=71 hf={'region_id': 5598, 'header_rows': 1} s27..0006
+  PRE: ['III. BLOOD PRODUCTS IN CLINICAL USE (continued)'] 
+  HDR: | Component | Content | Indication and dose |
+
+## T5717 p282 s27 n=1 top=365 hf=None s27..0018
+  PRE: ['Guide to Laboratory Target Values for Goal-Directed Transfusion*'] 
+  HDR: | Test | ABC-T target Value | ACS TQIP Target Values | Case transfusion |
+   ^5715 list_it   gap=28  • discontinuation of goal-oriented blood product transfusions based on laboratory test values (inclu
+   ^5714 list_it   gap=69  o radiographic or physiologic indication of bleeding control after angioembolization
+   ^5713 list_it   gap=83  o surgical bleeding has been controlled
+   ^5712 list_it   gap=97  • discontinuation of ratio-driven massive transfusion or downgrade to goal-oriented transfusion if e
+
+## T5821 p286 s28 n=1 top=481 hf=None s28..0005
+  PRE: ['**VI. DIFFERENCIAL DIAGNOSIS**', 'Table1: Diagnosis other than cardiac ischemia for patients with chest pain'] 
+  HDR: | Cardiac disease | Pulmonary disease | Macrovascular disease | Digestive disease | Orthop
+   ^5820 section B gap=24  VI. DIFFERENCIAL DIAGNOSIS
+   ^5819 list_it   gap=50  - Echocardiography-if available
+   ^5818 list_it   gap=64  - Cardiac Biomarkers- should not delay to wait for results for reperfusion therapy
+   ^5817 list_it   gap=78  - ECG: ST segment elevation > 2mm in 2 contiguous leads or a new onset LBBB in the resting ECG
+
+## T5835 p287 s28 n=1 top=332 hf=None s28..0007
+  PRE: ['**3. Mortality risk factor**', '– Killip classification: Using physical examination and the development of heart failure t'] 
+  HDR: | Killip Class | Clinical signs | Incidence | Mortality |
+   ^5834 list_it   gap=14  – Killip classification: Using physical examination and the development of heart failure to predict 
+   ^5833 section   gap=54  3. Mortality risk factor
+   ^5832 list_it   gap=80  – High bleeding risk patient (elderly, CKD with eGFR<30ml/min, cirrhosis, cancer, previous stroke, p
+   ^5831 list_it   gap=108  – Cardiac arrhythmia (sustained ventricular tachyarrhythmia, bradyarrhythmia)
+
+## T5837 p287 s28 n=1 top=504 hf=None s28..0008
+  PRE: - 
+  HDR: | Risk indicator | Add to Score |
+   ^5836 list_it   gap=1  – TIMI risk Score for STEMI: to evaluate strategy risk, in-hospital adverse events and outcome of ST
+   ^5834 list_it   gap=185  – Killip classification: Using physical examination and the development of heart failure to predict 
+   ^5833 section   gap=226  3. Mortality risk factor
+   ^5832 list_it   gap=252  – High bleeding risk patient (elderly, CKD with eGFR<30ml/min, cirrhosis, cancer, previous stroke, p
+
+## T9385 p287 s28 n=1 top=504 hf=None s28..0009
+  PRE: - 
+  HDR: | Total score (merged: same for 2 rows) | 30-day mortality (merged: same for 2 columns) | 
+   ^5836 list_it   gap=1  – TIMI risk Score for STEMI: to evaluate strategy risk, in-hospital adverse events and outcome of ST
+   ^5834 list_it   gap=186  – Killip classification: Using physical examination and the development of heart failure to predict 
+   ^5833 section   gap=226  3. Mortality risk factor
+   ^5832 list_it   gap=252  – High bleeding risk patient (elderly, CKD with eGFR<30ml/min, cirrhosis, cancer, previous stroke, p
+
+## T5886 p289 s28 n=1 top=316 hf=None s28..0014
+  PRE: ['Tenectaplase: Metalyse: i.v bolus unique in 10s'] 
+  HDR: | Body weight | Single IV bolus over 5 s | Volume TNK to be administered |
+   ^5885 list_it   gap=14  • Tenectaplase: Metalyse: i.v bolus unique in 10s
+   ^5884 list_it   gap=28  • rt-PA: Actilyse: 15mg i.v bolus then 0.75mg/kg in 30min then 0.5mg/kg in 60min
+   ^5883 list_it   gap=43  • Streptokinase: 1,5M IU in 90min
+   ^5882 list_it   gap=67  c.2. Choice of Fibrinolysis Agents:
+
+## T5908 p290 s28 n=1 top=62 hf=None s28..0016
+  PRE: ['c.4. Results of Thrombolysis :'] 
+  HDR: | Successful Fibrinolysis | Failed Fibrinolysis |
+
+## T6013 p295 s29 n=1 top=53 hf=None s29..0008
+  PRE: ['VI. IFFERENTIAL DIAGNOSIS'] 
+  HDR: | Cardiac | Pulmonary | Vascular |
+   ^6012 section B gap=12  VI. IFFERENTIAL DIAGNOSIS
+
+## T9395 p295 s29 n=1 top=182 hf=None s29..0009
+  PRE: - 
+  HDR: | Gastro- intestinal | Orthopedic | Other |
+   ^6012 section B gap=141  VI. IFFERENTIAL DIAGNOSIS
+
+## T6026 p295 s29 n=1 top=485 hf=None s29..0011
+  PRE: ['Heart Score (Predict MACE in 6 weeks)'] 
+  HDR: | Heart Score (merged: applies to all columns) | Heart Score | Heart Score |
+   ^6025 list_it   gap=7  o Heart Score (Predict MACE in 6 weeks)
+   ^6024 list_it   gap=21  3. Mortality risk factor
+   ^6023 list_it   gap=35  o Recurrent dynamic ECG changes suggestive of ischemia (particularly with intermittent ST-segment el
+   ^6022 list_it   gap=61  o Mechanical complications.
+
+## T6027 p295 s29 n=1 top=501 hf=None s29..0012
+  PRE: - 
+  HDR: |  |  |
+   ^6025 list_it   gap=24  o Heart Score (Predict MACE in 6 weeks)
+   ^6024 list_it   gap=38  3. Mortality risk factor
+   ^6023 list_it   gap=51  o Recurrent dynamic ECG changes suggestive of ischemia (particularly with intermittent ST-segment el
+   ^6022 list_it   gap=78  o Mechanical complications.
+
+## T6030 p296 s29 n=1 top=65 hf=None s29..0013
+  PRE: ['TIMI Score (Predict cardiac event in 14 days)', '**TIMI risk score**'] 
+  HDR: | Risk Factor | Score |
+   ^6029 list_it   gap=9  o TIMI Score (Predict cardiac event in 14 days)
+
+## T9386 p296 s29 n=1 top=66 hf=None s29..0014
+  PRE: ['**Risk of Cardiac event (%) by 14 days in TIMI**'] 
+  HDR: | Risk score | Death or MI | Death, MI or Urgent Revasc |
+   ^6029 list_it   gap=10  o TIMI Score (Predict cardiac event in 14 days)
+
+## T6032 p296 s29 n=1 top=244 hf=None s29..0015
+  PRE: - 
+  HDR: | Risk Category | GRACE risk score | In-hospital death(%) |
+   ^6031 list_it   gap=12  o Grace Score: provides the most accurate stratification of risk both on admission and at discharge 
+   ^6029 list_it   gap=189  o TIMI Score (Predict cardiac event in 14 days)
+
+## T9387 p296 s29 n=1 top=302 hf=None s29..0016
+  PRE: - 
+  HDR: | Risk Category | GRACE risk score | Post-discharge to 6 month death (%) |
+   ^6031 list_it   gap=70  o Grace Score: provides the most accurate stratification of risk both on admission and at discharge 
+   ^6029 list_it   gap=247  o TIMI Score (Predict cardiac event in 14 days)
+
+## T6034 p296 s29 n=1 top=407 hf=None s29..0017
+  PRE: ['4. Outpatient Management'] 
+  HDR: | Clinical Presentation | Unit | Rhythm Monitoring |
+   ^6033 section   gap=10  4. Outpatient Management
+   ^6031 list_it   gap=175  o Grace Score: provides the most accurate stratification of risk both on admission and at discharge 
+   ^6029 list_it   gap=351  o TIMI Score (Predict cardiac event in 14 days)
+
+## T6041 p296 s29 n=1 top=664 hf=None s29..0018
+  PRE: - 
+  HDR: |  |  |
+   ^6038 list_it   gap=32  A. Acute Pharmacotherapy
+   ^6037 list_it   gap=46  5. First-line treatment
+   ^6036 list_it   gap=76  (b) If one or more of the above criteria are present
+   ^6035 list_it   gap=89  (a) If none of the following criteria: hemodynamically unstable, major arrhythmias, LVEF < 40%, Fail
+
+## T6043 p297 s29 n=1 top=29 hf=None s29..0019
+  PRE: ['See the table image.'] 
+  HDR: 
+
+## T6049 p297 s29 n=1 top=247 hf=None s29..0021
+  PRE: - 
+  HDR: | Very High-risk criteria | Immediate invasive (< 2H) |
+   ^6048 list_it   gap=12  o Stress test with coronary CTA (if available) for low-risk patient.
+   ^6047 list_it   gap=26  o Invasive < 72H: intermediate risk patient
+   ^6046 list_it   gap=40  o Early invasive (<24H): high risk patient
+   ^6045 list_it   gap=54  o Immediate invasive (<2H): very high-risk patient
+
+## T9388 p297 s29 n=1 top=363 hf=None s29..0022
+  PRE: - 
+  HDR: | High-risk criteria | Early invasive (< 24H) |
+   ^6048 list_it   gap=128  o Stress test with coronary CTA (if available) for low-risk patient.
+   ^6047 list_it   gap=141  o Invasive < 72H: intermediate risk patient
+   ^6046 list_it   gap=155  o Early invasive (<24H): high risk patient
+   ^6045 list_it   gap=169  o Immediate invasive (<2H): very high-risk patient
+
+## T9389 p297 s29 n=1 top=437 hf=None s29..0023
+  PRE: - 
+  HDR: | Intermediate-risk criteria | Invasive (<72H) |
+   ^6048 list_it   gap=202  o Stress test with coronary CTA (if available) for low-risk patient.
+   ^6047 list_it   gap=216  o Invasive < 72H: intermediate risk patient
+   ^6046 list_it   gap=229  o Early invasive (<24H): high risk patient
+   ^6045 list_it   gap=243  o Immediate invasive (<2H): very high-risk patient
+
+## T9390 p297 s29 n=1 top=572 hf=None s29..0024
+  PRE: - 
+  HDR: | Low-risk criteria | Noninvasive test if appropriate |
+   ^6048 list_it   gap=337  o Stress test with coronary CTA (if available) for low-risk patient.
+   ^6047 list_it   gap=351  o Invasive < 72H: intermediate risk patient
+   ^6046 list_it   gap=364  o Early invasive (<24H): high risk patient
+   ^6045 list_it   gap=378  o Immediate invasive (<2H): very high-risk patient
+
+## T6051 p298 s29 n=1 top=42 hf=None s29..0025
+  PRE: ['See the table image.'] 
+  HDR: 
+
+## T6052 p298 s29 n=1 top=356 hf=None s29..0026
+  PRE: ['**Table 4 Anticoagulants for non–ST-elevation myocardial infarction**'] 
+  HDR: | Drugs | Dosing and Special Considerations |
+
+## T6155 p302 s30 n=1 top=188 hf=None s30..0001
+  PRE: ['I. DEFINITION ET CLASSIFICATION:', '**Chronic coronary syndrome categories according to the ESC Guidelines:**'] 
+  HDR: | Category | Description |
+   ^6154 section B gap=9  I. DEFINITION ET CLASSIFICATION:
+   ^6153 text   gap=46  Dr. SUY Sovannara, Dr. SAN Samrany, Dr. SOR Sokhan, Dr. KHMAO Pichmanil, Dr. KIRY Samnang, Dr. LIM E
+   ^6152 section B gap=102  CHRONIC CORONARY SYNDROME
+
+## T9381 p304 s30 n=1 top=366 hf=None s30..0007
+  PRE: - 
+  HDR: |  | Standard Therapy | High HR (>80bpm) | Low HR (<50bpm) | Heart Failure | Low BP |
+   ^6203 list_it   gap=18  • ACE inhibitor/ARBs: if patients have hypertension, heart failure.
+   ^6202 list_it   gap=34  • Statins and other lipid-lowering drugs (rosuvastatin, atorvastatin, ezetimibe...)
+   ^6201 list_it   gap=50  • Anti-thrombotic therapy (Aspirin, clopidogrel): low dose aspirin 75-100mg 1tab/day.
+   ^6200 section B gap=81  ii. P re ve nti on of Car di ovasc ul ar e ve nts:
+
+## T6248 p307 s31 n=1 top=153 hf=None s31..0004
+  PRE: ['**IV. TIOLOGIES AND PATHOPHYSIOLOGY**', 'Causes of tachyarrhythmia: [6]'] 
+  HDR: | Cardiac | Extra-cardiac | Drug-induced |
+   ^6247 text   gap=0  Causes of tachyarrhythmia: [6]
+   ^6246 section B gap=14  IV. TIOLOGIES AND PATHOPHYSIOLOGY
+   ^6245 text   gap=42  For SCD by ventricular arrhythmia: low incidence during infancy and childhood (1 per 100 000 person 
+
+## T6260 p307 s31 n=1 top=568 hf=None s31..0005
+  PRE: ['2- Investigations [1,2]'] 
+  HDR: | 1^st line investigations | Further investigation (to consider) |
+   ^6259 list_it   gap=9  2- Investigations [1,2]
+   ^6258 list_it   gap=23  - Dizziness/syncope/light-headedness
+   ^6257 list_it   gap=37  - Shortness of breath/dyspnoea
+   ^6256 list_it   gap=51  - Chest pain (and if relieved with GTN)
+
+## T6344 p315 s32 n=1 top=412 hf=None s32..0002
+  PRE: ['Table 1: The above causes can involve the sinus node and atrio-ventricular node (AV node) '] 
+  HDR: | Primary | Secondary |
+   ^6343 text   gap=14  The causes of bradycardia can be separated into primary or secondary (Table 1). The primary or intri
+   ^6342 section B gap=69  III. ETIOLOGIES AND PATHOPHYSIOLOGY
+   ^6341 text   gap=97  A normal heart rate is normally between 60 to 100 beats per minute (bpm). An emergency bradycardia i
+   ^6340 section B gap=152  II. DEFINITION
+
+## T6450 p322 s33 n=1 top=71 hf=None s33..0007
+  PRE: - 
+  HDR: | Key points about UFH for PE treatment (merged: applies to all columns) | Key points abou
+
+## T6452 p322 s33 n=1 top=213 hf=None s33..0008
+  PRE: ['Low molecular weight heparin (LMWH): For stable patients'] 
+  HDR: | Key points about LMWH for PE treatment (merged: applies to all columns) | Key points abo
+   ^6451 list_it   gap=14  ▪ Low molecular weight heparin (LMWH): For stable patients
+
+## T6454 p322 s33 n=1 top=382 hf=None s33..0009
+  PRE: ['Direct Oral Anticoagulant (DOACs): consider for outpatient management once PE is confirmed'] 
+  HDR: | Key points about DOAC for PE treatment (merged: applies to all columns) | Key points abo
+   ^6453 list_it   gap=14  ▪ Direct Oral Anticoagulant (DOACs): consider for outpatient management once PE is confirmed, based 
+   ^6451 list_it   gap=183  ▪ Low molecular weight heparin (LMWH): For stable patients
+
+## T6459 p323 s33 n=1 top=71 hf=None s33..0011
+  PRE: - 
+  HDR: | Key points about VKA for PE treatment (merged: applies to all columns) | Key points abou
+
+## T6462 p323 s33 n=1 top=270 hf=None s33..0012
+  PRE: ['Indication: for patients with massive PE or those who are hemodynamically unstable (e.g hy'] 
+  HDR: | Key points about thrombolytic therapy for PE (merged: applies to all columns) | Key poin
+   ^6461 list_it   gap=14  • Indication: for patients with massive PE or those who are hemodynamically unstable (e.g hypotensio
+   ^6460 list_it   gap=42  4. Thrombolytic therapy
+
+## T6496 p324 s33 n=1 top=512 hf=None s33..0015
+  PRE: ['Annex 1: Modified Wells Scoring System'] 
+  HDR: | Clinical Characteristic | Score |
+   ^6488 text   gap=257  Preventing PE involves assessing risk factors and implementing strategies such as pharmacologic prop
+   ^6487 section B gap=312  Xl. PREVENTION AND RECOMMENDATION
+   ^6486 list_it   gap=340  • Death: untreated or severe PE can lead to sudden cardiac death
+   ^6485 list_it   gap=355  • Post-thrombotic syndrome: in case of DVT leading to PE.
+
+## T9391 p324 s33 n=1 top=628 hf=None s33..0016
+  PRE: - 
+  HDR: | Clinical Probability of Pulmonary Embolism | Score |
+   ^6488 text   gap=372  Preventing PE involves assessing risk factors and implementing strategies such as pharmacologic prop
+   ^6487 section B gap=428  Xl. PREVENTION AND RECOMMENDATION
+   ^6486 list_it   gap=455  • Death: untreated or severe PE can lead to sudden cardiac death
+   ^6485 list_it   gap=470  • Post-thrombotic syndrome: in case of DVT leading to PE.
+
+## T6499 p325 s33 n=1 top=98 hf=None s33..0017
+  PRE: ['Annex 2: Revised Geneva Score'] 
+  HDR: | Risk Factors | Points |
+
+## T9392 p325 s33 n=1 top=312 hf=None s33..0018
+  PRE: - 
+  HDR: | Clinical Probability | Score |
+
+## T6517 p326 s34 n=1 top=382 hf=None s34..0002
+  PRE: ['**III. ETIOLOGY**', 'Table. 1 Etiology of acute heart failure'] 
+  HDR: | Cardiovascular | Non-Cardiovascular | Patient-related or iatrogenic |
+   ^6515 section B gap=21  III. ETIOLOGY
+   ^6514 list_it   gap=48  - In-hospital mortality (+++):4.8% in Asia pacific
+   ^6513 list_it   gap=62  o ¼ or 24% patients are re-hospitalized within 30-days post discharge period, 20% die within 6 month
+   ^6512 list_it   gap=89  o Average length of hospital stay: 5-10 days
+
+## T6536 p327 s34 n=1 top=494 hf=None s34..0005
+  PRE: ['Table. 2 NYHA Classification'] 
+  HDR: | New York Heart Association Dyspnea Classification (merged: applies to all columns) | New
+   ^6534 list_it   gap=21  o Lung: rales (heart failure)
+   ^6533 list_it   gap=35  o Heart sounds: Third heart sound (LV dysfunction), Murmur, Jugular venous distension
+   ^6532 list_it   gap=62  o Vital sings: BP, HR, SpO2, Temperature, RR
+   ^6531 list_it   gap=76  - Physical finding:
+
+## T6548 p328 s34 n=1 top=122 hf=None s34..0007
+  PRE: ['**VI. DIFFERENCIAL DIAGNOSIS**', 'Table. 3 Differential diagnosis of acute heart failure.'] 
+  HDR: | Pulmonary Disease | Other |
+   ^6546 section B gap=26  VI. DIFFERENCIAL DIAGNOSIS
+
+## T6550 p328 s34 n=1 top=275 hf=None s34..0008
+  PRE: ['Table. 4 Differentiation of noncardiogenic from cardiogenic pulmonary edema based on clini'] 
+  HDR: | Noncardiogenic | Cardiogenic |
+   ^6546 section B gap=179  VI. DIFFERENCIAL DIAGNOSIS
+
+## T6650 p333 s35 n=1 top=205 hf=None s35..0001
+  PRE: - 
+  HDR: | Thresholds for diagnosing HTN based on clinic and out-of-clinic BP | Asia |
+   ^6649 text   gap=14  High blood pressure is also called hypertension, when the systolic blood pressure is ≥140 mmHg and/o
+   ^6648 text   gap=41  High blood pressure is actually a leading risk factor for heart disease and early death. It’s someti
+   ^6647 section B gap=69  I. DEFINITION
+   ^6646 text   gap=99  Dr. THENG Youdaline, Dr. SAN Samrany, Dr. SOR Sokhan, Dr. KHMAO Pichmanil, Dr. KIRY Samnang, Dr. LIM
+
+## T6651 p333 s35 n=1 top=359 hf=None s35..0002
+  PRE: - 
+  HDR: | Classification | SBP (mmHg) |  | DBP (mmHg) |
+   ^6649 text   gap=168  High blood pressure is also called hypertension, when the systolic blood pressure is ≥140 mmHg and/o
+   ^6648 text   gap=196  High blood pressure is actually a leading risk factor for heart disease and early death. It’s someti
+   ^6647 section B gap=223  I. DEFINITION
+   ^6646 text   gap=253  Dr. THENG Youdaline, Dr. SAN Samrany, Dr. SOR Sokhan, Dr. KHMAO Pichmanil, Dr. KIRY Samnang, Dr. LIM
+
+## T6710 p335 s35 n=1 top=397 hf=None s35..0007
+  PRE: ['**VII. MANAGEMENT**', 'Risk stratification'] 
+  HDR: | Hypertension disease staging (merged: same for 2 rows) | Other risk factors, HMOD, or di
+   ^6708 section B gap=38  VII. MANAGEMENT
+   ^6707 text   gap=66  Adrenal tumor, coarctation of the aorta, renal artery stenosis and kidney disease should always be k
+   ^6706 text   gap=91  Secondary hypertension should always be sought for as the differential, especially if the patient is
+   ^6705 section B gap=116  VI. DIFFERENTIAL DIAGNOSIS
+
+## T6788 p337 s35 n=2 top=115 hf=None s35..0010
+  PRE: ['Antihypertensive recommendations based on patient co-morbidities and characteristics'] 
+  HDR: | Co-morbidity or characteristic | Potentially Beneficial | Avoid |
+
+## T6794 p338 s35 n=2 top=149 hf=None s35..0012
+  PRE: ['Classes of antihypertensive agents'] 
+  HDR: | Classes |  | Dose mg/24h |
+   ^6792 text   gap=41  However, for patients with diabetes or a high risk of CVD, recommend lower targets: SBP <130 mmHg an
+   ^6791 text   gap=66  For most patients, blood pressure is considered controlled when SBP <140 mmHg and DBP <90 mmHg.
+   ^6790 section B gap=92  Treatment targets:
+
+## T9377 p340 s35 n=1 top=368 hf=None s35..0016
+  PRE: ['Management of hypertensive emergencies'] 
+  HDR: | Clinical presentation | Timing | Target blood pressure |
+
+## T6871 p341 s35 n=2 top=86 hf=None s35..0017
+  PRE: ['Drug for parenteral treatment of hypertensive emergencies'] 
+  HDR: | Drug | Ons et of actio | Durat ion of action | Dosing (by IV route) | Mechanism of actio
+
+## T6873 p342 s35 n=2 top=58 hf={'region_id': 6871, 'header_rows': 1} s35..0019
+  PRE: ['Drug for parenteral treatment of hypertensive emergencies (continued)'] 
+  HDR: | Drug | Ons et of actio | Durat ion of action | Dosing (by IV route) | Mechanism of actio
+
+## T9378 p353 s36 n=1 top=129 hf=None s36..0017
+  PRE: ['**Pharmacological treatments indicated in patients with (NYHA class II-IV) heart failure w'] 
+  HDR: | Recommendations | Class | Level |
+
+## T7127 p353 s36 n=1 top=418 hf=None s36..0019
+  PRE: - 
+  HDR: |  | Starting dose | Target dose |
+
+## T7129 p354 s36 n=1 top=72 hf={'region_id': 7127, 'header_rows': 1} s36..0020
+  PRE: - 
+  HDR: |  | Starting dose | Target dose |
+
+## T7668 p379 s40 n=1 top=264 hf=None s40..0009
+  PRE: - 
+  HDR: | Carpentier’s | Functional Classification | Example(s) |
+
+## T7803 p386 s41 n=1 top=122 hf=None s41..0007
+  PRE: ['**A. Natural History and Prognosis of Severe MS**', '**Natural History and Prognosis of Severe MS^3**'] 
+  HDR: | Symptoms | 10-Year Survival (%) |
+   ^7802 section B gap=24  A. Natural History and Prognosis of Severe MS
+
+## T7931 p392 s42 n=1 top=450 hf=None s42..0002
+  PRE: ['Table 1. Factors to be considered for the choice of prosthetic heart valve'] 
+  HDR: | In favor of a bioprosthesis | In favor of a mechanical valve |
+   ^7929 text   gap=28  The choice between a mechanical and a bioprosthetic valve is a complex decision based on prosthetic 
+   ^7928 section B gap=69  II. SELECTION OF PROSTHETIC VALVES
+   ^7927 text   gap=97  Bioprosthetic valves (BPV) are, at least in part, made from animal (e.g., porcine, bovine or equine)
+   ^7926 text   gap=152  Mechanical heart valves (MHV) are made entirely from non-biological (artificial) materials including
+
+## T7940 p393 s42 n=1 top=265 hf=None s42..0005
+  PRE: ['Table 2 Target international normalized ratio for mechanical prostheses'] 
+  HDR: | Prosthesis thrombogenicity (merged: same for 2 rows) | Patient-related risk factors^a (m
+   ^7938 text   gap=29  The term antithrombotic therapy refers to anticoagulant, antiplatelet therapy or both. All mechanica
+   ^7937 section B gap=112  1. Mechanical heart valves
+   ^7936 section B gap=125  IV. ANTITHROMBOTIC THERAPY
+   ^7935 text   gap=153  Many clinicians in the United States use 4–6-week INR follow-up intervals for these patients. Howeve
+
+## T7959 p395 s42 n=2 top=209 hf=None s42..0009
+  PRE: ['- Management of vitamin K antagonist (VKA) overdose and bleeding (Table 3)'] 
+  HDR: |  |  |
+   ^7958 list_it B gap=14  - Management of vitamin K antagonist (VKA) overdose and bleeding (Table 3)
+   ^7957 list_it   gap=28  - Interruption of anticoagulant therapy for planned invasive procedure: bridging therapy during inte
+   ^7956 list_it   gap=69  - Combination of oral anticoagulant (OAC) with antiplatelet drugs: this combination may be considere
+   ^7955 section B gap=124  V. SPECIAL CASES
+
+## T8032 p398 s43 n=1 top=559 hf=None s43..0005
+  PRE: ['Table 1: Key points about LMWH for DVT treatment'] 
+  HDR: | Key points about LMWH for DVT treatment (merged: applies to all columns) | Key points ab
+   ^8030 list_it   gap=28  • Compression stockings are recommended to reduce symptoms like swelling and prevent post-thrombotic
+   ^8029 list_it   gap=56  ▪ In patients on certain medications that interact with DOACs, reducing their efficacy or increase b
+   ^8028 list_it   gap=84  ▪ In patients with severe renal impairment (eGFR < 30 ml/min)
+   ^8027 list_it   gap=98  • VKA (Vitamin K antagonists): second-line therapy. VKA are often considered when DOACs are contra-i
+
+## T8034 p398 s43 n=1 top=649 hf=None s43..0006
+  PRE: ['Table 2: Key points about UFH for DVT treatment'] 
+  HDR: | Key points about UFH for DVT treatment (merged: applies to all columns) | Key points abo
+   ^8030 list_it   gap=118  • Compression stockings are recommended to reduce symptoms like swelling and prevent post-thrombotic
+   ^8029 list_it   gap=146  ▪ In patients on certain medications that interact with DOACs, reducing their efficacy or increase b
+   ^8028 list_it   gap=174  ▪ In patients with severe renal impairment (eGFR < 30 ml/min)
+   ^8027 list_it   gap=188  • VKA (Vitamin K antagonists): second-line therapy. VKA are often considered when DOACs are contra-i
+
+## T8037 p399 s43 n=1 top=94 hf=None s43..0007
+  PRE: ['Table 3: Key points about VKA for DVT treatment'] 
+  HDR: | Key points about VKA for DVT treatment (merged: applies to all columns) | Key points abo
+
+## T8039 p399 s43 n=1 top=260 hf=None s43..0008
+  PRE: ['Table 4: Key points about DOAC for DVT treatment'] 
+  HDR: | Key points about DOAC for DVT treatment (merged: applies to all columns) | Key points ab
+
+## T8084 p402 s43 n=1 top=131 hf=None s43..0013
+  PRE: ['Annex 1: The Wells Score'] 
+  HDR: | Clinical variable | Points |
+
+## T9393 p402 s43 n=1 top=373 hf=None s43..0014
+  PRE: - 
+  HDR: | 3-level Wells score |  |
+
+## T9394 p402 s43 n=1 top=444 hf=None s43..0015
+  PRE: - 
+  HDR: | 2-level Wells score |  |
+
+## T8104 p403 s44 n=1 top=494 hf=None s44..0002
+  PRE: ['**II. RISK ASSESSMENT AND PROPHYLACTIC RECOMMENDATION FOR MEDICAL PATIENTS**', '1. PADUA prediction score (PPS)', '**Padua Risk Assessment Model for Medical Patients PPS ≥ 4 (High Risk)**'] 
+  HDR: | Baseline features | Score |
+   ^8103 section B gap=14  1. PADUA prediction score (PPS)
+   ^8102 section B gap=28  II. RISK ASSESSMENT AND PROPHYLACTIC RECOMMENDATION FOR MEDICAL PATIENTS
+   ^8101 list_it   gap=69  • IMPROVE Bleeding Risk Score (risk assessment for bleeding)
+   ^8100 list_it B gap=84  • Caprini Risk Score (for surgical patients)
+
+## T8107 p404 s44 n=1 top=91 hf=None s44..0003
+  PRE: ['2, Risk Stratification and Prophylactic Recommendation of Medical Patients', '**Risk Stratification and Prophylactic Recommendation**'] 
+  HDR: | Category | Recommendation |
+
+## T8110 p404 s44 n=1 top=278 hf=None s44..0004
+  PRE: ['**III. RISK ASSESSMENT AND PROPHYLACTIC RECOMMENDATION FOR SURGICAL PATIENTS**', '1. CAPRINI Risk Score'] 
+  HDR: |  |  |
+   ^8109 section B gap=14  1. CAPRINI Risk Score
+   ^8108 section B gap=42  III. RISK ASSESSMENT AND PROPHYLACTIC RECOMMENDATION FOR SURGICAL PATIENTS
+
+## T8112 p404 s44 n=1 top=666 hf=None s44..0005
+  PRE: ['2. Risk stratification and prophylactic recommendation of surgical patients'] 
+  HDR: | Total Score | Risk level | Prophylaxis Recommendation |
+   ^8111 section B gap=14  2. Risk stratification and prophylactic recommendation of surgical patients
+   ^8109 section B gap=402  1. CAPRINI Risk Score
+   ^8108 section B gap=430  III. RISK ASSESSMENT AND PROPHYLACTIC RECOMMENDATION FOR SURGICAL PATIENTS
+
+## T8117 p405 s44 n=1 top=153 hf=None s44..0006
+  PRE: - 
+  HDR: | Risk Factor | Points |
+   ^8116 text   gap=14  The IMPROVE bleeding risk score is a validated tool for assessing the risk of bleeding in hospitaliz
+   ^8115 list_it   gap=55  1. Improve Bleeding Risk Score
+   ^8114 section B gap=69  IV. ISK ASSESSMENT FOR BLEEDING
+
+## T8144 p406 s44 n=1 top=236 hf=None s44..0010
+  PRE: ['2. Surgical patients'] 
+  HDR: | Clinical situation | Prophylactic agents | Timing of initiation |
+   ^8143 section B gap=9  2. Surgical patients
+   ^8142 list_it   gap=37  • Option: LMWH is preferred (Enoxaparin)
+   ^8141 list_it   gap=51  ▪ Avoid prophylaxis in patients with active bleeding or high bleeding risk
+   ^8140 list_it   gap=79  ▪ Initiate on admission and continue throughout hospitalization
+
+## T8150 p406 s44 n=1 top=475 hf=None s44..0011
+  PRE: ['2. Surgical patients'] 
+  HDR: | Indication | Duration |
+   ^8149 section B gap=14  2. Surgical patients
+   ^8148 list_it   gap=42  • Extended prophylaxis: not routinely recommended after hospital discharge unless they are at very h
+   ^8147 list_it   gap=84  • Duration: Until the patient is fully ambulatory or discharged from hospital
+   ^8146 section B gap=112  1. Medical patients
+
+## T8167 p407 s45 n=1 top=461 hf=None s45..0002
+  PRE: - 
+  HDR: | Bacteria | Source of Infection |
+   ^8166 list_it   gap=27  - It is most often from bacteria and more rarely a fungus from
+   ^8165 list_it   gap=42  - Risk factors for native valve infective endocarditis (IE) include cardiac factors or non-cardiac r
+   ^8164 section B gap=85  III. ETIOLOGY AND RISK FACTORS
+   ^8163 list_it   gap=114  - Infective endocarditis was native (NVE) in 1764 (56.6%) patients, prosthetic (PVIE) in 939 (30.1%)
+
+## T8168 p407 s45 n=1 top=536 hf=None s45..0003
+  PRE: - 
+  HDR: | Cardiac risk factors | Non-cardiac risk factors |
+   ^8166 list_it   gap=102  - It is most often from bacteria and more rarely a fungus from
+   ^8165 list_it   gap=117  - Risk factors for native valve infective endocarditis (IE) include cardiac factors or non-cardiac r
+   ^8164 section B gap=160  III. ETIOLOGY AND RISK FACTORS
+   ^8163 list_it   gap=188  - Infective endocarditis was native (NVE) in 1764 (56.6%) patients, prosthetic (PVIE) in 939 (30.1%)
+
+## T8262 p410 s45 n=1 top=133 hf=None s45..0010
+  PRE: - 
+  HDR: | Presence of bacteremia in the absence of valvular vegetation | Presence of valvular vege
+   ^8261 text   gap=1  The differential diagnosis for endocarditis is broad and should be considered based on two clinical 
+   ^8260 section B gap=51  VI. DIFFERENTIAL DIAGNOSIS
+
+## T9382 p410 s45 n=3 top=355 hf=None s45..0011
+  PRE: ['- Penicillin-susceptible oral streptococci and Streptococcus gallolyticus group and Oral s'] 
+  HDR: | Recommendations (merged: same for 2 columns) | Recommendations | Class^a | Level^b |
+   ^8265 list_it   gap=19  - Penicillin-susceptible oral streptococci and Streptococcus gallolyticus group and Oral streptococc
+   ^8264 list_it   gap=56  1. Antimicrobial therapy:
+   ^8263 section B gap=78  VII. MANAGEMENT
+   ^8261 text   gap=222  The differential diagnosis for endocarditis is broad and should be considered based on two clinical 
+
+## T8269 p411 s45 n=6 top=110 hf={'region_id': 9382, 'header_rows': 1} s45..0014
+  PRE: ['- Penicillin-susceptible oral streptococci and Streptococcus gallolyticus group and Oral s'] 
+  HDR: | Recommendations (merged: same for 2 columns) | Recommendations | Class^a | Level^b |
+
+## T8274 p412 s45 n=7 top=101 hf=None s45..0019
+  PRE: ['- Recommendations for antibiotic treatment of IE due to Staphylococcus spp'] 
+  HDR: | Recommendations (merged: same for 2 columns) | Recommendations | Class^a | Level^b |
+
+## T8276 p413 s45 n=3 top=66 hf={'region_id': 8274, 'header_rows': 1} s45..0025
+  PRE: ['- Recommendations for antibiotic treatment of IE due to Staphylococcus spp (continued)'] 
+  HDR: | Recommendations (merged: same for 2 columns) | Recommendations | Class^a | Level^b |
+
+## T8280 p413 s45 n=4 top=449 hf=None s45..0029
+  PRE: ['- Recommendations for antibiotic treatment of infective endocarditis due to Enterococcus s'] 
+  HDR: | Recommendations (merged: same for 2 columns) | Recommendations | Class^a | Level^b |
+   ^8278 list_it   gap=4  - Recommendations for antibiotic treatment of infective endocarditis due to Enterococcus spp
+   ^8277 text   gap=18  IE, infective endocarditis; i.m., intramuscular; i.v., intravenous; NVE, native valve endocarditis; 
+
+## T9383 p414 s45 n=7 top=69 hf={'region_id': 8280, 'header_rows': 1} s45..0032
+  PRE: ['- Recommendations for antibiotic treatment of infective endocarditis due to Enterococcus s', 'HLAR, high-level aminoglycoside resistance; IE, Infective endocarditis; i.m., intramuscula'] 
+  HDR: | Recommendations (merged: same for 2 columns) | Recommendations | Class^a | Level^b |
+
+## T8297 p416 s45 n=1 top=188 hf=None s45..0041
+  PRE: - 
+  HDR: | Cardiac complications | Metastatic infection |
+   ^8296 text   gap=9  Complications of infective endocarditis (IE) include cardiac, metastatic, neurologic, renal, musculo
+   ^8295 section B gap=64  IX. COMPLICATIONS
+   ^8294 list_it   gap=92  • Patients discharged after the first episode of IE should remain under close surveillance for poten
+
+## T8322 p417 s46 n=1 top=514 hf=None s46..0002
+  PRE: - 
+  HDR: | Bacteria | Source of Infection |
+   ^8321 list_it   gap=14  - It is most often from bacteria and more rarely a fungus from
+   ^8320 list_it   gap=29  - Risk factors for native valve infective endocarditis (IE) include cardiac factors or non- cardiac 
+   ^8319 section B gap=73  III. ETIOLOGY AND RISK FACTORS
+   ^8318 list_it   gap=102  - Infective endocarditis was native (NVE) in 1764 (56.6%) patients, prosthetic (PVIE) in 939 (30.1%)
+
+## T8323 p417 s46 n=1 top=598 hf=None s46..0003
+  PRE: - 
+  HDR: | Cardiac risk factors | Non-cardiac risk factors |
+   ^8321 list_it   gap=98  - It is most often from bacteria and more rarely a fungus from
+   ^8320 list_it   gap=112  - Risk factors for native valve infective endocarditis (IE) include cardiac factors or non- cardiac 
+   ^8319 section B gap=156  III. ETIOLOGY AND RISK FACTORS
+   ^8318 list_it   gap=186  - Infective endocarditis was native (NVE) in 1764 (56.6%) patients, prosthetic (PVIE) in 939 (30.1%)
+
+## T8416 p420 s46 n=1 top=147 hf=None s46..0010
+  PRE: - 
+  HDR: | Presence of bacteremia in the absence of valvular vegetation | Presence of valvular vege
+   ^8415 text   gap=9  The differential diagnosis for endocarditis is broad and should be considered based on two clinical 
+   ^8414 section B gap=62  VI. DIFFERENTIAL DIAGNOSIS
+
+## T8420 p420 s46 n=3 top=396 hf=None s46..0011
+  PRE: - 
+  HDR: | Recommendations (merged: same for 2 columns) | Recommendations | Class^a | Level^b |
+   ^8419 list_it   gap=22  - Penicillin-susceptible oral streptococci and Streptococcus gallolyticus group and Oral streptococc
+   ^8418 section   gap=73  1. Antimicrobial therapy:
+   ^8417 section B gap=95  VII. MANAGEMENT
+   ^8415 text   gap=258  The differential diagnosis for endocarditis is broad and should be considered based on two clinical 
+
+## T8423 p421 s46 n=7 top=73 hf={'region_id': 8420, 'header_rows': 1} s46..0013
+  PRE: ['- Penicillin-susceptible oral streptococci and Streptococcus gallolyticus group and Oral s'] 
+  HDR: | Recommendations (merged: same for 2 columns) | Recommendations | Class^a | Level^b |
+
+## T8427 p422 s46 n=7 top=98 hf=None s46..0018
+  PRE: ['- Recommendations for antibiotic treatment of IE due to Staphylococcus spp'] 
+  HDR: | Recommendations (merged: same for 2 columns) | Recommendations | Class^a | Level^b |
+
+## T8429 p423 s46 n=3 top=51 hf={'region_id': 8427, 'header_rows': 1} s46..0024
+  PRE: ['- Recommendations for antibiotic treatment of IE due to Staphylococcus spp (continued)'] 
+  HDR: | Recommendations (merged: same for 2 columns) | Recommendations | Class^a | Level^b |
+
+## T8432 p423 s46 n=4 top=432 hf=None s46..0028
+  PRE: ['- Recommendations for antibiotic treatment of infective endocarditis due to Enterococcus s'] 
+  HDR: | Recommendations (merged: same for 2 columns) | Recommendations | Class^a | Level^b |
+   ^8431 list_it   gap=7  - Recommendations for antibiotic treatment of infective endocarditis due to Enterococcus spp
+   ^8430 text   gap=30  IE, infective endocarditis; i.m., intramuscular; i.v., intravenous; NVE, native valve endocarditis; 
+
+## T9384 p424 s46 n=7 top=72 hf={'region_id': 8432, 'header_rows': 1} s46..0031
+  PRE: ['- Recommendations for antibiotic treatment of infective endocarditis due to Enterococcus s', 'HLAR, high-level aminoglycoside resistance; IE, Infective endocarditis; i.m., intramuscula'] 
+  HDR: | Recommendations (merged: same for 2 columns) | Recommendations | Class^a | Level^b |
+
+## T8449 p426 s46 n=1 top=301 hf=None s46..0039
+  PRE: - 
+  HDR: | Cardiac complications | Metastatic infection |
+   ^8448 text   gap=9  Complications of infective endocarditis (IE) include cardiac, metastatic, neurologic, renal, musculo
+   ^8447 section B gap=78  IX. COMPLICATIONS
+   ^8446 list_it   gap=106  • Patients discharged after the first episode of IE should remain under close surveillance for poten
+   ^8445 list_it   gap=133  • Once antibiotic treatment has been completed, blood cultures should be performed.
+
+## T8469 p428 s47 n=1 top=243 hf=None s47..0001
+  PRE: ['Type of pericarditis'] 
+  HDR: |  | Definition of Pericarditis According to the Time of Presentation |
+   ^8467 text   gap=41  Pericarditis refers to the inflammation of the pericardial layers with or without pericardial effusi
+   ^8466 section B gap=69  I. DEFINITION
+   ^8465 text   gap=110  Dr. THENG Youdaline, Dr. SAN Samrany, Dr. SOR Sokhan, Dr. KHMAO Pichmanil, Dr. KIRY Samnang, Dr. LIM
+   ^8464 section B gap=157  PERICARDITIS
+
+## T8512 p430 s47 n=1 top=99 hf=None s47..0006
+  PRE: ['VI. DIFFERENTIAL DIAGNOSES'] 
+  HDR: | Common | Less common | Rare |
+   ^8511 section B gap=14  VI. DIFFERENTIAL DIAGNOSES
+
+## T8517 p430 s47 n=1 top=267 hf=None s47..0007
+  PRE: - 
+  HDR: | Drug | Dose | Duration |
+   ^8516 list_it   gap=7  - Treat the underlying disease
+   ^8515 list_it   gap=21  - Colchicine
+   ^8514 list_it   gap=35  - Anti-inflammatory agents (NSAIDs/ASA, steroids)
+   ^8513 section B gap=49  VII. TREATMENT
+
+## T8630 p435 s48 n=2 top=204 hf=None s48..0011
+  PRE: ['Drug therapy in acute and recurrent pericarditis for adult patients'] 
+  HDR: | Drug | Antiinflammatory dose | Duration of initial or maintenance dose* | Tapering regim
+   ^8628 list_it   gap=37  - Patients with advanced cardiac symptoms related to constriction may derive little benefit from sur
+   ^8627 list_it   gap=65  - In general, beta-blockers and calcium channel blockers should be avoided.
+   ^8626 list_it   gap=79  - CP-related complications require their own specific therapy as appropriate, e.g., atrial arrhythmi
+   ^8625 list_it   gap=106  - Any therapy directed towards the causative disease, e.g., antituberculosis therapy, is appropriate
+
+## T8809 p443 s49 n=2 top=114 hf=None s49..0006
+  PRE: ['Table 1. How to differentiate common signs and symptoms of normal pregnancy versus those t'] 
+  HDR: |  | ROUTINE CARE | CAUTION^*† | STOP^†‡ |
+
+## T8857 p446 s49 n=1 top=116 hf=None s49..0013
+  PRE: ['Table 2. Modified WHO risk classification'] 
+  HDR: | Risk Class | Risk of pregnancy by medical condition |
+
+## T9022 p452 s49 n=1 top=534 hf=None s49..0028
+  PRE: ['Table 3. Different aortic pathology and its complication during pregnancy'] 
+  HDR: |  | Marfan | Bicuspid aortic valve | LoeysDietz | Turner | Vascular Ehlers-Danlos |
+   ^9020 list_it B gap=31  - Caesarean section should be considered when the aortic diameter exceeds 45mm and should be perform
+   ^9019 list_it   gap=76  - If the ascending aorta diameter is 40-45mm, vaginal delivery with expedited second stage and regio
+   ^9018 list_it B gap=121  - If the woman is taking ß-blockers during pregnancy they should be continue in the peripartum perio
+   ^9017 section   gap=158  ☛ Delivery
+
+## T9089 p456 s49 n=1 top=93 hf=None s49..0037
+  PRE: ['Table 4. INR target for mechanical valve prothesis'] 
+  HDR: | Prothesis Thrombogenicity (merged: same for 2 rows) | Risk factors (merged: same for 2 c
+
+## T9136 p458 s49 n=1 top=294 hf=None s49..0044
+  PRE: ['Table 5. Risk of arrythmia with hemodynamic compromise at delivery'] 
+  HDR: |  |  |
+   ^9134 list_it   gap=30  - ICD (preferable one chamber) is recommended prior to pregnancy if clinically indicated but also du
+   ^9133 list_it   gap=71  - VERAPAMIL also can be used for the prevention of idiopathic sustained VT if associated with severe
+   ^9132 list_it   gap=113  - In patients with long QT syndrome or catecholaminergic polymorphic VT or idiopathic VT: ß-Blockers
+   ^9131 section B gap=141  ▪ Long term management
+
+## T9138 p458 s49 n=2 top=427 hf=None s49..0045
+  PRE: ['Table 6. Surveillance levels at time of delivery in women with arrythmia'] 
+  HDR: | Descriptions of action to be planned (merged: same for 2 rows) | Surveillance level (mer
+   ^9134 list_it   gap=163  - ICD (preferable one chamber) is recommended prior to pregnancy if clinically indicated but also du
+   ^9133 list_it   gap=205  - VERAPAMIL also can be used for the prevention of idiopathic sustained VT if associated with severe
+   ^9132 list_it   gap=246  - In patients with long QT syndrome or catecholaminergic polymorphic VT or idiopathic VT: ß-Blockers
+   ^9131 section B gap=274  ▪ Long term management
+
+## T9193 p460 s49 n=1 top=629 hf=None s49..0052
+  PRE: ['Table 7. Risk factors for pregnancy related to venous thrombo-embolism'] 
+  HDR: | Pre-existing risk factors | Obstetric risk factors | Transient risk factors |
+   ^9191 text   gap=27  Please see Table 7 and Table 8 to stratify venous thrombo-embolism and indication for anticoagulant 
+   ^9190 list_it B gap=55  - Dalteparin 50IU/Kg body weight twice daily.
+   ^9189 list_it B gap=69  - Enoxaparin 0.5IU/KG body weight or
+   ^9188 text   gap=82  In case of anticoagulation is needed:
+
+## T9195 p461 s49 n=1 top=70 hf={'region_id': 9193, 'header_rows': 1} s49..0053
+  PRE: ['Table 7. Risk factors for pregnancy related to venous thrombo-embolism (continued)'] 
+  HDR: | Pre-existing risk factors | Obstetric risk factors | Transient risk factors |
+
+## T9197 p461 s49 n=1 top=220 hf=None s49..0054
+  PRE: ['Table 8. Risk stratification and indication for anticoagulation prophylaxis'] 
+  HDR: | Risk group |  |  |
+
+## T9261 p464 s50 n=1 top=427 hf=None s50..0002
+  PRE: ['Table 1. FDA Drug Classifications'] 
+  HDR: |  |  |
+   ^9259 text   gap=30  Decision making based on former US Food and Drug Administration (FAD) categories alone is no longer 
+   ^9258 text   gap=58  In the absence of adequate human safety data, decision-making should be based on individual drug eff
+   ^9257 text   gap=99  In the absence of clinical safety data, it is recommended to check the electronic drug table (www.sa
+   ^9256 text   gap=127  Before pharmacological treatment in pregnancy is started, it is recommended to check table below (Ta
+
+## T9273 p465 s50 n=3 top=548 hf=None s50..0006
+  PRE: ['Table 2. Medications during pregnancy'] 
+  HDR: |  | Common examples | FDA Pregnancy Category | Teratogenic Risks (First trimester) | Othe
+   ^9271 list_it   gap=69  ▪ Statin: although inadvertent exposure to statin during early pregnancy appears unlikely to increas
+   ^9270 list_it   gap=138  ▪ Endothelin receptor antagonists (bosentan, ambrisentan, and macitentan)
+   ^9269 list_it   gap=151  ▪ Anticoagulants: Vitamin K antagonist cross the placenta and are potentially fetotoxic. They are co
+   ^9268 text   gap=207  Drugs listed as category X include the following:
+
+## T9275 p466 s50 n=2 top=70 hf=None s50..0008
+  PRE: ['See the table image.'] 
+  HDR: 
+
+## T9277 p467 s50 n=5 top=70 hf=None s50..0009
+  PRE: - 
+  HDR: |  |  | Pregnancy Category | (First trimester) | concerns (second and Third Trimesters) | 
+
+## T9279 p468 s50 n=1 top=70 hf=None s50..0014
+  PRE: ['**Antiarrhythmics (Continued)**'] 
+  HDR: |  |  | Pregnancy Category | (First trimester) | concerns (second and Third Trimesters) | 
+
+## T9289 p469 s51 n=1 top=236 hf=None s51..0001
+  PRE: ['I. DEFINITIONS OF SRUGICAL TIMING AND RISK'] 
+  HDR: | TIMING | DEFINITION |
+   ^9288 section B gap=16  I. DEFINITIONS OF SRUGICAL TIMING AND RISK
+   ^9287 text   gap=63  Ass Prof. Suy Sovannara, Dr. Sok Sorkhan, Dr. Khmao Pichmanil, Dr. Kiry Samnang, Dr. San Samrany, Dr
+   ^9286 section B gap=131  CARDIAC EVALUATION BEFORE NON-CARDIAC SURGERY (NCS)
+
+## T9290 p469 s51 n=1 top=475 hf=None s51..0002
+  PRE: - 
+  HDR: | RISK CATEGORY | DEFINITION |
+   ^9288 section B gap=255  I. DEFINITIONS OF SRUGICAL TIMING AND RISK
+   ^9287 text   gap=302  Ass Prof. Suy Sovannara, Dr. Sok Sorkhan, Dr. Khmao Pichmanil, Dr. Kiry Samnang, Dr. San Samrany, Dr
+   ^9286 section B gap=370  CARDIAC EVALUATION BEFORE NON-CARDIAC SURGERY (NCS)

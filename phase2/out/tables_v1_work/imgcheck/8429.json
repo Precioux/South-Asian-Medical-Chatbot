@@ -1,0 +1,17 @@
+{
+ "rid": 8429,
+ "agree": true,
+ "disagreements": [],
+ "numbers": [
+  {
+   "cell": [
+    18,
+    1
+   ],
+   "claude": "12 g/day i.v. in 6 doses OR 1800 mg/day i.v. in 3 doses OR 8–12 g/day i.v. in 4 doses",
+   "mineru": "1800 mg/day i.v. in 3 doses",
+   "printed": "12 g/day i.v. in 6 doses OR 1800 mg/day i.v. in 3 doses OR 8–12 g/day i.v. in 4 doses",
+   "winner": "claude"
+  }
+ ]
+}

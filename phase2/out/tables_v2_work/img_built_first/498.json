@@ -1,0 +1,261 @@
+{
+ "rid": 498,
+ "is_table": true,
+ "header_rows": 1,
+ "continuation": false,
+ "cells": [
+  {
+   "r": 0,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": ""
+  },
+  {
+   "r": 0,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "LOOK"
+  },
+  {
+   "r": 0,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "FEEL"
+  },
+  {
+   "r": 0,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "LISTEN"
+  },
+  {
+   "r": 0,
+   "c": 4,
+   "rs": 1,
+   "cs": 1,
+   "text": "MEASSURE"
+  },
+  {
+   "r": 0,
+   "c": 5,
+   "rs": 1,
+   "cs": 1,
+   "text": "DO"
+  },
+  {
+   "r": 1,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "A AIRWAY"
+  },
+  {
+   "r": 1,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "• Airway Obstruction (e.g. Foreign Body, Vomit, Blood, Edema)"
+  },
+  {
+   "r": 1,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "Breath on Your Cheek"
+  },
+  {
+   "r": 1,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "• Is Patient Talking? • Inspiratory Stridor • Gurgling"
+  },
+  {
+   "r": 1,
+   "c": 4,
+   "rs": 1,
+   "cs": 1,
+   "text": ""
+  },
+  {
+   "r": 1,
+   "c": 5,
+   "rs": 1,
+   "cs": 1,
+   "text": "• Give oxygen (10-15 L/min) • Suction • Head Tilt • Chin Lift • Jaw Thrust • Nasopharyngeal Airway • Oropharyngeal Airway"
+  },
+  {
+   "r": 2,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "B BREATHING"
+  },
+  {
+   "r": 2,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "• Cyanosis • Asymmetric Chest • Movements • Use of Accessory Muscles • Absent Abdominal Respiration"
+  },
+  {
+   "r": 2,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "• Chest Wall Insta-bility • Subcutaneous Emphysema"
+  },
+  {
+   "r": 2,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "• Percussion • Breath Sounds"
+  },
+  {
+   "r": 2,
+   "c": 4,
+   "rs": 1,
+   "cs": 1,
+   "text": "• Respiratory Rate (12-20 /min) • Saturation (SAT) SAT Target: 94-98 % / 88-92 %"
+  },
+  {
+   "r": 2,
+   "c": 5,
+   "rs": 1,
+   "cs": 1,
+   "text": "• Positioning Patient • Bag Mask Ventilation • ABG • Chest X-Ray"
+  },
+  {
+   "r": 3,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "C CIRCULATION"
+  },
+  {
+   "r": 3,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "• Visible Blood Loss • Skin Colors (e.g. pale, red, mottled)"
+  },
+  {
+   "r": 3,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "• Pulse • Capillary Refill Time (CRT) • Sweating or Cold Skin • Tender Distended Abdomen"
+  },
+  {
+   "r": 3,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "• Heart Sounds"
+  },
+  {
+   "r": 3,
+   "c": 4,
+   "rs": 1,
+   "cs": 1,
+   "text": "• Heart Rate • Blood Pressure • ECG Monitor • Urine Output (0,5 ml/k-g/h)"
+  },
+  {
+   "r": 3,
+   "c": 5,
+   "rs": 1,
+   "cs": 1,
+   "text": "• IV/IO access • 12 Lead ECG • Trendelenburg Position • Urinary Catheter • FAST/FATE Exam"
+  },
+  {
+   "r": 4,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "D DISABILITY"
+  },
+  {
+   "r": 4,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "• Pupils"
+  },
+  {
+   "r": 4,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "• Neck Stiffness"
+  },
+  {
+   "r": 4,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "• Is Patient Alert & Oriented?"
+  },
+  {
+   "r": 4,
+   "c": 4,
+   "rs": 1,
+   "cs": 1,
+   "text": "• AVPU / GCS • Blood Glucose Level (Don't Ever Forget Glu-cose!)"
+  },
+  {
+   "r": 4,
+   "c": 5,
+   "rs": 1,
+   "cs": 1,
+   "text": "• Recovery Position"
+  },
+  {
+   "r": 5,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "E EXPOSURE"
+  },
+  {
+   "r": 5,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "• Bruising • Rash • Infection • Injury • Peripheral Edema"
+  },
+  {
+   "r": 5,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "• Is Patient Cold / Warm"
+  },
+  {
+   "r": 5,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": ""
+  },
+  {
+   "r": 5,
+   "c": 4,
+   "rs": 1,
+   "cs": 1,
+   "text": "• Temperature"
+  },
+  {
+   "r": 5,
+   "c": 5,
+   "rs": 1,
+   "cs": 1,
+   "text": "• Uncover / Cover Patient • Relevant Blood Tests"
+  }
+ ],
+ "notes": "Coloured boxed grid (ABCDE approach); header arrows not content. Row-label column combines the big letter and the vertical word (e.g. 'A AIRWAY'); its header cell is empty. Printed middle-dot bullets written as •. Printed as is: 'MEASSURE'; '0,5' (decimal comma, small glyph in a low-resolution image); line-break hyphens kept ('Insta-bility', 'ml/k-g/h', 'Glu-cose')."
+}

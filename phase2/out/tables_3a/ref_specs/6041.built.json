@@ -1,0 +1,226 @@
+{
+ "rid": 6041,
+ "page": 296,
+ "nrows": 5,
+ "ncols": 2,
+ "header_rows": 0,
+ "cells": [
+  {
+   "r": 0,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    99.5,
+    664.5,
+    235,
+    685
+   ],
+   "text": "2. Strictly bed rest",
+   "word_ids": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "r": 0,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    235,
+    664.5,
+    495,
+    685
+   ],
+   "text": "Monitoring EKG and Vital sign",
+   "word_ids": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "r": 1,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    99.5,
+    685,
+    235,
+    704
+   ],
+   "text": "3. G5% 500ml/24h",
+   "word_ids": [
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "r": 1,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    235,
+    685,
+    495,
+    704
+   ],
+   "text": "",
+   "word_ids": []
+  },
+  {
+   "r": 2,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    99.5,
+    704,
+    235,
+    718
+   ],
+   "text": "4. Antiplatelet",
+   "word_ids": [
+    12,
+    13
+   ]
+  },
+  {
+   "r": 2,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    235,
+    704,
+    495,
+    718
+   ],
+   "text": "Table 3 antiplatelet in NSTEM-ACS",
+   "word_ids": [
+    14,
+    15,
+    16,
+    17,
+    18
+   ]
+  },
+  {
+   "r": 3,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    99.5,
+    718,
+    235,
+    732.5
+   ],
+   "text": "5. Anticoagulant",
+   "word_ids": [
+    19,
+    20
+   ]
+  },
+  {
+   "r": 3,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    235,
+    718,
+    495,
+    732.5
+   ],
+   "text": "Table 4 anticoagulant in NSTEM-ACS",
+   "word_ids": [
+    21,
+    22,
+    23,
+    24,
+    25
+   ]
+  },
+  {
+   "r": 4,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    99.5,
+    732.5,
+    235,
+    775
+   ],
+   "text": "6. Nitrate:",
+   "word_ids": [
+    26,
+    27
+   ]
+  },
+  {
+   "r": 4,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    235,
+    732.5,
+    495,
+    775
+   ],
+   "text": "sublingual NTG (0.3mg to 0.4mg) every 5 minutes for up to 3 doses, after which IV NTG should be administered if needed.",
+   "word_ids": [
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+   ]
+  }
+ ],
+ "words_total": 50,
+ "words_unassigned": [],
+ "image_table": false,
+ "notes": "Continued from previous page (first row is item 2); no vertical rulings; numbered items 2-6 in the first column text; item 3 has empty second cell.",
+ "mode": "geometry",
+ "rows": [
+  664.5,
+  685,
+  704,
+  718,
+  732.5,
+  775
+ ],
+ "cols": [
+  99.5,
+  235,
+  495
+ ]
+}

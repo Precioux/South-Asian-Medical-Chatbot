@@ -1,0 +1,16 @@
+{
+ "rid": 8809,
+ "agree": false,
+ "disagreements": [
+  {
+   "cell": [
+    0,
+    2
+   ],
+   "kind": "text",
+   "built": "CAUTION*^†",
+   "printed": "CAUTION^*† (asterisk and dagger both raised)"
+  }
+ ],
+ "numbers": []
+}

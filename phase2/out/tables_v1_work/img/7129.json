@@ -1,0 +1,261 @@
+{
+ "rid": 7129,
+ "is_table": true,
+ "header_rows": 0,
+ "continuation": true,
+ "cells": [
+  {
+   "r": 0,
+   "c": 0,
+   "rs": 1,
+   "cs": 3,
+   "text": "MRA"
+  },
+  {
+   "r": 1,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Eplerenone"
+  },
+  {
+   "r": 1,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "25 mg o.d."
+  },
+  {
+   "r": 1,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "50 mg o.d."
+  },
+  {
+   "r": 2,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Spironolactone"
+  },
+  {
+   "r": 2,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "25 mg o.d.^f"
+  },
+  {
+   "r": 2,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "50 mg o.d."
+  },
+  {
+   "r": 3,
+   "c": 0,
+   "rs": 1,
+   "cs": 3,
+   "text": "SGLT2 inhibitor"
+  },
+  {
+   "r": 4,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Dapagliflozin"
+  },
+  {
+   "r": 4,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "10 mg o.d."
+  },
+  {
+   "r": 4,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "10 mg o.d."
+  },
+  {
+   "r": 5,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Empagliflozin"
+  },
+  {
+   "r": 5,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "10 mg o.d."
+  },
+  {
+   "r": 5,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "10 mg o.d."
+  },
+  {
+   "r": 6,
+   "c": 0,
+   "rs": 1,
+   "cs": 3,
+   "text": "Other agents"
+  },
+  {
+   "r": 7,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Candesartan"
+  },
+  {
+   "r": 7,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "4 mg o.d."
+  },
+  {
+   "r": 7,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "32 mg o.d."
+  },
+  {
+   "r": 8,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Losartan"
+  },
+  {
+   "r": 8,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "50 mg o.d."
+  },
+  {
+   "r": 8,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "150 mg o.d."
+  },
+  {
+   "r": 9,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Valsartan"
+  },
+  {
+   "r": 9,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "40 mg b.i.d."
+  },
+  {
+   "r": 9,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "160 mg b.i.d."
+  },
+  {
+   "r": 10,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Ivabradine"
+  },
+  {
+   "r": 10,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "5 mg b.i.d."
+  },
+  {
+   "r": 10,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "7.5 mg b.i.d."
+  },
+  {
+   "r": 11,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Vericiguat"
+  },
+  {
+   "r": 11,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "2.5 mg o.d."
+  },
+  {
+   "r": 11,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "10 mg o.d."
+  },
+  {
+   "r": 12,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Digoxin"
+  },
+  {
+   "r": 12,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "62.5 μg o.d."
+  },
+  {
+   "r": 12,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "250 μg o.d."
+  },
+  {
+   "r": 13,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Hydralazine/Isosorbide dinitrate"
+  },
+  {
+   "r": 13,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "37.5 mg t.i.d./20 mg t.i.d."
+  },
+  {
+   "r": 13,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "75 mg t.i.d./40 mg t.i.d."
+  }
+ ],
+ "notes": "Continuation of region 7127 (p353; columns: drug, Starting dose, Target dose). Vertical side mark \"© ESC 2021\" (partly cut) not included."
+}

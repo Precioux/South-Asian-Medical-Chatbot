@@ -1,0 +1,8 @@
+{
+ "region_id": 5283,
+ "agree": true,
+ "problems": [],
+ "minor": [
+  "The score interpretation (0-1, 2-3, 4-5) is printed as a list below the table, not part of it."
+ ]
+}

@@ -1,0 +1,4 @@
+{"region_id":5837,"verdict":"fixed","notes":"Two independent tables inside one ruled frame were merged (points rows paired with unrelated total score/mortality rows). Split into risk indicator/points and total score/mortality; one row per pair.","tables":[
+{"cols":[88.0,286.4,329.0],"rows":[504.2,528.2,556.5,568.0,579.5,596.0,620.0,637.6,649.1,660.6,678.0,701.0,719.1,737.0,759.3],"header_rows":1},
+{"cols":[329.0,385.7,442.4,513.3],"rows":[504.2,516.2,528.2,551.7,574.5,597.5,620.5,643.5,666.5,689.5,712.5,735.5,759.3],"header_rows":2,"merges":[[0,0,2,1],[0,1,1,2]]}
+]}

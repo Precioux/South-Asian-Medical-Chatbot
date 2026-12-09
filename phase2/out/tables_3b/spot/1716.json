@@ -1,0 +1,1 @@
+{"rid": 1716, "wrong": true, "kind": ["header"], "why": "no printed header row (Grade 1 is data); header_rows should be 0, not 1"}

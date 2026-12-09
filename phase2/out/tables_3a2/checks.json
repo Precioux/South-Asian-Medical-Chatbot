@@ -1,0 +1,2062 @@
+{
+ "2303": {
+  "page": 115,
+  "tools": {
+   "pymupdf_lines": {
+    "n": 61,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "16x4, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      true,
+      "bold=True shaded=False"
+     ]
+    },
+    "cell_acc": 1.0,
+    "table_exact": 1
+   },
+   "docling": {
+    "n": 61,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      false,
+      "16x4, holes 1, overlaps 0"
+     ],
+     "containment": [
+      false,
+      "12 words cross a cell border ['Initial', '10', 'channel', 'IV']"
+     ],
+     "header": [
+      true,
+      "bold=True shaded=False"
+     ]
+    },
+    "cell_acc": 1.0,
+    "table_exact": 0
+   },
+   "camelot_stream": {
+    "n": 184,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "46x4, holes 0, overlaps 0"
+     ],
+     "containment": [
+      false,
+      "12 words cross a cell border ['1min', '(may', 'be', 'repeated']"
+     ],
+     "header": [
+      true,
+      "bold=True shaded=False"
+     ]
+    },
+    "cell_acc": 0.09836065573770492,
+    "table_exact": 0
+   },
+   "camelot_lattice": {
+    "n": 61,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "16x4, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      true,
+      "bold=True shaded=False"
+     ]
+    },
+    "cell_acc": 1.0,
+    "table_exact": 1
+   }
+  },
+  "chosen": {
+   "R1": "pymupdf_lines",
+   "R2": "pymupdf_lines",
+   "R3": "pymupdf_lines",
+   "R4": "pymupdf_lines"
+  }
+ },
+ "2305": {
+  "page": 116,
+  "tools": {
+   "pymupdf_lines": {
+    "n": 7,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "2x4, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      true,
+      "continuation"
+     ]
+    },
+    "cell_acc": 1.0,
+    "table_exact": 1
+   },
+   "docling": {
+    "n": 7,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "2x4, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      true,
+      "continuation"
+     ]
+    },
+    "cell_acc": 1.0,
+    "table_exact": 1
+   },
+   "camelot_stream": {
+    "n": 20,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "5x4, holes 0, overlaps 0"
+     ],
+     "containment": [
+      false,
+      "2 words cross a cell border ['bicarbonate', '1-2min']"
+     ],
+     "header": [
+      true,
+      "continuation"
+     ]
+    },
+    "cell_acc": 0.14285714285714285,
+    "table_exact": 0
+   },
+   "camelot_lattice": {
+    "n": 7,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "2x4, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      true,
+      "continuation"
+     ]
+    },
+    "cell_acc": 1.0,
+    "table_exact": 1
+   }
+  },
+  "chosen": {
+   "R1": "pymupdf_lines",
+   "R2": "docling",
+   "R3": "docling",
+   "R4": "docling"
+  }
+ },
+ "2309": {
+  "page": 116,
+  "tools": {
+   "pymupdf_lines": {
+    "n": 32,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "8x4, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      true,
+      "bold=True shaded=False"
+     ]
+    },
+    "cell_acc": 1.0,
+    "table_exact": 1
+   },
+   "docling": {
+    "n": 26,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      false,
+      "8x4, holes 6, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      true,
+      "bold=True shaded=False"
+     ]
+    },
+    "cell_acc": 0.8125,
+    "table_exact": 0
+   },
+   "camelot_stream": {
+    "n": 32,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "8x4, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      true,
+      "bold=True shaded=False"
+     ]
+    },
+    "cell_acc": 1.0,
+    "table_exact": 1
+   },
+   "camelot_lattice": {
+    "n": 32,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "8x4, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      true,
+      "bold=True shaded=False"
+     ]
+    },
+    "cell_acc": 1.0,
+    "table_exact": 1
+   }
+  },
+  "chosen": {
+   "R1": "pymupdf_lines",
+   "R2": "pymupdf_lines",
+   "R3": "pymupdf_lines",
+   "R4": "pymupdf_lines"
+  }
+ },
+ "5717": {
+  "page": 282,
+  "tools": {
+   "pymupdf_lines": {
+    "n": 24,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "6x4, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      true,
+      "bold=True shaded=False"
+     ]
+    },
+    "cell_acc": 1.0,
+    "table_exact": 1
+   },
+   "docling": {
+    "n": 24,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "6x4, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      true,
+      "bold=True shaded=False"
+     ]
+    },
+    "cell_acc": 1.0,
+    "table_exact": 1
+   },
+   "camelot_stream": {
+    "n": 36,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "9x4, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      true,
+      "bold=True shaded=False"
+     ]
+    },
+    "cell_acc": 0.625,
+    "table_exact": 0
+   },
+   "camelot_lattice": {
+    "n": 24,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "6x4, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      true,
+      "bold=True shaded=False"
+     ]
+    },
+    "cell_acc": 1.0,
+    "table_exact": 1
+   }
+  },
+  "chosen": {
+   "R1": "pymupdf_lines",
+   "R2": "docling",
+   "R3": "docling",
+   "R4": "docling"
+  }
+ },
+ "6815": {
+  "page": 340,
+  "tools": {
+   "pymupdf_lines": {
+    "n": 30,
+    "checks": {
+     "words_once": [
+      false,
+      "missing 54, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "10x3, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      false,
+      "bold=False shaded=False"
+     ]
+    },
+    "cell_acc": 1.0,
+    "table_exact": 1
+   },
+   "docling": {
+    "n": 0,
+    "checks": {
+     "words_once": [
+      false,
+      "no cells"
+     ],
+     "grid_shape": [
+      false,
+      "no cells"
+     ],
+     "containment": [
+      false,
+      "no cells"
+     ],
+     "header": [
+      false,
+      "no cells"
+     ]
+    },
+    "cell_acc": 0.0,
+    "table_exact": 0
+   },
+   "camelot_stream": {
+    "n": 112,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "28x4, holes 0, overlaps 0"
+     ],
+     "containment": [
+      false,
+      "11 words cross a cell border ['blood', 'elevation', 'acute', 'organ']"
+     ],
+     "header": [
+      true,
+      "bold=True shaded=False"
+     ]
+    },
+    "cell_acc": 0.0,
+    "table_exact": 0
+   },
+   "camelot_lattice": {
+    "n": 0,
+    "checks": {
+     "words_once": [
+      false,
+      "no cells"
+     ],
+     "grid_shape": [
+      false,
+      "no cells"
+     ],
+     "containment": [
+      false,
+      "no cells"
+     ],
+     "header": [
+      false,
+      "no cells"
+     ]
+    },
+    "cell_acc": 0.0,
+    "table_exact": 0
+   }
+  },
+  "chosen": {
+   "R1": null,
+   "R2": null,
+   "R3": null,
+   "R4": "camelot_stream"
+  }
+ },
+ "6871": {
+  "page": 341,
+  "tools": {
+   "pymupdf_lines": {
+    "n": 42,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "6x7, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      false,
+      "bold=False shaded=False"
+     ]
+    },
+    "cell_acc": 0.9761904761904762,
+    "table_exact": 0
+   },
+   "docling": {
+    "n": 40,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      false,
+      "6x7, holes 2, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      false,
+      "bold=False shaded=False"
+     ]
+    },
+    "cell_acc": 0.8809523809523809,
+    "table_exact": 0
+   },
+   "camelot_stream": {
+    "n": 231,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "33x7, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      false,
+      "bold=False shaded=False"
+     ]
+    },
+    "cell_acc": 0.09523809523809523,
+    "table_exact": 0
+   },
+   "camelot_lattice": {
+    "n": 42,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "6x7, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      false,
+      "bold=False shaded=False"
+     ]
+    },
+    "cell_acc": 0.9761904761904762,
+    "table_exact": 0
+   }
+  },
+  "chosen": {
+   "R1": null,
+   "R2": null,
+   "R3": null,
+   "R4": "pymupdf_lines"
+  }
+ },
+ "8117": {
+  "page": 405,
+  "tools": {
+   "pymupdf_lines": {
+    "n": 24,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "12x2, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      false,
+      "bold=False shaded=False"
+     ]
+    },
+    "cell_acc": 1.0,
+    "table_exact": 1
+   },
+   "docling": {
+    "n": 24,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "12x2, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      false,
+      "bold=False shaded=False"
+     ]
+    },
+    "cell_acc": 1.0,
+    "table_exact": 1
+   },
+   "camelot_stream": {
+    "n": 24,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "12x2, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      false,
+      "bold=False shaded=False"
+     ]
+    },
+    "cell_acc": 1.0,
+    "table_exact": 1
+   },
+   "camelot_lattice": {
+    "n": 24,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "12x2, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      false,
+      "bold=False shaded=False"
+     ]
+    },
+    "cell_acc": 1.0,
+    "table_exact": 1
+   }
+  },
+  "chosen": {
+   "R1": null,
+   "R2": null,
+   "R3": null,
+   "R4": "docling"
+  }
+ },
+ "6462": {
+  "page": 323,
+  "tools": {
+   "pymupdf_lines": {
+    "n": 7,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "4x2, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      false,
+      "row 0 has <2 filled cells"
+     ]
+    },
+    "cell_acc": 1.0,
+    "table_exact": 1
+   },
+   "docling": {
+    "n": 7,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "4x2, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      false,
+      "row 0 has <2 filled cells"
+     ]
+    },
+    "cell_acc": 1.0,
+    "table_exact": 1
+   },
+   "camelot_stream": {
+    "n": 8,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "4x2, holes 0, overlaps 0"
+     ],
+     "containment": [
+      false,
+      "1 words cross a cell border ['thrombolytic']"
+     ],
+     "header": [
+      true,
+      "bold=True shaded=False"
+     ]
+    },
+    "cell_acc": 0.8571428571428571,
+    "table_exact": 0
+   },
+   "camelot_lattice": {
+    "n": 7,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "4x2, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      false,
+      "row 0 has <2 filled cells"
+     ]
+    },
+    "cell_acc": 1.0,
+    "table_exact": 1
+   }
+  },
+  "chosen": {
+   "R1": null,
+   "R2": null,
+   "R3": null,
+   "R4": "docling"
+  }
+ },
+ "5886": {
+  "page": 289,
+  "tools": {
+   "pymupdf_lines": {
+    "n": 19,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "7x3, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      true,
+      "bold=True shaded=False"
+     ]
+    },
+    "cell_acc": 1.0,
+    "table_exact": 1
+   },
+   "docling": {
+    "n": 19,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "7x3, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      true,
+      "bold=True shaded=False"
+     ]
+    },
+    "cell_acc": 1.0,
+    "table_exact": 1
+   },
+   "camelot_stream": {
+    "n": 27,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "9x3, holes 0, overlaps 0"
+     ],
+     "containment": [
+      false,
+      "8 words cross a cell border ['Body', 'weight', 'Single', 'IV']"
+     ],
+     "header": [
+      false,
+      "row 0 has <2 filled cells"
+     ]
+    },
+    "cell_acc": 0.0,
+    "table_exact": 0
+   },
+   "camelot_lattice": {
+    "n": 19,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "7x3, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      true,
+      "bold=True shaded=False"
+     ]
+    },
+    "cell_acc": 1.0,
+    "table_exact": 1
+   }
+  },
+  "chosen": {
+   "R1": "pymupdf_lines",
+   "R2": "docling",
+   "R3": "docling",
+   "R4": "docling"
+  }
+ },
+ "8034": {
+  "page": 398,
+  "tools": {
+   "pymupdf_lines": {
+    "n": 9,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "5x2, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      false,
+      "row 0 has <2 filled cells"
+     ]
+    },
+    "cell_acc": 1.0,
+    "table_exact": 1
+   },
+   "docling": {
+    "n": 9,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "5x2, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      false,
+      "row 0 has <2 filled cells"
+     ]
+    },
+    "cell_acc": 1.0,
+    "table_exact": 1
+   },
+   "camelot_stream": {
+    "n": 14,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "7x2, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      true,
+      "bold=True shaded=False"
+     ]
+    },
+    "cell_acc": 0.3333333333333333,
+    "table_exact": 0
+   },
+   "camelot_lattice": {
+    "n": 9,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "5x2, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      false,
+      "row 0 has <2 filled cells"
+     ]
+    },
+    "cell_acc": 1.0,
+    "table_exact": 1
+   }
+  },
+  "chosen": {
+   "R1": "camelot_stream",
+   "R2": "camelot_stream",
+   "R3": null,
+   "R4": "camelot_stream"
+  }
+ },
+ "1959": {
+  "page": 93,
+  "tools": {
+   "pymupdf_lines": {
+    "n": 7,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "3x4, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      false,
+      "bold=False shaded=False"
+     ]
+    },
+    "cell_acc": 1.0,
+    "table_exact": 1
+   },
+   "docling": {
+    "n": 8,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      false,
+      "3x4, holes 1, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      false,
+      "bold=False shaded=False"
+     ]
+    },
+    "cell_acc": 0.5714285714285714,
+    "table_exact": 0
+   },
+   "camelot_stream": {
+    "n": 16,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "4x4, holes 0, overlaps 0"
+     ],
+     "containment": [
+      false,
+      "2 words cross a cell border ['Awake,', 'function']"
+     ],
+     "header": [
+      false,
+      "bold=False shaded=False"
+     ]
+    },
+    "cell_acc": 0.7142857142857143,
+    "table_exact": 0
+   },
+   "camelot_lattice": {
+    "n": 7,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "3x4, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      false,
+      "bold=False shaded=False"
+     ]
+    },
+    "cell_acc": 1.0,
+    "table_exact": 1
+   }
+  },
+  "chosen": {
+   "R1": null,
+   "R2": null,
+   "R3": null,
+   "R4": "pymupdf_lines"
+  }
+ },
+ "1716": {
+  "page": 80,
+  "tools": {
+   "pymupdf_lines": {
+    "n": 0,
+    "checks": {
+     "words_once": [
+      false,
+      "no cells"
+     ],
+     "grid_shape": [
+      false,
+      "no cells"
+     ],
+     "containment": [
+      false,
+      "no cells"
+     ],
+     "header": [
+      false,
+      "no cells"
+     ]
+    },
+    "cell_acc": 0.0,
+    "table_exact": 0
+   },
+   "docling": {
+    "n": 15,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "5x3, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      false,
+      "bold=False shaded=False"
+     ]
+    },
+    "cell_acc": 1.0,
+    "table_exact": 1
+   },
+   "camelot_stream": {
+    "n": 15,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "5x3, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      false,
+      "bold=False shaded=False"
+     ]
+    },
+    "cell_acc": 1.0,
+    "table_exact": 1
+   },
+   "camelot_lattice": {
+    "n": 5,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      false,
+      "5x1, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      false,
+      "row 0 has <2 filled cells"
+     ]
+    },
+    "cell_acc": 0.0,
+    "table_exact": 0
+   }
+  },
+  "chosen": {
+   "R1": null,
+   "R2": null,
+   "R3": null,
+   "R4": "docling"
+  }
+ },
+ "9136": {
+  "page": 458,
+  "tools": {
+   "pymupdf_lines": {
+    "n": 11,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "8x2, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      false,
+      "bold=False shaded=False"
+     ]
+    },
+    "cell_acc": 0.5,
+    "table_exact": 0
+   },
+   "docling": {
+    "n": 6,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "3x2, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      false,
+      "bold=False shaded=False"
+     ]
+    },
+    "cell_acc": 1.0,
+    "table_exact": 1
+   },
+   "camelot_stream": {
+    "n": 18,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "9x2, holes 0, overlaps 0"
+     ],
+     "containment": [
+      false,
+      "16 words cross a cell border ['High', 'risk', 'for', 'life']"
+     ],
+     "header": [
+      false,
+      "bold=False shaded=False"
+     ]
+    },
+    "cell_acc": 0.3333333333333333,
+    "table_exact": 0
+   },
+   "camelot_lattice": {
+    "n": 6,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "3x2, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      false,
+      "bold=False shaded=False"
+     ]
+    },
+    "cell_acc": 1.0,
+    "table_exact": 1
+   }
+  },
+  "chosen": {
+   "R1": null,
+   "R2": null,
+   "R3": null,
+   "R4": "docling"
+  }
+ },
+ "1989": {
+  "page": 95,
+  "tools": {
+   "pymupdf_lines": {
+    "n": 25,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "13x2, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      true,
+      "bold=True shaded=False"
+     ]
+    },
+    "cell_acc": 1.0,
+    "table_exact": 1
+   },
+   "docling": {
+    "n": 26,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "13x2, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      true,
+      "bold=True shaded=False"
+     ]
+    },
+    "cell_acc": 0.96,
+    "table_exact": 0
+   },
+   "camelot_stream": {
+    "n": 60,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "30x2, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      true,
+      "bold=True shaded=False"
+     ]
+    },
+    "cell_acc": 0.16,
+    "table_exact": 0
+   },
+   "camelot_lattice": {
+    "n": 25,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "13x2, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      true,
+      "bold=True shaded=False"
+     ]
+    },
+    "cell_acc": 1.0,
+    "table_exact": 1
+   }
+  },
+  "chosen": {
+   "R1": "pymupdf_lines",
+   "R2": "docling",
+   "R3": "pymupdf_lines",
+   "R4": "docling"
+  }
+ },
+ "3797": {
+  "page": 191,
+  "tools": {
+   "pymupdf_lines": {
+    "n": 12,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "6x3, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      false,
+      "row 0 has <2 filled cells"
+     ]
+    },
+    "cell_acc": 0.15151515151515152,
+    "table_exact": 0
+   },
+   "docling": {
+    "n": 33,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      false,
+      "13x3, holes 4, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      false,
+      "row 0 has <2 filled cells"
+     ]
+    },
+    "cell_acc": 1.0,
+    "table_exact": 0
+   },
+   "camelot_stream": {
+    "n": 45,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "15x3, holes 0, overlaps 0"
+     ],
+     "containment": [
+      false,
+      "1 words cross a cell border ['Coma']"
+     ],
+     "header": [
+      true,
+      "bold=True shaded=False"
+     ]
+    },
+    "cell_acc": 0.18181818181818182,
+    "table_exact": 0
+   },
+   "camelot_lattice": {
+    "n": 12,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "6x3, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      false,
+      "row 0 has <2 filled cells"
+     ]
+    },
+    "cell_acc": 0.15151515151515152,
+    "table_exact": 0
+   }
+  },
+  "chosen": {
+   "R1": null,
+   "R2": null,
+   "R3": null,
+   "R4": "pymupdf_lines"
+  }
+ },
+ "6041": {
+  "page": 296,
+  "tools": {
+   "pymupdf_lines": {
+    "n": 0,
+    "checks": {
+     "words_once": [
+      false,
+      "no cells"
+     ],
+     "grid_shape": [
+      false,
+      "no cells"
+     ],
+     "containment": [
+      false,
+      "no cells"
+     ],
+     "header": [
+      false,
+      "no cells"
+     ]
+    },
+    "cell_acc": 0.0,
+    "table_exact": 0
+   },
+   "docling": {
+    "n": 14,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "5x3, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      false,
+      "bold=False shaded=False"
+     ]
+    },
+    "cell_acc": 0.0,
+    "table_exact": 0
+   },
+   "camelot_stream": {
+    "n": 14,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "7x2, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      false,
+      "bold=False shaded=False"
+     ]
+    },
+    "cell_acc": 0.9,
+    "table_exact": 0
+   },
+   "camelot_lattice": {
+    "n": 0,
+    "checks": {
+     "words_once": [
+      false,
+      "no cells"
+     ],
+     "grid_shape": [
+      false,
+      "no cells"
+     ],
+     "containment": [
+      false,
+      "no cells"
+     ],
+     "header": [
+      false,
+      "no cells"
+     ]
+    },
+    "cell_acc": 0.0,
+    "table_exact": 0
+   }
+  },
+  "chosen": {
+   "R1": null,
+   "R2": null,
+   "R3": null,
+   "R4": "docling"
+  }
+ },
+ "1882": {
+  "page": 89,
+  "tools": {
+   "pymupdf_lines": {
+    "n": 0,
+    "checks": {
+     "words_once": [
+      false,
+      "no cells"
+     ],
+     "grid_shape": [
+      false,
+      "no cells"
+     ],
+     "containment": [
+      false,
+      "no cells"
+     ],
+     "header": [
+      false,
+      "no cells"
+     ]
+    },
+    "cell_acc": 0.0,
+    "table_exact": 0
+   },
+   "docling": {
+    "n": 22,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "11x2, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      true,
+      "bold=True shaded=False"
+     ]
+    },
+    "cell_acc": 1.0,
+    "table_exact": 1
+   },
+   "camelot_stream": {
+    "n": 22,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "11x2, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      true,
+      "bold=True shaded=False"
+     ]
+    },
+    "cell_acc": 1.0,
+    "table_exact": 1
+   },
+   "camelot_lattice": {
+    "n": 0,
+    "checks": {
+     "words_once": [
+      false,
+      "no cells"
+     ],
+     "grid_shape": [
+      false,
+      "no cells"
+     ],
+     "containment": [
+      false,
+      "no cells"
+     ],
+     "header": [
+      false,
+      "no cells"
+     ]
+    },
+    "cell_acc": 0.0,
+    "table_exact": 0
+   }
+  },
+  "chosen": {
+   "R1": "docling",
+   "R2": "docling",
+   "R3": "docling",
+   "R4": "docling"
+  }
+ },
+ "1961": {
+  "page": 93,
+  "tools": {
+   "pymupdf_lines": {
+    "n": 0,
+    "checks": {
+     "words_once": [
+      false,
+      "no cells"
+     ],
+     "grid_shape": [
+      false,
+      "no cells"
+     ],
+     "containment": [
+      false,
+      "no cells"
+     ],
+     "header": [
+      false,
+      "no cells"
+     ]
+    },
+    "cell_acc": 0.0,
+    "table_exact": 0
+   },
+   "docling": {
+    "n": 14,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      false,
+      "5x3, holes 1, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      true,
+      "bold=True shaded=False"
+     ]
+    },
+    "cell_acc": 0.9333333333333333,
+    "table_exact": 0
+   },
+   "camelot_stream": {
+    "n": 39,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "13x3, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      true,
+      "bold=True shaded=False"
+     ]
+    },
+    "cell_acc": 0.8666666666666667,
+    "table_exact": 0
+   },
+   "camelot_lattice": {
+    "n": 0,
+    "checks": {
+     "words_once": [
+      false,
+      "no cells"
+     ],
+     "grid_shape": [
+      false,
+      "no cells"
+     ],
+     "containment": [
+      false,
+      "no cells"
+     ],
+     "header": [
+      false,
+      "no cells"
+     ]
+    },
+    "cell_acc": 0.0,
+    "table_exact": 0
+   }
+  },
+  "chosen": {
+   "R1": "camelot_stream",
+   "R2": "camelot_stream",
+   "R3": null,
+   "R4": "camelot_stream"
+  }
+ },
+ "7101": {
+  "page": 353,
+  "tools": {
+   "pymupdf_lines": {
+    "n": 43,
+    "checks": {
+     "words_once": [
+      false,
+      "missing 72, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "21x3, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      true,
+      "bold=True shaded=True"
+     ]
+    },
+    "cell_acc": 0.2777777777777778,
+    "table_exact": 0
+   },
+   "docling": {
+    "n": 0,
+    "checks": {
+     "words_once": [
+      false,
+      "no cells"
+     ],
+     "grid_shape": [
+      false,
+      "no cells"
+     ],
+     "containment": [
+      false,
+      "no cells"
+     ],
+     "header": [
+      false,
+      "no cells"
+     ]
+    },
+    "cell_acc": 0.0,
+    "table_exact": 0
+   },
+   "camelot_stream": {
+    "n": 69,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "23x3, holes 0, overlaps 0"
+     ],
+     "containment": [
+      false,
+      "24 words cross a cell border ['fraction', 'to', 'I', 'A']"
+     ],
+     "header": [
+      true,
+      "bold=True shaded=False"
+     ]
+    },
+    "cell_acc": 0.0,
+    "table_exact": 0
+   },
+   "camelot_lattice": {
+    "n": 0,
+    "checks": {
+     "words_once": [
+      false,
+      "no cells"
+     ],
+     "grid_shape": [
+      false,
+      "no cells"
+     ],
+     "containment": [
+      false,
+      "no cells"
+     ],
+     "header": [
+      false,
+      "no cells"
+     ]
+    },
+    "cell_acc": 0.0,
+    "table_exact": 0
+   }
+  },
+  "chosen": {
+   "R1": null,
+   "R2": null,
+   "R3": null,
+   "R4": "pymupdf_lines"
+  }
+ },
+ "6155": {
+  "page": 302,
+  "tools": {
+   "pymupdf_lines": {
+    "n": 16,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "9x2, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      false,
+      "row 0 has <2 filled cells"
+     ]
+    },
+    "cell_acc": 1.0,
+    "table_exact": 1
+   },
+   "docling": {
+    "n": 16,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "9x2, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      false,
+      "row 0 has <2 filled cells"
+     ]
+    },
+    "cell_acc": 1.0,
+    "table_exact": 1
+   },
+   "camelot_stream": {
+    "n": 24,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "12x2, holes 0, overlaps 0"
+     ],
+     "containment": [
+      false,
+      "4 words cross a cell border ['Chronic', 'Category', 'including', 'coronary']"
+     ],
+     "header": [
+      true,
+      "bold=True shaded=False"
+     ]
+    },
+    "cell_acc": 0.3125,
+    "table_exact": 0
+   },
+   "camelot_lattice": {
+    "n": 16,
+    "checks": {
+     "words_once": [
+      true,
+      "missing 0, dup 0"
+     ],
+     "grid_shape": [
+      true,
+      "9x2, holes 0, overlaps 0"
+     ],
+     "containment": [
+      true,
+      "0 words cross a cell border []"
+     ],
+     "header": [
+      false,
+      "row 0 has <2 filled cells"
+     ]
+    },
+    "cell_acc": 1.0,
+    "table_exact": 1
+   }
+  },
+  "chosen": {
+   "R1": null,
+   "R2": null,
+   "R3": null,
+   "R4": "docling"
+  }
+ }
+}

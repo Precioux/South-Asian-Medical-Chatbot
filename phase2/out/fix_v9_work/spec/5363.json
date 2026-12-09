@@ -1,0 +1,1 @@
+{"region_id": 5363, "verdict": "header", "header_rows": 1, "notes": "Row 0 (Latin name / English name / Cambodian name) is a printed column header, was 0. Grid and word placement right. Khmer text from the PDF text layer does NOT match the print (broken font encoding, stray spaces): column 2 body cells must stay unverified; use the page image."}

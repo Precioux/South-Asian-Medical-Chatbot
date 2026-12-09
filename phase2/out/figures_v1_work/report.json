@@ -1,0 +1,249 @@
+{
+ "pictures": 205,
+ "classes": {
+  "other": 30,
+  "table": 9,
+  "photo_ecg_clinical": 74,
+  "chart": 5,
+  "flowchart": 87
+ },
+ "changed": {
+  "865": [
+   "table",
+   "chart"
+  ],
+  "3152": [
+   "other",
+   "flowchart"
+  ],
+  "3160": [
+   "other",
+   "flowchart"
+  ],
+  "6523": [
+   "other",
+   "photo_ecg_clinical"
+  ],
+  "6815": [
+   "table",
+   "flowchart"
+  ],
+  "7667": [
+   "table",
+   "photo_ecg_clinical"
+  ]
+ },
+ "figures": 166,
+ "caption_source": {
+  "text_layer": 49,
+  "section": 27,
+  "in_image": 42,
+  "heading": 48
+ },
+ "no_caption": [],
+ "numbered": 43,
+ "nested": 6,
+ "text_inside": 26,
+ "ocr_text": 124,
+ "both": 9,
+ "neither": [
+  713,
+  717,
+  730,
+  882,
+  1671,
+  3128,
+  3152,
+  3271,
+  3272,
+  3282,
+  5376,
+  5377,
+  5380,
+  5382,
+  5383,
+  6392,
+  7280,
+  7294,
+  7390,
+  7399,
+  7707,
+  7708,
+  7843,
+  7844,
+  7854
+ ],
+ "mentions": 12,
+ "mention_status": {
+  "resolved": 11,
+  "unresolved": 1
+ },
+ "png_bytes": 70294357,
+ "webp_bytes": 9230914,
+ "low_title_match": {
+  "3059": 0.49,
+  "3061": 0.61,
+  "3152": 0.0,
+  "3160": 0.21,
+  "3525": 0.53,
+  "3730": 0.49,
+  "4731": 0.44,
+  "7800": 0.12
+ },
+ "mention_list": [
+  {
+   "page": 57,
+   "region_id": 1229,
+   "section": 4,
+   "context": "iii. aphylactic shock (See Algorithm 2)",
+   "mention": "Algorithm 2",
+   "label": "algorithm",
+   "number": 2,
+   "status": "resolved",
+   "targets": [
+    1243
+   ]
+  },
+  {
+   "page": 96,
+   "region_id": 1992,
+   "section": 7,
+   "context": "7. Algorithm Initial management of patient with Coma (See Fig_3)",
+   "mention": "Fig_3",
+   "label": "figure",
+   "number": 3,
+   "status": "resolved",
+   "targets": [
+    2002
+   ]
+  },
+  {
+   "page": 117,
+   "region_id": 2316,
+   "section": 9,
+   "context": "7. Decisional tree (graphic-1)",
+   "mention": "graphic-1",
+   "label": "graphic",
+   "number": 1,
+   "status": "resolved",
+   "targets": [
+    2319
+   ]
+  },
+  {
+   "page": 122,
+   "region_id": 2403,
+   "section": 10,
+   "context": "ol nomogram and see if it is above the treatment line? (See Graphic-2) Liver functions test: alanine transami",
+   "mention": "Graphic-2",
+   "label": "graphic",
+   "number": 2,
+   "status": "resolved",
+   "targets": [
+    2427
+   ]
+  },
+  {
+   "page": 126,
+   "region_id": 2458,
+   "section": 10,
+   "context": "6. Algorithm (see Graphic 3)",
+   "mention": "Graphic 3",
+   "label": "graphic",
+   "number": 3,
+   "status": "resolved",
+   "targets": [
+    2467
+   ]
+  },
+  {
+   "page": 203,
+   "region_id": 4011,
+   "section": 18,
+   "context": "//www.researchgate.net/figure/Blunt-chest-trauma- algorithm_fig1_7760949)",
+   "mention": "fig1",
+   "label": "figure",
+   "number": 1,
+   "status": "unresolved",
+   "targets": []
+  },
+  {
+   "page": 317,
+   "region_id": 6383,
+   "section": 32,
+   "context": "test which showed no findings of secondary causes. The ECG (Fig. 1) showed complete AV block with ventricu",
+   "mention": "Fig. 1",
+   "label": "figure",
+   "number": 1,
+   "status": "resolved",
+   "targets": [
+    6384
+   ]
+  },
+  {
+   "page": 317,
+   "region_id": 6383,
+   "section": 32,
+   "context": "ubsequently permanent pacemaker was successfully implanted (Fig. 2).",
+   "mention": "Fig. 2",
+   "label": "figure",
+   "number": 2,
+   "status": "resolved",
+   "targets": [
+    6386
+   ]
+  },
+  {
+   "page": 318,
+   "region_id": 6389,
+   "section": 32,
+   "context": "/62 mm Hg, heart rate was 38 bpm and SpO2 was 92%. The ECG (Fig. 3) showed escape junctional rhythm with h",
+   "mention": "Fig. 3",
+   "label": "figure",
+   "number": 3,
+   "status": "resolved",
+   "targets": [
+    6390
+   ]
+  },
+  {
+   "page": 318,
+   "region_id": 6389,
+   "section": 32,
+   "context": " potassium level (K^+ 4.5 mmol/L) resolved the bradycardia (Fig. 4).",
+   "mention": "Fig. 4",
+   "label": "figure",
+   "number": 4,
+   "status": "resolved",
+   "targets": [
+    6392
+   ]
+  },
+  {
+   "page": 455,
+   "region_id": 9082,
+   "section": 49,
+   "context": "anical valve during pregnancy, please see following schema (Figure 3, Figure 4 and Table 4).",
+   "mention": "Figure 3",
+   "label": "figure",
+   "number": 3,
+   "status": "resolved",
+   "targets": [
+    9083
+   ]
+  },
+  {
+   "page": 455,
+   "region_id": 9082,
+   "section": 49,
+   "context": "ve during pregnancy, please see following schema (Figure 3, Figure 4 and Table 4).",
+   "mention": "Figure 4",
+   "label": "figure",
+   "number": 4,
+   "status": "resolved",
+   "targets": [
+    9085
+   ]
+  }
+ ]
+}

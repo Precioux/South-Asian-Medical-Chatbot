@@ -1,0 +1,33 @@
+page,table,row,col,grid_source,verified,stored,read_in_box,kind
+273,5501,0,2,docling,auto,,Antivenoms ,extra
+287,5837,0,1,docling,auto,Add to,"Add toScore
+",extra
+287,5837,2,3,docling,auto,0.8 1.6 2.2 4.4 16.1 23.4,"0.8 1.6
+2.2
+4.4 7.3
+12.4
+16.1 23.4 ",extra
+287,5837,3,2,docling,auto,,"4
+5
+",extra
+287,5837,3,4,docling,auto,,"1.2
+2.2
+",extra
+296,6032,1,1,docling,auto,,"≤ 108 < 1
+",extra
+296,6032,3,1,docling,auto,>140 3,">140 > 3
+",extra
+296,6032,4,1,docling,auto,6 GRACE risk score,"GRACE risk score
+Post-discharge to 6",extra
+297,6043,1,2,docling,auto,"Should be considered when no signs of acute HF, a systolic blood pressure (SBP) >120 mmHg, and without other contraindications. If no contre-indication contre-indication","Should be considered when no signs of acute HF, asystolic blood pressure (SBP) >120 mmHg, andwithout other contraindications.
+If no contre-indication
+For all patient if no contre-indication
+",extra
+297,6049,7,0,docling,auto,o High-risk criteria •,o Recurrent High-risk criteria • Rise of fall,extra
+297,6049,10,0,docling,auto,• Grace score > 140 Intermediate-risk criteria • LVEF < 40% or congestive • Early post-infarction angina • Prior percutaneous coronary • Prior coronary artery bypass • Grace score >109 and < 140 Low-risk criteria • Non all criteria above,"• Grace score > 140
+Intermediate-risk criteria • Diabetes mellitus 
+• Renal insufficiency (eGFR • LVEF < 40% or congestive• Early post-infarction angin• Prior percutaneous corona• Prior coronary artery bypa• Grace score >109 and < 140Low-risk criteria • Nonallcriteriaabove",missing
+341,6871,1,1,reference,reference,1-2 min,"n
+1-2 
+min
+",extra

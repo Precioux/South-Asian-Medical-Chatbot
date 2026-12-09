@@ -1,0 +1,219 @@
+{
+ "rid": 6204,
+ "is_table": true,
+ "header_rows": 1,
+ "continuation": false,
+ "cells": [
+  {
+   "r": 0,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": ""
+  },
+  {
+   "r": 0,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Standard Therapy"
+  },
+  {
+   "r": 0,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "High HR (>80bpm)"
+  },
+  {
+   "r": 0,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "Low HR (<50bpm)"
+  },
+  {
+   "r": 0,
+   "c": 4,
+   "rs": 1,
+   "cs": 1,
+   "text": "Heart Failure"
+  },
+  {
+   "r": 0,
+   "c": 5,
+   "rs": 1,
+   "cs": 1,
+   "text": "Low BP"
+  },
+  {
+   "r": 1,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "1^st step"
+  },
+  {
+   "r": 1,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "BB or CCB"
+  },
+  {
+   "r": 1,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "BB or non-DHP-CCB"
+  },
+  {
+   "r": 1,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "DHP-CCB"
+  },
+  {
+   "r": 1,
+   "c": 4,
+   "rs": 1,
+   "cs": 1,
+   "text": "BB"
+  },
+  {
+   "r": 1,
+   "c": 5,
+   "rs": 1,
+   "cs": 1,
+   "text": "Low-dose BB or Low dose non DHP-CCB"
+  },
+  {
+   "r": 2,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "2^nd step"
+  },
+  {
+   "r": 2,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "BB+DHP-CCB"
+  },
+  {
+   "r": 2,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "BB and non DHP-CCB"
+  },
+  {
+   "r": 2,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "LAN"
+  },
+  {
+   "r": 2,
+   "c": 4,
+   "rs": 1,
+   "cs": 1,
+   "text": "Add LAN or Ivabradine"
+  },
+  {
+   "r": 2,
+   "c": 5,
+   "rs": 1,
+   "cs": 1,
+   "text": "Add low-dose LAN"
+  },
+  {
+   "r": 3,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "3^rd step"
+  },
+  {
+   "r": 3,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Add 2^nd line drug"
+  },
+  {
+   "r": 3,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "Add Ivabradine"
+  },
+  {
+   "r": 3,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "DHP-CCB +LAN"
+  },
+  {
+   "r": 3,
+   "c": 4,
+   "rs": 1,
+   "cs": 1,
+   "text": "Add another 2^nd line drug"
+  },
+  {
+   "r": 3,
+   "c": 5,
+   "rs": 1,
+   "cs": 1,
+   "text": "Add Ivabradine, ranolazine, or Trimetazidine"
+  },
+  {
+   "r": 4,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "4^th step"
+  },
+  {
+   "r": 4,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": ""
+  },
+  {
+   "r": 4,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": ""
+  },
+  {
+   "r": 4,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "Add nicorandil, ranolazine, or Trimetazidine"
+  },
+  {
+   "r": 4,
+   "c": 4,
+   "rs": 1,
+   "cs": 1,
+   "text": ""
+  },
+  {
+   "r": 4,
+   "c": 5,
+   "rs": 1,
+   "cs": 1,
+   "text": ""
+  }
+ ],
+ "notes": "Boxed step-therapy grid (page 304); arrows omitted. The single 4th-step box sits under the Low HR column; the other 4th-step positions are empty (the MinerU draft's colspans there are wrong). Footnote with abbreviations is outside the crop."
+}

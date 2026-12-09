@@ -1,0 +1,477 @@
+{
+ "areas": [
+  {
+   "page": 1,
+   "box": [
+    4.0,
+    4.0,
+    104.4,
+    788.0
+   ],
+   "ink_px": 633312,
+   "page_has_chunk": false
+  },
+  {
+   "page": 1,
+   "box": [
+    127.1,
+    328.0,
+    592.2,
+    329.7
+   ],
+   "ink_px": 3870,
+   "page_has_chunk": false
+  },
+  {
+   "page": 2,
+   "box": [
+    4.0,
+    4.0,
+    104.4,
+    788.0
+   ],
+   "ink_px": 633312,
+   "page_has_chunk": false
+  },
+  {
+   "page": 2,
+   "box": [
+    127.1,
+    342.0,
+    592.2,
+    344.8
+   ],
+   "ink_px": 7740,
+   "page_has_chunk": false
+  },
+  {
+   "page": 3,
+   "box": [
+    218.2,
+    4.0,
+    342.0,
+    788.0
+   ],
+   "ink_px": 125009,
+   "page_has_chunk": false
+  },
+  {
+   "page": 34,
+   "box": [
+    70.9,
+    359.3,
+    123.1,
+    368.9
+   ],
+   "ink_px": 1758,
+   "page_has_chunk": true
+  },
+  {
+   "page": 34,
+   "box": [
+    72.0,
+    593.3,
+    427.9,
+    615.9
+   ],
+   "ink_px": 13577,
+   "page_has_chunk": true
+  },
+  {
+   "page": 43,
+   "box": [
+    162.0,
+    72.8,
+    433.0,
+    83.5
+   ],
+   "ink_px": 7109,
+   "page_has_chunk": true
+  },
+  {
+   "page": 47,
+   "box": [
+    90.4,
+    78.5,
+    278.6,
+    89.2
+   ],
+   "ink_px": 5737,
+   "page_has_chunk": true
+  },
+  {
+   "page": 77,
+   "box": [
+    344.9,
+    553.0,
+    527.7,
+    671.4
+   ],
+   "ink_px": 2812,
+   "page_has_chunk": true
+  },
+  {
+   "page": 78,
+   "box": [
+    319.7,
+    208.1,
+    523.4,
+    311.0
+   ],
+   "ink_px": 3372,
+   "page_has_chunk": true
+  },
+  {
+   "page": 78,
+   "box": [
+    72.4,
+    577.5,
+    539.2,
+    615.6
+   ],
+   "ink_px": 5576,
+   "page_has_chunk": true
+  },
+  {
+   "page": 80,
+   "box": [
+    71.7,
+    452.2,
+    540.7,
+    619.5
+   ],
+   "ink_px": 9078,
+   "page_has_chunk": true
+  },
+  {
+   "page": 90,
+   "box": [
+    70.2,
+    97.2,
+    542.1,
+    99.0
+   ],
+   "ink_px": 3408,
+   "page_has_chunk": true
+  },
+  {
+   "page": 90,
+   "box": [
+    70.2,
+    426.3,
+    542.1,
+    428.0
+   ],
+   "ink_px": 3453,
+   "page_has_chunk": true
+  },
+  {
+   "page": 101,
+   "box": [
+    71.7,
+    404.3,
+    186.4,
+    668.8
+   ],
+   "ink_px": 1113,
+   "page_has_chunk": true
+  },
+  {
+   "page": 101,
+   "box": [
+    187.6,
+    404.3,
+    523.3,
+    668.8
+   ],
+   "ink_px": 2270,
+   "page_has_chunk": true
+  },
+  {
+   "page": 159,
+   "box": [
+    33.9,
+    107.0,
+    273.5,
+    120.9
+   ],
+   "ink_px": 7590,
+   "page_has_chunk": true
+  },
+  {
+   "page": 163,
+   "box": [
+    225.7,
+    98.7,
+    367.1,
+    124.9
+   ],
+   "ink_px": 1831,
+   "page_has_chunk": true
+  },
+  {
+   "page": 164,
+   "box": [
+    225.7,
+    63.0,
+    367.1,
+    89.2
+   ],
+   "ink_px": 1831,
+   "page_has_chunk": true
+  },
+  {
+   "page": 167,
+   "box": [
+    44.3,
+    125.7,
+    549.6,
+    439.8
+   ],
+   "ink_px": 13185,
+   "page_has_chunk": true
+  },
+  {
+   "page": 252,
+   "box": [
+    78.5,
+    77.1,
+    240.8,
+    87.1
+   ],
+   "ink_px": 4118,
+   "page_has_chunk": true
+  },
+  {
+   "page": 252,
+   "box": [
+    78.5,
+    328.0,
+    370.8,
+    338.0
+   ],
+   "ink_px": 6751,
+   "page_has_chunk": true
+  },
+  {
+   "page": 284,
+   "box": [
+    4.0,
+    4.0,
+    591.4,
+    838.0
+   ],
+   "ink_px": 91352,
+   "page_has_chunk": false
+  },
+  {
+   "page": 289,
+   "box": [
+    92.5,
+    468.0,
+    508.9,
+    748.3
+   ],
+   "ink_px": 7908,
+   "page_has_chunk": true
+  },
+  {
+   "page": 298,
+   "box": [
+    81.0,
+    572.0,
+    524.1,
+    589.6
+   ],
+   "ink_px": 11463,
+   "page_has_chunk": true
+  },
+  {
+   "page": 336,
+   "box": [
+    4.0,
+    610.6,
+    119.8,
+    628.9
+   ],
+   "ink_px": 1432,
+   "page_has_chunk": true
+  },
+  {
+   "page": 385,
+   "box": [
+    35.7,
+    70.6,
+    590.2,
+    767.1
+   ],
+   "ink_px": 13179,
+   "page_has_chunk": true
+  },
+  {
+   "page": 385,
+   "box": [
+    278.3,
+    70.6,
+    325.7,
+    284.7
+   ],
+   "ink_px": 1442,
+   "page_has_chunk": true
+  },
+  {
+   "page": 386,
+   "box": [
+    35.7,
+    71.7,
+    554.6,
+    406.0
+   ],
+   "ink_px": 12325,
+   "page_has_chunk": true
+  },
+  {
+   "page": 409,
+   "box": [
+    67.4,
+    68.4,
+    264.9,
+    365.0
+   ],
+   "ink_px": 2223,
+   "page_has_chunk": true
+  },
+  {
+   "page": 409,
+   "box": [
+    334.1,
+    68.4,
+    536.4,
+    722.5
+   ],
+   "ink_px": 8140,
+   "page_has_chunk": true
+  },
+  {
+   "page": 419,
+   "box": [
+    65.9,
+    109.5,
+    266.0,
+    568.0
+   ],
+   "ink_px": 3958,
+   "page_has_chunk": true
+  },
+  {
+   "page": 419,
+   "box": [
+    310.4,
+    109.5,
+    534.9,
+    696.6
+   ],
+   "ink_px": 8864,
+   "page_has_chunk": true
+  },
+  {
+   "page": 433,
+   "box": [
+    72.7,
+    84.6,
+    287.2,
+    134.2
+   ],
+   "ink_px": 3468,
+   "page_has_chunk": true
+  },
+  {
+   "page": 433,
+   "box": [
+    252.0,
+    84.6,
+    532.7,
+    133.9
+   ],
+   "ink_px": 7238,
+   "page_has_chunk": true
+  },
+  {
+   "page": 433,
+   "box": [
+    73.8,
+    154.8,
+    287.2,
+    204.4
+   ],
+   "ink_px": 6243,
+   "page_has_chunk": true
+  },
+  {
+   "page": 433,
+   "box": [
+    317.9,
+    154.8,
+    531.6,
+    204.1
+   ],
+   "ink_px": 6308,
+   "page_has_chunk": true
+  },
+  {
+   "page": 433,
+   "box": [
+    73.8,
+    225.7,
+    531.6,
+    294.4
+   ],
+   "ink_px": 14606,
+   "page_has_chunk": true
+  }
+ ],
+ "figure_chunks_without_image": [
+  [
+   "s14_cardiopulmonary_arrest_basic_0033",
+   3247,
+   [
+    165
+   ]
+  ],
+  [
+   "s14_cardiopulmonary_arrest_basic_0034",
+   3248,
+   [
+    165
+   ]
+  ],
+  [
+   "s41_mitral_stenosis_ms_0005",
+   7799,
+   [
+    385
+   ]
+  ],
+  [
+   "s48_constrictive_pericarditis_0002",
+   8583,
+   [
+    433
+   ]
+  ],
+  [
+   "s48_constrictive_pericarditis_0004",
+   8585,
+   [
+    433
+   ]
+  ]
+ ],
+ "pages_not_checked": [
+  4,
+  5,
+  6,
+  7,
+  8
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "region_id": 8084,
+ "agree": true,
+ "problems": [],
+ "minor": [
+  "the two empty spacer rows are dropped; split into three tables is acceptable (no pairing changes)",
+  "tables 1 and 2 have an empty second header cell, as printed (the 'Points' header is only on the first block)"
+ ]
+}

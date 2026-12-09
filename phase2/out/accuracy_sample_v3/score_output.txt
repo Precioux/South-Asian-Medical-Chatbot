@@ -1,0 +1,82 @@
+# Accuracy sample score: out/accuracy_sample_v3/score_input/review.csv
+rows 100, reviewed 100, not yet reviewed 0
+reviewers: {'claude-code-final (MODEL-JUDGED)': 100}
+
+## Error rate (wrong / reviewed), overall and per stratum
+  ALL (unweighted sample)      reviewed 100 of 100, right  93, error rate 7/100 = 7.0%  [95% Wilson 3.4-13.7%]
+  table                        reviewed  27 of  27, right  24, error rate 3/27 = 11.1%  [95% Wilson 3.9-28.1%]
+  body_text                    reviewed  27 of  27, right  27, error rate 0/27 = 0.0%  [95% Wilson 0.0-12.5%]
+  flowchart                    reviewed  17 of  17, right  15, error rate 2/17 = 11.8%  [95% Wilson 3.3-34.3%]
+  figure                       reviewed  16 of  16, right  14, error rate 2/16 = 12.5%  [95% Wilson 3.5-36.0%]
+  image                        reviewed  13 of  13, right  13, error rate 0/13 = 0.0%  [95% Wilson 0.0-22.8%]
+  ALL (weighted to the chunk set) 3.3%  [95% normal approx. 1.1-5.4%]  (stratum weights = population share; strata sampled unequally)
+
+## By severity (share of reviewed rows with that severity)
+  ALL:
+    critical   1/100 = 1.0%  [95% Wilson 0.2-5.4%]
+    major      1/100 = 1.0%  [95% Wilson 0.2-5.4%]
+    minor      5/100 = 5.0%  [95% Wilson 2.2-11.2%]
+  table:
+    critical   1/27 = 3.7%  [95% Wilson 0.7-18.3%]
+    major      1/27 = 3.7%  [95% Wilson 0.7-18.3%]
+    minor      1/27 = 3.7%  [95% Wilson 0.7-18.3%]
+  body_text:
+    critical   0/27 = 0.0%  [95% Wilson 0.0-12.5%]
+    major      0/27 = 0.0%  [95% Wilson 0.0-12.5%]
+    minor      0/27 = 0.0%  [95% Wilson 0.0-12.5%]
+  flowchart:
+    critical   0/17 = 0.0%  [95% Wilson 0.0-18.4%]
+    major      0/17 = 0.0%  [95% Wilson 0.0-18.4%]
+    minor      2/17 = 11.8%  [95% Wilson 3.3-34.3%]
+  figure:
+    critical   0/16 = 0.0%  [95% Wilson 0.0-19.4%]
+    major      0/16 = 0.0%  [95% Wilson 0.0-19.4%]
+    minor      2/16 = 12.5%  [95% Wilson 3.5-36.0%]
+  image:
+    critical   0/13 = 0.0%  [95% Wilson 0.0-22.8%]
+    major      0/13 = 0.0%  [95% Wilson 0.0-22.8%]
+    minor      0/13 = 0.0%  [95% Wilson 0.0-22.8%]
+
+## By error_type (share of reviewed rows with that type; a row can have several types)
+  ALL:
+    wrong_cell               1/100 = 1.0%  [95% Wilson 0.2-5.4%]
+    missing_row              1/100 = 1.0%  [95% Wilson 0.2-5.4%]
+    duplicate                1/100 = 1.0%  [95% Wilson 0.2-5.4%]
+    caption                  5/100 = 5.0%  [95% Wilson 2.2-11.2%]
+  table:
+    wrong_cell               1/27 = 3.7%  [95% Wilson 0.7-18.3%]
+    missing_row              1/27 = 3.7%  [95% Wilson 0.7-18.3%]
+    duplicate                1/27 = 3.7%  [95% Wilson 0.7-18.3%]
+    caption                  1/27 = 3.7%  [95% Wilson 0.7-18.3%]
+  body_text: no errors recorded
+  flowchart:
+    caption                  2/17 = 11.8%  [95% Wilson 3.3-34.3%]
+  figure:
+    caption                  2/16 = 12.5%  [95% Wilson 3.5-36.0%]
+  image: no errors recorded
+
+## By flagged_before (flagged by an earlier fault list), overall
+  flagged_before=yes           reviewed   0 of   0, right   0, error rate 0/0: no rate (fewer than 10 reviewed)
+  flagged_before=no            reviewed 100 of 100, right  93, error rate 7/100 = 7.0%  [95% Wilson 3.4-13.7%]
+
+## By flagged_before, stratum table
+  flagged_before=yes           reviewed   0 of   0, right   0, error rate 0/0: no rate (fewer than 10 reviewed)
+  flagged_before=no            reviewed  27 of  27, right  24, error rate 3/27 = 11.1%  [95% Wilson 3.9-28.1%]
+
+## By flagged_before, stratum body_text
+  flagged_before=yes           reviewed   0 of   0, right   0, error rate 0/0: no rate (fewer than 10 reviewed)
+  flagged_before=no            reviewed  27 of  27, right  27, error rate 0/27 = 0.0%  [95% Wilson 0.0-12.5%]
+
+## By flagged_before, stratum flowchart
+  flagged_before=yes           reviewed   0 of   0, right   0, error rate 0/0: no rate (fewer than 10 reviewed)
+  flagged_before=no            reviewed  17 of  17, right  15, error rate 2/17 = 11.8%  [95% Wilson 3.3-34.3%]
+
+## By flagged_before, stratum figure
+  flagged_before=yes           reviewed   0 of   0, right   0, error rate 0/0: no rate (fewer than 10 reviewed)
+  flagged_before=no            reviewed  16 of  16, right  14, error rate 2/16 = 12.5%  [95% Wilson 3.5-36.0%]
+
+## By flagged_before, stratum image
+  flagged_before=yes           reviewed   0 of   0, right   0, error rate 0/0: no rate (fewer than 10 reviewed)
+  flagged_before=no            reviewed  13 of  13, right  13, error rate 0/13 = 0.0%  [95% Wilson 0.0-22.8%]
+
+## Automatic pre-check vs verdict (only rows the pre-check ran on: table / body_text with a text layer)

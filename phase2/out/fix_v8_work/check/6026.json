@@ -1,0 +1,10 @@
+{
+ "region_id": 6026,
+ "agree": true,
+ "problems": [],
+ "minor": [
+  "column 0 cells under History/Electrocardiogram/Age/Risk factors/Troponin are empty and ruled off in print (kept as printed): a reader of rows 2-3, 5-6, 8-9, 11-12, 14-15 must take the label from above",
+  "source oddity, printed text kept: '> 65' / '45-65' / '<45' and '> 3 or history of CAD' vs '1 or 2' (exactly 3 risk factors falls in no row); no underline under these signs",
+  "the Low/Intermediate/High risk table printed to the right is not part of this grid"
+ ]
+}

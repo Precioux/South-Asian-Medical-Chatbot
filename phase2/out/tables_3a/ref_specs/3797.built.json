@@ -1,0 +1,618 @@
+{
+ "rid": 3797,
+ "page": 191,
+ "nrows": 13,
+ "ncols": 3,
+ "header_rows": 2,
+ "cells": [
+  {
+   "r": 0,
+   "c": 0,
+   "rs": 1,
+   "cs": 3,
+   "box": [
+    107,
+    505.5,
+    541,
+    521.5
+   ],
+   "text": "Glasgow Coma Scale",
+   "word_ids": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "r": 1,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    107,
+    521.5,
+    298,
+    535.5
+   ],
+   "text": "Response",
+   "word_ids": [
+    3
+   ]
+  },
+  {
+   "r": 1,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    298,
+    521.5,
+    345,
+    535.5
+   ],
+   "text": "Score",
+   "word_ids": [
+    4
+   ]
+  },
+  {
+   "r": 1,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    345,
+    521.5,
+    541,
+    535.5
+   ],
+   "text": "Significance",
+   "word_ids": [
+    5
+   ]
+  },
+  {
+   "r": 2,
+   "c": 0,
+   "rs": 1,
+   "cs": 3,
+   "box": [
+    107,
+    535.5,
+    541,
+    549.5
+   ],
+   "text": "Eyes opening",
+   "word_ids": [
+    6,
+    7
+   ]
+  },
+  {
+   "r": 3,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    107,
+    549.5,
+    298,
+    578
+   ],
+   "text": "Spontaneously",
+   "word_ids": [
+    8
+   ]
+  },
+  {
+   "r": 3,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    298,
+    549.5,
+    345,
+    578
+   ],
+   "text": "4",
+   "word_ids": [
+    9
+   ]
+  },
+  {
+   "r": 3,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    345,
+    549.5,
+    541,
+    578
+   ],
+   "text": "Reticular activating system intact; patient may not be aware",
+   "word_ids": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ]
+  },
+  {
+   "r": 4,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    107,
+    578,
+    298,
+    592
+   ],
+   "text": "To verbal command",
+   "word_ids": [
+    19,
+    20,
+    21
+   ]
+  },
+  {
+   "r": 4,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    298,
+    578,
+    345,
+    592
+   ],
+   "text": "3",
+   "word_ids": [
+    22
+   ]
+  },
+  {
+   "r": 4,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    345,
+    578,
+    541,
+    592
+   ],
+   "text": "Opens eyes when told to do so",
+   "word_ids": [
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+   ]
+  },
+  {
+   "r": 5,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    107,
+    592,
+    298,
+    605.5
+   ],
+   "text": "To pain",
+   "word_ids": [
+    30,
+    31
+   ]
+  },
+  {
+   "r": 5,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    298,
+    592,
+    345,
+    605.5
+   ],
+   "text": "2",
+   "word_ids": [
+    32
+   ]
+  },
+  {
+   "r": 5,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    345,
+    592,
+    541,
+    605.5
+   ],
+   "text": "Opens eyes in response to pain",
+   "word_ids": [
+    33,
+    34,
+    35,
+    36,
+    37,
+    38
+   ]
+  },
+  {
+   "r": 6,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    107,
+    605.5,
+    298,
+    619.8
+   ],
+   "text": "No eyes opening",
+   "word_ids": [
+    39,
+    40,
+    41
+   ]
+  },
+  {
+   "r": 6,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    298,
+    605.5,
+    345,
+    619.8
+   ],
+   "text": "1",
+   "word_ids": [
+    42
+   ]
+  },
+  {
+   "r": 6,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    345,
+    605.5,
+    541,
+    619.8
+   ],
+   "text": "Does not open eyes to any stimuli",
+   "word_ids": [
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+   ]
+  },
+  {
+   "r": 7,
+   "c": 0,
+   "rs": 1,
+   "cs": 3,
+   "box": [
+    107,
+    619.8,
+    541,
+    633.5
+   ],
+   "text": "Verbal Stimuli",
+   "word_ids": [
+    50,
+    51
+   ]
+  },
+  {
+   "r": 8,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    107,
+    633.5,
+    298,
+    662
+   ],
+   "text": "Oriented, converses",
+   "word_ids": [
+    52,
+    53
+   ]
+  },
+  {
+   "r": 8,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    298,
+    633.5,
+    345,
+    662
+   ],
+   "text": "5",
+   "word_ids": [
+    54
+   ]
+  },
+  {
+   "r": 8,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    345,
+    633.5,
+    541,
+    662
+   ],
+   "text": "Relatively intact CNS, aware of self and environment",
+   "word_ids": [
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62
+   ]
+  },
+  {
+   "r": 9,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    107,
+    662,
+    298,
+    675
+   ],
+   "text": "Disoriented, converses",
+   "word_ids": [
+    63,
+    64
+   ]
+  },
+  {
+   "r": 9,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    298,
+    662,
+    345,
+    675
+   ],
+   "text": "4",
+   "word_ids": [
+    65
+   ]
+  },
+  {
+   "r": 9,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    345,
+    662,
+    541,
+    675
+   ],
+   "text": "Well- articulated, organized, but",
+   "word_ids": [
+    66,
+    67,
+    68,
+    69
+   ]
+  },
+  {
+   "r": 10,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    107,
+    675,
+    298,
+    689
+   ],
+   "text": "Inappropriate words",
+   "word_ids": [
+    70,
+    71
+   ]
+  },
+  {
+   "r": 10,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    298,
+    675,
+    345,
+    689
+   ],
+   "text": "3",
+   "word_ids": [
+    72
+   ]
+  },
+  {
+   "r": 10,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    345,
+    675,
+    541,
+    689
+   ],
+   "text": "disoriented",
+   "word_ids": [
+    73
+   ]
+  },
+  {
+   "r": 11,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    107,
+    689,
+    298,
+    703
+   ],
+   "text": "Incomprehensible",
+   "word_ids": [
+    74
+   ]
+  },
+  {
+   "r": 11,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    298,
+    689,
+    345,
+    703
+   ],
+   "text": "2",
+   "word_ids": [
+    75
+   ]
+  },
+  {
+   "r": 11,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    345,
+    689,
+    541,
+    703
+   ],
+   "text": "Random exclamatory words",
+   "word_ids": [
+    76,
+    77,
+    78
+   ]
+  },
+  {
+   "r": 12,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    107,
+    703,
+    298,
+    718
+   ],
+   "text": "No verbal response",
+   "word_ids": [
+    79,
+    80,
+    81
+   ]
+  },
+  {
+   "r": 12,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    298,
+    703,
+    345,
+    718
+   ],
+   "text": "1",
+   "word_ids": [
+    82
+   ]
+  },
+  {
+   "r": 12,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    345,
+    703,
+    541,
+    718
+   ],
+   "text": "Moaning, no recognizable words",
+   "word_ids": [
+    83,
+    84,
+    85,
+    86
+   ]
+  }
+ ],
+ "words_total": 87,
+ "words_unassigned": [],
+ "image_table": false,
+ "notes": "Significance text of 'Disoriented, converses' continues in next row ('disoriented') as printed.",
+ "mode": "geometry",
+ "rows": [
+  505.5,
+  521.5,
+  535.5,
+  549.5,
+  578,
+  592,
+  605.5,
+  619.8,
+  633.5,
+  662,
+  675,
+  689,
+  703,
+  718
+ ],
+ "cols": [
+  107,
+  298,
+  345,
+  541
+ ]
+}

@@ -1,0 +1,1330 @@
+
+=================== s02_oxygen_therapy_respiratory_0016 table 866 pages [34] printed [21]
+--- embed_text
+--- 
++++ 
+@@ -3 +3,2 @@
+-|  |  |  |  |  |  |
++
++|  | D | E | F | G | J |
+@@ -7,0 +9,2 @@
++| Dimensions: height × diameter (mm) | 535 × 102 | 865 × 102 | 930 × 140 | 1320 × 178 | 1520 × 229 |
++
+--- embed_tokens: 199 -> 248
+--- flags: ['title_or_note_transcribed_from_image', 'title_added'] -> ['title_or_note_transcribed_from_image', 'title_added', 'cylinder_letters_and_dimensions_from_image']
+--- pdf_pages: [33, 34] -> [34]
+--- printed_pages: [20, 21] -> [21]
+--- text
+--- 
++++ 
+@@ -3 +3 @@
+-|  |  |  |  |  |  |
++|  | D | E | F | G | J |
+@@ -7,0 +8 @@
++| Dimensions: height × diameter (mm) | 535 × 102 | 865 × 102 | 930 × 140 | 1320 × 178 | 1520 × 229 |
+--- tokens: 187 -> 236
+=== FULL TEXT
+**Oxygen cylinders**
+
+|  | D | E | F | G | J |
+| --- | --- | --- | --- | --- | --- |
+| Nominal content (L): | 340 L | 680 L | 1360 L | 3400 L | 6800 L |
+| Nominal content (m^3): | 0.34 m^3 | 0.68 m^3 | 1.36 m^3 | 3.4 m^3 | 6.8 m^3 |
+| Water capacity (L): | 2.3 L | 4.7 L | 9.4 L | 23.6 L | 47.2 L |
+| Dimensions: height × diameter (mm) | 535 × 102 | 865 × 102 | 930 × 140 | 1320 × 178 | 1520 × 229 |
+
+Note: dimensions: height × diameter mm
+Source: Adapted from WHO-UNICEF technical specifications and guidance for oxygen therapy devices.
+
+=================== s03_early_warning_score_0003 table 965 pages [43] printed [30]
+--- embed_text
+--- 
++++ 
+@@ -14,0 +15 @@
++
+--- embed_tokens: 506 -> 507
+--- flags: ['title_or_note_transcribed_from_image', 'interpretation_added'] -> ['title_or_note_transcribed_from_image', 'interpretation_added', 'band_table_repeated:971', 'notes_cut_in_embed_text']
+--- region_ids -set() +{971}
+--- regions removed []
+    added ['{"region_id": 971, "page": 43, "box": [75.775, 561.632, 535.042, 705.151], "type": "table", "role": "repeated_table"}']
+--- text
+--- 
++++ 
+@@ -15,0 +16,7 @@
++
++| New Score | Clinical Risk | Response |
++| --- | --- | --- |
++| Aggregate score 0 – 4 | Low | Ward-based response |
++| Red score, Score of 3 in any individual parameter | Low-medium | Urgent ward-based response |
++| Aggregate score 5 - 6 | Medium | Key threshold for urgent response. With team of competent, consider escalation of care to ICU |
++| Aggregate score 7 or more | High | Urgent or emergency response, include critical Care skill |
+--- tokens: 528 -> 667
+=== FULL TEXT
+**NATIONAL EARLY WARNING SCORE 2 (NEWS-2)**
+
+| Physiological parameter (merged: same for 2 rows) | SCORE (merged: same for 7 columns) | SCORE | SCORE | SCORE | SCORE | SCORE | SCORE |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **Physiological parameter** | **3** | **2** | **1** | **0** | **1** | **2** | **3** |
+| Respiratory rate (/ minute) | ≤ 8 |  | 9 - 11 | 12 -20 |  | 21-24 | ≥ 75 |
+| SpO2 scale 1 (%) | ≤ 91 | 92-93 | 94 - 95 | ≥ 96 |  |  |  |
+| SpO2 scale 2 (%) [COPD] | ≤ 83 | 84-85 | 86 - 87 | 88 -92 ≥ 93 on air | 93-94 on oxygen | 95–96 on oxygen | ≥ 97 on oxygen |
+| Air or oxygen? |  | Oxygen |  | Air |  |  |  |
+| Systolic blood pressure (mmHg) | ≤ 90 | 91-100 | 101 - 110 | 111 - 219 |  |  | ≥ 220 |
+| Pulse (/ minute) | ≤ 40 |  | 41 - 50 | 51 - 90 | 91-110 | 111-130 | ≥ 131 |
+| Consciousness |  |  |  | Alert |  |  | CVPU |
+
+The chart has a dedicated section (SpO2 Scale 2) for use in patients with hypercapnic respiratory failure (usually due to COPD) who have clinically recommended oxygen saturation of 88–92%. (for general patient use scale-1 to score SpO2, use scale 2 only after discussed with doctor)
+Sepsis should be considered in any patient with a known infection, signs or symptoms of infection, or in patients at high risk of infection, and a NEW score of 5 or more.
+
+| New Score | Clinical Risk | Response |
+| --- | --- | --- |
+| Aggregate score 0 – 4 | Low | Ward-based response |
+| Red score, Score of 3 in any individual parameter | Low-medium | Urgent ward-based response |
+| Aggregate score 5 - 6 | Medium | Key threshold for urgent response. With team of competent, consider escalation of care to ICU |
+| Aggregate score 7 or more | High | Urgent or emergency response, include critical Care skill |
+
+=================== s03_early_warning_score_0004 table 965 pages [43] printed [30]
+--- embed_text
+--- 
++++ 
+@@ -8,0 +9,7 @@
++
++| New Score | Clinical Risk | Response |
++| --- | --- | --- |
++| Aggregate score 0 – 4 | Low | Ward-based response |
++| Red score, Score of 3 in any individual parameter | Low-medium | Urgent ward-based response |
++| Aggregate score 5 - 6 | Medium | Key threshold for urgent response. With team of competent, consider escalation of care to ICU |
++| Aggregate score 7 or more | High | Urgent or emergency response, include critical Care skill |
+--- embed_tokens: 285 -> 424
+--- flags: ['title_or_note_transcribed_from_image', 'interpretation_added'] -> ['title_or_note_transcribed_from_image', 'interpretation_added', 'band_table_repeated:971']
+--- region_ids -set() +{971}
+--- regions removed []
+    added ['{"region_id": 971, "page": 43, "box": [75.775, 561.632, 535.042, 705.151], "type": "table", "role": "repeated_table"}']
+--- text
+--- 
++++ 
+@@ -9,0 +10,7 @@
++
++| New Score | Clinical Risk | Response |
++| --- | --- | --- |
++| Aggregate score 0 – 4 | Low | Ward-based response |
++| Red score, Score of 3 in any individual parameter | Low-medium | Urgent ward-based response |
++| Aggregate score 5 - 6 | Medium | Key threshold for urgent response. With team of competent, consider escalation of care to ICU |
++| Aggregate score 7 or more | High | Urgent or emergency response, include critical Care skill |
+--- tokens: 307 -> 446
+=== FULL TEXT
+**NATIONAL EARLY WARNING SCORE 2 (NEWS-2)**
+
+| Physiological parameter (merged: same for 2 rows) | SCORE (merged: same for 7 columns) | SCORE | SCORE | SCORE | SCORE | SCORE | SCORE |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **Physiological parameter** | **3** | **2** | **1** | **0** | **1** | **2** | **3** |
+| Temperature (°C) | ≤ 35.0 |  | 35.1–36.0 | 36.1 – 38.0 | 38.1–39.0 | ≥ 39.1 |  |
+
+The chart has a dedicated section (SpO2 Scale 2) for use in patients with hypercapnic respiratory failure (usually due to COPD) who have clinically recommended oxygen saturation of 88–92%. (for general patient use scale-1 to score SpO2, use scale 2 only after discussed with doctor)
+Sepsis should be considered in any patient with a known infection, signs or symptoms of infection, or in patients at high risk of infection, and a NEW score of 5 or more.
+
+| New Score | Clinical Risk | Response |
+| --- | --- | --- |
+| Aggregate score 0 – 4 | Low | Ward-based response |
+| Red score, Score of 3 in any individual parameter | Low-medium | Urgent ward-based response |
+| Aggregate score 5 - 6 | Medium | Key threshold for urgent response. With team of competent, consider escalation of care to ICU |
+| Aggregate score 7 or more | High | Urgent or emergency response, include critical Care skill |
+
+=================== s04_shock_0002 table 1068 pages [49] printed [36]
+--- embed_text
+--- 
++++ 
+@@ -1,0 +2 @@
++III. TIOLOGY
+--- embed_tokens: 255 -> 260
+--- flags: [] -> ['title_added']
+--- region_ids -set() +{1065}
+--- regions removed []
+    added ['{"region_id": 1065, "page": 49, "box": [72.0, 345.176, 152.384, 355.269], "type": "section_header", "role": "title"}']
+--- text
+--- 
++++ 
+@@ -0,0 +1,2 @@
++**III. TIOLOGY**
++
+--- tokens: 250 -> 257
+=== FULL TEXT
+**III. TIOLOGY**
+
+1. Hypovolemic Shock
+
+| Hemorrhagic | Non-hemorrhagic |
+| --- | --- |
+| - Trauma - Gastrointestinal bleeding (eg, varices, peptic ulcer) - Intraoperative and postoperative bleeding, retroperitoneal bleeding (eg, ruptured aortic aneurysm), - Ruptured ectopic pregnancy - Postpartum hemorrhage - Uterine or vaginal hemorrhage (eg, infection, tumors, lacerations) | - Gastrointestinal losses (eg, diarrhea, vomiting, external drainage) - Skin losses (eg, heat stroke, burns, dermatologic conditions) - Renal losses (eg, excessive drug-induced or osmotic diuresis, salt-wasting nephropathies, hypoaldosteronism) - Third space losses into the extravascular space or body cavities (eg, postoperative and trauma, intestinal obstruction, crush injury, pancreatitis, cirrhosis) |
+
+=================== s04_shock_0003 table 1070 pages [49] printed [36]
+--- embed_text
+--- 
++++ 
+@@ -1,0 +2 @@
++III. TIOLOGY
+--- embed_tokens: 183 -> 188
+--- flags: [] -> ['title_added']
+--- region_ids -set() +{1065}
+--- regions removed []
+    added ['{"region_id": 1065, "page": 49, "box": [72.0, 345.176, 152.384, 355.269], "type": "section_header", "role": "title"}']
+--- text
+--- 
++++ 
+@@ -0,0 +1,2 @@
++**III. TIOLOGY**
++
+--- tokens: 178 -> 185
+=== FULL TEXT
+**III. TIOLOGY**
+
+2. Distributive Shock
+
+| Septic | Non-septic |
+| --- | --- |
+| Gram positive (Pneumococcus, Staphylococcus, Streptococcus, Enterococcus, Listeria) Gram negative (Klebsiella, Pseudomonas, Escherichia, Haemophilus, Legionella, | - Inflammatory shock (systemic inflammatory response syndrome) – Burns, trauma, pancreatitis, post cardiac arrest, viscus perforation, amniotic fluid embolism, fat embolism - Neurogenic shock – Traumatic brain injury, spinal cord injury (quadriparesis with bradycardia or paraplegia with tachycardia), neuraxial anesthesia |
+
+=================== s04_shock_0004 table 1072 pages [50] printed [37]
+--- embed_text
+--- 
++++ 
+@@ -1,0 +2 @@
++III. TIOLOGY
+--- embed_tokens: 224 -> 229
+--- pdf_pages: [49, 50] -> [50]
+--- printed_pages: [36, 37] -> [37]
+--- region_ids -set() +{1065}
+--- regions removed []
+    added ['{"region_id": 1065, "page": 49, "box": [72.0, 345.176, 152.384, 355.269], "type": "section_header", "role": "title"}']
+--- text
+--- 
++++ 
+@@ -0,0 +1 @@
++**III. TIOLOGY**
+--- tokens: 221 -> 228
+=== FULL TEXT
+**III. TIOLOGY**
+**2. Distributive Shock (continued)**
+
+|  |  |
+| --- | --- |
+| Neisseria, Moraxella, Rickettsia, Francisella [tularemia]) Fungal (Candida, Aspergillus) Viral (influenza, cytomegalovirus, Ebola, varicella) Parasitic (Plasmodium, Ascaris, Babesia) Mycobacterium (Mycobacterium tuberculosis, Mycobacterium abscesses) | - Anaphylactic shock – IgE-mediated (eg, foods, medications, insect bites or stings), IgE-independent (eg, iron dextran), nonimmunologic (eg, exercise or heat-induced), idiopathic Other – Liver failure, transfusion reactions, vasoplegia (eg, vasodilatory agents, cardiopulmonary bypass), toxic shock syndrome, toxicologic (eg, heavy metals), beriberi |
+
+=================== s04_shock_0005 table 1074 pages [50] printed [37]
+--- embed_text
+--- 
++++ 
+@@ -1,0 +2 @@
++III. TIOLOGY
+--- embed_tokens: 251 -> 256
+--- flags: [] -> ['title_added']
+--- region_ids -set() +{1065}
+--- regions removed []
+    added ['{"region_id": 1065, "page": 49, "box": [72.0, 345.176, 152.384, 355.269], "type": "section_header", "role": "title"}']
+--- text
+--- 
++++ 
+@@ -0,0 +1,2 @@
++**III. TIOLOGY**
++
+--- tokens: 246 -> 253
+=== FULL TEXT
+**III. TIOLOGY**
+
+3. Cardiogenic Shock
+
+|  |  |
+| --- | --- |
+| Cardiomyopathic | • Myocardial infarction • Severe right ventricle infarction • Acute exacerbation of severe heart failure • Stunned myocardium from prolonged ischemia (eg, Cardiac arrest, hypotension) • Advanced septic shock • Myocarditis • Myocardial contusion • Drug-induced (eg, beta blockers) |
+| Arrhythmogenic | • Tachyarrhythmia - Atrial tachycardias (fibrillation, flutter, reentrant tachycardia), ventricular tachycardia and fibrillation • Bradyarrhythmia – Complete heart block, Mobitz type II second degree heart block |
+| Mechanical | • Severe valvular insufficiency, acute valvular rupture, critical valvular stenosis, acute or severe ventricular septal wall defect, ruptured ventricular wall aneurysm, atrial myxoma |
+
+=================== s04_shock_0018 table 1147 pages [54] printed [41]
+--- embed_text
+--- 
++++ 
+@@ -2 +2 @@
+-Sequential Organ Failure Assessment (SOFA) (continued)
++Sequential Organ Failure Assessment (SOFA)
+--- embed_tokens: 110 -> 106
+--- pdf_pages: [53, 54] -> [54]
+--- printed_pages: [40, 41] -> [41]
+--- text
+--- 
++++ 
+@@ -1 +1 @@
+-**Sequential Organ Failure Assessment (SOFA) (continued)**
++**Sequential Organ Failure Assessment (SOFA)**
+--- tokens: 107 -> 103
+=== FULL TEXT
+**Sequential Organ Failure Assessment (SOFA)**
+
+| Maximum SOFA Score | Mortality |
+| --- | --- |
+| 0 to 6 | < 2% |
+| 7 to 9 | 0 – 10% |
+| 10 to 12 | 10 – 30% |
+| 13 to 14 | 40 – 60% |
+| 15 | 75 – 90% |
+| 16 to 24 | > 90% |
+
+=================== s04_shock_0027 table 1222 pages [57] printed [44]
+--- pdf_pages: [56, 57] -> [57]
+--- printed_pages: [43, 44] -> [44]
+=== FULL TEXT
+**B. Distributive Shock**
+**i. Septic shock (continued)**
+
+|  |  |
+| --- | --- |
+| ▪ Crystalloids: 30 ml/kg (usually 500 to 1000ml) ▪ Red blood cells if Hb < 8g/dl ▪ Norepinephrine: Goal MAP > 65 mmHg, dose 5-30 mcg/min IV ▪ If no response: Acute adrenal insufficiency ▪ Hydrocortisone: 200 to 300mg IV or 3 to 4 injections (during 5 days then titrated) | ▪ Nosocomial pneumonia: ▪ Carbapenem + Vancomycin ▪ Urinary or biliary infections: ▪ C3G or Quinolones + Aminosides ▪ Soft tissue infections ▪ C3G + Flagyl + Aminosides ▪ Fulminant purpuras: ▪ Carbapenem +/- Vancomycin ▪ Source control: close-space infection drained or debrided (eg, empyema, abscess) |
+
+=================== s07_coma_0010 table 1959 pages [93] printed [80]
+--- embed_text
+--- 
++++ 
+@@ -2 +2,2 @@
+-VI. DIFFERENTIAL DIAGNOSIS (continued)
++VI. DIFFERENTIAL DIAGNOSIS
++Delirium, dementia, and coma may each affect consciousness, but their clinical presentations are distinct.
+--- embed_tokens: 132 -> 152
+--- pdf_pages: [92, 93] -> [93]
+--- printed_pages: [79, 80] -> [80]
+--- region_ids -set() +{1954}
+--- regions removed []
+    added ['{"region_id": 1954, "page": 92, "box": [72.0, 568.084, 535.468, 605.956], "type": "text", "role": "title"}']
+--- text
+--- 
++++ 
+@@ -1 +1,2 @@
+-**VI. DIFFERENTIAL DIAGNOSIS (continued)**
++**VI. DIFFERENTIAL DIAGNOSIS**
++**Delirium, dementia, and coma may each affect consciousness, but their clinical presentations are distinct.**
+--- tokens: 231 -> 254
+=== FULL TEXT
+**VI. DIFFERENTIAL DIAGNOSIS**
+**Delirium, dementia, and coma may each affect consciousness, but their clinical presentations are distinct.**
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+| Coma (merged: same for 2 rows) | Awake: No | Delirium / Dementia (merged: same for 2 rows) | Awake: Yes |
+| Coma | Aware: No | Delirium / Dementia | Aware: Abnormal / no |
+| arousal = Awake, content of consciousness = cognitive function + psychic function = Aware (merged: applies to all columns) | arousal = Awake, content of consciousness = cognitive function + psychic function = Aware | arousal = Awake, content of consciousness = cognitive function + psychic function = Aware | arousal = Awake, content of consciousness = cognitive function + psychic function = Aware |
+
+=================== s14_cardiopulmonary_arrest_basic_0009 table 3157 pages [157] printed [144]
+--- pdf_pages: [156, 157] -> [157]
+--- printed_pages: [143, 144] -> [144]
+=== FULL TEXT
+**Basic life support (BLS) for adult (continued)**
+
+|  |  |
+| --- | --- |
+| Circulation (Start chest compression) | High quality chest compression - Middle of chest and lower half of sternum - Depth: 5-6 cm - Rate: 100-120/mn - Full recoil after each compression - Minimize interruption. - 30 compressions / 2 ventilations - Each ventilation in 1 second. Ventilation methods: • Bag Valve Mask (BVM) • Mouth to mask • Mouth to mouth rescue breathing • Mouth to nose rescue breathing • Mouth to stoma |
+| Defibrillation (Assess for need to shock) | - Attach AED - Do not interrupt chest compression. - Follow AED voice prompt. - Immediately continue CPR |
+| Airway (Open the airway) | Perform head tilt-chin lift or Jaw thrust (if suspected cervical injury) Do Heimlich maneuver if we are suspecting a foreign body in the respiratory tract. |
+| Breathing (Assess for normal breathing) | Look for normal breathing in not more than 10 seconds. Start chest compressions if not breathing or abnormal breathing (gasping) is seen. |
+| Reassessment (Every 5 cycles or 2mn of CPR) | If the patient recovers with normal breathing? |
+| Recovery position | After the victim has normal breathing but is still unresponsive, place the victim in recovery position. |
+
+=================== s14_cardiopulmonary_arrest_basic_0011 table 3164 pages [158] printed [145]
+--- pdf_pages: [157, 158] -> [158]
+--- printed_pages: [144, 145] -> [145]
+=== FULL TEXT
+**Advance cardiac life support (ACLS) for adult (A-B-C-D)**
+
+|  |  |
+| --- | --- |
+| Airway (Open the airway) | - Maintain an open airway at all times. - Decide if the benefit of adding an advanced airway outweighs the risk of pausing CPR. If the individual’s chest is rising without using an advanced airway, continue giving CPR without pausing. - if you are in a hospital or near trained professionals who can efficiently insert and use the airway, consider pausing CPR. |
+| Breathing (Assess for normal breathing) | - Administer 100% oxygen (SaO2 ≥ 94%). - High-quality CPR should produce an End-Tidal CO2 (ETCO2) between 10 to 20 mmHg (if < 10 mmHg after 20 minutes of CPR for an intubated individual (Over ventilated), then you may consider stopping resuscitation attempts). Normal partial pression of CO2 (PaCO2) is between 35 to 40 mmHg. |
+| Circulation (Start chest compression) | - Evaluate rhythm and pulse - Defibrillation/cardioversion - Obtain IV/IO access - Give rhythm-specific medications - Give IV/IO fluids if needed |
+| Defibrillation (Assess for need to shock) | - Identify and treat reversible causes. - Cardiac rhythm and patient history are the keys to differential diagnosis. - Assess when to shock versus medicate |
+
+=================== s24_sepsis_septic_shock_0008 table 5039 pages [252] printed [239]
+--- embed_text
+--- 
++++ 
+@@ -13,0 +14 @@
++Score NEWS-2 ≥ 5 indicate possible severe sepsis
+--- embed_tokens: 410 -> 421
+--- flags: ['title_or_note_transcribed_from_image'] -> ['title_or_note_transcribed_from_image', 'interpretation_added']
+--- region_ids -set() +{5037}
+--- regions removed []
+    added ['{"region_id": 5037, "page": 251, "box": [126.02, 511.324, 367.192, 521.656], "type": "text", "role": "note"}']
+--- text
+--- 
++++ 
+@@ -14,0 +15,2 @@
++
++Score NEWS-2 ≥ 5 indicate possible severe sepsis
+--- tokens: 421 -> 432
+=== FULL TEXT
+**National Early Warning Score-2 (NEWS-2)**
+
+| Physiological parameter (merged: same for 2 rows) | Score (merged: same for 7 columns) | Score | Score | Score | Score | Score | Score |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **Physiological parameter** | **3** | **2** | **1** | **0** | **1** | **2** | **3** |
+| Respiration rate (per min) | ≤ 8 |  | 9-11 | 12-20 |  | 21-24 | ≥ 25 |
+| SpO2 scale-1 (%) | ≤ 91 | 92-93 | 94-95 | ≥ 96 |  |  |  |
+| SpO2 scale-2 (%) | ≤ 83 | 84-85 | 86-87 | 88-92 ≥ 93 on air | 93-94 on O2 | 95-96 on O2 | ≥ 97 on O2 |
+| Air or oxygen? |  | oxygen |  | Air |  |  |  |
+| Systolic BP (mmHg) | ≤ 90 | 91-100 | 101-110 | 111-219 |  |  | ≥ 220 |
+| Pulse (per min) | ≤ 40 |  | 41-50 | 51-90 | 91-110 | 111-130 | ≥ 131 |
+| Consciousness |  |  |  | Alert |  |  | CVPU |
+
+SpO2 scale-2 is used for patient with chronic respiratory failure (high PaCO2)
+
+Score NEWS-2 ≥ 5 indicate possible severe sepsis
+
+=================== s24_sepsis_septic_shock_0009 table 5039 pages [252] printed [239]
+--- embed_text
+--- 
++++ 
+@@ -7,0 +8 @@
++Score NEWS-2 ≥ 5 indicate possible severe sepsis
+--- embed_tokens: 195 -> 206
+--- flags: ['title_or_note_transcribed_from_image'] -> ['title_or_note_transcribed_from_image', 'interpretation_added']
+--- region_ids -set() +{5037}
+--- regions removed []
+    added ['{"region_id": 5037, "page": 251, "box": [126.02, 511.324, 367.192, 521.656], "type": "text", "role": "note"}']
+--- text
+--- 
++++ 
+@@ -8,0 +9,2 @@
++
++Score NEWS-2 ≥ 5 indicate possible severe sepsis
+--- tokens: 206 -> 217
+=== FULL TEXT
+**National Early Warning Score-2 (NEWS-2)**
+
+| Physiological parameter (merged: same for 2 rows) | Score (merged: same for 7 columns) | Score | Score | Score | Score | Score | Score |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **Physiological parameter** | **3** | **2** | **1** | **0** | **1** | **2** | **3** |
+| Temperature (°C) | ≤ 35.0 |  | 35.1-36.0 | 36.1-39.0 | 38.1-39.0 | ≥ 39.1 |  |
+
+SpO2 scale-2 is used for patient with chronic respiratory failure (high PaCO2)
+
+Score NEWS-2 ≥ 5 indicate possible severe sepsis
+
+=================== s26_snake_bites_0010 table 5392 pages [269] printed [256]
+--- pdf_pages: [268, 269] -> [269]
+--- printed_pages: [255, 256] -> [256]
+=== FULL TEXT
+**WHO classified venomous snakes in 2 categories:**
+
+|  |  |  |
+| --- | --- | --- |
+| Category 1 (merged: same for 2 rows) | Viperidae | - white-lipped green pit viper - big eyed pit viper - Vogel’s pit viper |
+| Category 1 | Elapidae | - Monocellate cobra - Indochinese spitting cobra - Malayan krait. |
+| Category 2 (merged: same for 2 rows) | Viperidae | - Malayan pit viper - Russell’s viper |
+| Category 2 | Elapidae | - Banded krait - Red-headed krait, - king cobra. |
+
+Category 1: Highest medical importance – highly venomous snakes which are common or widespread and cause numerous snakebites, resulting in high levels of morbidity disability or mortality
+Category 2: secondary medical importance – highly venomous snake capable of causing morbidity, morbidity, disability or death, but for which exact epidemiological or clinical data are lacking or are less frequently implicated because of their behavior, habitat preferences or occurrence in areas remote to large human, populations
+
+=================== s27_massive_blood_transfusion_0003 table 5598 pages [277, 278] printed [264, 265]
+--- embed_text
+--- 
++++ 
+@@ -7,0 +8 @@
++* 450 mL blood and 63 mL citrate-phosphate-dextrose (CPD) anticoagulant-preservative solution.
+--- embed_tokens: 188 -> 220
+--- flags: [] -> ['interpretation_added']
+--- pdf_pages: [277] -> [277, 278]
+--- printed_pages: [264] -> [264, 265]
+--- region_ids -set() +{5602}
+--- regions removed []
+    added ['{"region_id": 5602, "page": 278, "box": [72.0, 252.571, 502.165, 262.025], "type": "list_item", "role": "note"}']
+--- text
+--- 
++++ 
+@@ -6,0 +7,2 @@
++
++* 450 mL blood and 63 mL citrate-phosphate-dextrose (CPD) anticoagulant-preservative solution.
+--- tokens: 179 -> 211
+=== FULL TEXT
+III. BLOOD PRODUCTS IN CLINICAL USE
+
+| Component | Content | Indication and dose |
+| --- | --- | --- |
+| Whole blood (1 unit = 500 mL) * | RBCs, platelets, plasma | Rarely required. May be appropriate when massive bleeding requires transfusion of more than 5 to 7 units of RBCs (increasingly used in early trauma management). |
+| RBCs in additive solution (1 unit = 350 mL), [pRBC] | RBCs | Anemia, bleeding. The increase in hemoglobin from 1 unit of RBCs will be approximately 1 g/dL; the increase in hematocrit will be approximately 3 percentage points. |
+
+* 450 mL blood and 63 mL citrate-phosphate-dextrose (CPD) anticoagulant-preservative solution.
+
+=================== s29_acute_coronary_syndrome_0019 table 6043 pages [297] printed [284]
+--- pdf_pages: [296, 297] -> [297]
+--- printed_pages: [283, 284] -> [284]
+=== FULL TEXT
+**5. First-line treatment**
+**A. Acute Pharmacotherapy (continued)**
+
+See the table image.
+
+=================== s30_chronic_coronary_syndrome_0007 table 9381 pages [304] printed [291]
+--- embed_text
+--- 
++++ 
+@@ -2,0 +3 @@
++Pharmacological Management
+@@ -8,0 +10 @@
++*BB: beta-blocker, BP: Blood Pressure, CCB: Calcium Channel Blocker, DHP-CCB: Dihydropyridine-Calcium Channel Blocker, HR: Heart Rate, LAN: Long-action Nitrate
+--- embed_tokens: 261 -> 318
+--- flags: ['title_added'] -> ['title_added', 'interpretation_added']
+--- region_ids -set() +{6195, 6205}
+--- regions removed []
+    added ['{"region_id": 6195, "page": 304, "box": [108.0, 153.044, 271.676, 163.807], "type": "section_header", "role": "title"}', '{"region_id": 6205, "page": 304, "box": [126.08, 606.836, 476.149, 627.823], "type": "text", "role": "note"}']
+--- text
+--- 
++++ 
+@@ -1,0 +2 @@
++**Pharmacological Management**
+@@ -8,0 +10,2 @@
++
++*BB: beta-blocker, BP: Blood Pressure, CCB: Calcium Channel Blocker, DHP-CCB: Dihydropyridine-Calcium Channel Blocker, HR: Heart Rate, LAN: Long-action Nitrate
+--- tokens: 253 -> 313
+=== FULL TEXT
+**7. Algorithm:**
+**Pharmacological Management**
+
+|  | Standard Therapy | High HR (>80bpm) | Low HR (<50bpm) | Heart Failure | Low BP |
+| --- | --- | --- | --- | --- | --- |
+| 1^st step | BB or CCB | BB or non-DHP-CCB | DHP-CCB | BB | Low-dose BB or Low dose non DHP-CCB |
+| 2^nd step | BB+DHP-CCB | BB and non DHP-CCB | LAN | Add LAN or Ivabradine | Add low-dose LAN |
+| 3^rd step | Add 2^nd line drug | Add Ivabradine | DHP-CCB +LAN | Add another 2^nd line drug | Add Ivabradine, ranolazine, or Trimetazidine |
+| 4^th step |  |  | Add nicorandil, ranolazine, or Trimetazidine |  |  |
+
+*BB: beta-blocker, BP: Blood Pressure, CCB: Calcium Channel Blocker, DHP-CCB: Dihydropyridine-Calcium Channel Blocker, HR: Heart Rate, LAN: Long-action Nitrate
+
+=================== s32_emergency_bradycardia_0002 table 6344 pages [315] printed [302]
+--- embed_text
+--- 
++++ 
+@@ -1,0 +2 @@
++The causes of bradycardia can be separated into primary or secondary (Table 1).
+--- embed_tokens: 203 -> 224
+--- flags: [] -> ['title_added']
+--- region_ids -set() +{6343}
+--- regions removed []
+    added ['{"region_id": 6343, "page": 315, "box": [72.0, 345.872, 523.344, 397.636], "type": "text", "role": "title"}']
+--- text
+--- 
++++ 
+@@ -0,0 +1,2 @@
++**The causes of bradycardia can be separated into primary or secondary (Table 1).**
++
+--- tokens: 192 -> 215
+=== FULL TEXT
+**The causes of bradycardia can be separated into primary or secondary (Table 1).**
+
+Table 1: The above causes can involve the sinus node and atrio-ventricular node (AV node) or distal His bundle-Purkinje system results in sick sinus syndrome and different degree of AV block at the nodal level or infra-nodal level, respectively.
+
+| Primary | Secondary |
+| --- | --- |
+| Idiopathic (ageing) degeneration Ischemic heart disease Myocarditis, Endocarditis Infiltrative disease: sarcoidosis, amyloidosis Congenital disease Surgical trauma: valve replacement | Acute myocardial infarction Medications: digoxin, betablocker overdose… Hypokalemia, hyperkalemia Hypothyroidism Hypoxia Hypothermia Acidosis Physical training (athletes, sports) Vagal tone |
+
+=================== s33_pulmonary_embolism_0007 table 6450 pages [322] printed [309]
+--- pdf_pages: [321, 322] -> [322]
+--- printed_pages: [308, 309] -> [309]
+=== FULL TEXT
+**3. Anticoagulation therapy**
+**Unfractionated Heparin (UFH): for high-risk patients**
+
+| Key points about UFH for PE treatment (merged: applies to all columns) | Key points about UFH for PE treatment |
+| --- | --- |
+| Administration | IV bolus followed by continuous infusion |
+| Dosing protocol | • Initial bolus: 80 units/kg (usually 5000 – 10000 units) • Continuous infusion: 18 units/kg/h, adjusted based on aPTT results (target: 1.5 – 2.5 times normal value) |
+| Monitoring | aPTT measured every 6 hours initially to ensure target level |
+| Reversal (antidote) | Protamine sulfate |
+
+=================== s33_pulmonary_embolism_0011 table 6459 pages [323] printed [310]
+--- embed_text
+--- 
++++ 
+@@ -2 +2 @@
+-3. Anticoagulation therapy (continued)
++VKA (Vitamin K antagonists): second-line therapy.
+--- embed_tokens: 176 -> 182
+--- pdf_pages: [321, 323] -> [323]
+--- printed_pages: [308, 310] -> [310]
+--- region_ids -{6446} +{6455}
+--- regions removed ['{"region_id": 6446, "page": 321, "box": [126.02, 678.984, 260.188, 689.316], "type": "list_item", "role": "title"}']
+    added ['{"region_id": 6455, "page": 322, "box": [162.02, 629.704, 522.84, 654.256], "type": "list_item", "role": "title"}']
+--- text
+--- 
++++ 
+@@ -1 +1 @@
+-**3. Anticoagulation therapy (continued)**
++**VKA (Vitamin K antagonists): second-line therapy.**
+--- tokens: 189 -> 194
+=== FULL TEXT
+**VKA (Vitamin K antagonists): second-line therapy.**
+
+| Key points about VKA for PE treatment (merged: applies to all columns) | Key points about VKA for PE treatment |
+| --- | --- |
+| Overlap with heparin | UFH or LMWH is used for at least 5 days until the INR reaches the therapeutic range ( 2 – 3) for 2 consecutive days |
+| Agents | • Wafarin (COUMADINE®) • Acenocumarol (SINTROM®) |
+| Monitoring | Frequent INR checks during initiation, then less often (monthly) once stable |
+| Maintenance dose | Adjusted based on INR |
+| Reversal agent | Vitamin K |
+
+=================== s33_pulmonary_embolism_0015 table 6496 pages [324] printed [311]
+--- errata_ids: [] -> ['E39']
+=== FULL TEXT
+Annex 1: Modified Wells Scoring System
+
+| Clinical Characteristic | Score |
+| --- | --- |
+| Previous pulmonary embolism or deep vein thrombosis | + 1.5 |
+| Heart rate >100 beats per minute | + 1.5 |
+| Recent surgery or immobilization (within the last 30 d) | + 1.5 |
+| Clinical signs of deep vein thrombosis | + 3 |
+| Alternative diagnosis less likely than pulmonary embolism | + 3 |
+| Hemoptysis | + 1 |
+| Cancer (treated within the last 6 mo) | + 1 |
+
+| Clinical Probability of Pulmonary Embolism | Score |
+| --- | --- |
+| Low | 0 - 1 |
+| Intermediate | 2 - 6 |
+| High | ≥ 6 |
+
+=================== s33_pulmonary_embolism_0016 table 9391 pages [324] printed [311]
+--- errata_ids: [] -> ['E39']
+=== FULL TEXT
+**Annex 1: Modified Wells Scoring System**
+
+| Clinical Probability of Pulmonary Embolism | Score |
+| --- | --- |
+| Low | 0 - 1 |
+| Intermediate | 2 - 6 |
+| High | ≥ 6 |
+
+=================== s35_hypertension_0001 table 6650 pages [333] printed [320]
+--- embed_text
+--- 
++++ 
+@@ -1,0 +2 @@
++HYPERTENSION
+--- embed_tokens: 118 -> 122
+--- region_ids -set() +{6645}
+--- regions removed []
+    added ['{"region_id": 6645, "page": 333, "box": [251.78, 46.094, 379.226, 59.569], "type": "section_header", "role": "title"}']
+--- text
+--- 
++++ 
+@@ -0,0 +1 @@
++**HYPERTENSION**
+--- tokens: 113 -> 119
+=== FULL TEXT
+**HYPERTENSION**
+**I. DEFINITION**
+
+| Thresholds for diagnosing HTN based on clinic and out-of-clinic BP | Asia |
+| --- | --- |
+| Clinic | 140/90 |
+| Home | 135/85 |
+| ABPM (ambulatory BP measurements) |  |
+| Daytime | 135/85 |
+| Nighttime | 120/70 |
+| 24h average | 130/80 |
+
+=================== s35_hypertension_0002 table 6651 pages [333] printed [320]
+--- embed_text
+--- 
++++ 
+@@ -1,0 +2 @@
++HYPERTENSION
+--- embed_tokens: 217 -> 221
+--- region_ids -set() +{6645}
+--- regions removed []
+    added ['{"region_id": 6645, "page": 333, "box": [251.78, 46.094, 379.226, 59.569], "type": "section_header", "role": "title"}']
+--- text
+--- 
++++ 
+@@ -0,0 +1 @@
++**HYPERTENSION**
+--- tokens: 212 -> 218
+=== FULL TEXT
+**HYPERTENSION**
+**I. DEFINITION**
+
+| Classification | SBP (mmHg) |  | DBP (mmHg) |
+| --- | --- | --- | --- |
+| Optimal | <120 | and | <80 |
+| Normal | 120-129 | and/or | 80-84 |
+| High normal | 130-139 | and/or | 85-89 |
+| Hypertension Grade 1 (Mild) | 140-159 | and/or | 90-99 |
+| Hypertension Grade 2 (Moderate) | 160-179 | and/or | 100-109 |
+| Hypertension Grade 3 (Severe) | ≥180 | and/or | ≥110 |
+| Isolated systolic hypertension | ≥140 | and | <90 |
+
+=================== s36_chronic_heart_failure_0019 table 7127 pages [353] printed [340]
+--- embed_text
+--- 
++++ 
+@@ -2 +2 @@
+-+ New Guideline HF treatment with LV dysfunction:
++Pharmacological treatments indicated in patients with (NYHA class II-IV) heart failure with reduced ejection fraction (LVEF ≤40%)
+--- embed_tokens: 374 -> 397
+--- pdf_pages: [351, 353] -> [353]
+--- printed_pages: [338, 340] -> [340]
+--- region_ids -{7093} +{7102}
+--- regions removed ['{"region_id": 7093, "page": 351, "box": [108.02, 511.264, 368.476, 521.596], "type": "section_header", "role": "title"}']
+    added ['{"region_id": 7102, "page": 353, "box": [29.34, 93.39, 506.439, 126.75], "type": "section_header", "role": "title"}']
+--- text
+--- 
++++ 
+@@ -1 +1 @@
+-**+ New Guideline HF treatment with LV dysfunction:**
++**Pharmacological treatments indicated in patients with (NYHA class II-IV) heart failure with reduced ejection fraction (LVEF ≤40%)**
+--- tokens: 424 -> 448
+=== FULL TEXT
+**Pharmacological treatments indicated in patients with (NYHA class II-IV) heart failure with reduced ejection fraction (LVEF ≤40%)**
+
+|  | Starting dose | Target dose |
+| --- | --- | --- |
+| ACE-I (merged: applies to all columns) | ACE-I | ACE-I |
+| Captopril^a | 6.25 mg t.i.d. | 50 mg t.i.d. |
+| Enalapril | 2.5 mg b.i.d. | 10–20 mg b.i.d. |
+| Lisinopril^b | 2.5–5 mg o.d. | 20–35 mg o.d. |
+| Ramipril | 2.5 mg b.i.d. | 5 mg b.i.d. |
+| Trandolapril^a | 0.5 mg o.d. | 4 mg o.d. |
+| ARNI (merged: applies to all columns) | ARNI | ARNI |
+| Sacubitril/valsartan | 49/51 mg b.i.d.^c | 97/103 mg b.i.d. |
+| Beta-blockers (merged: applies to all columns) | Beta-blockers | Beta-blockers |
+| Bisoprolol | 1.25 mg o.d. | 10 mg o.d. |
+| Carvedilol | 3.125 mg b.i.d. | 25 mg b.i.d.^e |
+| Metoprolol succinate (CR/XL) | 12.5–25 mg o.d. | 200 mg o.d. |
+| Nebivolol^d | 1.25 mg o.d. | 10 mg o.d. |
+
+=================== s36_chronic_heart_failure_0020 table 7129 pages [354] printed [341]
+--- embed_text
+--- 
++++ 
+@@ -2 +2 @@
+-+ New Guideline HF treatment with LV dysfunction: (continued)
++Pharmacological treatments indicated in patients with (NYHA class II-IV) heart failure with reduced ejection fraction (LVEF ≤40%) (continued)
+--- embed_tokens: 386 -> 409
+--- pdf_pages: [351, 354] -> [354]
+--- printed_pages: [338, 341] -> [341]
+--- region_ids -{7093} +{7102}
+--- regions removed ['{"region_id": 7093, "page": 351, "box": [108.02, 511.264, 368.476, 521.596], "type": "section_header", "role": "title"}']
+    added ['{"region_id": 7102, "page": 353, "box": [29.34, 93.39, 506.439, 126.75], "type": "section_header", "role": "title"}']
+--- text
+--- 
++++ 
+@@ -1 +1 @@
+-**+ New Guideline HF treatment with LV dysfunction: (continued)**
++**Pharmacological treatments indicated in patients with (NYHA class II-IV) heart failure with reduced ejection fraction (LVEF ≤40%) (continued)**
+--- tokens: 434 -> 458
+=== FULL TEXT
+**Pharmacological treatments indicated in patients with (NYHA class II-IV) heart failure with reduced ejection fraction (LVEF ≤40%) (continued)**
+
+|  | Starting dose | Target dose |
+| --- | --- | --- |
+| MRA (merged: applies to all columns) | MRA | MRA |
+| Eplerenone | 25 mg o.d. | 50 mg o.d. |
+| Spironolactone | 25 mg o.d.^f | 50 mg o.d. |
+| SGLT2 inhibitor (merged: applies to all columns) | SGLT2 inhibitor | SGLT2 inhibitor |
+| Dapagliflozin | 10 mg o.d. | 10 mg o.d. |
+| Empagliflozin | 10 mg o.d. | 10 mg o.d. |
+| Other agents (merged: applies to all columns) | Other agents | Other agents |
+| Candesartan | 4 mg o.d. | 32 mg o.d. |
+| Losartan | 50 mg o.d. | 150 mg o.d. |
+| Valsartan | 40 mg b.i.d. | 160 mg b.i.d. |
+| Ivabradine | 5 mg b.i.d. | 7.5 mg b.i.d. |
+| Vericiguat | 2.5 mg o.d. | 10 mg o.d. |
+| Digoxin | 62.5 μg o.d. | 250 μg o.d. |
+| Hydralazine/Isosorbide dinitrate | 37.5 mg t.i.d./20 mg t.i.d. | 75 mg t.i.d./40 mg t.i.d. |
+
+=================== s44_prevention_deep_venous_0010 table 8144 pages [406] printed [393]
+--- embed_text
+--- 
++++ 
+@@ -1,0 +2 @@
++Vl. TIMING AND INITIATION OF PROPHYLAXIS
+--- embed_tokens: 160 -> 176
+--- flags: [] -> ['title_added']
+--- region_ids -set() +{8136}
+--- regions removed []
+    added ['{"region_id": 8136, "page": 406, "box": [74.04, 74.196, 350.452, 84.289], "type": "section_header", "role": "title"}']
+--- text
+--- 
++++ 
+@@ -0,0 +1,2 @@
++**Vl. TIMING AND INITIATION OF PROPHYLAXIS**
++
+--- tokens: 156 -> 174
+=== FULL TEXT
+**Vl. TIMING AND INITIATION OF PROPHYLAXIS**
+
+2. Surgical patients
+
+| Clinical situation | Prophylactic agents | Timing of initiation |
+| --- | --- | --- |
+| General Surgery | LMWH: Enoxaparin 40 mg OD | 12 – 24 h post-op |
+| Orthopedics Hip/Knee replacement Hip Fracture (merged: same for 2 rows) | LMWH: Enoxaparin 40 mg OD | 12 – 24 h post-op |
+| Orthopedics Hip/Knee replacement Hip Fracture | Rivaroxaban 10 mg OD | 6 – 10 h post-op |
+
+=================== s44_prevention_deep_venous_0011 table 8150 pages [406] printed [393]
+--- embed_text
+--- 
++++ 
+@@ -1,0 +2 @@
++Vll. DURATION OF PROPHYLAXIS
+--- embed_tokens: 108 -> 120
+--- flags: [] -> ['title_added']
+--- region_ids -set() +{8145}
+--- regions removed []
+    added ['{"region_id": 8145, "page": 406, "box": [72.0, 339.236, 268.492, 349.329], "type": "section_header", "role": "title"}']
+--- text
+--- 
++++ 
+@@ -0,0 +1,2 @@
++**Vll. DURATION OF PROPHYLAXIS**
++
+--- tokens: 93 -> 107
+=== FULL TEXT
+**Vll. DURATION OF PROPHYLAXIS**
+
+2. Surgical patients
+
+| Indication | Duration |
+| --- | --- |
+| Major General Surgery | Until hospital discharge (7 – 10 days) |
+| Orthopedic Surgery Hip/Knee Replacement Hip Fracture repair | Minimum duration: 10 – 14 days Extended duration: up to 35 days post-operatively is recommended |
+
+=================== s49_management_cardiovascular_diseases_0013 table 8857 pages [446, 447] printed [433, 434]
+--- embed_text
+--- 
++++ 
+@@ -9,0 +10,24 @@
++mWHO I
++- Uncomplicated, small or mild pulmonary stenosis, PDA, mitral valve prolapses
++- Successfully repaired simple lesion (ASD, VSD, PDA, anomalous pulmonary venous drainage)
++- Atrial or ventricular ectopic beats, isolated.
++⇨ Risk is very low, cardiology follows up during pregnancy may be limited one or two visits.
++mWHO II (if otherwise well and uncomplicated)
++- Unoperated ASD or VSD
++- Repaired tetralogy of Fallot
++- Most arrhythmias
++mWHO II-III (depending on individual)
++- Mild left ventricular impairment
++- Hypertrophic cardiomyopathy
++- Native or tissue VHD not considered WHO I or IV
++- Marfan syndrome without aortic dilatation.
++- Aorta < 45mm in aortic disease associated with bicuspid aortic valve
++- Repaired coarctation
++⇨ Follow up every trimester is recommended.
++mWHO III
++- Mechanical valve
++- Systemic right ventricle
++- Fontan circulation
++- Cyanotic heart disease (unrepaired)
++- Other complex congenital heart disease
++- Aortic dilatation 40-45mm in Marfan syndrome
+--- embed_tokens: 221 -> 502
+--- flags: [] -> ['condition_lists_added', 'notes_cut_in_embed_text']
+--- pdf_pages: [446] -> [446, 447]
+--- printed_pages: [433] -> [433, 434]
+--- region_ids -set() +{8858, 8859, 8860, 8861, 8862, 8863, 8864, 8865, 8866, 8867, 8868, 8869, 8870, 8871, 8872, 8873, 8874, 8875, 8876, 8877, 8878, 8879, 8880, 8881, 8883, 8884, 8885, 8886, 8887, 8888, 8889, 8890, 8891, 8892, 8893}
+--- regions removed []
+    added ['{"region_id": 8858, "page": 446, "box": [108.02, 325.436, 156.308, 335.529], "type": "section_header", "role": "note"}', '{"region_id": 8859, "page": 446, "box": [108.02, 348.164, 506.544, 358.496], "type": "list_item", "role": "note"}', '{"region_id": 8860, "page": 446, "box": [108.02, 363.104, 522.348, 388.316], "type": "list_item", "role": "note"}', '{"region_id": 8861, "page": 446, "box": [108.02, 392.644, 333.1, 402.976], "type": "list_item", "role": "note"}', '{"region_id": 8862, "page": 446, "box": [108.02, 406.828, 522.408, 432.979], "type": "list_item", "role": "note"}', '{"region_id": 8863, "page": 446, "box": [108.02, 445.756, 355.576, 455.849], "type": "section_header", "role": "note"}', '{"region_id": 8864, "page": 446, "box": [108.02, 468.484, 248.9, 478.816], "type": "list_item", "role": "note"}', '{"region_id": 8865, "page": 446, "box": [108.02, 483.364, 258.676, 493.696], "type": "list_item", "role": "note"}', '{"region_id": 8866, "page": 446, "box": [108.02, 498.244, 210.728, 508.576], "type": "list_item", "role": "note"}', '{"region_id": 8867, "page": 446, "box": [108.02, 521.356, 313.912, 531.449], "type": "section_header", "role": "note"}', '{"region_id": 8868, "page": 446, "box": [108.02, 544.024, 281.176, 554.356], "type": "list_item", "role": "note"}', '{"region_id": 8869, "page": 446, "box": [108.02, 558.904, 270.7, 569.236], "type": "list_item", "role": "note"}', '{"region_id": 8870, "page": 446, "box": [108.02, 573.844, 370.768, 584.176], "type": "list_item", "role": "note"}', '{"region_id": 8871, "page": 446, "box": [108.02, 588.664, 332.62, 598.996], "type": "list_item", "role": "note"}', '{"region_id": 8872, "page": 446, "box": [108.02, 603.544, 456.048, 613.876], "type": "list_item", "role": "note"}', '{"region_id": 8873, "page": 446, "box": [108.02, 618.424, 225.38, 628.756], "type": "list_item", "role": "note"}', '{"region_id": 8874, "page": 446, "box": [108.02, 632.368, 334.18, 643.639], "type": "list_item", "role": "note"}', '{"region_id": 8875, "page": 446, "box": [108.02, 656.436, 165.668, 666.529], "type": "section_header", "role": "note"}', '{"region_id": 8876, "page": 446, "box": [108.02, 679.164, 210.788, 689.496], "type": "list_item", "role": "note"}', '{"region_id": 8877, "page": 446, "box": [108.02, 694.044, 240.308, 704.376], "type": "list_item", "role": "note"}', '{"region_id": 8878, "page": 446, "box": [108.02, 708.924, 213.38, 719.256], "type": "list_item", "role": "note"}', '{"region_id": 8879, "page": 446, "box": [108.02, 723.864, 295.876, 734.196], "type": "list_item", "role": "note"}', '{"region_id": 8880, "page": 446, "box": [108.02, 738.744, 314.968, 749.076], "type": "list_item", "role": "note"}', '{"region_id": 8881, "page": 446, "box": [108.02, 753.624, 355.3, 763.956], "type": "list_item", "role": "note"}', '{"region_id": 8883, "page": 447, "box": [108.02, 74.004, 513.708, 84.336], "type": "list_item", "role": "note"}', '{"region_id": 8884, "page": 447, "box": [108.02, 88.008, 522.672, 114.159], "type": "list_item", "role": "note"}', '{"region_id": 8885, "page": 447, "box": [108.02, 126.896, 313.516, 136.989], "type": "section_header", "role": "note"}', '{"region_id": 8886, "page": 447, "box": [108.02, 149.624, 343.264, 159.956], "type": "list_item", "role": "note"}', '{"region_id": 8887, "page": 447, "box": [108.02, 164.504, 468.756, 174.836], "type": "list_item", "role": "note"}', '{"region_id": 8888, "page": 447, "box": [108.02, 179.324, 522.516, 204.536], "type": "list_item", "role": "note"}', '{"region_id": 8889, "page": 447, "box": [108.02, 209.084, 393.208, 219.416], "type": "list_item", "role": "note"}', '{"region_id": 8890, "page": 447, "box": [108.02, 223.964, 344.8, 234.296], "type": "list_item", "role": "note"}', '{"region_id": 8891, "page": 447, "box": [108.02, 238.844, 507.528, 249.176], "type": "list_item", "role": "note"}', '{"region_id": 8892, "page": 447, "box": [108.02, 253.784, 242.48, 264.116], "type": "list_item", "role": "note"}', '{"region_id": 8893, "page": 447, "box": [108.02, 267.728, 523.236, 306.599], "type": "list_item", "role": "note"}']
+--- text
+--- 
++++ 
+@@ -8,0 +9,40 @@
++
++mWHO I
++- Uncomplicated, small or mild pulmonary stenosis, PDA, mitral valve prolapses
++- Successfully repaired simple lesion (ASD, VSD, PDA, anomalous pulmonary venous drainage)
++- Atrial or ventricular ectopic beats, isolated.
++⇨ Risk is very low, cardiology follows up during pregnancy may be limited one or two visits.
++
++mWHO II (if otherwise well and uncomplicated)
++- Unoperated ASD or VSD
++- Repaired tetralogy of Fallot
++- Most arrhythmias
++
++mWHO II-III (depending on individual)
++- Mild left ventricular impairment
++- Hypertrophic cardiomyopathy
++- Native or tissue VHD not considered WHO I or IV
++- Marfan syndrome without aortic dilatation.
++- Aorta < 45mm in aortic disease associated with bicuspid aortic valve
++- Repaired coarctation
++⇨ Follow up every trimester is recommended.
++
++mWHO III
++- Mechanical valve
++- Systemic right ventricle
++- Fontan circulation
++- Cyanotic heart disease (unrepaired)
++- Other complex congenital heart disease
++- Aortic dilatation 40-45mm in Marfan syndrome
++- Aortic dilatation 45-50mm in aortic disease associated with bicuspid aortic valve
++⇨ High risk of complications, follow up monthly or bi monthly during pregnancy with cardiologist and obstetrician is recommended.
++
++mWHO IV (pregnancy contraindicated)
++- Pulmonary arterial hypertension of any cause
++- Sever systemic ventricular dysfunction (LVEF < 30%, NYHA III – IV)
++- Previous peripartum cardiomyopathy with any residual impairments of left ventricular function
++- Sever mitral stenosis, sever symptomatic aortic stenosis
++- Marfan syndrome with aorta dilated > 45mm.
++- Aortic dilatation > 50mm in aortic disease associated with bicuspid aortic valve
++- Native sever coarctation
++⇨ Advised against pregnancy, if pregnancy occurred consider termination of pregnancy. If they will not consider termination, monthly or bi-monthly review is recommended.
+--- tokens: 206 -> 710
+=== FULL TEXT
+Table 2. Modified WHO risk classification
+
+| Risk Class | Risk of pregnancy by medical condition |
+| --- | --- |
+| I | No detectable increased risk of maternal mortality and no/mild increase in morbidity |
+| II | Small increased risk of maternal mortality or moderate increase in morbidity |
+| III | Significantly increased risk of maternal mortality or severe morbidity. Expert counseling required. If pregnancy is decided upon, if pregnancy decided upon, intensive specialist cardiac and obstetric monitoring needed throughout pregnancy, childbirth, and the puerperium. |
+| IV | Extremely high risk of maternal mortality or sever morbidity, pregnancy contraindicated. If pregnancy occurs termination should be discussed. If pregnancy continues, care as for class III. |
+
+mWHO I
+- Uncomplicated, small or mild pulmonary stenosis, PDA, mitral valve prolapses
+- Successfully repaired simple lesion (ASD, VSD, PDA, anomalous pulmonary venous drainage)
+- Atrial or ventricular ectopic beats, isolated.
+⇨ Risk is very low, cardiology follows up during pregnancy may be limited one or two visits.
+
+mWHO II (if otherwise well and uncomplicated)
+- Unoperated ASD or VSD
+- Repaired tetralogy of Fallot
+- Most arrhythmias
+
+mWHO II-III (depending on individual)
+- Mild left ventricular impairment
+- Hypertrophic cardiomyopathy
+- Native or tissue VHD not considered WHO I or IV
+- Marfan syndrome without aortic dilatation.
+- Aorta < 45mm in aortic disease associated with bicuspid aortic valve
+- Repaired coarctation
+⇨ Follow up every trimester is recommended.
+
+mWHO III
+- Mechanical valve
+- Systemic right ventricle
+- Fontan circulation
+- Cyanotic heart disease (unrepaired)
+- Other complex congenital heart disease
+- Aortic dilatation 40-45mm in Marfan syndrome
+- Aortic dilatation 45-50mm in aortic disease associated with bicuspid aortic valve
+⇨ High risk of complications, follow up monthly or bi monthly during pregnancy with cardiologist and obstetrician is recommended.
+
+mWHO IV (pregnancy contraindicated)
+- Pulmonary arterial hypertension of any cause
+- Sever systemic ventricular dysfunction (LVEF < 30%, NYHA III – IV)
+- Previous peripartum cardiomyopathy with any residual impairments of left ventricular function
+- Sever mitral stenosis, sever symptomatic aortic stenosis
+- Marfan syndrome with aorta dilated > 45mm.
+- Aortic dilatation > 50mm in aortic disease associated with bicuspid aortic valve
+- Native sever coarctation
+⇨ Advised against pregnancy, if pregnancy occurred consider termination of pregnancy. If they will not consider termination, monthly or bi-monthly review is recommended.
+
+=================== s50_cardiovascular_drugs_pregnancy_0006 table 9273 pages [465] printed [452]
+--- flags: ['row group split'] -> ['row group split', 'fda_definitions_added']
+--- region_ids -set() +{9259, 9260, 9261}
+--- regions removed []
+    added ['{"region_id": 9260, "page": 464, "box": [209.96, 408.016, 385.42, 418.109], "type": "caption", "role": "note"}', '{"region_id": 9261, "page": 464, "box": [65.492, 427.379, 521.412, 706.76], "type": "table", "role": "note"}', '{"region_id": 9259, "page": 464, "box": [72.0, 373.244, 523.416, 397.396], "type": "text", "role": "note"}']
+--- text
+--- 
++++ 
+@@ -7,0 +8,8 @@
++
++Table 1. FDA Drug Classifications (short form, printed page 451)
++Rating A: Controlled study in women fall to demonstrate a risk to the fetus in the first trimester; no evidence of a risk
++Rating B: Either animal-reproduction studies have note demonstrate a fetal risk but there are no controlled studies in pregnant women or animal-reproduction studies have shown adverse effect … that was not confirmed in controlled studies in women in the first trimester (and there is no evidence of a risk in later trimesters)
++Rating C: Either studies in animals have revealed adverse effects on the fetus … and there are no controlled studies in women or studies in women and animal are not available. Drugs should be given only if the potential benefits justify the potential risk to the fetus.
++Rating D: There is positive evidence of human fetal risk, but the benefits from use in pregnant women may be acceptable despite the risk …
++Rating X: Studies in animals or human beings have demonstrated fetal abnormalities … and the risk of the use of the drug in pregnant women clearly outweigh any possible benefit. There drug is contraindicated in women who are or may become pregnant.
++Decision making based on former US Food and Drug Administration (FAD) categories alone is no longer recommended.
+--- tokens: 445 -> 727
+=== FULL TEXT
+Table 2. Medications during pregnancy
+
+|  | Common examples | FDA Pregnancy Category | Teratogenic Risks (First trimester) | Other pregnancy concerns (second and Third Trimesters) | Suggested Evaluation | Lactation | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Antihypertensives (merged: applies to all columns) | Antihypertensives | Antihypertensives | Antihypertensives | Antihypertensives | Antihypertensives | Antihypertensives | Antihypertensives |
+| ß-Blockers (merged: same for 4 rows, not all in this part) | Metoprolol | C | None reported (merged: same for 4 rows, not all in this part) | Possible association with fetal growth restriction in second and third trimesters (atenolol, propranolol), neonatal bradycardia (esmolol, nadolol) (merged: same for 4 rows, not all in this part) | Consider serial fetal sonography to assess interval fetal growth in second and third trimesters. (merged: same for 4 rows, not all in this part) | Except for atenolol, probably safe (merged: same for 4 rows, not all in this part) |  |
+| ß-Blockers | Propranolol | C | None reported | Possible association with fetal growth restriction in second and third trimesters (atenolol, propranolol), neonatal bradycardia (esmolol, nadolol) | Consider serial fetal sonography to assess interval fetal growth in second and third trimesters. | Except for atenolol, probably safe |  |
+
+Table 1. FDA Drug Classifications (short form, printed page 451)
+Rating A: Controlled study in women fall to demonstrate a risk to the fetus in the first trimester; no evidence of a risk
+Rating B: Either animal-reproduction studies have note demonstrate a fetal risk but there are no controlled studies in pregnant women or animal-reproduction studies have shown adverse effect … that was not confirmed in controlled studies in women in the first trimester (and there is no evidence of a risk in later trimesters)
+Rating C: Either studies in animals have revealed adverse effects on the fetus … and there are no controlled studies in women or studies in women and animal are not available. Drugs should be given only if the potential benefits justify the potential risk to the fetus.
+Rating D: There is positive evidence of human fetal risk, but the benefits from use in pregnant women may be acceptable despite the risk …
+Rating X: Studies in animals or human beings have demonstrated fetal abnormalities … and the risk of the use of the drug in pregnant women clearly outweigh any possible benefit. There drug is contraindicated in women who are or may become pregnant.
+Decision making based on former US Food and Drug Administration (FAD) categories alone is no longer recommended.
+
+=================== s50_cardiovascular_drugs_pregnancy_0007 table 9273 pages [465] printed [452]
+--- flags: [] -> ['fda_definitions_added']
+--- region_ids -set() +{9259, 9260, 9261}
+--- regions removed []
+    added ['{"region_id": 9260, "page": 464, "box": [209.96, 408.016, 385.42, 418.109], "type": "caption", "role": "note"}', '{"region_id": 9261, "page": 464, "box": [65.492, 427.379, 521.412, 706.76], "type": "table", "role": "note"}', '{"region_id": 9259, "page": 464, "box": [72.0, 373.244, 523.416, 397.396], "type": "text", "role": "note"}']
+--- text
+--- 
++++ 
+@@ -7,0 +8,8 @@
++
++Table 1. FDA Drug Classifications (short form, printed page 451)
++Rating A: Controlled study in women fall to demonstrate a risk to the fetus in the first trimester; no evidence of a risk
++Rating B: Either animal-reproduction studies have note demonstrate a fetal risk but there are no controlled studies in pregnant women or animal-reproduction studies have shown adverse effect … that was not confirmed in controlled studies in women in the first trimester (and there is no evidence of a risk in later trimesters)
++Rating C: Either studies in animals have revealed adverse effects on the fetus … and there are no controlled studies in women or studies in women and animal are not available. Drugs should be given only if the potential benefits justify the potential risk to the fetus.
++Rating D: There is positive evidence of human fetal risk, but the benefits from use in pregnant women may be acceptable despite the risk …
++Rating X: Studies in animals or human beings have demonstrated fetal abnormalities … and the risk of the use of the drug in pregnant women clearly outweigh any possible benefit. There drug is contraindicated in women who are or may become pregnant.
++Decision making based on former US Food and Drug Administration (FAD) categories alone is no longer recommended.
+--- tokens: 445 -> 727
+=== FULL TEXT
+Table 2. Medications during pregnancy
+
+|  | Common examples | FDA Pregnancy Category | Teratogenic Risks (First trimester) | Other pregnancy concerns (second and Third Trimesters) | Suggested Evaluation | Lactation | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Antihypertensives (merged: applies to all columns) | Antihypertensives | Antihypertensives | Antihypertensives | Antihypertensives | Antihypertensives | Antihypertensives | Antihypertensives |
+| ß-Blockers (merged: same for 4 rows, not all in this part) | Carvedilol | C | None reported (merged: same for 4 rows, not all in this part) | Possible association with fetal growth restriction in second and third trimesters (atenolol, propranolol), neonatal bradycardia (esmolol, nadolol) (merged: same for 4 rows, not all in this part) | Consider serial fetal sonography to assess interval fetal growth in second and third trimesters. (merged: same for 4 rows, not all in this part) | Except for atenolol, probably safe (merged: same for 4 rows, not all in this part) |  |
+| ß-Blockers | Atenolol | D | None reported | Possible association with fetal growth restriction in second and third trimesters (atenolol, propranolol), neonatal bradycardia (esmolol, nadolol) | Consider serial fetal sonography to assess interval fetal growth in second and third trimesters. | Except for atenolol, probably safe |  |
+
+Table 1. FDA Drug Classifications (short form, printed page 451)
+Rating A: Controlled study in women fall to demonstrate a risk to the fetus in the first trimester; no evidence of a risk
+Rating B: Either animal-reproduction studies have note demonstrate a fetal risk but there are no controlled studies in pregnant women or animal-reproduction studies have shown adverse effect … that was not confirmed in controlled studies in women in the first trimester (and there is no evidence of a risk in later trimesters)
+Rating C: Either studies in animals have revealed adverse effects on the fetus … and there are no controlled studies in women or studies in women and animal are not available. Drugs should be given only if the potential benefits justify the potential risk to the fetus.
+Rating D: There is positive evidence of human fetal risk, but the benefits from use in pregnant women may be acceptable despite the risk …
+Rating X: Studies in animals or human beings have demonstrated fetal abnormalities … and the risk of the use of the drug in pregnant women clearly outweigh any possible benefit. There drug is contraindicated in women who are or may become pregnant.
+Decision making based on former US Food and Drug Administration (FAD) categories alone is no longer recommended.
+
+=================== s50_cardiovascular_drugs_pregnancy_0016 table 9273 pages [465] printed [452]
+--- flags: [] -> ['fda_definitions_added']
+--- region_ids -set() +{9259, 9260, 9261}
+--- regions removed []
+    added ['{"region_id": 9260, "page": 464, "box": [209.96, 408.016, 385.42, 418.109], "type": "caption", "role": "note"}', '{"region_id": 9261, "page": 464, "box": [65.492, 427.379, 521.412, 706.76], "type": "table", "role": "note"}', '{"region_id": 9259, "page": 464, "box": [72.0, 373.244, 523.416, 397.396], "type": "text", "role": "note"}']
+--- text
+--- 
++++ 
+@@ -7,0 +8,8 @@
++
++Table 1. FDA Drug Classifications (short form, printed page 451)
++Rating A: Controlled study in women fall to demonstrate a risk to the fetus in the first trimester; no evidence of a risk
++Rating B: Either animal-reproduction studies have note demonstrate a fetal risk but there are no controlled studies in pregnant women or animal-reproduction studies have shown adverse effect … that was not confirmed in controlled studies in women in the first trimester (and there is no evidence of a risk in later trimesters)
++Rating C: Either studies in animals have revealed adverse effects on the fetus … and there are no controlled studies in women or studies in women and animal are not available. Drugs should be given only if the potential benefits justify the potential risk to the fetus.
++Rating D: There is positive evidence of human fetal risk, but the benefits from use in pregnant women may be acceptable despite the risk …
++Rating X: Studies in animals or human beings have demonstrated fetal abnormalities … and the risk of the use of the drug in pregnant women clearly outweigh any possible benefit. There drug is contraindicated in women who are or may become pregnant.
++Decision making based on former US Food and Drug Administration (FAD) categories alone is no longer recommended.
+--- tokens: 239 -> 521
+=== FULL TEXT
+Table 2. Medications during pregnancy
+
+|  | Common examples | FDA Pregnancy Category | Teratogenic Risks (First trimester) | Other pregnancy concerns (second and Third Trimesters) | Suggested Evaluation | Lactation | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Antihypertensives (merged: applies to all columns) | Antihypertensives | Antihypertensives | Antihypertensives | Antihypertensives | Antihypertensives | Antihypertensives | Antihypertensives |
+| Combined α-/ß- blockers | Labetalol | C | None reported | No |  | Yes |  |
+|  | Common examples | FDA | Teratogenic Risks | Other pregnancy | Suggested | Lactation | Notes |
+
+Table 1. FDA Drug Classifications (short form, printed page 451)
+Rating A: Controlled study in women fall to demonstrate a risk to the fetus in the first trimester; no evidence of a risk
+Rating B: Either animal-reproduction studies have note demonstrate a fetal risk but there are no controlled studies in pregnant women or animal-reproduction studies have shown adverse effect … that was not confirmed in controlled studies in women in the first trimester (and there is no evidence of a risk in later trimesters)
+Rating C: Either studies in animals have revealed adverse effects on the fetus … and there are no controlled studies in women or studies in women and animal are not available. Drugs should be given only if the potential benefits justify the potential risk to the fetus.
+Rating D: There is positive evidence of human fetal risk, but the benefits from use in pregnant women may be acceptable despite the risk …
+Rating X: Studies in animals or human beings have demonstrated fetal abnormalities … and the risk of the use of the drug in pregnant women clearly outweigh any possible benefit. There drug is contraindicated in women who are or may become pregnant.
+Decision making based on former US Food and Drug Administration (FAD) categories alone is no longer recommended.
+
+=================== s50_cardiovascular_drugs_pregnancy_0008 table 9275 pages [466] printed [453]
+--- flags: ['print_misaligned', 'search_split:1_of_2', 'title_added'] -> ['print_misaligned', 'search_split:1_of_2', 'title_added', 'fda_definitions_added']
+--- pdf_pages: [465, 466] -> [466]
+--- printed_pages: [452, 453] -> [453]
+--- region_ids -set() +{9259, 9260, 9261}
+--- regions removed []
+    added ['{"region_id": 9260, "page": 464, "box": [209.96, 408.016, 385.42, 418.109], "type": "caption", "role": "note"}', '{"region_id": 9261, "page": 464, "box": [65.492, 427.379, 521.412, 706.76], "type": "table", "role": "note"}', '{"region_id": 9259, "page": 464, "box": [72.0, 373.244, 523.416, 397.396], "type": "text", "role": "note"}']
+--- text
+--- 
++++ 
+@@ -3,0 +4,8 @@
++
++Table 1. FDA Drug Classifications (short form, printed page 451)
++Rating A: Controlled study in women fall to demonstrate a risk to the fetus in the first trimester; no evidence of a risk
++Rating B: Either animal-reproduction studies have note demonstrate a fetal risk but there are no controlled studies in pregnant women or animal-reproduction studies have shown adverse effect … that was not confirmed in controlled studies in women in the first trimester (and there is no evidence of a risk in later trimesters)
++Rating C: Either studies in animals have revealed adverse effects on the fetus … and there are no controlled studies in women or studies in women and animal are not available. Drugs should be given only if the potential benefits justify the potential risk to the fetus.
++Rating D: There is positive evidence of human fetal risk, but the benefits from use in pregnant women may be acceptable despite the risk …
++Rating X: Studies in animals or human beings have demonstrated fetal abnormalities … and the risk of the use of the drug in pregnant women clearly outweigh any possible benefit. There drug is contraindicated in women who are or may become pregnant.
++Decision making based on former US Food and Drug Administration (FAD) categories alone is no longer recommended.
+--- tokens: 20 -> 302
+=== FULL TEXT
+**Table 2. Medications during pregnancy (continued)**
+
+See the table image.
+
+Table 1. FDA Drug Classifications (short form, printed page 451)
+Rating A: Controlled study in women fall to demonstrate a risk to the fetus in the first trimester; no evidence of a risk
+Rating B: Either animal-reproduction studies have note demonstrate a fetal risk but there are no controlled studies in pregnant women or animal-reproduction studies have shown adverse effect … that was not confirmed in controlled studies in women in the first trimester (and there is no evidence of a risk in later trimesters)
+Rating C: Either studies in animals have revealed adverse effects on the fetus … and there are no controlled studies in women or studies in women and animal are not available. Drugs should be given only if the potential benefits justify the potential risk to the fetus.
+Rating D: There is positive evidence of human fetal risk, but the benefits from use in pregnant women may be acceptable despite the risk …
+Rating X: Studies in animals or human beings have demonstrated fetal abnormalities … and the risk of the use of the drug in pregnant women clearly outweigh any possible benefit. There drug is contraindicated in women who are or may become pregnant.
+Decision making based on former US Food and Drug Administration (FAD) categories alone is no longer recommended.
+
+=================== s50_cardiovascular_drugs_pregnancy_0017 table 9275 pages [466] printed [453]
+--- flags: ['print_misaligned', 'search_split:2_of_2', 'title_added'] -> ['print_misaligned', 'search_split:2_of_2', 'title_added', 'fda_definitions_added']
+--- pdf_pages: [465, 466] -> [466]
+--- printed_pages: [452, 453] -> [453]
+--- region_ids -set() +{9259, 9260, 9261}
+--- regions removed []
+    added ['{"region_id": 9260, "page": 464, "box": [209.96, 408.016, 385.42, 418.109], "type": "caption", "role": "note"}', '{"region_id": 9261, "page": 464, "box": [65.492, 427.379, 521.412, 706.76], "type": "table", "role": "note"}', '{"region_id": 9259, "page": 464, "box": [72.0, 373.244, 523.416, 397.396], "type": "text", "role": "note"}']
+--- text
+--- 
++++ 
+@@ -3,0 +4,8 @@
++
++Table 1. FDA Drug Classifications (short form, printed page 451)
++Rating A: Controlled study in women fall to demonstrate a risk to the fetus in the first trimester; no evidence of a risk
++Rating B: Either animal-reproduction studies have note demonstrate a fetal risk but there are no controlled studies in pregnant women or animal-reproduction studies have shown adverse effect … that was not confirmed in controlled studies in women in the first trimester (and there is no evidence of a risk in later trimesters)
++Rating C: Either studies in animals have revealed adverse effects on the fetus … and there are no controlled studies in women or studies in women and animal are not available. Drugs should be given only if the potential benefits justify the potential risk to the fetus.
++Rating D: There is positive evidence of human fetal risk, but the benefits from use in pregnant women may be acceptable despite the risk …
++Rating X: Studies in animals or human beings have demonstrated fetal abnormalities … and the risk of the use of the drug in pregnant women clearly outweigh any possible benefit. There drug is contraindicated in women who are or may become pregnant.
++Decision making based on former US Food and Drug Administration (FAD) categories alone is no longer recommended.
+--- tokens: 20 -> 302
+=== FULL TEXT
+**Table 2. Medications during pregnancy (continued)**
+
+See the table image.
+
+Table 1. FDA Drug Classifications (short form, printed page 451)
+Rating A: Controlled study in women fall to demonstrate a risk to the fetus in the first trimester; no evidence of a risk
+Rating B: Either animal-reproduction studies have note demonstrate a fetal risk but there are no controlled studies in pregnant women or animal-reproduction studies have shown adverse effect … that was not confirmed in controlled studies in women in the first trimester (and there is no evidence of a risk in later trimesters)
+Rating C: Either studies in animals have revealed adverse effects on the fetus … and there are no controlled studies in women or studies in women and animal are not available. Drugs should be given only if the potential benefits justify the potential risk to the fetus.
+Rating D: There is positive evidence of human fetal risk, but the benefits from use in pregnant women may be acceptable despite the risk …
+Rating X: Studies in animals or human beings have demonstrated fetal abnormalities … and the risk of the use of the drug in pregnant women clearly outweigh any possible benefit. There drug is contraindicated in women who are or may become pregnant.
+Decision making based on former US Food and Drug Administration (FAD) categories alone is no longer recommended.
+
+=================== s50_cardiovascular_drugs_pregnancy_0009 table 9277 pages [467] printed [454]
+--- flags: ['row group split', 'row group split', 'title_added'] -> ['row group split', 'row group split', 'title_added', 'fda_definitions_added']
+--- pdf_pages: [465, 467] -> [467]
+--- printed_pages: [452, 454] -> [454]
+--- region_ids -set() +{9259, 9260, 9261}
+--- regions removed []
+    added ['{"region_id": 9260, "page": 464, "box": [209.96, 408.016, 385.42, 418.109], "type": "caption", "role": "note"}', '{"region_id": 9261, "page": 464, "box": [65.492, 427.379, 521.412, 706.76], "type": "table", "role": "note"}', '{"region_id": 9259, "page": 464, "box": [72.0, 373.244, 523.416, 397.396], "type": "text", "role": "note"}']
+--- text
+--- 
++++ 
+@@ -6,0 +7,8 @@
++
++Table 1. FDA Drug Classifications (short form, printed page 451)
++Rating A: Controlled study in women fall to demonstrate a risk to the fetus in the first trimester; no evidence of a risk
++Rating B: Either animal-reproduction studies have note demonstrate a fetal risk but there are no controlled studies in pregnant women or animal-reproduction studies have shown adverse effect … that was not confirmed in controlled studies in women in the first trimester (and there is no evidence of a risk in later trimesters)
++Rating C: Either studies in animals have revealed adverse effects on the fetus … and there are no controlled studies in women or studies in women and animal are not available. Drugs should be given only if the potential benefits justify the potential risk to the fetus.
++Rating D: There is positive evidence of human fetal risk, but the benefits from use in pregnant women may be acceptable despite the risk …
++Rating X: Studies in animals or human beings have demonstrated fetal abnormalities … and the risk of the use of the drug in pregnant women clearly outweigh any possible benefit. There drug is contraindicated in women who are or may become pregnant.
++Decision making based on former US Food and Drug Administration (FAD) categories alone is no longer recommended.
+--- tokens: 280 -> 562
+=== FULL TEXT
+**Table 2. Medications during pregnancy (continued)**
+
+|  |  | Pregnancy Category | (First trimester) | concerns (second and Third Trimesters) | Evaluation |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Anticoagulants (continued) (merged: applies to all columns) | Anticoagulants (continued) | Anticoagulants (continued) | Anticoagulants (continued) | Anticoagulants (continued) | Anticoagulants (continued) | Anticoagulants (continued) | Anticoagulants (continued) |
+| Vitamin K antagonists | Warfarin | X | Fetal warfarin syndrome (craniofacial and skeletal anomalies) with exposure in weeks 6-9; fetal intracranial hemorrhage in second and third trimesters. |  | Comprehensive fetal sonography at 18-20 wk of gestation | Yes | Teratogenicit y appears to be related to dose > 5mg daily |
+
+Table 1. FDA Drug Classifications (short form, printed page 451)
+Rating A: Controlled study in women fall to demonstrate a risk to the fetus in the first trimester; no evidence of a risk
+Rating B: Either animal-reproduction studies have note demonstrate a fetal risk but there are no controlled studies in pregnant women or animal-reproduction studies have shown adverse effect … that was not confirmed in controlled studies in women in the first trimester (and there is no evidence of a risk in later trimesters)
+Rating C: Either studies in animals have revealed adverse effects on the fetus … and there are no controlled studies in women or studies in women and animal are not available. Drugs should be given only if the potential benefits justify the potential risk to the fetus.
+Rating D: There is positive evidence of human fetal risk, but the benefits from use in pregnant women may be acceptable despite the risk …
+Rating X: Studies in animals or human beings have demonstrated fetal abnormalities … and the risk of the use of the drug in pregnant women clearly outweigh any possible benefit. There drug is contraindicated in women who are or may become pregnant.
+Decision making based on former US Food and Drug Administration (FAD) categories alone is no longer recommended.
+
+=================== s50_cardiovascular_drugs_pregnancy_0010 table 9277 pages [467] printed [454]
+--- flags: ['title_added'] -> ['title_added', 'fda_definitions_added']
+--- pdf_pages: [465, 467] -> [467]
+--- printed_pages: [452, 454] -> [454]
+--- region_ids -set() +{9259, 9260, 9261}
+--- regions removed []
+    added ['{"region_id": 9260, "page": 464, "box": [209.96, 408.016, 385.42, 418.109], "type": "caption", "role": "note"}', '{"region_id": 9261, "page": 464, "box": [65.492, 427.379, 521.412, 706.76], "type": "table", "role": "note"}', '{"region_id": 9259, "page": 464, "box": [72.0, 373.244, 523.416, 397.396], "type": "text", "role": "note"}']
+--- text
+--- 
++++ 
+@@ -9,0 +10,8 @@
++
++Table 1. FDA Drug Classifications (short form, printed page 451)
++Rating A: Controlled study in women fall to demonstrate a risk to the fetus in the first trimester; no evidence of a risk
++Rating B: Either animal-reproduction studies have note demonstrate a fetal risk but there are no controlled studies in pregnant women or animal-reproduction studies have shown adverse effect … that was not confirmed in controlled studies in women in the first trimester (and there is no evidence of a risk in later trimesters)
++Rating C: Either studies in animals have revealed adverse effects on the fetus … and there are no controlled studies in women or studies in women and animal are not available. Drugs should be given only if the potential benefits justify the potential risk to the fetus.
++Rating D: There is positive evidence of human fetal risk, but the benefits from use in pregnant women may be acceptable despite the risk …
++Rating X: Studies in animals or human beings have demonstrated fetal abnormalities … and the risk of the use of the drug in pregnant women clearly outweigh any possible benefit. There drug is contraindicated in women who are or may become pregnant.
++Decision making based on former US Food and Drug Administration (FAD) categories alone is no longer recommended.
+--- tokens: 538 -> 820
+=== FULL TEXT
+**Table 2. Medications during pregnancy (continued)**
+
+|  |  | Pregnancy Category | (First trimester) | concerns (second and Third Trimesters) | Evaluation |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Anticoagulants (continued) (merged: applies to all columns) | Anticoagulants (continued) | Anticoagulants (continued) | Anticoagulants (continued) | Anticoagulants (continued) | Anticoagulants (continued) | Anticoagulants (continued) | Anticoagulants (continued) |
+| Antiplatelet agents (merged: same for 2 rows) | Aspirin (full dose) | D (third trimester) | None reported (merged: same for 2 rows) | Premature closure of fetal ductus arteriosus at ≥ 32 wk of gestation (merged: same for 2 rows) | Empirical recommendation to discontinue clopidogrel 7d in advance of anticipated delivery. (merged: same for 2 rows) | Unknown (AAP) No (WHO) (merged: same for 2 rows) | Low dose aspirin (≤ 100mg/d) does not appear to have deleterious effects (merged: same for 2 rows) |
+| Antiplatelet agents | Clopidogrel | B | None reported | Premature closure of fetal ductus arteriosus at ≥ 32 wk of gestation | Empirical recommendation to discontinue clopidogrel 7d in advance of anticipated delivery. | Unknown (AAP) No (WHO) | Low dose aspirin (≤ 100mg/d) does not appear to have deleterious effects |
+| Direct thrombin inhibitors | Argatroban | B | None reported |  |  | Unknown |  |
+| Indirect factor Xa inhibitors | Fondaparinux | B | None reported | Possible neonatal factor Xa inhibition |  | Unknown |  |
+
+Table 1. FDA Drug Classifications (short form, printed page 451)
+Rating A: Controlled study in women fall to demonstrate a risk to the fetus in the first trimester; no evidence of a risk
+Rating B: Either animal-reproduction studies have note demonstrate a fetal risk but there are no controlled studies in pregnant women or animal-reproduction studies have shown adverse effect … that was not confirmed in controlled studies in women in the first trimester (and there is no evidence of a risk in later trimesters)
+Rating C: Either studies in animals have revealed adverse effects on the fetus … and there are no controlled studies in women or studies in women and animal are not available. Drugs should be given only if the potential benefits justify the potential risk to the fetus.
+Rating D: There is positive evidence of human fetal risk, but the benefits from use in pregnant women may be acceptable despite the risk …
+Rating X: Studies in animals or human beings have demonstrated fetal abnormalities … and the risk of the use of the drug in pregnant women clearly outweigh any possible benefit. There drug is contraindicated in women who are or may become pregnant.
+Decision making based on former US Food and Drug Administration (FAD) categories alone is no longer recommended.
+
+=================== s50_cardiovascular_drugs_pregnancy_0011 table 9277 pages [467] printed [454]
+--- flags: ['title_added'] -> ['title_added', 'fda_definitions_added']
+--- pdf_pages: [465, 467] -> [467]
+--- printed_pages: [452, 454] -> [454]
+--- region_ids -set() +{9259, 9260, 9261}
+--- regions removed []
+    added ['{"region_id": 9260, "page": 464, "box": [209.96, 408.016, 385.42, 418.109], "type": "caption", "role": "note"}', '{"region_id": 9261, "page": 464, "box": [65.492, 427.379, 521.412, 706.76], "type": "table", "role": "note"}', '{"region_id": 9259, "page": 464, "box": [72.0, 373.244, 523.416, 397.396], "type": "text", "role": "note"}']
+--- text
+--- 
++++ 
+@@ -10,0 +11,8 @@
++
++Table 1. FDA Drug Classifications (short form, printed page 451)
++Rating A: Controlled study in women fall to demonstrate a risk to the fetus in the first trimester; no evidence of a risk
++Rating B: Either animal-reproduction studies have note demonstrate a fetal risk but there are no controlled studies in pregnant women or animal-reproduction studies have shown adverse effect … that was not confirmed in controlled studies in women in the first trimester (and there is no evidence of a risk in later trimesters)
++Rating C: Either studies in animals have revealed adverse effects on the fetus … and there are no controlled studies in women or studies in women and animal are not available. Drugs should be given only if the potential benefits justify the potential risk to the fetus.
++Rating D: There is positive evidence of human fetal risk, but the benefits from use in pregnant women may be acceptable despite the risk …
++Rating X: Studies in animals or human beings have demonstrated fetal abnormalities … and the risk of the use of the drug in pregnant women clearly outweigh any possible benefit. There drug is contraindicated in women who are or may become pregnant.
++Decision making based on former US Food and Drug Administration (FAD) categories alone is no longer recommended.
+--- tokens: 493 -> 775
+=== FULL TEXT
+**Table 2. Medications during pregnancy (continued)**
+
+|  |  | Pregnancy Category | (First trimester) | concerns (second and Third Trimesters) | Evaluation |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Anticoagulants (continued) (merged: applies to all columns) | Anticoagulants (continued) | Anticoagulants (continued) | Anticoagulants (continued) | Anticoagulants (continued) | Anticoagulants (continued) | Anticoagulants (continued) | Anticoagulants (continued) |
+| Direct factor Xa inhibitors | Rivaroxaban | C | None reported | Theoretical risk of maternal hemorrhage |  | Unknown |  |
+| Fibrinolytics | Streptokinase | C | None reported |  |  | Unknown |  |
+| Inotropic / Vasopressors (merged: applies to all columns) | Inotropic / Vasopressors | Inotropic / Vasopressors | Inotropic / Vasopressors | Inotropic / Vasopressors | Inotropic / Vasopressors | Inotropic / Vasopressors | Inotropic / Vasopressors |
+| Cardiac glycosides | Digoxin Digitalis | C | None reported |  |  | Yes |  |
+| Adrenergic agents | Epinephrine Norepinephrine Phenylephrine Dopamine Isoproterenol | C | Possible association with gastroschisis or hemifacial microsomia (phenylephrine) |  |  | Probably safe (dopamine) Unknown (epinephrine, norepinephrine , phenylephrine, isoproterenol) |  |
+
+Table 1. FDA Drug Classifications (short form, printed page 451)
+Rating A: Controlled study in women fall to demonstrate a risk to the fetus in the first trimester; no evidence of a risk
+Rating B: Either animal-reproduction studies have note demonstrate a fetal risk but there are no controlled studies in pregnant women or animal-reproduction studies have shown adverse effect … that was not confirmed in controlled studies in women in the first trimester (and there is no evidence of a risk in later trimesters)
+Rating C: Either studies in animals have revealed adverse effects on the fetus … and there are no controlled studies in women or studies in women and animal are not available. Drugs should be given only if the potential benefits justify the potential risk to the fetus.
+Rating D: There is positive evidence of human fetal risk, but the benefits from use in pregnant women may be acceptable despite the risk …
+Rating X: Studies in animals or human beings have demonstrated fetal abnormalities … and the risk of the use of the drug in pregnant women clearly outweigh any possible benefit. There drug is contraindicated in women who are or may become pregnant.
+Decision making based on former US Food and Drug Administration (FAD) categories alone is no longer recommended.
+
+=================== s50_cardiovascular_drugs_pregnancy_0012 table 9277 pages [467] printed [454]
+--- flags: ['title_added'] -> ['title_added', 'fda_definitions_added']
+--- pdf_pages: [465, 467] -> [467]
+--- printed_pages: [452, 454] -> [454]
+--- region_ids -set() +{9259, 9260, 9261}
+--- regions removed []
+    added ['{"region_id": 9260, "page": 464, "box": [209.96, 408.016, 385.42, 418.109], "type": "caption", "role": "note"}', '{"region_id": 9261, "page": 464, "box": [65.492, 427.379, 521.412, 706.76], "type": "table", "role": "note"}', '{"region_id": 9259, "page": 464, "box": [72.0, 373.244, 523.416, 397.396], "type": "text", "role": "note"}']
+--- text
+--- 
++++ 
+@@ -8,0 +9,8 @@
++
++Table 1. FDA Drug Classifications (short form, printed page 451)
++Rating A: Controlled study in women fall to demonstrate a risk to the fetus in the first trimester; no evidence of a risk
++Rating B: Either animal-reproduction studies have note demonstrate a fetal risk but there are no controlled studies in pregnant women or animal-reproduction studies have shown adverse effect … that was not confirmed in controlled studies in women in the first trimester (and there is no evidence of a risk in later trimesters)
++Rating C: Either studies in animals have revealed adverse effects on the fetus … and there are no controlled studies in women or studies in women and animal are not available. Drugs should be given only if the potential benefits justify the potential risk to the fetus.
++Rating D: There is positive evidence of human fetal risk, but the benefits from use in pregnant women may be acceptable despite the risk …
++Rating X: Studies in animals or human beings have demonstrated fetal abnormalities … and the risk of the use of the drug in pregnant women clearly outweigh any possible benefit. There drug is contraindicated in women who are or may become pregnant.
++Decision making based on former US Food and Drug Administration (FAD) categories alone is no longer recommended.
+--- tokens: 514 -> 796
+=== FULL TEXT
+**Table 2. Medications during pregnancy (continued)**
+
+|  |  | Pregnancy Category | (First trimester) | concerns (second and Third Trimesters) | Evaluation |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Antiarrhythmics (merged: applies to all columns) | Antiarrhythmics | Antiarrhythmics | Antiarrhythmics | Antiarrhythmics | Antiarrhythmics | Antiarrhythmics | Antiarrhythmics |
+| ß-Blockers (merged: same for 4 rows, not all in this part) | Metoprolol | C | None reported (merged: same for 4 rows, not all in this part) | Association with fetal growth restriction in second and third trimesters (atenolol, propranolol), neonatal bradycardia (esmolol, nadolol) (merged: same for 4 rows, not all in this part) | Consider serial fetal sonography to assess interval fetal growth in second and third trimesters. (merged: same for 4 rows, not all in this part) | Except for atenolol, probably safe (merged: same for 4 rows, not all in this part) |  |
+| ß-Blockers | Propranolol | C | None reported | Association with fetal growth restriction in second and third trimesters (atenolol, propranolol), neonatal bradycardia (esmolol, nadolol) | Consider serial fetal sonography to assess interval fetal growth in second and third trimesters. | Except for atenolol, probably safe |  |
+| ß-Blockers | Carvedilol | C | None reported | Association with fetal growth restriction in second and third trimesters (atenolol, propranolol), neonatal bradycardia (esmolol, nadolol) | Consider serial fetal sonography to assess interval fetal growth in second and third trimesters. | Except for atenolol, probably safe |  |
+
+Table 1. FDA Drug Classifications (short form, printed page 451)
+Rating A: Controlled study in women fall to demonstrate a risk to the fetus in the first trimester; no evidence of a risk
+Rating B: Either animal-reproduction studies have note demonstrate a fetal risk but there are no controlled studies in pregnant women or animal-reproduction studies have shown adverse effect … that was not confirmed in controlled studies in women in the first trimester (and there is no evidence of a risk in later trimesters)
+Rating C: Either studies in animals have revealed adverse effects on the fetus … and there are no controlled studies in women or studies in women and animal are not available. Drugs should be given only if the potential benefits justify the potential risk to the fetus.
+Rating D: There is positive evidence of human fetal risk, but the benefits from use in pregnant women may be acceptable despite the risk …
+Rating X: Studies in animals or human beings have demonstrated fetal abnormalities … and the risk of the use of the drug in pregnant women clearly outweigh any possible benefit. There drug is contraindicated in women who are or may become pregnant.
+Decision making based on former US Food and Drug Administration (FAD) categories alone is no longer recommended.
+
+=================== s50_cardiovascular_drugs_pregnancy_0013 table 9277 pages [467] printed [454]
+--- flags: ['title_added'] -> ['title_added', 'fda_definitions_added']
+--- pdf_pages: [465, 467] -> [467]
+--- printed_pages: [452, 454] -> [454]
+--- region_ids -set() +{9259, 9260, 9261}
+--- regions removed []
+    added ['{"region_id": 9260, "page": 464, "box": [209.96, 408.016, 385.42, 418.109], "type": "caption", "role": "note"}', '{"region_id": 9261, "page": 464, "box": [65.492, 427.379, 521.412, 706.76], "type": "table", "role": "note"}', '{"region_id": 9259, "page": 464, "box": [72.0, 373.244, 523.416, 397.396], "type": "text", "role": "note"}']
+--- text
+--- 
++++ 
+@@ -10,0 +11,8 @@
++
++Table 1. FDA Drug Classifications (short form, printed page 451)
++Rating A: Controlled study in women fall to demonstrate a risk to the fetus in the first trimester; no evidence of a risk
++Rating B: Either animal-reproduction studies have note demonstrate a fetal risk but there are no controlled studies in pregnant women or animal-reproduction studies have shown adverse effect … that was not confirmed in controlled studies in women in the first trimester (and there is no evidence of a risk in later trimesters)
++Rating C: Either studies in animals have revealed adverse effects on the fetus … and there are no controlled studies in women or studies in women and animal are not available. Drugs should be given only if the potential benefits justify the potential risk to the fetus.
++Rating D: There is positive evidence of human fetal risk, but the benefits from use in pregnant women may be acceptable despite the risk …
++Rating X: Studies in animals or human beings have demonstrated fetal abnormalities … and the risk of the use of the drug in pregnant women clearly outweigh any possible benefit. There drug is contraindicated in women who are or may become pregnant.
++Decision making based on former US Food and Drug Administration (FAD) categories alone is no longer recommended.
+--- tokens: 484 -> 766
+=== FULL TEXT
+**Table 2. Medications during pregnancy (continued)**
+
+|  |  | Pregnancy Category | (First trimester) | concerns (second and Third Trimesters) | Evaluation |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Antiarrhythmics (merged: applies to all columns) | Antiarrhythmics | Antiarrhythmics | Antiarrhythmics | Antiarrhythmics | Antiarrhythmics | Antiarrhythmics | Antiarrhythmics |
+| ß-Blockers (merged: same for 4 rows, not all in this part) | Atenolol | D | None reported (merged: same for 4 rows, not all in this part) | Association with fetal growth restriction in second and third trimesters (atenolol, propranolol), neonatal bradycardia (esmolol, nadolol) (merged: same for 4 rows, not all in this part) | Consider serial fetal sonography to assess interval fetal growth in second and third trimesters. (merged: same for 4 rows, not all in this part) | Except for atenolol, probably safe (merged: same for 4 rows, not all in this part) |  |
+| Class 1A (merged: same for 2 rows) | Quinidine | C | None reported (merged: same for 2 rows) |  |  | Yes (merged: same for 2 rows) |  |
+| Class 1A | Procainamide | C | None reported |  |  | Yes |  |
+| Class 1C | Flecainide | C | None reported |  |  | Yes |  |
+|  | Common examples | FDA | Teratogenic Risks | Other pregnancy | Suggested | Lactation | Notes |
+
+Table 1. FDA Drug Classifications (short form, printed page 451)
+Rating A: Controlled study in women fall to demonstrate a risk to the fetus in the first trimester; no evidence of a risk
+Rating B: Either animal-reproduction studies have note demonstrate a fetal risk but there are no controlled studies in pregnant women or animal-reproduction studies have shown adverse effect … that was not confirmed in controlled studies in women in the first trimester (and there is no evidence of a risk in later trimesters)
+Rating C: Either studies in animals have revealed adverse effects on the fetus … and there are no controlled studies in women or studies in women and animal are not available. Drugs should be given only if the potential benefits justify the potential risk to the fetus.
+Rating D: There is positive evidence of human fetal risk, but the benefits from use in pregnant women may be acceptable despite the risk …
+Rating X: Studies in animals or human beings have demonstrated fetal abnormalities … and the risk of the use of the drug in pregnant women clearly outweigh any possible benefit. There drug is contraindicated in women who are or may become pregnant.
+Decision making based on former US Food and Drug Administration (FAD) categories alone is no longer recommended.
+
+=================== s50_cardiovascular_drugs_pregnancy_0014 table 9279 pages [468] printed [455]
+--- flags: ['title_added'] -> ['title_added', 'fda_definitions_added']
+--- pdf_pages: [465, 468] -> [468]
+--- printed_pages: [452, 455] -> [455]
+--- region_ids -set() +{9259, 9260, 9261}
+--- regions removed []
+    added ['{"region_id": 9260, "page": 464, "box": [209.96, 408.016, 385.42, 418.109], "type": "caption", "role": "note"}', '{"region_id": 9261, "page": 464, "box": [65.492, 427.379, 521.412, 706.76], "type": "table", "role": "note"}', '{"region_id": 9259, "page": 464, "box": [72.0, 373.244, 523.416, 397.396], "type": "text", "role": "note"}']
+--- text
+--- 
++++ 
+@@ -10,0 +11,8 @@
++
++Table 1. FDA Drug Classifications (short form, printed page 451)
++Rating A: Controlled study in women fall to demonstrate a risk to the fetus in the first trimester; no evidence of a risk
++Rating B: Either animal-reproduction studies have note demonstrate a fetal risk but there are no controlled studies in pregnant women or animal-reproduction studies have shown adverse effect … that was not confirmed in controlled studies in women in the first trimester (and there is no evidence of a risk in later trimesters)
++Rating C: Either studies in animals have revealed adverse effects on the fetus … and there are no controlled studies in women or studies in women and animal are not available. Drugs should be given only if the potential benefits justify the potential risk to the fetus.
++Rating D: There is positive evidence of human fetal risk, but the benefits from use in pregnant women may be acceptable despite the risk …
++Rating X: Studies in animals or human beings have demonstrated fetal abnormalities … and the risk of the use of the drug in pregnant women clearly outweigh any possible benefit. There drug is contraindicated in women who are or may become pregnant.
++Decision making based on former US Food and Drug Administration (FAD) categories alone is no longer recommended.
+--- tokens: 246 -> 528
+=== FULL TEXT
+**Table 2. Medications during pregnancy (continued)**
+
+**Antiarrhythmics (Continued)**
+
+|  |  | Pregnancy Category | (First trimester) | concerns (second and Third Trimesters) | Evaluation |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Class III (merged: same for 2 rows) | Sotalol | B | None reported |  |  | No |  |
+| Class III | Amiodarone | D |  | Thyroid dysfunction |  | No WHO / (AAP Yes) |  |
+| Purine nucleosides | Adenosine | C | None reported |  |  | Unkown |  |
+AAP: American Academy of Pediatrics; FDA: US Food and Drug administration; LMWH: low-molecular- weight heparin; PDA: Paten ductus arteriosus; and WHO: World Health Organization.
+
+Table 1. FDA Drug Classifications (short form, printed page 451)
+Rating A: Controlled study in women fall to demonstrate a risk to the fetus in the first trimester; no evidence of a risk
+Rating B: Either animal-reproduction studies have note demonstrate a fetal risk but there are no controlled studies in pregnant women or animal-reproduction studies have shown adverse effect … that was not confirmed in controlled studies in women in the first trimester (and there is no evidence of a risk in later trimesters)
+Rating C: Either studies in animals have revealed adverse effects on the fetus … and there are no controlled studies in women or studies in women and animal are not available. Drugs should be given only if the potential benefits justify the potential risk to the fetus.
+Rating D: There is positive evidence of human fetal risk, but the benefits from use in pregnant women may be acceptable despite the risk …
+Rating X: Studies in animals or human beings have demonstrated fetal abnormalities … and the risk of the use of the drug in pregnant women clearly outweigh any possible benefit. There drug is contraindicated in women who are or may become pregnant.
+Decision making based on former US Food and Drug Administration (FAD) categories alone is no longer recommended.

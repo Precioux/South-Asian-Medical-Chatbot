@@ -1,0 +1,359 @@
+{
+ "rid": 3189,
+ "is_table": true,
+ "header_rows": 1,
+ "continuation": false,
+ "cells": [
+  {
+   "r": 0,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "DRUG"
+  },
+  {
+   "r": 0,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "MAIN ACLS USE"
+  },
+  {
+   "r": 0,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "DOSE/ROUTE"
+  },
+  {
+   "r": 0,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "NOTES"
+  },
+  {
+   "r": 1,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Adenosine"
+  },
+  {
+   "r": 1,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "• Narrow PSVT/SVT • Wide QRS tachycardia, avoid adenosine in irregular wide QRS"
+  },
+  {
+   "r": 1,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "• 6 mg IV bolus, may repeat with 12 mg in 1 to 2 min."
+  },
+  {
+   "r": 1,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "• Rapid IV push close to the hub, followed by a saline bolus • Continuous cardiac monitoring during administration • Causes flushing and chest heaviness"
+  },
+  {
+   "r": 2,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Amiodarone"
+  },
+  {
+   "r": 2,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "• VF/pulseless VT • VT with pulse • Tachycardia rate control"
+  },
+  {
+   "r": 2,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "• VF/VT: 300 mg dilute in 20 to 30 mL, may repeat 150 mg in 3 to 5 min"
+  },
+  {
+   "r": 2,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "• Anticipate hypotension, bradycardia, and gastrointestinal toxicity • Continuous cardiac monitoring • Very long half-life (up to 40 days) • Do not use in 2nd or 3rd-degree heart block • Do not administer via the ET tube route"
+  },
+  {
+   "r": 3,
+   "c": 0,
+   "rs": 2,
+   "cs": 1,
+   "text": "Atropine"
+  },
+  {
+   "r": 3,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "• Symptomatic bradycardia"
+  },
+  {
+   "r": 3,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "• 1 mg IV/IO every 3 to 5 minutes • Max dose: 3 mg"
+  },
+  {
+   "r": 3,
+   "c": 3,
+   "rs": 2,
+   "cs": 1,
+   "text": "• Cardiac and BP monitoring • Do not use in glaucoma or tachyarrhythmias • Minimum dose 1 mg"
+  },
+  {
+   "r": 4,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "• Specific toxins/overdose (e.g. organophosphates)"
+  },
+  {
+   "r": 4,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "• 2 to 4 mg IV/IO may be needed"
+  },
+  {
+   "r": 5,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Dopamine"
+  },
+  {
+   "r": 5,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "• Shock/CHF • Symptomatic bradycardia"
+  },
+  {
+   "r": 5,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "• 2 to 20 mcg/kg/min • Titrate to desired blood pressure"
+  },
+  {
+   "r": 5,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "• Fluid resuscitation first • Cardiac and BP monitoring"
+  },
+  {
+   "r": 6,
+   "c": 0,
+   "rs": 3,
+   "cs": 1,
+   "text": "Epinephrine"
+  },
+  {
+   "r": 6,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "• Cardiac Arrest"
+  },
+  {
+   "r": 6,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "• Initial: 1.0 mg (1:10000) IV or 2 to 2.5 mg (1:1000) • Maintain: 0.1 to 0.5 mcg/kg/min Titrate to desire blood pressure"
+  },
+  {
+   "r": 6,
+   "c": 3,
+   "rs": 3,
+   "cs": 1,
+   "text": "• Continuous cardiac monitoring • Note: Distinguish between 1:1000 and 1:10000 concentrations • Give via central line when possible"
+  },
+  {
+   "r": 7,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "• Anaphylaxis"
+  },
+  {
+   "r": 7,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "• 0.3-0.5 mg IM • Repeat every five minutes as needed"
+  },
+  {
+   "r": 8,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "• Symptomatic bradycardia/Shock"
+  },
+  {
+   "r": 8,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "• 2 to 10 mcg/min infusion • Titrate to response"
+  },
+  {
+   "r": 9,
+   "c": 0,
+   "rs": 2,
+   "cs": 1,
+   "text": "Lidocaine (Lidocaine is recommended when Amiodarone is not available)"
+  },
+  {
+   "r": 9,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "• Cardiac Arrest (VF/VT)"
+  },
+  {
+   "r": 9,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "• Initial: 1 to 1.5 mg/kg IV loading • Second: Half of first dose in 5 to 10 min • Maintain: 1 to 4 mg/min"
+  },
+  {
+   "r": 9,
+   "c": 3,
+   "rs": 2,
+   "cs": 1,
+   "text": "• Cardiac and BP monitoring • Rapid bolus can cause hypotension and bradycardia • Use with caution in renal failure"
+  },
+  {
+   "r": 10,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "• Wide complex tachycardia with pulse"
+  },
+  {
+   "r": 10,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "• Initial: 0.5 to 1.5 mg/kg IV • Second: Half of first dose in 5 to 10 min • Maintain: 1 to 4 mg/min"
+  },
+  {
+   "r": 11,
+   "c": 0,
+   "rs": 2,
+   "cs": 1,
+   "text": "Magnesium Sulfate"
+  },
+  {
+   "r": 11,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "• Cardiac arrest/Pulseless torsades"
+  },
+  {
+   "r": 11,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "• Cardiac Arrest: 1 to 2 gm diluted in 10 mL D5W IVP"
+  },
+  {
+   "r": 11,
+   "c": 3,
+   "rs": 2,
+   "cs": 1,
+   "text": "• Cardiac and BP monitoring • Rapid bolus can cause hypotension and bradycardia • Use with caution in renal failure • Calcium chloride can reverse hypermagnesemia"
+  },
+  {
+   "r": 12,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "• Torsades de Pointes with pulse"
+  },
+  {
+   "r": 12,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "• If not cardiac arrest: 1 to 2 gm IV over 5 to 60 min • Maintain: 0.5 to 1 gm/hr IV"
+  },
+  {
+   "r": 13,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Procainamide"
+  },
+  {
+   "r": 13,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "• Wide QRS tachycardia • Preferred for VT with pulse (stable)"
+  },
+  {
+   "r": 13,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "• 20 to 50 mg/min IV until rhythm improves, hypotension occurs, QRS widens by 50% or MAX dose is given • MAX dose: 17 mg/kg • Drip: 1 to 2 gm in 250 to 500 mL at 1 to 4 mg/min"
+  },
+  {
+   "r": 13,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "• Cardiac and BP monitoring • Caution with acute MI • May reduce dose with renal failure • Do not give with amiodarone • Do not use in prolonged QT or CHF"
+  },
+  {
+   "r": 14,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Sotalol"
+  },
+  {
+   "r": 14,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "• Tachyarrhythmia • Monomorphic VT • 3rd line anti-arrhythmic"
+  },
+  {
+   "r": 14,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "• 100 mg (1.5 mg/kg) IV over 5 min"
+  },
+  {
+   "r": 14,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "• Do not use in prolonged QT"
+  }
+ ],
+ "notes": "Printed wording kept (\"desire blood pressure\"). Ordinals 2nd/3rd are not raised."
+}

@@ -1,0 +1,8 @@
+{
+ "region_id": 6049,
+ "agree": true,
+ "problems": [],
+ "minor": [
+  "Split into four tables, one per risk group, each with its criteria/timing header row; acceptable. Low-risk header has no drawn vertical rule, the two cells are told apart by shading."
+ ]
+}

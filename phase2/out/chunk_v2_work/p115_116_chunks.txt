@@ -1,0 +1,75 @@
+==========================================================================================
+{"chunk_id": "s09_general_management_poisoning_0017", "type": "text", "pdf_pages": [113, 114, 116], "printed_pages": [100, 101, 103], "region_ids": [2290, 2291, 2292, 2293, 2294, 2299, 2306, 2307, 2310], "table_id": null, "verified": "auto", "errata_ids": [], "tokens": 186, "overlap": {"tokens": 40, "region_ids": [2290]}, "parts": null}
+Urinary alkalinization is not recommended as first-line treatment for cases of phenobarbital poisoning, because multiple-dose activated charcoal is superior.
+C. Ipecac and emetics
+There is no role for syrup of ipecac in the hospital setting.
+D. Antidote
+Not all substances have their antidote. Table 2 shows Common antidotes used in Clinical practice. Outside the poison center, only a few are available.
+DMSA: Dimercaptosuccinic acid, EDTA: ethylenediamine tetraacetic acid, BAL: British antilewisite
+E. Other treatments procedures
+According to its molecular properties, some substances can be removed from the body by different modalities of extra corporeal epuration. (Table 6)
+ECMO: Extra corporeal membrane oxygenation
+==========================================================================================
+{"chunk_id": "s09_general_management_poisoning_0020", "type": "table", "pdf_pages": [115], "printed_pages": [102], "region_ids": [2301, 2302, 2303], "table_id": 2303, "verified": "reviewed", "errata_ids": ["E04"], "tokens": 354, "overlap": null, "parts": {"part": 1, "of": 3, "rows": [0, 5], "header_from": null}}
+Table-4_ Posology of antidotes use for acute poisoning; Common Antidotes used in Resuscitation of acutely poisoned Patient.
+
+| Antidote | Initial pediatric dose | Initial adult Dose | indication |
+| --- | --- | --- | --- |
+| Calcium chloride 10% 27.2mg/ml. element Ca | 0.15 ml/kg IV | 10 ml IV | Calcium channel blockers |
+| Calcium gluconate10% 9mg/ml. elemental Ca | 0.5 – 0.45 ml/kg IV | 10–30 ml IV | Hypermagnesemia Calcium channel blockers |
+| Cyanide antidote kit Amil nitrite | Not typically used | Crack vial and inhale over 30sec or place in chamber of ventilation bag and use 30sec on / 30sec off | Cyanide |
+| Sodium nitrite (3% solution) | Dose according to hemoglobin level. If unknown assume Hb level is 12 g/dl and dose with 0.33ml/kg IV | 10 ml IV | Cyanide Hydrogen sulfide (use only sodium nitrite) |
+| Sodium thiosulfate (25% solution) | 1.65 ml/kg IV | 50 ml IV | Cyanide |
+| Dextrose (glucose) | 0.5-1.09 g/kg IV | 1g /kg IV | Insulin Oral hypoglycemics |
+==========================================================================================
+{"chunk_id": "s09_general_management_poisoning_0021", "type": "table", "pdf_pages": [115], "printed_pages": [102], "region_ids": [2301, 2302, 2303], "table_id": 2303, "verified": "reviewed", "errata_ids": ["E04"], "tokens": 345, "overlap": null, "parts": {"part": 2, "of": 3, "rows": [6, 10], "header_from": null}}
+Table-4_ Posology of antidotes use for acute poisoning; Common Antidotes used in Resuscitation of acutely poisoned Patient.
+
+| Antidote | Initial pediatric dose | Initial adult Dose | indication |
+| --- | --- | --- | --- |
+| Digoxin Fab Acute toxicity | 5-10 vials IV | 10 vials IV | Digoxin and other cardioactive steroids |
+| Flumazenil | 0.01 mg/kg IV | 0.2 mg IV | Benzodiazepines |
+| Glucagon | 30 micg/kg IV over 1-2 min for CCB toxicity and 30 -150 micg/kg IV over 1-2 min for BB toxicity | 5 mg IV | Calcium Channel blockers Beta-blockers |
+| Hydroxocobalamin | 70 mg/kg (max. 5g) IV over 15min | 5g IV over 15 min | Cyanide, Nitroprusside |
+| IV lipid emulsion 20% | 1.5 ml/kg IV bolus over 1min (may be repeated 2 times at 5 min interval), followed by 0.25ml/kg/min IV infusion for 20min | 100 ml IV bolus over 1min (may be repeated 2 times at 5 min intervals), followed by 18ml/min IV infusion for 20min | Local anesthetic systemic toxicity Rescue therapy for lipophilic cardiotoxins |
+==========================================================================================
+{"chunk_id": "s09_general_management_poisoning_0022", "type": "table", "pdf_pages": [115], "printed_pages": [102], "region_ids": [2301, 2302, 2303], "table_id": 2303, "verified": "reviewed", "errata_ids": ["E04"], "tokens": 245, "overlap": null, "parts": {"part": 3, "of": 3, "rows": [11, 14], "header_from": null}}
+Table-4_ Posology of antidotes use for acute poisoning; Common Antidotes used in Resuscitation of acutely poisoned Patient.
+
+| Antidote | Initial pediatric dose | Initial adult Dose | indication |
+| --- | --- | --- | --- |
+| Methylene blue | 1 mg/kg IV Neonates: 0.3-1.0 mg/kg IV | 1 mg/kg IV | Oxidizing toxins (e.g. nitrites, benzocaine, sulfonamides) |
+| Naloxone | As much as required. Start: 0.01 mg IV | As much as required Start 0.1- 0.4 mg | Opioid Clonidine |
+| Pyridoxine | g for g if amount of isoniazid ingested is unknown, otherwise: |  | Isoniazid |
+| Pyridoxine | 70 mg/kg IV (max. 5g) | 5 g IV | Isoniazid |
+==========================================================================================
+{"chunk_id": "s09_general_management_poisoning_0023", "type": "table", "pdf_pages": [116], "printed_pages": [103], "region_ids": [2305], "table_id": 2305, "verified": "reviewed", "errata_ids": [], "tokens": 117, "overlap": null, "parts": {"part": 1, "of": 1, "rows": [0, 1], "header_from": 2303}}
+| Antidote | Initial pediatric dose | Initial adult Dose | indication |
+| --- | --- | --- | --- |
+| Sodium bicarbonate | 1-2 mEq/kg IV over 1-2min followed by 0.3 mEq/kg/h IV infusion |  | Sodium channel blockers Urinary alkalinization |
+| Thiamine | 5-10 mg IV | 100 mg IV | Wernicke’s syndrome Wet beriberi |
+==========================================================================================
+{"chunk_id": "s09_general_management_poisoning_0024", "type": "table", "pdf_pages": [116], "printed_pages": [103], "region_ids": [2308, 2309], "table_id": 2309, "verified": "reviewed", "errata_ids": [], "tokens": 213, "overlap": null, "parts": {"part": 1, "of": 1, "rows": [0, 6], "header_from": null}}
+Table-5_ Indication of extracorporeal Support, dialysis and hemoperfusion
+
+| Hemodialysis | Hemoperfusion | Plasmapheresis | ECMO |
+| --- | --- | --- | --- |
+| Methanol | Theophylline | Tricyclic antidepressants | Amiodarone |
+| Ethylene glycol | Phenobarbital | Thyroxine | Beta-blocker |
+| Boric acid | Phenytoin | Heavy metals | Calcium channel blockers |
+| Salicylates | Carbamazepine | Theophylline | Opioids |
+| Lithium | Paraquat |  | Organophosphorus |
+|  | Glutethimide |  | Paraquat |
+|  |  |  | Tricyclic antidepressants |
+==========================================================================================
+{"chunk_id": "s09_general_management_poisoning_0025", "type": "text", "pdf_pages": [116], "printed_pages": [103], "region_ids": [2310, 2311, 2312], "table_id": null, "verified": "auto", "errata_ids": [], "tokens": 206, "overlap": {"tokens": 10, "region_ids": [2310]}, "parts": null}
+ECMO: Extra corporeal membrane oxygenation
+F. Supportive / substitution treatment
+Supportive treatment is essential; in many situations it was the only feasible measure in poisoning management. Most of the substances do not have their antidote. The decontamination and enhanced elimination process were useful in limited cases only. Even the antidote is available and administered, it takes time for the organ dysfunction to reverse, during this time supportive measures is also needed. E.g., in cobra-snakebites, patient may have respiratory depressed or arrest while antivenom was administered. It takes a few hours for spontaneous respiration to re-appear. The active supportive treatment consists of maintaining the normal water, electrolytes acid-base equilibrium, a good oxygenation and perfusion; sometimes mechanical ventilation, hemodialysis and pharmacologically cardiac support were needed.
+==========================================================================================
+{"chunk_id": "s09_general_management_poisoning_0026", "type": "text", "pdf_pages": [116, 117], "printed_pages": [103, 104], "region_ids": [2312, 2313, 2314, 2316, 2317], "table_id": null, "verified": "auto", "errata_ids": [], "tokens": 248, "overlap": {"tokens": 52, "region_ids": [2312]}, "parts": null}
+The active supportive treatment consists of maintaining the normal water, electrolytes acid-base equilibrium, a good oxygenation and perfusion; sometimes mechanical ventilation, hemodialysis and pharmacologically cardiac support were needed.
+6. Treatment adjustment
+In general, gastric lavage is not recommended when the patient arrived later than 1 hour after ingested the substances, it should be possible to try in case the patient took a large quantity of substance or/and the substance is known to slow the peristaltic. For the corrosive substance or a hydrocarbon, the gastric lavage is not recommended. For patient whose consciousness is altered, intubation and ventilation support should be done prior to lavage.
+7. Decisional tree (graphic-1)
+While taking history and physical examination, the treatment of vital signs disorders is starting. Once a poisoning or overdose has been identified, management can be determined. Management options can include gastrointestinal decontamination, enhancing elimination, and/or use of antidotes. Additionally, some poisonings and overdoses only require supportive care.

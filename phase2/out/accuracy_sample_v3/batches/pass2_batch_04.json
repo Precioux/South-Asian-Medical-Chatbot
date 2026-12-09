@@ -1,0 +1,403 @@
+[
+ {
+  "chunk_id": "s17_initial_management_head_0016",
+  "stratum": "flowchart",
+  "type": "figure",
+  "section": "17. Initial Management of Head Trauma",
+  "pdf_pages": [
+   194
+  ],
+  "printed_pages": [
+   181
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 194,
+    "bbox_pt_topleft": [
+     108.0,
+     379.5,
+     508.2,
+     715.4
+    ]
+   }
+  ],
+  "text_shown": "Figure in section 17 (Initial Management of Head Trauma), page 181",
+  "image_shown": "out/figures_v1/png/3822.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s17_initial_management_head_0015",
+   "Normal ventilation is currently the goal for severe TBI patients in the absence of cerebral herniation, and Paco2 should be maintained in the normal range of 35 to 45 mm Hg.\nCranial decompression: In patients with impending herniation who do not respond to first- line therapies, cranial decompression may temporarily reverse or arrest the herniation syndrome.\n(*) Risk factors:\n• Severe headache\n• Persistent altered mental status/acting abnormally\n• Abnormal neurology\n• Suspected child abuse\n• Palpable skull fracture\n• Signs of base of skull fracture\n• Non-frontal scalp hematoma (occipital, pari"
+  ],
+  "next_chunk": [
+   "s17_initial_management_head_0017",
+   "(Adapted from: https://www.rch.org.au/clinicalguide/guideline_index/Head_injury/)\nVIII. SPECIAL CASES\nMild Traumatic Brain Injury and Sports- Related Concussion: Athletes with a concussive head injury should be immediately removed from play and not return until they have been evaluated by a health care provider with expertise in concussion management. There should be a gradual stepwise increase in physical activity. Anticoagulated patients: there is a higher incidence of intracranial bleeding in TBI patients on anticoagulants following head trauma, with an incidence of up to 22% in patients. p"
+  ]
+ },
+ {
+  "chunk_id": "s03_early_warning_score_0006",
+  "stratum": "image",
+  "type": "table",
+  "section": "3. Early Warning Score in Hospital",
+  "pdf_pages": [
+   43
+  ],
+  "printed_pages": [
+   30
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 43,
+    "bbox_pt_topleft": [
+     75.8,
+     546.1,
+     535.0,
+     705.1
+    ]
+   }
+  ],
+  "text_shown": "The grade of risk of deterioration following NEWS-2 Score and type of response:\n\n| New Score | Clinical Risk | Response |\n| --- | --- | --- |\n| Aggregate score 0 – 4 | Low | Ward-based response |\n| Red score, Score of 3 in any individual parameter | Low-medium | Urgent ward-based response |\n| Aggregate score 5 - 6 | Medium | Key threshold for urgent response. With team of competent, consider escalation of care to ICU |\n| Aggregate score 7 or more | High | Urgent or emergency response, include critical Care skill |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    3
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s03_early_warning_score_0005",
+   "• Sepsis should be considered in any patient with a known infection, signs or symptoms of infection, or in patients at high risk of infection, and a NEW score of 5 or more.\n• In identifying patients with sepsis (sepsis-3) outside of ICU, qSOFA_ (three criteria: altered mental status, systolic blood pressure ≤100 mmHg, and respiratory rate ≥22 breaths per minute. When any 2 were positive) have been proposed. Compared with NEWS-2, qSOFA is more specific but it is less sensitive than NEWS-2. So, when both are positive, it is more certain that patient has sepsis.\n• Clinical response to the NEWS sh"
+  ],
+  "next_chunk": [
+   "s03_early_warning_score_0007",
+   "The increase of NEWS score range, implied the scaleup of patient assessment frequency and additional measure\n\n| New score | Frequency of monitoring | Clinical response |\n| --- | --- | --- |\n| 0 | Minimum 12 hourly | • Continue routine NEWS monitoring |\n| Total 1-4 | Minimum 4-6 hourly | • Inform registered nurse (RN), who must assess the patient • RN decides whether increase frequency of monitoring and /or escalation of care is required |\n| 3 in single parameter | Minimum 1 hourly | • RN to inform medical team caring for the patient, who will review and decide whether escalation of care in nec"
+  ]
+ },
+ {
+  "chunk_id": "s14_cardiopulmonary_arrest_basic_0009",
+  "stratum": "table",
+  "type": "table",
+  "section": "14. Cardiopulmonary Arrest Basic and Advance Cardiac Life Support",
+  "pdf_pages": [
+   157
+  ],
+  "printed_pages": [
+   144
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 157,
+    "bbox_pt_topleft": [
+     72.1,
+     71.1,
+     540.6,
+     512.1
+    ]
+   }
+  ],
+  "text_shown": "|  |  |\n| --- | --- |\n| Circulation (Start chest compression) | High quality chest compression - Middle of chest and lower half of sternum - Depth: 5-6 cm - Rate: 100-120/mn - Full recoil after each compression - Minimize interruption. - 30 compressions / 2 ventilations - Each ventilation in 1 second. Ventilation methods: • Bag Valve Mask (BVM) • Mouth to mask • Mouth to mouth rescue breathing • Mouth to nose rescue breathing • Mouth to stoma |\n| Defibrillation (Assess for need to shock) | - Attach AED - Do not interrupt chest compression. - Follow AED voice prompt. - Immediately continue CPR |\n| Airway (Open the airway) | Perform head tilt-chin lift or Jaw thrust (if suspected cervical injury) Do Heimlich maneuver if we are suspecting a foreign body in the respiratory tract. |\n| Breathing (Assess for normal breathing) | Look for normal breathing in not more than 10 seconds. Start chest compressions if not breathing or abnormal breathing (gasping) is seen. |\n| Reassessment (Every 5 cycles or 2mn of CPR) | If the patient recovers with normal breathing? |\n| Recovery position | After the victim has normal breathing but is still unresponsive, place the victim in recovery position. |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    5
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s14_cardiopulmonary_arrest_basic_0008",
+   "|  |  |\n| --- | --- |\n| Danger (Make sure it’s safe to help) | Wear personal protective equipment (PPE) (gloves, apron, mask) if available Look out for blood spills, sharps, electric wire, etc. |\n| Responsiveness (Check the victim for a response) | Tap shoulder. Say ‘Hello, hello are you OK?’ |\n| Shout for help (Ask for help and defibrillator) | Emergency! Emergency! Bring the resus trolley and Defibrillator! |"
+  ],
+  "next_chunk": [
+   "s14_cardiopulmonary_arrest_basic_0010",
+   "Adult IHCA Chain of Survival"
+  ]
+ },
+ {
+  "chunk_id": "s46_infectious_endocarditis_0009",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "46. Infectious Endocarditis",
+  "pdf_pages": [
+   419,
+   420
+  ],
+  "printed_pages": [
+   406,
+   407
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 419,
+    "bbox_pt_topleft": [
+     66.8,
+     660.2,
+     436.4,
+     694.9
+    ]
+   },
+   {
+    "page": 420,
+    "bbox_pt_topleft": [
+     69.0,
+     75.1,
+     540.3,
+     698.4
+    ]
+   }
+  ],
+  "text_shown": "• 1 major criterion and 1 or 2 minor criteria.\n• 3–4 minor criteria.\nRejected:\n• Does not meet criteria for definite or possible at admission with or without a firm alternative diagnosis.\nVI. DIFFERENTIAL DIAGNOSIS\nThe differential diagnosis for endocarditis is broad and should be considered based on two clinical categories: presence of bacteremia in the absence of valvular vegetation and presence of valvular vegetation(s) in the absence of bacteremia.\nVII. MANAGEMENT\n1. Antimicrobial therapy:\n- Penicillin-susceptible oral streptococci and Streptococcus gallolyticus group and Oral streptococci and Streptococcus gallolyticus group susceptible, increased exposure or resistant to penicillin\nContinue",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s46_infectious_endocarditis_0008",
+   "Predisposing conditions (i.e. predisposing heart condition at high or intermediate risk of IE or PWIDs)\nFever defined as temperature >38°C\nEmbolic vascular dissemination (including those asymptomatic detected by imaging only):\n• Major systemic and pulmonary emboli/infarcts and abscesses.\n• Haematogenous osteoarticular septic complications (i.e. spondylodiscitis).\n• Mycotic aneurysms\n• Intracranial ischaemic/haemorrhagic lesions\n• Conjunctival haemorrhages\n• J w ’\nImmunological phenomena:\n• Glomerulonephritis\n• Osler nodes and Roth spots\n• Rheumatoid factor\nMicrobiological evidence:\n• Positive "
+  ],
+  "next_chunk": [
+   "s46_infectious_endocarditis_0010",
+   "| Presence of bacteremia in the absence of valvular vegetation | Presence of valvular vegetation(s) in the absence of bacteremia |\n| --- | --- |\n| • Intravascular catheter infection • Cardiac device infection • Prosthetic joint infection • Hematogenous osteomyelitis • Septic thrombophlebitis • Infected arterial aneurysm | • Culture-negative endocarditis or sterile vegetation(s) (marantic endocarditis or Libman-Sachs endocarditis) due to a noninfectious etiology or antiphospholipid syndrome. |"
+  ]
+ },
+ {
+  "chunk_id": "s27_massive_blood_transfusion_0005",
+  "stratum": "table",
+  "type": "table",
+  "section": "27. Massive blood Transfusion",
+  "pdf_pages": [
+   277
+  ],
+  "printed_pages": [
+   264
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 277,
+    "bbox_pt_topleft": [
+     54.9,
+     75.1,
+     540.7,
+     691.0
+    ]
+   }
+  ],
+  "text_shown": "III. BLOOD PRODUCTS IN CLINICAL USE\n\n| Component | Content | Indication and dose |\n| --- | --- | --- |\n| Cryoprecipitate, also called \"cryo\" (1 unit = 10 to 20 mL) | Fibrinogen; factors VIII and XIII; VWF | Bleeding patients with acquired hypofibrinogenemia, which may be due to cardiac surgery, liver transplant, postpartum hemorrhage, or trauma with massive transfusion. DIC. Uremia if DDAVP (desmopressin) is ineffective. The increase in plasma fibrinogen from 1 unit of Cryoprecipitate per 10 kg body weight will be approximately 50 mg/dL. Cryoprecipitate is generally provided in pools containing 5 units, and most patients receive 1 to 2 pools. |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 3,
+   "of": 3,
+   "rows": [
+    3,
+    3
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s27_massive_blood_transfusion_0004",
+   "III. BLOOD PRODUCTS IN CLINICAL USE\n\n| Component | Content | Indication and dose |\n| --- | --- | --- |\n| Fresh Frozen plasma (FFP) or other plasma product (1 unit = 200 to 300 mL) | All soluble plasma proteins and clotting factors | Bleeding or expected bleeding (e.g., emergency surgery) in individuals with deficiencies of multiple coagulation factors (e.g., DIC, liver disease, massive transfusion, anticoagulation with warfarin or warfarin overdose if not corrected by vitamin K and/or PCC, depending on the clinical setting). Bleeding in individuals with isolated factor deficiencies (most often"
+  ],
+  "next_chunk": [
+   "s27_massive_blood_transfusion_0006",
+   "| Component | Content | Indication and dose |\n| --- | --- | --- |\n| Platelets (derived from whole blood or apheresis) (1 unit of apheresis platelets or a 5 to 6 units pool of platelets from whole blood = 200 to 300 mL) | Platelets | The platelet count increase from 5 to 6 units of whole blood- derived platelets or 1 unit of apheresis platelets will be approximately 30,000/microL in an average-sized adult. |"
+  ]
+ },
+ {
+  "chunk_id": "s26_snake_bites_0005",
+  "stratum": "figure",
+  "type": "figure",
+  "section": "26. Snake Bites",
+  "pdf_pages": [
+   268
+  ],
+  "printed_pages": [
+   255
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 268,
+    "bbox_pt_topleft": [
+     71.3,
+     98.7,
+     293.3,
+     260.5
+    ]
+   }
+  ],
+  "text_shown": "White-lipped green pit viper",
+  "image_shown": "out/figures_v1/png/5377.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s26_snake_bites_0004",
+   "Big eyed pit viper"
+  ],
+  "next_chunk": [
+   "s26_snake_bites_0006",
+   "Vogel’s pit viper"
+  ]
+ },
+ {
+  "chunk_id": "s09_general_management_poisoning_0008",
+  "stratum": "table",
+  "type": "table",
+  "section": "9. General Management of Poisoning",
+  "pdf_pages": [
+   110
+  ],
+  "printed_pages": [
+   97
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 110,
+    "bbox_pt_topleft": [
+     35.3,
+     38.9,
+     756.7,
+     483.2
+    ]
+   }
+  ],
+  "text_shown": "Table-1_ Common toxidrome\n\n| Toxidrome physical exam | Cholinergic | Anti- cholinergic | Sympatho- mimetic | opioid | Sedative- hypnotic | Serotonin | Withdraw al opioid | Withdrawal Sedative- hypnotic |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Bowel sounds | Increase (↑) | Decrease (↓) | Normal | Decrease (↓) | Normal | Increase (↑) | Increase (↑) | Normal |\n| Bladder | Not palpable | Palpable | Normal | May be palpable | Normal |  | Normal | Normal |\n| Skin temp | Lower (↓) | Increase (↑) | Increase (↑) | Normal | Normal | Increase (↑) | Normal | Increase (↑) |\n| Skin color | Normal | Flushed | Flushed | Normal or cyanotic | Normal | Flushed | Normal | Normal |\n| Perspiration | Present | Absent | Presence |  |  | present |  | presence |\n| Antidote | Atropine Pralidoxime | Physostigmine | Benzo- diazepines | Naloxone | Flumazenil | Cyproheptadine |  | Benzodiazepines |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 2,
+   "of": 3,
+   "rows": [
+    5,
+    10
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s09_general_management_poisoning_0007",
+   "Table-1_ Common toxidrome\n\n| Toxidrome physical exam | Cholinergic | Anti- cholinergic | Sympatho- mimetic | opioid | Sedative- hypnotic | Serotonin | Withdraw al opioid | Withdrawal Sedative- hypnotic |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Mental status | Awake | Obtunded or delirious | Awake | Depressed | Depressed | Altered mental status, Hypertonia hyperreflexia | Awake | Agitated, awake, delirious |\n| Pupils | Pinpoint Reactive | Dilated Unreactive | Dilated Reactive | Pinpoint reactive | Normal | Dilated | Dilated Reactive | Dilated reactive |\n| Mucous membranes | We"
+  ],
+  "next_chunk": [
+   "s09_general_management_poisoning_0009",
+   "Table-1_ Common toxidrome\n\n| Toxidrome physical exam | Cholinergic | Anti- cholinergic | Sympatho- mimetic | opioid | Sedative- hypnotic | Serotonin | Withdraw al opioid | Withdrawal Sedative- hypnotic |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Example of substances | organophosphate , carbamates- insecticides, chemical warfare agents (Sarin, VX) | atropine, antihistamines, antipsychotics | Amphetamines, cocaine, Cathinone | codeine, Heroin, morphine | Benzo- diazepines, Barbiturates | SSRIs, MAOIs, TAD, amphetamines, Fentanyl, Bupropion |  |  |"
+  ]
+ },
+ {
+  "chunk_id": "s37_aortic_regurgitation_ar_0009",
+  "stratum": "figure",
+  "type": "figure",
+  "section": "37. Aortic regurgitation (AR)",
+  "pdf_pages": [
+   362
+  ],
+  "printed_pages": [
+   349
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 362,
+    "bbox_pt_topleft": [
+     107.0,
+     167.1,
+     595.3,
+     559.7
+    ]
+   }
+  ],
+  "text_shown": "Figure in section 37 (Aortic regurgitation (AR)), page 349",
+  "image_shown": "out/figures_v1/png/7290.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s37_aortic_regurgitation_ar_0008",
+   "Figure in section 37 (Aortic regurgitation (AR)), page 348"
+  ],
+  "next_chunk": [
+   "s37_aortic_regurgitation_ar_0010",
+   ". M-mode to mesure LVED and other mesure\n. Color doppler to mesure Vena Contracta diameter, PISA,\n- Selection patient for surgery indications\n3. Chest X-ray:\n. A chest X-ray is a picture of the heart and lungs. It can show whether the heart is enlarged, which can be a sign of certain types of heart valve disease.\n4. Blood test: CBC, Diabetes screanning (Fasting Glucose, HbA1C), Kidney function (Iono, urea, creat), Uric acide, lipid (TC, HDL, LD, TG), liver functions (Transaminases, GGT, Bilirubines, PAL, Albumine), Thyroid function (TSH, T4), Cortisol, Calcium, Magnesium,\nVI. DIFFERENTIAL DIAG"
+  ]
+ },
+ {
+  "chunk_id": "s49_management_cardiovascular_diseases_0037",
+  "stratum": "table",
+  "type": "table",
+  "section": "49. Management of Cardiovascular Diseases During Pregnancy",
+  "pdf_pages": [
+   456
+  ],
+  "printed_pages": [
+   443
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 456,
+    "bbox_pt_topleft": [
+     114.8,
+     74.0,
+     518.0,
+     166.0
+    ]
+   }
+  ],
+  "text_shown": "Table 4. INR target for mechanical valve prothesis\n\n| Prothesis Thrombogenicity | Risk factors |  |\n| --- | --- | --- |\n| **Prothesis Thrombogenicity** | **None** | **≥ 1** |\n| Low | 2.5 | 3.0 |\n| Medium | 3.0 | 3.5 |\n| High | 3.5 | 4.0 |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    2
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s49_management_cardiovascular_diseases_0036",
+   "Figure 4. Management of anticoagulation in mechanical valve and low dose VKA"
+  ],
+  "next_chunk": [
+   "s49_management_cardiovascular_diseases_0038",
+   "- A planned cesarean section may be considered in patient with high risk of valve thrombosis (aim to keep the time without OACs as short as possible).\n- Caesarean delivery should be performed if labor onset occurs while the patient is still on OACs.\nV. CORONARY ARTERY DISEASE AND ACUTE CORONARY SYNDROME\nECG and measurements of troponin level are recommended when a pregnant woman has a chest pain.\nPrimary coronary angioplasty is recommended as the preferred reperfusion therapy for STEMI during pregnancy. The safety of DES in pregnant woman is still unknow and they should be avoided because it r"
+  ]
+ },
+ {
+  "chunk_id": "s24_sepsis_septic_shock_0006",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "24. Sepsis and Septic Shock, Empirical Antibiotherapy",
+  "pdf_pages": [
+   251
+  ],
+  "printed_pages": [
+   238
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 251,
+    "bbox_pt_topleft": [
+     69.0,
+     188.1,
+     526.2,
+     425.2
+    ]
+   }
+  ],
+  "text_shown": "• Echocardiogram if concern for endocarditis\nVI. DIFFERENTIAL DIAGNOSIS\n• Bacteremia without sepsis\n• Viral, rickettsial, spirochetal, and protozoal diseases\n• Collagen vascular diseases, vasculitis, pancreatitis, myocardial infarction, CHF, pulmonary embolism, thrombotic thrombocytopenic purpura (TTP), hemolytic uremic syndrome (HUS), thyrotoxicosis, adrenal insufficiency, poisoning, drug reaction.\nVII. MANAGEMENT\n1. Objectives\nThe treatment of patients with septic shock has the following major goals:\n• Start adequate antibiotic therapy (proper dosage and spectrum) as early as possible\n• Identify the source of infection, and treat with antimicrobial therapy, surgery, or both (source control)\n• Resuscitate the patient, using supportive measures to correct hypoxia, hypotension, and impaired tissue oxygenation (hypoperfusion)",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s24_sepsis_septic_shock_0005",
+   "• Complete blood count (CBC) with differential, comprehensive metabolic profile, coagulation studies, serum lactate, arterial blood gas, urinalysis\n• Peripheral blood cultures from two different sites (if possible) prior to antibiotic administration. It is important to not delay starting antibiotic therapy because positive blood cultures are not required for diagnosis; 50% of blood cultures are negative in severe sepsis/septic shock.\n• Cultures from potential sites of infection, including indwelling catheters if present.\n• Radiographic studies targeted at suspected source\n• Common findings: le"
+  ],
+  "next_chunk": [
+   "s24_sepsis_septic_shock_0007",
+   "• Resuscitate the patient, using supportive measures to correct hypoxia, hypotension, and impaired tissue oxygenation (hypoperfusion)\n• Maintain adequate organ system function by maintaining blood flow and arterial pressure, guided by cardiovascular monitoring, and interrupt the progression to multiple organ dysfunction syndrome (MODS) by appropriate antibiotics and surgical debridement, as needed\n2. Critical signs\nScore NEWS-2 ≥ 5 indicate possible severe sepsis\nThe (Quick Sequential [Sepsis-related] Organ Failure Assessment) qSOFA ≥ 2 The qSOFA score is a bedside tool used to quickly identif"
+  ]
+ }
+]

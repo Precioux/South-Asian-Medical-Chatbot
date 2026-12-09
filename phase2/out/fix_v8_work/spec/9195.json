@@ -1,0 +1,1 @@
+{"region_id": 9195, "verdict": "fixed", "notes": "third column (Transient risk factors, empty on this page) was missing: 1x2 -> 1x3, matching 9193. header_rows 0 (no header repeated)", "tables": [{"cols": [66.6, 216.9, 367.2, 517.5], "rows": [71.3, 182.3], "header_rows": 0}]}

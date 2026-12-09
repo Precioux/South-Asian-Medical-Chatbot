@@ -1,0 +1,2 @@
+{"region_id":3799,"verdict":"fixed","notes":"'Motor response' is one full-width ruled row (was 3 cells). Row 0 ('No response or intubated' with two empty cells) is printed so: overflow of the p191 verbal-response significance column, which is printed one line out of step with its scores (see table 3797).","tables":[
+{"cols":[108.3,298.1,344.5,539.9],"rows":[72.2,90.4,104.7,118.8,146.2,160.0,173.8,187.6,232.8],"header_rows":0,"merges":[[1,0,1,3]]}]}

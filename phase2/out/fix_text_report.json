@@ -1,0 +1,785 @@
+{
+ "n_text_changed": 71,
+ "super_sub": {
+  "total": 88,
+  "by_kind": {
+   "footnote_mark": 29,
+   "power_of_ten": 3,
+   "other": 56
+  },
+  "detail": [
+   {
+    "page": 24,
+    "region_id": 599,
+    "before": "30o",
+    "after": "30^o",
+    "kind": "footnote_mark"
+   },
+   {
+    "page": 72,
+    "region_id": 1561,
+    "before": "109/L",
+    "after": "10^9/L",
+    "kind": "power_of_ten"
+   },
+   {
+    "page": 77,
+    "region_id": 1666,
+    "before": "8th",
+    "after": "8^th",
+    "kind": "footnote_mark"
+   },
+   {
+    "page": 78,
+    "region_id": 1673,
+    "before": "8th",
+    "after": "8^th",
+    "kind": "footnote_mark"
+   },
+   {
+    "page": 78,
+    "region_id": 1677,
+    "before": "8th",
+    "after": "8^th",
+    "kind": "footnote_mark"
+   },
+   {
+    "page": 98,
+    "region_id": 2012,
+    "before": "8th",
+    "after": "8^th",
+    "kind": "footnote_mark"
+   },
+   {
+    "page": 107,
+    "region_id": 2212,
+    "before": "10th",
+    "after": "10^th",
+    "kind": "footnote_mark"
+   },
+   {
+    "page": 107,
+    "region_id": 2213,
+    "before": "9th",
+    "after": "9^th",
+    "kind": "footnote_mark"
+   },
+   {
+    "page": 119,
+    "region_id": 2344,
+    "before": "9th",
+    "after": "9^th",
+    "kind": "footnote_mark"
+   },
+   {
+    "page": 135,
+    "region_id": 2604,
+    "before": "9th",
+    "after": "9^th",
+    "kind": "footnote_mark"
+   },
+   {
+    "page": 136,
+    "region_id": 2613,
+    "before": "countries1.",
+    "after": "countries^1.",
+    "kind": "other"
+   },
+   {
+    "page": 174,
+    "region_id": 3417,
+    "before": "Na+",
+    "after": "Na^+",
+    "kind": "other"
+   },
+   {
+    "page": 176,
+    "region_id": 3471,
+    "before": "Na+,",
+    "after": "Na^+,",
+    "kind": "other"
+   },
+   {
+    "page": 176,
+    "region_id": 3471,
+    "before": "K+,",
+    "after": "K^+,",
+    "kind": "other"
+   },
+   {
+    "page": 176,
+    "region_id": 3471,
+    "before": "PO4−",
+    "after": "PO4^−",
+    "kind": "other"
+   },
+   {
+    "page": 176,
+    "region_id": 3478,
+    "before": "Na+)",
+    "after": "Na^+)",
+    "kind": "other"
+   },
+   {
+    "page": 176,
+    "region_id": 3486,
+    "before": "K+",
+    "after": "K^+",
+    "kind": "other"
+   },
+   {
+    "page": 176,
+    "region_id": 3488,
+    "before": "K+",
+    "after": "K^+",
+    "kind": "other"
+   },
+   {
+    "page": 176,
+    "region_id": 3489,
+    "before": "K+",
+    "after": "K^+",
+    "kind": "other"
+   },
+   {
+    "page": 176,
+    "region_id": 3490,
+    "before": "K+",
+    "after": "K^+",
+    "kind": "other"
+   },
+   {
+    "page": 176,
+    "region_id": 3490,
+    "before": "K+",
+    "after": "K^+",
+    "kind": "other"
+   },
+   {
+    "page": 176,
+    "region_id": 3491,
+    "before": "K+",
+    "after": "K^+",
+    "kind": "other"
+   },
+   {
+    "page": 179,
+    "region_id": 3546,
+    "before": "8th",
+    "after": "8^th",
+    "kind": "footnote_mark"
+   },
+   {
+    "page": 180,
+    "region_id": 3554,
+    "before": "20301.",
+    "after": "2030^1.",
+    "kind": "other"
+   },
+   {
+    "page": 180,
+    "region_id": 3554,
+    "before": "trauma2.",
+    "after": "trauma^2.",
+    "kind": "other"
+   },
+   {
+    "page": 180,
+    "region_id": 3570,
+    "before": "1",
+    "after": "^1",
+    "kind": "other"
+   },
+   {
+    "page": 180,
+    "region_id": 3571,
+    "before": "2",
+    "after": "^2",
+    "kind": "other"
+   },
+   {
+    "page": 190,
+    "region_id": 3779,
+    "before": "1:1.051.",
+    "after": "1:1.05^1.",
+    "kind": "other"
+   },
+   {
+    "page": 190,
+    "region_id": 3786,
+    "before": "1",
+    "after": "^1",
+    "kind": "other"
+   },
+   {
+    "page": 202,
+    "region_id": 4007,
+    "before": "(2nd",
+    "after": "(2^nd",
+    "kind": "footnote_mark"
+   },
+   {
+    "page": 202,
+    "region_id": 4007,
+    "before": "(5th",
+    "after": "(5^th",
+    "kind": "footnote_mark"
+   },
+   {
+    "page": 205,
+    "region_id": 4046,
+    "before": "10th",
+    "after": "10^th",
+    "kind": "footnote_mark"
+   },
+   {
+    "page": 205,
+    "region_id": 4047,
+    "before": "20th",
+    "after": "20^th",
+    "kind": "footnote_mark"
+   },
+   {
+    "page": 244,
+    "region_id": 4895,
+    "before": "Na+",
+    "after": "Na^+",
+    "kind": "other"
+   },
+   {
+    "page": 244,
+    "region_id": 4895,
+    "before": "K+-",
+    "after": "K^+-",
+    "kind": "other"
+   },
+   {
+    "page": 244,
+    "region_id": 4895,
+    "before": "Na+)",
+    "after": "Na^+)",
+    "kind": "other"
+   },
+   {
+    "page": 244,
+    "region_id": 4900,
+    "before": "Na+",
+    "after": "Na^+",
+    "kind": "other"
+   },
+   {
+    "page": 244,
+    "region_id": 4901,
+    "before": "Na+",
+    "after": "Na^+",
+    "kind": "other"
+   },
+   {
+    "page": 244,
+    "region_id": 4903,
+    "before": "Na+",
+    "after": "Na^+",
+    "kind": "other"
+   },
+   {
+    "page": 245,
+    "region_id": 4915,
+    "before": "Na+",
+    "after": "Na^+",
+    "kind": "other"
+   },
+   {
+    "page": 245,
+    "region_id": 4915,
+    "before": "Na+",
+    "after": "Na^+",
+    "kind": "other"
+   },
+   {
+    "page": 245,
+    "region_id": 4915,
+    "before": "Na+",
+    "after": "Na^+",
+    "kind": "other"
+   },
+   {
+    "page": 245,
+    "region_id": 4916,
+    "before": "Na+",
+    "after": "Na^+",
+    "kind": "other"
+   },
+   {
+    "page": 245,
+    "region_id": 4917,
+    "before": "Na+",
+    "after": "Na^+",
+    "kind": "other"
+   },
+   {
+    "page": 245,
+    "region_id": 4917,
+    "before": "Na+",
+    "after": "Na^+",
+    "kind": "other"
+   },
+   {
+    "page": 253,
+    "region_id": 5068,
+    "before": "<10,000/mm3",
+    "after": "<10,000/mm^3",
+    "kind": "other"
+   },
+   {
+    "page": 253,
+    "region_id": 5069,
+    "before": "mm3",
+    "after": "mm^3",
+    "kind": "other"
+   },
+   {
+    "page": 253,
+    "region_id": 5070,
+    "before": "mm3",
+    "after": "mm^3",
+    "kind": "other"
+   },
+   {
+    "page": 256,
+    "region_id": 5162,
+    "before": "8th",
+    "after": "8^th",
+    "kind": "footnote_mark"
+   },
+   {
+    "page": 273,
+    "region_id": 5502,
+    "before": "*Thai",
+    "after": "^*Thai",
+    "kind": "footnote_mark"
+   },
+   {
+    "page": 275,
+    "region_id": 5561,
+    "before": "2nd",
+    "after": "2^nd",
+    "kind": "footnote_mark"
+   },
+   {
+    "page": 280,
+    "region_id": 5677,
+    "before": "109/L",
+    "after": "10^9/L",
+    "kind": "power_of_ten"
+   },
+   {
+    "page": 280,
+    "region_id": 5677,
+    "before": "×109/L",
+    "after": "×10^9/L",
+    "kind": "power_of_ten"
+   },
+   {
+    "page": 303,
+    "region_id": 6176,
+    "before": "score.3",
+    "after": "score.^3",
+    "kind": "other"
+   },
+   {
+    "page": 303,
+    "region_id": 6176,
+    "before": "MI.4",
+    "after": "MI.^4",
+    "kind": "other"
+   },
+   {
+    "page": 316,
+    "region_id": 6357,
+    "before": "intervention.2,",
+    "after": "intervention.^2,",
+    "kind": "other"
+   },
+   {
+    "page": 316,
+    "region_id": 6357,
+    "before": "5",
+    "after": "^5",
+    "kind": "other"
+   },
+   {
+    "page": 316,
+    "region_id": 6366,
+    "before": "1st",
+    "after": "1^st",
+    "kind": "footnote_mark"
+   },
+   {
+    "page": 316,
+    "region_id": 6372,
+    "before": "intervention#",
+    "after": "intervention^#",
+    "kind": "other"
+   },
+   {
+    "page": 318,
+    "region_id": 6389,
+    "before": "(K+",
+    "after": "(K^+",
+    "kind": "other"
+   },
+   {
+    "page": 318,
+    "region_id": 6389,
+    "before": "(K+",
+    "after": "(K^+",
+    "kind": "other"
+   },
+   {
+    "page": 336,
+    "region_id": 6749,
+    "before": "𝐶𝑎,𝑏,𝑐",
+    "after": "𝐶^𝑎,𝑏,𝑐",
+    "kind": "other"
+   },
+   {
+    "page": 336,
+    "region_id": 6755,
+    "before": "Ca,b",
+    "after": "C^a,b",
+    "kind": "other"
+   },
+   {
+    "page": 336,
+    "region_id": 6772,
+    "before": ")𝑑",
+    "after": ")^𝑑",
+    "kind": "other"
+   },
+   {
+    "page": 336,
+    "region_id": 6780,
+    "before": "ml/min/1.73𝑚2",
+    "after": "ml/min/1.73𝑚^2",
+    "kind": "other"
+   },
+   {
+    "page": 336,
+    "region_id": 6780,
+    "before": "𝐾+>4.5mmol/L.",
+    "after": "𝐾^+>4.5mmol/L.",
+    "kind": "other"
+   },
+   {
+    "page": 366,
+    "region_id": 7357,
+    "before": "3,5cm2.",
+    "after": "3,5cm^2.",
+    "kind": "other"
+   },
+   {
+    "page": 366,
+    "region_id": 7357,
+    "before": "<0,75cm2",
+    "after": "<0,75cm^2",
+    "kind": "other"
+   },
+   {
+    "page": 366,
+    "region_id": 7357,
+    "before": "<0,50cm2/m2.",
+    "after": "<0,50cm^2/m^2.",
+    "kind": "other"
+   },
+   {
+    "page": 366,
+    "region_id": 7357,
+    "before": "1,5cm2",
+    "after": "1,5cm^2",
+    "kind": "other"
+   },
+   {
+    "page": 366,
+    "region_id": 7357,
+    "before": "1cm2/m2.",
+    "after": "1cm^2/m^2.",
+    "kind": "other"
+   },
+   {
+    "page": 366,
+    "region_id": 7357,
+    "before": "2cm2).",
+    "after": "2cm^2).",
+    "kind": "other"
+   },
+   {
+    "page": 367,
+    "region_id": 7385,
+    "before": "2nd",
+    "after": "2^nd",
+    "kind": "footnote_mark"
+   },
+   {
+    "page": 376,
+    "region_id": 7604,
+    "before": "11th",
+    "after": "11^th",
+    "kind": "footnote_mark"
+   },
+   {
+    "page": 376,
+    "region_id": 7606,
+    "before": "4th",
+    "after": "4^th",
+    "kind": "footnote_mark"
+   },
+   {
+    "page": 389,
+    "region_id": 7871,
+    "before": "<1.5cm2",
+    "after": "<1.5cm^2",
+    "kind": "other"
+   },
+   {
+    "page": 441,
+    "region_id": 8789,
+    "before": "3rd",
+    "after": "3^rd",
+    "kind": "footnote_mark"
+   },
+   {
+    "page": 444,
+    "region_id": 8825,
+    "before": "13th",
+    "after": "13^th",
+    "kind": "footnote_mark"
+   },
+   {
+    "page": 444,
+    "region_id": 8825,
+    "before": "28th",
+    "after": "28^th",
+    "kind": "footnote_mark"
+   },
+   {
+    "page": 452,
+    "region_id": 9014,
+    "before": "27mm/m2",
+    "after": "27mm/m^2",
+    "kind": "other"
+   },
+   {
+    "page": 454,
+    "region_id": 9051,
+    "before": "(27.5mm/m2).",
+    "after": "(27.5mm/m^2).",
+    "kind": "other"
+   },
+   {
+    "page": 454,
+    "region_id": 9075,
+    "before": "2nd",
+    "after": "2^nd",
+    "kind": "footnote_mark"
+   },
+   {
+    "page": 459,
+    "region_id": 9146,
+    "before": "1st",
+    "after": "1^st",
+    "kind": "footnote_mark"
+   },
+   {
+    "page": 465,
+    "region_id": 9264,
+    "before": "2nd",
+    "after": "2^nd",
+    "kind": "footnote_mark"
+   },
+   {
+    "page": 465,
+    "region_id": 9264,
+    "before": "3rd",
+    "after": "3^rd",
+    "kind": "footnote_mark"
+   },
+   {
+    "page": 472,
+    "region_id": 9324,
+    "before": "vasopressin,7",
+    "after": "vasopressin,^7",
+    "kind": "other"
+   },
+   {
+    "page": 472,
+    "region_id": 9329,
+    "before": "severe†",
+    "after": "severe^†",
+    "kind": "footnote_mark"
+   },
+   {
+    "page": 473,
+    "region_id": 9350,
+    "before": "aspirin∗",
+    "after": "aspirin^∗",
+    "kind": "other"
+   }
+  ]
+ },
+ "missing_words": {
+  "total": 5,
+  "detail": [
+   {
+    "page": 409,
+    "word": "1.",
+    "word_bbox": [
+     54.12,
+     325.09,
+     63.12,
+     338.37
+    ],
+    "region_id": 8230
+   },
+   {
+    "page": 409,
+    "word": "2.",
+    "word_bbox": [
+     54.12,
+     352.69,
+     63.12,
+     365.97
+    ],
+    "region_id": 8232
+   },
+   {
+    "page": 409,
+    "word": "3.",
+    "word_bbox": [
+     54.12,
+     366.49,
+     63.12,
+     379.77
+    ],
+    "region_id": 8234
+   },
+   {
+    "page": 409,
+    "word": "4.",
+    "word_bbox": [
+     54.12,
+     468.27,
+     63.12,
+     481.55
+    ],
+    "region_id": 8241
+   },
+   {
+    "page": 409,
+    "word": "5.",
+    "word_bbox": [
+     54.12,
+     526.05,
+     63.12,
+     539.33
+    ],
+    "region_id": 8246
+   }
+  ]
+ },
+ "order_check": {
+  "pages": [
+   3,
+   16,
+   31,
+   50,
+   56,
+   57,
+   93,
+   95,
+   96,
+   110,
+   114,
+   115,
+   157,
+   158,
+   175,
+   207,
+   257,
+   277,
+   284,
+   287,
+   295,
+   296,
+   297,
+   299,
+   322,
+   325,
+   335,
+   336,
+   337,
+   340,
+   341,
+   355
+  ],
+  "auto_flagged": [
+   158,
+   299,
+   336,
+   340,
+   355
+  ]
+ },
+ "checks": {
+  "missing": 0,
+  "dup": 0,
+  "fail_pages": [],
+  "addressing_identical": true,
+  "links_valid": true,
+  "counts_v3": {
+   "caption_of": 135,
+   "parent_id": 579,
+   "continues_from": 15,
+   "docling_ref": 9336
+  },
+  "counts_map": {
+   "caption_of": 135,
+   "parent_id": 579,
+   "continues_from": 15,
+   "docling_ref": 9336
+  },
+  "only_text_and_order_changed": true,
+  "orders_consecutive": true
+ },
+ "order_changes": [
+  {
+   "page": 158,
+   "regions": 24,
+   "moved": 19
+  },
+  {
+   "page": 299,
+   "regions": 57,
+   "moved": 30
+  },
+  {
+   "page": 336,
+   "regions": 75,
+   "moved": 30
+  },
+  {
+   "page": 340,
+   "regions": 56,
+   "moved": 25
+  },
+  {
+   "page": 353,
+   "regions": 28,
+   "moved": 13
+  },
+  {
+   "page": 355,
+   "regions": 36,
+   "moved": 16
+  }
+ ]
+}

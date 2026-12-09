@@ -1,0 +1,614 @@
+page,region_id,where,how,before,after
+32,822,region,text and words,Excessive secretions o,o Excessive secretions
+32,823,region,text and words,"Unable to apply mask due to facial surgery, trauma, burns, or facial d","o Unable to apply mask due to facial surgery, trauma, burns, or facial"
+32,824,region,text and words,Agitated or uncooperative o,o Agitated or uncooperative
+39,897,region,text and words,"SpO2 < 90%, pH < 7.30, PaCO2 > 45, o","o SpO2 < 90%, pH < 7.30, PaCO2 > 45,"
+39,898,region,text and words,declining or altered mental status? o,o declining or altered mental status?
+39,902,region,text and words,SpO2 ≥ 94% if child or adult with signs of multi-organ failure o,o SpO2 ≥ 94% if child or adult with signs of multi-organ failure
+39,903,region,text and words,Avoid SpO2 > 96% to avoid ill effects of hyperoxia and to conserve O2 ,o Avoid SpO2 > 96% to avoid ill effects of hyperoxia and to conserve O
+39,914,region,text and words,Post exacerbation long term use of oxygen o,o Post exacerbation long term use of oxygen
+41,938,region,text and words,"Controlled Administration: For patients with conditions like COPD, con","o Controlled Administration: For patients with conditions like COPD, c"
+50,1077,region,text and words,Pulmonary vascular ▪,▪ Pulmonary vascular
+50,1078,region,text and words,Pulmonary embolus ▪,▪ Pulmonary embolus
+50,1079,region,text and words,Severe pulmonary hypertension ▪,▪ Severe pulmonary hypertension
+50,1080,region,text and words,Acute obstruction of pulmonic or tricuspid valve ▪,▪ Acute obstruction of pulmonic or tricuspid valve
+50,1081,region,text and words,Mechanical ▪,▪ Mechanical
+50,1082,region,text and words,"Tension pneumothorax / hemothorax (trauma, iatrogenic) ▪","▪ Tension pneumothorax / hemothorax (trauma, iatrogenic)"
+50,1083,region,text and words,"Pericardial tamponade (trauma, viral/bacterial infection, autoimmune…)","▪ Pericardial tamponade (trauma, viral/bacterial infection, autoimmune"
+50,1084,region,text and words,Constrictive pericarditis ▪,▪ Constrictive pericarditis
+51,1090,region,text and words,Distributive: is characterized by severe peripheral vasodilatation wit,▪ Distributive: is characterized by severe peripheral vasodilatation w
+51,1091,region,text and words,Cardiogenic: is due to intracardiac causes of cardiac pump failure tha,▪ Cardiogenic: is due to intracardiac causes of cardiac pump failure t
+51,1092,region,text and words,Hypovolemic: is due to reduced intravascular volume from internal or e,▪ Hypovolemic: is due to reduced intravascular volume from internal or
+51,1093,region,text and words,Obstructive: is due to extracardiac causes of cardiac pump failure and,▪ Obstructive: is due to extracardiac causes of cardiac pump failure a
+51,1101,region,text and words,"Absolute (eg, systolic blood pressure <90 mmHg; mean arterial pressure","▪ Absolute (eg, systolic blood pressure <90 mmHg; mean arterial pressu"
+51,1102,region,text and words,"Relative (eg, a drop in systolic blood pressure >40 mmHg) ▪","▪ Relative (eg, a drop in systolic blood pressure >40 mmHg)"
+51,1104,region,text and words,"Cutaneous (skin that is cold and clammy, with vasoconstriction and cya","▪ Cutaneous (skin that is cold and clammy, with vasoconstriction and c"
+51,1105,region,text and words,Renal (urine output of <0.5 ml/kg/h) ▪,▪ Renal (urine output of <0.5 ml/kg/h)
+51,1106,region,text and words,"Neurologic (altered mental state, which typically includes obtundation","▪ Neurologic (altered mental state, which typically includes obtundati"
+52,1110,region,text and words,Patients with hypovolemic shock can have general features as mentioned,▪ Patients with hypovolemic shock can have general features as mention
+52,1111,region,text and words,Patients with septic shock may present with symptoms suggestive of the,▪ Patients with septic shock may present with symptoms suggestive of t
+52,1112,region,text and words,"Patients with anaphylactic shock can have hypotension, flushing, urtic","▪ Patients with anaphylactic shock can have hypotension, flushing, urt"
+52,1113,region,text and words,Tension pneumothorax should be suspected in a patient with undifferent,▪ Tension pneumothorax should be suspected in a patient with undiffere
+52,1114,region,text and words,"In a patient with undifferentiated shock, diagnostic clues to pericard","▪ In a patient with undifferentiated shock, diagnostic clues to perica"
+52,1115,region,text and words,Cardiogenic shock should be considered as the etiology if the patient ,▪ Cardiogenic shock should be considered as the etiology if the patien
+52,1119,region,text and words,Complete blood count and differential ▪,▪ Complete blood count and differential
+52,1120,region,text and words,"A complete metabolic panel, including renal and liver function tests ▪","▪ A complete metabolic panel, including renal and liver function tests"
+52,1121,region,text and words,Serum lactate ▪,▪ Serum lactate
+52,1122,region,text and words,Blood gas analysis (arterial or venous) ▪,▪ Blood gas analysis (arterial or venous)
+52,1123,region,text and words,Coagulation studies and D-dimer level ▪,▪ Coagulation studies and D-dimer level
+52,1124,region,text and words,Cardiac enzymes (Troponin-I or -T) and natriuretic peptides (NT-proBNP,▪ Cardiac enzymes (Troponin-I or -T) and natriuretic peptides (NT-proB
+52,1126,region,text and words,EKG ▪,▪ EKG
+52,1127,region,text and words,Chest radiography ▪,▪ Chest radiography
+52,1128,region,text and words,Point-of care (POC) ultrasound (if available with trained personnel) ▪,▪ Point-of care (POC) ultrasound (if available with trained personnel)
+54,1151,region,text and words,Danger sign: ▪,▪ Danger sign:
+54,1152,region,text and words,"Respiratory: stridor, wheezing, dyspnea, increased work of breathing, ","▪ Respiratory: stridor, wheezing, dyspnea, increased work of breathing"
+54,1153,region,text and words,"Cardiovascular: Hypotension, dysrhythmias, collapse, chest pain ▪","▪ Cardiovascular: Hypotension, dysrhythmias, collapse, chest pain"
+54,1154,region,text and words,"Gastrointestinal: Nausea, Vomiting ▪","▪ Gastrointestinal: Nausea, Vomiting"
+54,1171,region,text and words,Recognition of the pattern of shock ▪,▪ Recognition of the pattern of shock
+54,1172,region,text and words,Selecting appropriate treatment (resuscitation) ▪,▪ Selecting appropriate treatment (resuscitation)
+54,1173,region,text and words,Specific therapy for the underlying problem ▪,▪ Specific therapy for the underlying problem
+54,1174,region,text and words,Monitoring clinical response. ▪,▪ Monitoring clinical response.
+55,1178,region,text and words,Restore adequate tissue perfusion ▪,▪ Restore adequate tissue perfusion
+55,1179,region,text and words,Prevent worsening or to help recover organ dysfunction (include coagul,▪ Prevent worsening or to help recover organ dysfunction (include coag
+55,1180,region,text and words,"Once identified, the cause must be corrected rapidly. ▪","▪ Once identified, the cause must be corrected rapidly."
+55,1195,region,text and words,Airway: ▪,▪ Airway:
+55,1198,region,text and words,Breathing: ▪,▪ Breathing:
+55,1199,region,text and words,All patients should receive supplemental oxygen. ▪,▪ All patients should receive supplemental oxygen.
+55,1200,region,text and words,For patients with respiratory distress or who are hemodynamically unst,▪ For patients with respiratory distress or who are hemodynamically un
+55,1203,region,text and words,IV access through large-bore peripheral venous lines. ▪,▪ IV access through large-bore peripheral venous lines.
+55,1204,region,text and words,Central venous access is the preferred route for the long-term adminis,▪ Central venous access is the preferred route for the long-term admin
+55,1205,region,text and words,Passive leg raising above the level of the heart with the patient supi,▪ Passive leg raising above the level of the heart with the patient su
+55,1206,region,text and words,Internal bleeding: surgical consultation. ▪,▪ Internal bleeding: surgical consultation.
+55,1207,region,text and words,"External hemorrhage: direct compression, wound packing and extremity t","▪ External hemorrhage: direct compression, wound packing and extremity"
+55,1210,region,text and words,20 to 40 mL/kg given rapidly (over 10 to 20 minutes) ▪,▪ 20 to 40 mL/kg given rapidly (over 10 to 20 minutes)
+56,1212,region,text and words,Hemorrhagic shock: new concept in early intervention is to stop the bl,▪ Hemorrhagic shock: new concept in early intervention is to stop the 
+57,1224,region,text and words,Maintain ABC ▪,▪ Maintain ABC
+57,1225,region,text and words,Maintain Spinal Immobilization ▪,▪ Maintain Spinal Immobilization
+57,1226,region,text and words,"Hypotension: Norepinephrine, Dopamine (Goal MAP >65mmHg) ▪","▪ Hypotension: Norepinephrine, Dopamine (Goal MAP >65mmHg)"
+57,1227,region,text and words,"Bradycardia: Atropine 0.5mg IV (Every 5mn, Total dose: 3mg) ▪","▪ Bradycardia: Atropine 0.5mg IV (Every 5mn, Total dose: 3mg)"
+57,1228,region,text and words,Methylprednisolone IV (1-2mg/kg IV within 8 hours) ▪,▪ Methylprednisolone IV (1-2mg/kg IV within 8 hours)
+58,1234,region,text and words,The goal is to remove the obstruction as quickly as possible. ▪,▪ The goal is to remove the obstruction as quickly as possible.
+58,1235,region,text and words,A cardiac tamponade requires a pericardiocentesis in which a provider ,▪ A cardiac tamponade requires a pericardiocentesis in which a provide
+58,1236,region,text and words,"In a tension pneumothorax, a provider inserts a large bore needle (i.e","▪ In a tension pneumothorax, a provider inserts a large bore needle (i"
+58,1237,region,text and words,A pulmonary embolism large enough to cause shock is treated with a thr,▪ A pulmonary embolism large enough to cause shock is treated with a t
+61,1258,region,text and words,Acute renal failure (ARF) ▪,▪ Acute renal failure (ARF)
+61,1259,region,text and words,Respiratory failure: Acute respiratory distress syndrome (ARDS) ▪,▪ Respiratory failure: Acute respiratory distress syndrome (ARDS)
+61,1260,region,text and words,Myocardial depression ▪,▪ Myocardial depression
+61,1261,region,text and words,Liver failure ▪,▪ Liver failure
+61,1262,region,text and words,Disseminated intravascular coagulation (DIC) ▪,▪ Disseminated intravascular coagulation (DIC)
+61,1263,region,text and words,Anoxic encephalopathy. ▪,▪ Anoxic encephalopathy.
+61,1271,region,text and words,"Alert any serious case without delay (SAMU, hospital, etc.)!!! (Time i","▪ Alert any serious case without delay (SAMU, hospital, etc.)!!! (Time"
+62,1273,region,text and words,Get regular vaccinations against viral infections that may cause sepsi,▪ Get regular vaccinations against viral infections that may cause sep
+62,1274,region,text and words,Avoid any contact with the responsible allergen (anaphylactic shock) ▪,▪ Avoid any contact with the responsible allergen (anaphylactic shock)
+62,1275,region,text and words,Practice good hygiene. ▪,▪ Practice good hygiene.
+62,1276,region,text and words,Care for and clean any open or gaping wounds. ▪,▪ Care for and clean any open or gaping wounds.
+62,1277,region,text and words,Follow medical advice on managing bacterial infections. ▪,▪ Follow medical advice on managing bacterial infections.
+62,1278,region,text and words,Treat fungal and parasitic infections as soon as symptoms appear. ▪,▪ Treat fungal and parasitic infections as soon as symptoms appear.
+62,1279,region,text and words,"Control diabetes, if relevant. ▪","▪ Control diabetes, if relevant."
+62,1280,region,text and words,Avoid smoking. ▪,▪ Avoid smoking.
+63,1310,region,text and words,Abdominal: o,o Abdominal:
+64,1317,region,text and words,Pelvis: o,o Pelvis:
+64,1320,region,text and words,"May lead to thoracic, intraperitoneal, or retroperitoneal bleeding o","o May lead to thoracic, intraperitoneal, or retroperitoneal bleeding"
+64,1321,region,text and words,Aneurysms: o,o Aneurysms:
+64,1325,region,text and words,Arteriovenous malformations o,o Arteriovenous malformations
+65,1349,region,text and words,HR <100 o,o HR <100
+65,1365,region,text and words,Marked narrowing of pulse pressure o,o Marked narrowing of pulse pressure
+65,1366,region,text and words,Significant change in mental status: Confusion o,o Significant change in mental status: Confusion
+65,1367,region,text and words,Delayed capillary refill o,o Delayed capillary refill
+65,1368,region,text and words,Marked decrease in urine output o,o Marked decrease in urine output
+65,1370,region,text and words,HR >140 o,o HR >140
+65,1371,region,text and words,Marked hypotension: SBP decreased o,o Marked hypotension: SBP decreased
+65,1372,region,text and words,RR >35 o,o RR >35
+66,1403,region,text and words,"PT, PTT o","o PT, PTT"
+66,1404,region,text and words,International normalized ratio (INR) o,o International normalized ratio (INR)
+66,1406,region,text and words,Base deficit/excess: o,o Base deficit/excess:
+66,1407,region,text and words,Can assist in determining class of hemorrhage o,o Can assist in determining class of hemorrhage
+67,1438,region,text and words,For unstable trauma patients when US fails to show intraperitoneal hem,o For unstable trauma patients when US fails to show intraperitoneal h
+67,1440,region,text and words,In the setting of upper or lower GI bleeding o,o In the setting of upper or lower GI bleeding
+67,1442,region,text and words,Pelvic fracture o,o Pelvic fracture
+67,1443,region,text and words,Retroperitoneal hemorrhage o,o Retroperitoneal hemorrhage
+67,1444,region,text and words,Lower GI bleeding o,o Lower GI bleeding
+68,1478,region,text and words,Restrictive fluid resuscitation with crystalloid solutions to a target,o Restrictive fluid resuscitation with crystalloid solutions to a targ
+68,1487,region,text and words,Intubation as indicated by patient's respiratory and mental status o,o Intubation as indicated by patient's respiratory and mental status
+68,1488,region,text and words,100% oxygen via face mask should be administered o,o 100% oxygen via face mask should be administered
+68,1491,region,text and words,Central venous line or venous cutdown (saphenous) may be necessary o,o Central venous line or venous cutdown (saphenous) may be necessary
+68,1492,region,text and words,Intra-osseous route may be considered o,o Intra-osseous route may be considered
+68,1493,region,text and words,"Fluid resuscitation with warmed, isotonic crystalloid fluid - total vo","o Fluid resuscitation with warmed, isotonic crystalloid fluid - total "
+69,1503,region,text and words,"Massive transfusion protocols for patients requiring >4u pRBC in 1 hr,",o Massive transfusion protocols for patients requiring >4u pRBC in 1 h
+69,1512,region,text and words,Maintain urine output at 50 ml/h o,o Maintain urine output at 50 ml/h
+69,1514,region,text and words,Rapid response to fluid indicates minimal (<20%) blood loss o,o Rapid response to fluid indicates minimal (<20%) blood loss
+69,1516,region,text and words,Minimal or no response to volume resuscitation indicates ongoing sever,o Minimal or no response to volume resuscitation indicates ongoing sev
+72,1549,region,text and words,Volume loss 25--40%: Tachycardia; marked change in consciousness; o du,o Volume loss 25--40%: Tachycardia; marked change in consciousness; du
+72,1559,region,text and words,"In the absence of timely laboratory results, a massive transfusion pro","o In the absence of timely laboratory results, a massive transfusion p"
+72,1563,region,text and words,Consider early fresh frozen plasma if hemostatic results are unavailab,o Consider early fresh frozen plasma if hemostatic results are unavail
+76,1638,region,text and words,"Intra cerebral hemorrhage, usually due to chronic hypertension, and va","- Intra cerebral hemorrhage, usually due to chronic hypertension, and "
+81,1733,region,text and words,Larger size of brain damage or hematoma o,o Larger size of brain damage or hematoma
+81,1734,region,text and words,Factors contributed to elevation of intracranial pressure (cerebral ed,o Factors contributed to elevation of intracranial pressure (cerebral 
+86,1831,region,text and words,Anti-platelet agents -,- Anti-platelet agents
+86,1833,region,text and words,Anticoagulation -,- Anticoagulation
+87,1837,region,text and words,Carotid artery endarterectomy or stent -,- Carotid artery endarterectomy or stent
+87,1846,region,text and words,1-3 months: the brain exhibits the most remarkable plasticity and pote,- 1-3 months: the brain exhibits the most remarkable plasticity and po
+87,1847,region,text and words,3-6 months: the rate of recovery slows down but can still be substanti,- 3-6 months: the rate of recovery slows down but can still be substan
+87,1849,region,text and words,1 year and beyond: While some individuals achieve near-complete recove,- 1 year and beyond: While some individuals achieve near-complete reco
+87,1853,region,text and words,"Re-bleeding (within the first 24h, particularly within 6h). -","- Re-bleeding (within the first 24h, particularly within 6h)."
+87,1854,region,text and words,"Vasospasm and delay cerebral ischemia (3-4day after rupture, peak at 7","- Vasospasm and delay cerebral ischemia (3-4day after rupture, peak at"
+87,1855,region,text and words,"Raise ICP and hydrocephalus (within 3 days of rupture, in 20% of patie","- Raise ICP and hydrocephalus (within 3 days of rupture, in 20% of pat"
+87,1857,region,text and words,"Hyponatremia (SIADH, and Salt-wasting sd.). -","- Hyponatremia (SIADH, and Salt-wasting sd.)."
+87,1858,region,text and words,Cardiac change (neurogenic stunned myocardium). -,- Cardiac change (neurogenic stunned myocardium).
+88,1863,region,text and words,Primary prevention of cardiovascular disease (pre-stroke): control the,- Primary prevention of cardiovascular disease (pre-stroke): control t
+88,1864,region,text and words,Early seek medical advice when suspect a stroke. Stroke is time-depend,- Early seek medical advice when suspect a stroke. Stroke is time-depe
+88,1865,region,text and words,"Do no harm to patient (multiple-transfers, waiting-treatment), “time i","- Do no harm to patient (multiple-transfers, waiting-treatment), “time"
+88,1866,region,text and words,Important of rehabilitation therapy immediately after stroke -,- Important of rehabilitation therapy immediately after stroke
+88,1867,region,text and words,Secondary prevention of cardiovascular diseases (post-stroke) -,- Secondary prevention of cardiovascular diseases (post-stroke)
+90,1893,region,text and words,Hypoxic encephalopathy o,o Hypoxic encephalopathy
+90,1894,region,text and words,Metabolic encephalopathy o,o Metabolic encephalopathy
+90,1895,region,text and words,Hypertensive encephalopathy o,o Hypertensive encephalopathy
+90,1900,region,text and words,Hepatic encephalopathy o,o Hepatic encephalopathy
+90,1901,region,text and words,Uremia / renal failure o,o Uremia / renal failure
+90,1923,region,text and words,Nonconvulsive status epilepticus o,o Nonconvulsive status epilepticus
+107,2197,region,text and words,Wheeze •,• Wheeze
+107,2198,region,text and words,Stridor •,• Stridor
+107,2199,region,text and words,Hypoxemia •,• Hypoxemia
+107,2202,region,text and words,Death •,• Death
+131,2546,region,text and words,Hyperthermia. Antipyretics have no role in the management of acute o m,o Hyperthermia. Antipyretics have no role in the management of acute m
+132,2552,region,text and words,Chest pain: Cocaine users with suspected acute coronary syndrome are o,o Chest pain: Cocaine users with suspected acute coronary syndrome are
+132,2554,region,text and words,Hypertension: Severe hypertension not response to sedation should be t,o Hypertension: Severe hypertension not response to sedation should be
+137,2653,region,text and words,"Phenolic Carbamates: ex. Carbaryl, pirimicarb, Propoxur, Bendiocarb o","o Phenolic Carbamates: ex. Carbaryl, pirimicarb, Propoxur, Bendiocarb"
+137,2654,region,text and words,Oxime Carbamates: Examples of this subgroup include aldicarb and metho,o Oxime Carbamates: Examples of this subgroup include aldicarb and met
+138,2675,region,text and words,Substance(s) involved or suspected (including specific product name wh,o Substance(s) involved or suspected (including specific product name 
+138,2679,region,text and words,"SLUDGE: Salivation, Lacrimation, Urination, Diarrhea, Gastrointestinal","o SLUDGE: Salivation, Lacrimation, Urination, Diarrhea, Gastrointestin"
+138,2689,region,text and words,Plasma (pseudo)cholinesterase level not as reliable but more timely: o,o Plasma (pseudo)cholinesterase level not as reliable but more timely:
+138,2699,region,text and words,ABG when respiratory symptoms are present o,o ABG when respiratory symptoms are present
+138,2702,region,text and words,Pneumonitis from hydrocarbon aspiration o,o Pneumonitis from hydrocarbon aspiration
+139,2718,region,text and words,Asthma o,o Asthma
+139,2719,region,text and words,"Venomous arthropod bite (black widow, scorpion) o","o Venomous arthropod bite (black widow, scorpion)"
+139,2720,region,text and words,Progressive peripheral neuropathy (Guillain–Barré syndrome) o,o Progressive peripheral neuropathy (Guillain–Barré syndrome)
+139,2729,region,text and words,"Ketoacidosis, sepsis, meningitis, encephalitis o","o Ketoacidosis, sepsis, meningitis, encephalitis"
+139,2735,region,text and words,Postictal state o,o Postictal state
+140,2754,region,text and words,"Decontaminate, airway, breathing, circulation (DABC) o","o Decontaminate, airway, breathing, circulation (DABC)"
+140,2755,region,text and words,Remove all clothes (in spillover accident) and store as toxic waste (d,o Remove all clothes (in spillover accident) and store as toxic waste 
+140,2767,region,text and words,"For unstable airway, intubate, and ventilate (caution: succinylcholine","o For unstable airway, intubate, and ventilate (caution: succinylcholi"
+140,2778,region,text and words,No clinical response: Double dose q5min until muscarinic findings subs,o No clinical response: Double dose q5min until muscarinic findings su
+141,2784,region,text and words,Dilated pupils or tachycardia are not contraindications to atropine o,o Dilated pupils or tachycardia are not contraindications to atropine
+141,2789,region,text and words,Some propose continuous infusion (500 mg/hr) for serum concentration o,o Some propose continuous infusion (500 mg/hr) for serum concentration
+141,2801,region,text and words,Frequent oropharyngeal suction o,o Frequent oropharyngeal suction
+141,2802,region,text and words,"Treat bronchospasm with atropine, not bronchodilators o","o Treat bronchospasm with atropine, not bronchodilators"
+141,2803,region,text and words,Tachycardia may result from hypoxia (pulmonary secretions and o bronch,o Tachycardia may result from hypoxia (pulmonary secretions and bronch
+141,2805,region,text and words,Intubate and ventilate if necessary o,o Intubate and ventilate if necessary
+141,2806,region,text and words,Avoid succinylcholine; may have prolonged duration as it is metabolize,o Avoid succinylcholine; may have prolonged duration as it is metaboli
+143,2835,region,text and words,Intermediate syndrome o,o Intermediate syndrome
+146,2888,region,text and words,central nervous system o,o central nervous system
+146,2889,region,text and words,basal ganglia and subcortical white matter in untreated patients. o,o basal ganglia and subcortical white matter in untreated patients.
+146,2890,region,text and words,retinal and optic nerves. o,o retinal and optic nerves.
+146,2898,region,text and words,Early stage of methanol intoxication usually presents with similar sym,o Early stage of methanol intoxication usually presents with similar s
+146,2907,region,text and words,Measure arterial pH in all patients. o,o Measure arterial pH in all patients.
+147,2911,region,text and words,Low total carbon dioxide measurements may suggest metabolic acidosis. ,o Low total carbon dioxide measurements may suggest metabolic acidosis
+147,2931,region,text and words,The third or “renal” stage is often delayed 24 to 72 hours after inges,o The third or “renal” stage is often delayed 24 to 72 hours after ing
+148,2967,region,text and words,Initiate before serum methanol level returns if intentional ingestion ,o Initiate before serum methanol level returns if intentional ingestio
+149,3005,region,text and words,Continue until methanol level is <20 mg/dL o,o Continue until methanol level is <20 mg/dL
+149,3011,region,text and words,Advantages: o,o Advantages:
+150,3028,region,text and words,Folic acid: 50 mg (or 1–2 mg/kg) IV q4h for 24 hr o,o Folic acid: 50 mg (or 1–2 mg/kg) IV q4h for 24 hr
+150,3029,region,text and words,Supplemental folate important in malnourished individuals (alcoholics),o Supplemental folate important in malnourished individuals (alcoholic
+150,3033,region,text and words,The goal of the sodium bicarbonate drip is to maintain a normal serum ,o The goal of the sodium bicarbonate drip is to maintain a normal seru
+150,3034,region,text and words,Full compensation (mmol) = 0.3 x body weigh x Base deficit o,o Full compensation (mmol) = 0.3 x body weigh x Base deficit
+150,3037,region,text and words,Removes formaldehyde and formic acid o,o Removes formaldehyde and formic acid
+150,3038,region,text and words,Indications: o,o Indications:
+150,3047,region,text and words,IV fluids o,o IV fluids
+153,3077,region,text and words,brain hemorrhage o,o brain hemorrhage
+154,3100,region,text and words,Arrhythmogenic right ventricular dysplasia. o,o Arrhythmogenic right ventricular dysplasia.
+154,3101,region,text and words,Arrhythmia-conduction disorder o,o Arrhythmia-conduction disorder
+154,3102,region,text and words,Idiopathic ventricular fibrillation (VF) -,- Idiopathic ventricular fibrillation (VF)
+154,3103,region,text and words,Brugada syndrome -,- Brugada syndrome
+154,3104,region,text and words,Paroxysmal auriculoventricular (AV) block (elderly +) -,- Paroxysmal auriculoventricular (AV) block (elderly +)
+154,3105,region,text and words,Congenital or drug-induced long QT syndromes -,- Congenital or drug-induced long QT syndromes
+154,3106,region,text and words,Congenital short QT syndromes. -,- Congenital short QT syndromes.
+154,3107,region,text and words,Wolff-Parkinson-White syndrome -,- Wolff-Parkinson-White syndrome
+154,3110,region,text and words,Tamponade. o,o Tamponade.
+154,3111,region,text and words,Aortic dissection o,o Aortic dissection
+154,3112,region,text and words,Massive pulmonary embolism o,o Massive pulmonary embolism
+154,3119,region,text and words,Diabetes o,o Diabetes
+154,3120,region,text and words,Familial histories of coronary artery disease o,o Familial histories of coronary artery disease
+155,3132,region,text and words,Coma ●,● Coma
+155,3133,region,text and words,Syncope ●,● Syncope
+155,3134,region,text and words,Seizure ●,● Seizure
+155,3135,region,text and words,opiate overdose ●,● opiate overdose
+156,3140,region,text and words,To maintain breathing by external ventilation (B). o,o To maintain breathing by external ventilation (B).
+156,3141,region,text and words,To maintain blood circulation by external cardiac massage (C). o,o To maintain blood circulation by external cardiac massage (C).
+156,3144,region,text and words,"Sweating, o","o Sweating,"
+156,3145,region,text and words,"Shortness of breath, o","o Shortness of breath,"
+156,3146,region,text and words,Palpitation or Dizziness o,o Palpitation or Dizziness
+156,3149,region,text and words,Higher lactate and presence of PEA or asystole. o,o Higher lactate and presence of PEA or asystole.
+156,3150,region,text and words,Being aged 45-60 years old. o,o Being aged 45-60 years old.
+158,3177,region,text and words,Esophageal-tracheal tube (F) -,- Esophageal-tracheal tube (F)
+160,3193,region,text and words,Shockable rhythms: Ventricular fibrillation (VF) and Pulseless Ventric,- Shockable rhythms: Ventricular fibrillation (VF) and Pulseless Ventr
+161,3225,region,text and words,Automated external defibrillation (AED) ❖,❖ Automated external defibrillation (AED)
+167,3265,region,text and words,Resume chest compressions. Switch quickly between compressions and res,- Resume chest compressions. Switch quickly between compressions and r
+167,3266,region,text and words,Attach the AED when it becomes available. Use pediatric pads for infan,- Attach the AED when it becomes available. Use pediatric pads for inf
+168,3279,region,text and words,To accommodate the increase in blood and plasma volume that develops d,- To accommodate the increase in blood and plasma volume that develops
+168,3287,region,text and words,A gum elastic bougie -,- A gum elastic bougie
+168,3288,region,text and words,"A short laryngoscope handle, and a stylet readily available. -","- A short laryngoscope handle, and a stylet readily available."
+168,3289,region,text and words,Pre-oxygenation (>95%) -,- Pre-oxygenation (>95%)
+168,3290,region,text and words,Pace the patient to supine position manually displace the uterus to th,- Pace the patient to supine position manually displace the uterus to 
+170,3303,region,text and words,Early and effective bystander-initiated CPR. The American Heart Associ,- Early and effective bystander-initiated CPR. The American Heart Asso
+170,3304,region,text and words,Witnessed arrest. -,- Witnessed arrest.
+170,3305,region,text and words,In-hospital location (particularly a monitored unit) -,- In-hospital location (particularly a monitored unit)
+170,3306,region,text and words,Initial rhythm of ventricular fibrillation (VF) or ventricular tachyca,- Initial rhythm of ventricular fibrillation (VF) or ventricular tachy
+170,3307,region,text and words,Early defibrillation of VF or VT -,- Early defibrillation of VF or VT
+170,3308,region,text and words,"Post resuscitative care, including circulatory support and access to c","- Post resuscitative care, including circulatory support and access to"
+170,3311,region,text and words,Neurologic dysfunction -,- Neurologic dysfunction
+170,3312,region,text and words,Brain injury -,- Brain injury
+170,3313,region,text and words,Disorder of consciousness -,- Disorder of consciousness
+170,3314,region,text and words,Neurocognitive deficits -,- Neurocognitive deficits
+170,3315,region,text and words,Changes in quality of life -,- Changes in quality of life
+171,3319,region,text and words,Stop smoking and limit alcohol. -,- Stop smoking and limit alcohol.
+171,3320,region,text and words,"Choose good nutrition: Vitamin, mineral, fiber, low calories. -","- Choose good nutrition: Vitamin, mineral, fiber, low calories."
+171,3321,region,text and words,Control LDL cholesterol level (<70 mg/dL) and Triglyceride level at th,- Control LDL cholesterol level (<70 mg/dL) and Triglyceride level at 
+171,3322,region,text and words,Control your blood pressure regularly. -,- Control your blood pressure regularly.
+171,3323,region,text and words,Manage diabetes. -,- Manage diabetes.
+171,3324,region,text and words,Exercise regularly and weight control -,- Exercise regularly and weight control
+171,3325,region,text and words,Get enough sleep and reduce stress. -,- Get enough sleep and reduce stress.
+172,3352,region,text and words,Increase endogenous or exogenous glucose o,o Increase endogenous or exogenous glucose
+172,3353,region,text and words,Decrease patient's ability to replace fluid loss o,o Decrease patient's ability to replace fluid loss
+172,3356,region,text and words,Inadequate therapy/medication omission o,o Inadequate therapy/medication omission
+172,3357,region,text and words,Sepsis o,o Sepsis
+172,3370,region,text and words,CVA o,o CVA
+172,3371,region,text and words,Renal failure o,o Renal failure
+173,3373,region,text and words,Heat stroke o,o Heat stroke
+173,3376,region,text and words,Intestinal obstruction o,o Intestinal obstruction
+173,3377,region,text and words,Endocrine disorders o,o Endocrine disorders
+173,3391,region,text and words,Progression of signs and symptoms typically occur over days to weeks o,o Progression of signs and symptoms typically occur over days to weeks
+173,3399,region,text and words,Tachycardia o,o Tachycardia
+173,3400,region,text and words,Sunken eyes o,o Sunken eyes
+173,3401,region,text and words,Hypotension o,o Hypotension
+174,3403,region,text and words,Orthostasis o,o Orthostasis
+174,3413,region,text and words,"Serum glucose ≥600 mg/dL (usually >1,000 mg/dL) o","o Serum glucose ≥600 mg/dL (usually >1,000 mg/dL)"
+174,3420,region,text and words,Broad testing indicated to evaluate hyperosmolar syndrome and identify,o Broad testing indicated to evaluate hyperosmolar syndrome and identi
+174,3427,region,text and words,Venous blood gas (VBG) or arterial blood gas (ABG o,o Venous blood gas (VBG) or arterial blood gas (ABG
+174,3428,region,text and words,"Serum ketones, β-hydroxybutyrate, and lactate level if pH <7.3 or o si","o Serum ketones, β-hydroxybutyrate, and lactate level if pH <7.3 or si"
+174,3430,region,text and words,"CBC, blood culture o","o CBC, blood culture"
+174,3431,region,text and words,Lipase: 3× upper limit of normal is diagnostic for pancreatitis o,o Lipase: 3× upper limit of normal is diagnostic for pancreatitis
+174,3432,region,text and words,"Urinalysis: Check for ketones/glucose, UTI o","o Urinalysis: Check for ketones/glucose, UTI"
+174,3433,region,text and words,"Magnesium, calcium, phosphate o","o Magnesium, calcium, phosphate"
+176,3476,region,text and words,Fluid loss avg 20–25% body weight or 100–200 mL/kg o,o Fluid loss avg 20–25% body weight or 100–200 mL/kg
+176,3477,region,text and words,Calculate total body water (TBW) deficit using corrected serum sodium:,o Calculate total body water (TBW) deficit using corrected serum sodiu
+176,3480,region,text and words,Replace 50% of the fluid deficit over the next 12 hr o,o Replace 50% of the fluid deficit over the next 12 hr
+176,3481,region,text and words,"After initial resuscitation use NSS if serum sodium is low, 1/2 NS if ","o After initial resuscitation use NSS if serum sodium is low, 1/2 NS i"
+176,3484,region,text and words,Anticipate hypokalemia: o,o Anticipate hypokalemia:
+176,3491,region,text and words,Follow repeat serum K^+ levels q1–2h and adjust treatment accordingly ,o Follow repeat serum K^+ levels q1–2h and adjust treatment accordingl
+176,3493,region,text and words,No role in the early resuscitation o,o No role in the early resuscitation
+177,3495,region,text and words,Earlier use of insulin may cause rapid correction of hyperglycemia wit,o Earlier use of insulin may cause rapid correction of hyperglycemia w
+177,3496,region,text and words,Some patients will not require insulin o,o Some patients will not require insulin
+177,3497,region,text and words,"Use insulin as sole therapy in patients with fluid overload (i.e., acu","o Use insulin as sole therapy in patients with fluid overload (i.e., a"
+177,3498,region,text and words,Begin only after achieving hemodynamic stability and evaluating for o ,o Begin only after achieving hemodynamic stability and evaluating for 
+177,3500,region,text and words,SC/IM insulin not recommended due to erratic absorption o,o SC/IM insulin not recommended due to erratic absorption
+177,3501,region,text and words,Titrate drip to optimally decrease serum glucose by 50–90 mg/dL/hr. Mo,o Titrate drip to optimally decrease serum glucose by 50–90 mg/dL/hr. 
+177,3503,region,text and words,Adjust insulin drip to maintain serum glucose between 150–200 mg/dL o,o Adjust insulin drip to maintain serum glucose between 150–200 mg/dL
+177,3504,region,text and words,Insulin: Begin with 0.05–0.1 U/kg/hr; modify after assessing clinical ,o Insulin: Begin with 0.05–0.1 U/kg/hr; modify after assessing clinica
+177,3506,region,text and words,Routine replacement not recommended o,o Routine replacement not recommended
+177,3519,region,text and words,"Remain vigilant to detect thrombotic complications (e.g., MI, pulmonar","o Remain vigilant to detect thrombotic complications (e.g., MI, pulmon"
+181,3599,region,text and words,Assess and stabilize the airway before moving to the next step in the ,o Assess and stabilize the airway before moving to the next step in th
+182,3605,region,text and words,Assess and stabilize breathing before moving to the next step in the p,o Assess and stabilize breathing before moving to the next step in the
+182,3607,region,text and words,Indicators of ineffective breathing: Asymmetric or minimal chest movem,o Indicators of ineffective breathing: Asymmetric or minimal chest mov
+182,3608,region,text and words,"Tension pneumothorax: Suggested by unilateral decreased breath sounds,",o Tension pneumothorax: Suggested by unilateral decreased breath sound
+182,3613,region,text and words,Assess and stabilize disability before moving to the next step in the ,o Assess and stabilize disability before moving to the next step in th
+182,3615,region,text and words,Glasgow Coma Scale is commonly used; score of ≤8 indicates severe head,o Glasgow Coma Scale is commonly used; score of ≤8 indicates severe he
+183,3656,region,text and words,"Plain films identify most fractures (aside from scaphoid, hip, tibial ","o Plain films identify most fractures (aside from scaphoid, hip, tibia"
+183,3657,region,text and words,Suspected vascular injury: Duplex US or CT angiography. o,o Suspected vascular injury: Duplex US or CT angiography.
+184,3673,region,text and words,Airway (with cervical spine precautions): o,o Airway (with cervical spine precautions):
+184,3678,region,text and words,Breathing: o,o Breathing:
+184,3685,region,text and words,Circulation: o,o Circulation:
+198,3882,region,text and words,"Dyspnea, respiratory distress o","o Dyspnea, respiratory distress"
+198,3883,region,text and words,Cough with or without hemoptysis o,o Cough with or without hemoptysis
+198,3890,region,text and words,"Bruising, abrasion, subcutaneous emphysema o","o Bruising, abrasion, subcutaneous emphysema"
+198,3891,region,text and words,Asymmetric chest movement o,o Asymmetric chest movement
+198,3893,region,text and words,"Tachycardia, decreased blood pressure, narrow pulse pressure o","o Tachycardia, decreased blood pressure, narrow pulse pressure"
+198,3904,region,text and words,Chest wall bruising and swelling o,o Chest wall bruising and swelling
+199,3909,region,text and words,Cyanosis and dyspnea o,o Cyanosis and dyspnea
+199,3911,region,text and words,"Chest Radiography: evaluate for pneumothorax, tension pneumothorax, o ","o Chest Radiography: evaluate for pneumothorax, tension pneumothorax, "
+199,3912,region,text and words,Focused assessment sonography in trauma (FAST) examination: o evaluate,o Focused assessment sonography in trauma (FAST) examination: evaluate
+199,3930,region,text and words,Open pneumothorax (sucking chest wound) o,o Open pneumothorax (sucking chest wound)
+199,3931,region,text and words,Massive hemothorax o,o Massive hemothorax
+199,3932,region,text and words,Flail chest o,o Flail chest
+199,3933,region,text and words,Cardiac tamponade o,o Cardiac tamponade
+199,3940,region,text and words,Tracheobronchial injuries o,o Tracheobronchial injuries
+200,3947,region,text and words,D  (Disability): What is their GCS scale? Are they moving all extremit,o D  (Disability): What is their GCS scale? Are they moving all extrem
+200,3948,region,text and words,E  (Exposure/Environmental Control): Completely expose the patient. Is,o E  (Exposure/Environmental Control): Completely expose the patient. 
+200,3955,region,text and words,Pleural tapping: removal of pleural fluid o,o Pleural tapping: removal of pleural fluid
+200,3956,region,text and words,Chest tube insertion: to drain excess fluid o,o Chest tube insertion: to drain excess fluid
+200,3958,region,text and words,Maintaining of tissue perfusion o,o Maintaining of tissue perfusion
+200,3962,region,text and words,Stabilize the flail portion of the chest with hands o,o Stabilize the flail portion of the chest with hands
+200,3963,region,text and words,Apply a pressure dressing and turn the patient on the injured side o,o Apply a pressure dressing and turn the patient on the injured side
+200,3964,region,text and words,Analgesia o,o Analgesia
+201,3970,region,text and words,Thoracic epidural analgesia o,o Thoracic epidural analgesia
+204,4029,region,text and words,Sucking wound and open pneumothorax o,o Sucking wound and open pneumothorax
+205,4041,region,text and words,"Hypovolemia, shock o","o Hypovolemia, shock"
+207,4075,region,text and words,Metabolic disorders: •,• Metabolic disorders:
+207,4076,region,text and words,Infectious causes: •,• Infectious causes:
+207,4077,region,text and words,Referred pain: •,• Referred pain:
+207,4078,region,text and words,Immunological disorder: •,• Immunological disorder:
+208,4101,region,text and words,General examination •,• General examination
+208,4102,region,text and words,Inspection of the abdomen •,• Inspection of the abdomen
+208,4103,region,text and words,Palpation of the abdomen •,• Palpation of the abdomen
+208,4104,region,text and words,Palpation of the genitals •,• Palpation of the genitals
+208,4105,region,text and words,Auscultation of the abdomen •,• Auscultation of the abdomen
+208,4106,region,text and words,Touch per rectum •,• Touch per rectum
+209,4110,region,text and words,Severe Abdominal Pain • Nausea and Vomiting • Fever: •,• Severe Abdominal Pain • Nausea and Vomiting • Fever:
+209,4111,region,text and words,Abdominal Distension: typically associated with bowel obstruction or •,• Abdominal Distension: typically associated with bowel obstruction or
+209,4112,region,text and words,Guarding and Rebound Tenderness: •,• Guarding and Rebound Tenderness:
+209,4113,region,text and words,Altered Bowel Habits: diarrhea or constipation can occur depending on ,• Altered Bowel Habits: diarrhea or constipation can occur depending o
+209,4114,region,text and words,"Shock Symptoms (Tachycardia, Hypotension): hypovolemic shock or septic","• Shock Symptoms (Tachycardia, Hypotension): hypovolemic shock or sept"
+209,4120,region,text and words,Complete Blood count (CBC): Infection: Elevated white blood cell with ,• Complete Blood count (CBC): Infection: Elevated white blood cell wit
+209,4121,region,text and words,Biochemistry: Elevated CRP (Infection) •,• Biochemistry: Elevated CRP (Infection)
+209,4122,region,text and words,"chest x-ray to determine the presence of diseases involving heart, lun","• chest x-ray to determine the presence of diseases involving heart, l"
+209,4123,region,text and words,electrocardiogram is helpful to exclude referred pain from cardiac dis,• electrocardiogram is helpful to exclude referred pain from cardiac d
+209,4124,region,text and words,"plain abdominal radiographs to evaluate bowel displacement, intestinal","• plain abdominal radiographs to evaluate bowel displacement, intestin"
+209,4125,region,text and words,"Abdominal ultrasonography to visualize biliary ducts, gallbladder, liv","• Abdominal ultrasonography to visualize biliary ducts, gallbladder, l"
+209,4126,region,text and words,"CT to identify masses, abscesses, evidence of inflammation (bowel wall","• CT to identify masses, abscesses, evidence of inflammation (bowel wa"
+209,4127,region,text and words,"Others: upper GI endoscopy, sigmoidoscopy, or colonoscopy; cholangiogr","• Others: upper GI endoscopy, sigmoidoscopy, or colonoscopy; cholangio"
+215,4244,region,text and words,Leukocytosis (reverse pseudohyperkalemia) o,o Leukocytosis (reverse pseudohyperkalemia)
+215,4245,region,text and words,Hereditary spherocytosis o,o Hereditary spherocytosis
+215,4246,region,text and words,Infectious mononucleosis o,o Infectious mononucleosis
+215,4247,region,text and words,Traumatic venipuncture or fist clenching during phlebotomy (spurious r,o Traumatic venipuncture or fist clenching during phlebotomy (spurious
+216,4260,region,text and words,Exercise with heavy sweating o,o Exercise with heavy sweating
+216,4262,region,text and words,Renal insufficiency/failure o,o Renal insufficiency/failure
+216,4269,region,text and words,Congestive heart failure (CHF) o,o Congestive heart failure (CHF)
+216,4270,region,text and words,Sickle cell disease o,o Sickle cell disease
+216,4271,region,text and words,Amyloidosis o,o Amyloidosis
+218,4346,region,text and words,"Can also use calcium chloride (3 times as concentrated; however, centr","o Can also use calcium chloride (3 times as concentrated; however, cen"
+218,4350,region,text and words,Dextrose 50% 1 bottle 50mL (if plasma glucose <250 mg/dL) and insulin ,o Dextrose 50% 1 bottle 50mL (if plasma glucose <250 mg/dL) and insuli
+225,4441,region,text and words,Hyperaldosteronism: Excess production of aldosterone (primary or o sec,o Hyperaldosteronism: Excess production of aldosterone (primary or sec
+225,4442,region,text and words,Renal Tubular Disorders: Conditions like renal tubular acidosis (RTA) ,o Renal Tubular Disorders: Conditions like renal tubular acidosis (RTA
+225,4443,region,text and words,"Post-obstructive Diuresis: After relief of urinary obstruction, there ","o Post-obstructive Diuresis: After relief of urinary obstruction, ther"
+225,4445,region,text and words,"Vomiting: Loss of gastric acid leads to a depletion of potassium, espe","o Vomiting: Loss of gastric acid leads to a depletion of potassium, es"
+226,4465,region,text and words,"Examine for dehydration (dry mucous membranes, hypotension), which o m","o Examine for dehydration (dry mucous membranes, hypotension), which m"
+226,4469,region,text and words,Mild hypokalemia: 3.0 – 3.5 mEq/L. o,o Mild hypokalemia: 3.0 – 3.5 mEq/L.
+226,4486,region,text and words,These are measured when hyperaldosteronism is suspected. o,o These are measured when hyperaldosteronism is suspected.
+226,4488,region,text and words,"Secondary hyperaldosteronism (e.g., heart failure, cirrhosis) shows hi","o Secondary hyperaldosteronism (e.g., heart failure, cirrhosis) shows "
+228,4547,region,text and words,Central line preferred o,o Central line preferred
+233,4624,region,text and words,"Burns or excessive sweating (e.g., fever, infants under radiant heater","o Burns or excessive sweating (e.g., fever, infants under radiant heat"
+233,4627,region,text and words,"Central Diabetes insipidus (DI) (due to head trauma, stroke, meningiti","o Central Diabetes insipidus (DI) (due to head trauma, stroke, meningi"
+233,4628,region,text and words,"Osmotic diuresis: glucose, urea, and mannitol o","o Osmotic diuresis: glucose, urea, and mannitol"
+233,4629,region,text and words,Post-acute tubular necrosis (ATN) diuresis o,o Post-acute tubular necrosis (ATN) diuresis
+233,4631,region,text and words,"Osmotic diarrhea: lactulose, malabsorption, and some types of infectio","o Osmotic diarrhea: lactulose, malabsorption, and some types of infect"
+233,4632,region,text and words,Enterocutaneous fistula. o,o Enterocutaneous fistula.
+233,4633,region,text and words,"Vomiting, NG suction o","o Vomiting, NG suction"
+233,4636,region,text and words,IV infusion of hypertonic NaCl or NaHCO3 during treatment of brain inj,o IV infusion of hypertonic NaCl or NaHCO3 during treatment of brain i
+233,4637,region,text and words,Sea water ingestion o,o Sea water ingestion
+233,4638,region,text and words,Excessive use of NaHCO3 antacid o,o Excessive use of NaHCO3 antacid
+233,4648,region,text and words,"Mild: thirst, anorexia o","o Mild: thirst, anorexia"
+233,4649,region,text and words,"Moderate: altered mental status, myalgia, muscle weakness, twitching, ","o Moderate: altered mental status, myalgia, muscle weakness, twitching"
+234,4668,region,text and words,Water Deprivation Test: in central DI: an increase in urine osmolality,o Water Deprivation Test: in central DI: an increase in urine osmolali
+235,4696,region,text and words,D5W infusion at 3 to 6 mL/kg/hr to lower the serum Na by 1 to 2 mEq/L/,o D5W infusion at 3 to 6 mL/kg/hr to lower the serum Na by 1 to 2 mEq/
+235,4697,region,text and words,Check serum Na every 1 to 2 hours to confirm correction at desired rat,o Check serum Na every 1 to 2 hours to confirm correction at desired r
+235,4707,region,text and words,Water Deficit (L)= Total Body Water × (Natremia (Lab) − 140)/140 o,o Water Deficit (L)= Total Body Water × (Natremia (Lab) − 140)/140
+236,4724,region,text and words,May consider sulfonylureas/thiazide diuretics for chronic but not acut,o May consider sulfonylureas/thiazide diuretics for chronic but not ac
+236,4726,region,text and words,Treat with diuretics and Non-Steroid Anti-Inflammatory drugs. o,o Treat with diuretics and Non-Steroid Anti-Inflammatory drugs.
+236,4727,region,text and words,Lithium-induced nephrogenic DI: hydrochlorothiazide 25 mg PO BID or o ,o Lithium-induced nephrogenic DI: hydrochlorothiazide 25 mg PO BID or 
+241,4796,region,text and words,"Hypovolemic Hyponatremia related to fluid losses (diarrhea, vomiting, ","• Hypovolemic Hyponatremia related to fluid losses (diarrhea, vomiting"
+244,4905,region,text and words,"For mild to moderate hyponatremia, use isotonic saline solution (0.9%)","o For mild to moderate hyponatremia, use isotonic saline solution (0.9"
+244,4906,region,text and words,In patients with severe hyponatremia (euvolemic and hypervolemic state,o In patients with severe hyponatremia (euvolemic and hypervolemic sta
+244,4907,region,text and words,"Patients with hypervolemic hyponatremia caused by cirrhosis, heart fai","o Patients with hypervolemic hyponatremia caused by cirrhosis, heart f"
+244,4908,region,text and words,Treat underlying etiology. o,o Treat underlying etiology.
+244,4909,region,text and words,Chronic hyponatremia resulting from SIADH: demeclocycline (inhibits o ,o Chronic hyponatremia resulting from SIADH: demeclocycline (inhibits 
+253,5057,region,text and words,Central venous oxyhemoglobin saturation (ScvO2) ≥ 70% o,o Central venous oxyhemoglobin saturation (ScvO2) ≥ 70%
+253,5059,region,text and words,MAP ≥ 65 mm Hg o,o MAP ≥ 65 mm Hg
+254,5090,region,text and words,"An Antipseudomonal carbapenem (e.g., imipenem, meropenem), or o","o An Antipseudomonal carbapenem (e.g., imipenem, meropenem), or"
+254,5092,region,text and words,"An Antipseudomonal Fluoroquinolone (e.g., ciprofloxacin), or o","o An Antipseudomonal Fluoroquinolone (e.g., ciprofloxacin), or"
+254,5093,region,text and words,"Monobactam (e.g., aztreonam) o","o Monobactam (e.g., aztreonam)"
+254,5099,region,text and words,"Increased risk with diabetes, COPD, alcoholism, chronic renal disease,","o Increased risk with diabetes, COPD, alcoholism, chronic renal diseas"
+254,5103,region,text and words,Meropenem 25 mg/kg (1 g max) q8h o,o Meropenem 25 mg/kg (1 g max) q8h
+254,5114,region,text and words,hydrocortisone 200 mg/day IV in 4 divided doses or o,o hydrocortisone 200 mg/day IV in 4 divided doses or
+276,5587,region,text and words,suicide attempts o,o suicide attempts
+276,5588,region,text and words,amputations o,o amputations
+276,5589,region,text and words,bone fractures that result in further injury to internal organs and bl,o bone fractures that result in further injury to internal organs and 
+276,5590,region,text and words,shearing of existing injury from sudden rotation and violent extension,o shearing of existing injury from sudden rotation and violent extensi
+278,5610,region,text and words,hypoperfusion due to massive hemorrhage leads to expression of thrombo,o hypoperfusion due to massive hemorrhage leads to expression of throm
+278,5620,region,text and words,defined as core body temperature < 35 degrees C o,o defined as core body temperature < 35 degrees C
+279,5622,region,text and words,may occur in patients having trauma or elective surgery as a result of,o may occur in patients having trauma or elective surgery as a result 
+279,5631,region,text and words,comorbidities o,o comorbidities
+279,5632,region,text and words,inflammation o,o inflammation
+279,5633,region,text and words,genetic background o,o genetic background
+280,5659,region,text and words,definition of laboratory testing parameters used to predict need for m,o definition of laboratory testing parameters used to predict need for
+280,5660,region,text and words,patient identification protocol to avoid ABO incompatible transfusion ,o patient identification protocol to avoid ABO incompatible transfusio
+280,5661,region,text and words,"other patient care needs (for example, blood warmers) o","o other patient care needs (for example, blood warmers)"
+280,5664,region,text and words,"once laboratory data are available, use goal-directed resuscitation o","o once laboratory data are available, use goal-directed resuscitation"
+280,5665,region,text and words,transfusion may be discontinued or downgraded to goal-oriented transfu,o transfusion may be discontinued or downgraded to goal-oriented trans
+280,5671,region,text and words,switch to goal-directed strategy as laboratory information becomes ava,o switch to goal-directed strategy as laboratory information becomes a
+283,5730,region,text and words,hyperkalemia o,o hyperkalemia
+283,5737,region,text and words,hypothermia o,o hypothermia
+283,5755,region,text and words,39% of patients having ≥ 10 red blood cell (RBC) units during hospital,o 39% of patients having ≥ 10 red blood cell (RBC) units during hospit
+285,5797,region,text and words,"Mean age: 59,71 years o","o Mean age: 59,71 years"
+289,5879,region,text and words,Door to Balloon time > 120min if transferred from non-PCI center o,o Door to Balloon time > 120min if transferred from non-PCI center
+289,5880,region,text and words,Door to Balloon time > 90min in PCI center o,o Door to Balloon time > 90min in PCI center
+289,5881,region,text and words,No contraindications to thrombolysis o,o No contraindications to thrombolysis
+290,5918,region,text and words,"Heparin: 400IU/kg/24H (max. 24.000IU) continues i.v, ACT monitoring 4 ","o Heparin: 400IU/kg/24H (max. 24.000IU) continues i.v, ACT monitoring "
+290,5928,region,text and words,Life-threatening arrhythmia o,o Life-threatening arrhythmia
+294,6010,region,text and words,Diagnostic tool of choice for ruling out alternative potentially life-,o Diagnostic tool of choice for ruling out alternative potentially lif
+295,6020,region,text and words,Acute HF presumed secondary to ongoing myocardial ischemia• o,o Acute HF presumed secondary to ongoing myocardial ischemia•
+295,6021,region,text and words,Life-threatening arrhythmias or cardiac arrest after presentation. o,o Life-threatening arrhythmias or cardiac arrest after presentation.
+295,6022,region,text and words,Mechanical complications. o,o Mechanical complications.
+295,6025,region,text and words,Heart Score (Predict MACE in 6 weeks) o,o Heart Score (Predict MACE in 6 weeks)
+296,6029,region,text and words,TIMI Score (Predict cardiac event in 14 days) o,o TIMI Score (Predict cardiac event in 14 days)
+297,6046,region,text and words,Early invasive (<24H): high risk patient o,o Early invasive (<24H): high risk patient
+297,6047,region,text and words,Invasive < 72H: intermediate risk patient o,o Invasive < 72H: intermediate risk patient
+297,6048,region,text and words,Stress test with coronary CTA (if available) for low-risk patient. o,o Stress test with coronary CTA (if available) for low-risk patient.
+299,6069,region,text and words,Focused history and -,- Focused history and
+299,6076,region,text and words,ST depression -,- ST depression
+299,6077,region,text and words,T wave inversion -,- T wave inversion
+308,6279,region,text and words,Withdrawal of offending agents is recommended whenever drug-induced • ,• Withdrawal of offending agents is recommended whenever drug-induced 
+308,6280,region,text and words,"Investigation for reversible causes (e.g. electrolyte imbalances, isch","• Investigation for reversible causes (e.g. electrolyte imbalances, is"
+309,6284,region,text and words,Medications therapy: •,• Medications therapy:
+309,6285,region,text and words,Acebutolol PO 200–1200 mg daily or up to 600 mg bid ■,■ Acebutolol PO 200–1200 mg daily or up to 600 mg bid
+309,6286,region,text and words,Amiodarone IV: 300 mg bolus for VF/pulseless VT arrest; 150-mg bolus f,■ Amiodarone IV: 300 mg bolus for VF/pulseless VT arrest; 150-mg bolus
+309,6287,region,text and words,"Atenolol PO: 25–100 mg qd or bid, ■","■ Atenolol PO: 25–100 mg qd or bid,"
+309,6288,region,text and words,Bisoprolol PO: 2.5–10 mg once daily ■,■ Bisoprolol PO: 2.5–10 mg once daily
+309,6289,region,text and words,Carvedilol PO: 3.125–25 mg q 12 h ■,■ Carvedilol PO: 3.125–25 mg q 12 h
+309,6290,region,text and words,Diltiazem IV: 5-10 mg qd: 15-30 min Extended release: PO: 120–360 mg/d,■ Diltiazem IV: 5-10 mg qd: 15-30 min Extended release: PO: 120–360 mg
+309,6291,region,text and words,"Esmolol IV: 0.5 mg/kg bolus, 0.05mg/kg/min ■","■ Esmolol IV: 0.5 mg/kg bolus, 0.05mg/kg/min"
+309,6292,region,text and words,Flecainide PO: 50–200 mg q 12 h ■,■ Flecainide PO: 50–200 mg q 12 h
+309,6294,region,text and words,"Metoprolol IV: 5 mg q 5 min up to 3 doses, PO: 25–100 mg Extended rele","■ Metoprolol IV: 5 mg q 5 min up to 3 doses, PO: 25–100 mg Extended re"
+309,6295,region,text and words,"Sotalol IV: 75 mg q 12h, PO: 80–120 mg q 12 h, may increase dose every","■ Sotalol IV: 75 mg q 12h, PO: 80–120 mg q 12 h, may increase dose eve"
+309,6296,region,text and words,Procainamide IV: loading dose 10–17mg/kg at 20–50mg/min and Maintenanc,■ Procainamide IV: loading dose 10–17mg/kg at 20–50mg/min and Maintena
+309,6297,region,text and words,Verapamil is not recommended in wide QRS complex tachycardia of ■ unkn,■ Verapamil is not recommended in wide QRS complex tachycardia of unkn
+309,6298,region,text and words,Administration of potassium and magnesium has been proposed as helpful,• Administration of potassium and magnesium has been proposed as helpf
+309,6299,region,text and words,Implanted cardioverted defibrillator (ICD) (for secondary prevention) ,• Implanted cardioverted defibrillator (ICD) (for secondary prevention
+309,6300,region,text and words,Catheter ablation •,• Catheter ablation
+309,6301,region,text and words,Surgical ablation •,• Surgical ablation
+326,6510,region,text and words,1-4% of total hospital admission o,o 1-4% of total hospital admission
+326,6511,region,text and words,> 9/10 patients hospitalized due to worsening chronic heart failure o,o > 9/10 patients hospitalized due to worsening chronic heart failure
+326,6512,region,text and words,Average length of hospital stay: 5-10 days o,o Average length of hospital stay: 5-10 days
+327,6532,region,text and words,"Vital sings: BP, HR, SpO2, Temperature, RR o","o Vital sings: BP, HR, SpO2, Temperature, RR"
+327,6533,region,text and words,"Heart sounds: Third heart sound (LV dysfunction), Murmur, Jugular veno","o Heart sounds: Third heart sound (LV dysfunction), Murmur, Jugular ve"
+328,6564,region,text and words,SpO2<90% despite supplement oxygen o,o SpO2<90% despite supplement oxygen
+329,6588,region,text and words,"Check BP every 20min once drip rate is reach (max 2.5mg/h, or drop SBP","o Check BP every 20min once drip rate is reach (max 2.5mg/h, or drop S"
+329,6594,region,text and words,SpO2 : 94-98% -,- SpO2 : 94-98%
+329,6595,region,text and words,"pCO2 < 45mmHg, paO2 > 70mmHg -","- pCO2 < 45mmHg, paO2 > 70mmHg"
+329,6596,region,text and words,"SBP: 100-120/60, -","- SBP: 100-120/60,"
+329,6597,region,text and words,HR: 60-100/min + regular -,- HR: 60-100/min + regular
+329,6598,region,text and words,Urinary output >0.5ml/kg/h -,- Urinary output >0.5ml/kg/h
+345,6934,region,text and words,The prevalence of HF is around 1-2% of adult in the developing countri,- The prevalence of HF is around 1-2% of adult in the developing count
+345,6941,region,text and words,Ischemic Heart Diseases (IHD) -,- Ischemic Heart Diseases (IHD)
+345,6942,region,text and words,Hypertension -,- Hypertension
+345,6943,region,text and words,"Dilated cardiomyopathy-idiopathic, familial -","- Dilated cardiomyopathy-idiopathic, familial"
+345,6944,region,text and words,Valvular heart disease -,- Valvular heart disease
+345,6945,region,text and words,Diabetic cardiomyopathy -,- Diabetic cardiomyopathy
+345,6947,region,text and words,Congenital heart disease -,- Congenital heart disease
+345,6948,region,text and words,Cor pulmonale -,- Cor pulmonale
+345,6949,region,text and words,"Pericardial disease: constrictive pericarditis, cardiac tamponade -","- Pericardial disease: constrictive pericarditis, cardiac tamponade"
+345,6950,region,text and words,Hypertrophic cardiomyopathy -,- Hypertrophic cardiomyopathy
+345,6951,region,text and words,Viral myocarditis -,- Viral myocarditis
+345,6952,region,text and words,Acute rheumatic fever -,- Acute rheumatic fever
+345,6953,region,text and words,"Toxic: Alcohol, cardiotoxic chemotherapy e.g. doxorubicin, trastuzumab","- Toxic: Alcohol, cardiotoxic chemotherapy e.g. doxorubicin, trastuzum"
+346,6955,region,text and words,"Endocrine and metabolic disorders: thyroid disease, acromegaly, - phae","- Endocrine and metabolic disorders: thyroid disease, acromegaly, phae"
+346,6957,region,text and words,Tachycardia induced cardiomyopathy eg uncontrolled atrial fibrillation,- Tachycardia induced cardiomyopathy eg uncontrolled atrial fibrillati
+346,6958,region,text and words,"Infiltrative cardiac disease e.g. amyloid, hyper-eosinophilic syndrome","- Infiltrative cardiac disease e.g. amyloid, hyper-eosinophilic syndro"
+346,6959,region,text and words,"High output HF e.g. severe anaemia, large A-V shunts/malformations. -","- High output HF e.g. severe anaemia, large A-V shunts/malformations."
+346,6960,region,text and words,Peripartum cardiomyopathy. -,- Peripartum cardiomyopathy.
+346,6961,region,text and words,Stress (Takotsubo) cardiomyopathy. -,- Stress (Takotsubo) cardiomyopathy.
+346,6965,region,text and words,"SV depend on Pre-load, After-load, Myocardial contractility, -","- SV depend on Pre-load, After-load, Myocardial contractility,"
+346,6966,region,text and words,Neuro-hormonal activations: -,- Neuro-hormonal activations:
+346,6972,region,text and words,"HTN, -","- HTN,"
+346,6973,region,text and words,"Prediabetes/DM, -","- Prediabetes/DM,"
+346,6974,region,text and words,Dyslipidemia -,- Dyslipidemia
+346,6975,region,text and words,Smoking -,- Smoking
+346,6976,region,text and words,"Diet, Alcohol, obesity, physical inactivity, -","- Diet, Alcohol, obesity, physical inactivity,"
+346,6977,region,text and words,"Age, gender, ASCVD -","- Age, gender, ASCVD"
+346,6982,region,text and words,"Breathlessness, -","- Breathlessness,"
+346,6983,region,text and words,"Orthopnea, -","- Orthopnea,"
+347,6985,region,text and words,"Paroxysmal nocturnal dyspnea, -","- Paroxysmal nocturnal dyspnea,"
+347,6986,region,text and words,Cough+/-wheezing -,- Cough+/-wheezing
+347,6987,region,text and words,"Reduce exercise tolerance, -","- Reduce exercise tolerance,"
+347,6988,region,text and words,"Fatigue, -","- Fatigue,"
+347,6989,region,text and words,"Tiredness, -","- Tiredness,"
+347,6990,region,text and words,"Increased time to recover after exercise, -","- Increased time to recover after exercise,"
+347,6991,region,text and words,"Leg/Ankle/foot swelling, -","- Leg/Ankle/foot swelling,"
+347,6993,region,text and words,"Tachycardia or irregular heart pulse, -","- Tachycardia or irregular heart pulse,"
+347,6994,region,text and words,"Elevated jugular venous pressure, -","- Elevated jugular venous pressure,"
+347,6995,region,text and words,"Hepatojugular reflux, -","- Hepatojugular reflux,"
+347,6996,region,text and words,Third heart sound (gallop rhythm) -,- Third heart sound (gallop rhythm)
+347,6997,region,text and words,"Laterally displaced apical impulse, -","- Laterally displaced apical impulse,"
+347,6998,region,text and words,"Cardiac murmur, -","- Cardiac murmur,"
+347,6999,region,text and words,"Abdominal swelling, -","- Abdominal swelling,"
+347,7000,region,text and words,"Rapid weight gain, -","- Rapid weight gain,"
+347,7003,region,text and words,NYHA-I: There are no heart failure symptoms. -,- NYHA-I: There are no heart failure symptoms.
+347,7005,region,text and words,NYHA-III: It's difficult to complete everyday activities. -,- NYHA-III: It's difficult to complete everyday activities.
+347,7008,region,text and words,Stage A. risk factors for heart failure but no signs or symptoms. -,- Stage A. risk factors for heart failure but no signs or symptoms.
+347,7009,region,text and words,Stage B. There is heart disease but no signs or symptoms of heart fail,- Stage B. There is heart disease but no signs or symptoms of heart fa
+347,7010,region,text and words,Stage C. There is heart disease and signs or symptoms of heart failure,- Stage C. There is heart disease and signs or symptoms of heart failu
+347,7011,region,text and words,Stage D. Advanced heart failure requires specialized treatments. -,- Stage D. Advanced heart failure requires specialized treatments.
+348,7028,region,text and words,Acute myocardial infarction/myocardial ischaemia. -,- Acute myocardial infarction/myocardial ischaemia.
+348,7029,region,text and words,Arrhythmias (e.g. atrial fibrillation). -,- Arrhythmias (e.g. atrial fibrillation).
+348,7030,region,text and words,Hypertensive emergencies. -,- Hypertensive emergencies.
+348,7031,region,text and words,Infections (e.g. pneumonia). -,- Infections (e.g. pneumonia).
+348,7032,region,text and words,Non-compliance to medications. -,- Non-compliance to medications.
+348,7033,region,text and words,Excessive fluid and salt intake. -,- Excessive fluid and salt intake.
+348,7034,region,text and words,Anaemia. -,- Anaemia.
+348,7035,region,text and words,Development of renal impairment. -,- Development of renal impairment.
+348,7036,region,text and words,Adverse effects of drug therapy (e.g. non-steroidal anti-inflammatory ,- Adverse effects of drug therapy (e.g. non-steroidal anti-inflammator
+349,7041,region,text and words,"To assess heart rat, rhythm, QRS morphologie, QRS duration, QRS voltag","- To assess heart rat, rhythm, QRS morphologie, QRS duration, QRS volt"
+349,7044,region,text and words,"To look for pulmonary congestion, Cardiomegaly and presence of underly","- To look for pulmonary congestion, Cardiomegaly and presence of under"
+349,7045,region,text and words,"FBC, renal function, liver function, serum glucose, lipid profile, -","- FBC, renal function, liver function, serum glucose, lipid profile,"
+349,7046,region,text and words,"Urinalysis, to look for proteinuria, glucosuria, -","- Urinalysis, to look for proteinuria, glucosuria,"
+349,7047,region,text and words,Natriuretic Peptides (NP): (. Brain natriuretic petide (BNP) or . N-te,- Natriuretic Peptides (NP): (. Brain natriuretic petide (BNP) or . N-
+349,7050,region,text and words,NB are useful as a ‘’ rule out” test for patients presenting with acut,➢ NB are useful as a ‘’ rule out” test for patients presenting with ac
+349,7053,region,text and words,"LV chamber size, volume and systolic function. -","- LV chamber size, volume and systolic function."
+349,7054,region,text and words,"LV wall thickness, evidence of scarring and wall motion abnormalities,","- LV wall thickness, evidence of scarring and wall motion abnormalitie"
+349,7055,region,text and words,"Diastolic function of the heart, -","- Diastolic function of the heart,"
+349,7056,region,text and words,"Valvular structure and function, -","- Valvular structure and function,"
+349,7057,region,text and words,"Congenital cardiac abnormalities, -","- Congenital cardiac abnormalities,"
+349,7058,region,text and words,LV mechanical dyssynchrony -,- LV mechanical dyssynchrony
+349,7059,region,text and words,"Pulmonary hypertension, -","- Pulmonary hypertension,"
+350,7063,region,text and words,"Chronic pulmonary disease (COPD), Asthma, Pulmonary fibrosis, Pulmonar","- Chronic pulmonary disease (COPD), Asthma, Pulmonary fibrosis, Pulmon"
+350,7064,region,text and words,"Pneumonia, Pleural effusion, Pneumothorax, Aspiration foreign body -","- Pneumonia, Pleural effusion, Pneumothorax, Aspiration foreign body"
+356,7200,region,text and words,Heart transplantation: remains de gold standard for the treatment of a,o Heart transplantation: remains de gold standard for the treatment of
+357,7208,region,text and words,Advanced HF strategies (heart transplantation/MCS) may be appropriate ,o Advanced HF strategies (heart transplantation/MCS) may be appropriat
+357,7210,region,text and words,The diagnosis of HFpEF requires objective evidence of cardiac structur,o The diagnosis of HFpEF requires objective evidence of cardiac struct
+357,7211,region,text and words,"To date, no treatment has been shown to reduce mortality and morbidity","o To date, no treatment has been shown to reduce mortality and morbidi"
+357,7212,region,text and words,"Exercise is recommended for all patients who are able, to improve exer","o Exercise is recommended for all patients who are able, to improve ex"
+363,7309,region,text and words,"Prevention LV remodelling: ACEi, ARB, BB, MRA o","o Prevention LV remodelling: ACEi, ARB, BB, MRA"
+363,7310,region,text and words,"Thrombo-embolic prevention: if sinus rhythm undergone ASP-75-81mg/day,",o Thrombo-embolic prevention: if sinus rhythm undergone ASP-75-81mg/da
+364,7325,region,text and words,Mild to moderated AR closely followed up small dose of diuretic if vol,o Mild to moderated AR closely followed up small dose of diuretic if v
+364,7326,region,text and words,"Severe symptomatic AR with advanced HF, need to do cesarean or abortio","o Severe symptomatic AR with advanced HF, need to do cesarean or abort"
+368,7392,region,text and words,Positive diagnosis and sererity base on ultrasound doppler. 2D and M-m,• Positive diagnosis and sererity base on ultrasound doppler. 2D and M
+368,7393,region,text and words,"Diagnosis mechanism and etiology bas on 2D echocardiography, •","• Diagnosis mechanism and etiology bas on 2D echocardiography,"
+368,7394,region,text and words,Selection patient for surgery indications •,• Selection patient for surgery indications
+369,7410,region,text and words,Treat symptoms •,• Treat symptoms
+369,7411,region,text and words,"Reduce the risk of complications, •","• Reduce the risk of complications,"
+371,7441,region,text and words,Mild to moderate AS: followed up •,• Mild to moderate AS: followed up
+371,7442,region,text and words,"Severe AS with symptoms: need surgery, AVR. •","• Severe AS with symptoms: need surgery, AVR."
+374,7524,region,text and words,Non-dissection-related mesenteric ischemia o,o Non-dissection-related mesenteric ischemia
+374,7528,region,text and words,Intervertebral disc herniation o,o Intervertebral disc herniation
+374,7531,region,text and words,Cauda equina syndrome o,o Cauda equina syndrome
+374,7541,region,text and words,Control blood pressure: (target BP< 130/80 mmHg for non-diabetic patie,o Control blood pressure: (target BP< 130/80 mmHg for non-diabetic pat
+374,7544,region,text and words,Statin for dyslipidemia target LDL cholesterol <70 mg/dL. o,o Statin for dyslipidemia target LDL cholesterol <70 mg/dL.
+374,7545,region,text and words,Screening 6 months after initial scan then every 12 months unless symp,o Screening 6 months after initial scan then every 12 months unless sy
+375,7552,region,text and words,Diameter ≥ 55mm or rate of growth ≥ 1.0cm per year. o,o Diameter ≥ 55mm or rate of growth ≥ 1.0cm per year.
+375,7571,region,text and words,Aneurysm growth >10mm per year. o,o Aneurysm growth >10mm per year.
+375,7573,region,text and words,"In case of ruptured AAA, emergency repair is indicated. o","o In case of ruptured AAA, emergency repair is indicated."
+375,7574,region,text and words,"In case of symptomatic but non ruptured AAA, urgent repair o is indica","o In case of symptomatic but non ruptured AAA, urgent repair is indica"
+386,7807,region,text and words,Mobility: Highly mobile valve with only leaflet tips restricted •,• Mobility: Highly mobile valve with only leaflet tips restricted
+386,7808,region,text and words,Thickening: Leaflet near normal in thickness (4 mm to 5 mm) •,• Thickening: Leaflet near normal in thickness (4 mm to 5 mm)
+386,7809,region,text and words,Calcification: A single area of increased echo brightness •,• Calcification: A single area of increased echo brightness
+386,7810,region,text and words,Subvalvular Thickening: Minimal thickening just below the mitral leafl,• Subvalvular Thickening: Minimal thickening just below the mitral lea
+386,7812,region,text and words,Mobility: Leaflet mid to base portions have normal mobility •,• Mobility: Leaflet mid to base portions have normal mobility
+386,7814,region,text and words,Calcification: Scattered areas of brightness confirmed to leaflet marg,• Calcification: Scattered areas of brightness confirmed to leaflet ma
+386,7815,region,text and words,Subvalvular Thickening: Thickening of chordal structures extending to ,• Subvalvular Thickening: Thickening of chordal structures extending t
+386,7817,region,text and words,"Mobility: Valve continues to move forward in diastole, mainly from the","• Mobility: Valve continues to move forward in diastole, mainly from t"
+386,7818,region,text and words,Thickening: Thickening extending through the entire leaflet (5 mm to 8,• Thickening: Thickening extending through the entire leaflet (5 mm to
+386,7819,region,text and words,Calcification: Brightness extending into the mid portions of the leafl,• Calcification: Brightness extending into the mid portions of the lea
+386,7820,region,text and words,Subvalvular Thickening: Thickening extended to the distal third of the,• Subvalvular Thickening: Thickening extended to the distal third of t
+386,7824,region,text and words,Calcification: Extensive brightness throughout much of the leaflet tis,• Calcification: Extensive brightness throughout much of the leaflet t
+386,7825,region,text and words,Subvalvular Thickening: Extensive thickening and shortening of all cho,• Subvalvular Thickening: Extensive thickening and shortening of all c
+389,7874,region,text and words,Surgery indications: (see algorhythm) o,o Surgery indications: (see algorhythm)
+390,7891,region,text and words,"Mild to moderate MS, MSA≥ 1.5cm2: can keep pregnancy, have child o bir","o Mild to moderate MS, MSA≥ 1.5cm2: can keep pregnancy, have child bir"
+390,7892,region,text and words,"Severe MS, MSA< 1.5cm2, Grdmean:15mmHg, PAPs > 50mmHg with o symptoms ","o Severe MS, MSA< 1.5cm2, Grdmean:15mmHg, PAPs > 50mmHg with symptoms "
+395,7961,region,text and words,The need for anticoagulation increases maternal and foetal mortality a,o The need for anticoagulation increases maternal and foetal mortality
+426,8443,region,text and words,Relapse is a repeat episode of IE caused by the same microorganism and,• Relapse is a repeat episode of IE caused by the same microorganism a
+426,8455,region,text and words,Antibiotic prophylaxis prior to surgery reduces the risk of surgical s,• Antibiotic prophylaxis prior to surgery reduces the risk of surgical
+426,8456,region,text and words,Closure of a patent ductus arteriosus or ventricular septal defect. •,• Closure of a patent ductus arteriosus or ventricular septal defect.
+428,8475,region,text and words,Tuberculosis o,o Tuberculosis
+428,8476,region,text and words,"Viral: Coxsackie virus A, B (most common), echovirus o","o Viral: Coxsackie virus A, B (most common), echovirus"
+428,8477,region,text and words,"Bacterial: S. pneumoniae, S. aureus o","o Bacterial: S. pneumoniae, S. aureus"
+430,8521,region,text and words,Any fever >38°C o,o Any fever >38°C
+430,8522,region,text and words,Gradual onset o,o Gradual onset
+433,8593,region,text and words,"In late stage, the filling pressures become significantly elevated, an","- In late stage, the filling pressures become significantly elevated, "
+442,8800,region,text and words,Family history: o,o Family history:
+442,8803,region,text and words,Clinical assessment: o,o Clinical assessment:
+462,9216,region,text and words,"The aPTT has to be determine 4-6h after the loading dose, 6h after o a","o The aPTT has to be determine 4-6h after the loading dose, 6h after a"
+469,9293,region,text and words,"Each year, approximately 14.4 million inpatient and 19.2 million ambul","➢ Each year, approximately 14.4 million inpatient and 19.2 million amb"
+469,9294,region,text and words,In a large retrospective analysis of adults ≥45 years undergoing in-ho,➢ In a large retrospective analysis of adults ≥45 years undergoing in-
+471,9313,region,text and words,Postoperative Blood Pressure Management: o,o Postoperative Blood Pressure Management:
+472,9319,region,text and words,it is reasonable to continue GDMT (Guideline Direct Medical o Therapy),o it is reasonable to continue GDMT (Guideline Direct Medical Therapy)
+472,9322,region,text and words,If hypotension develops: o,o If hypotension develops:
+472,9325,region,text and words,Consider intraoperative echocardiography to evaluate LVOT ▪ obstructio,▪ Consider intraoperative echocardiography to evaluate LVOT obstructio
+472,9328,region,text and words,"In patients receiving stable doses of targeted medical therapies, o co","o In patients receiving stable doses of targeted medical therapies, co"
+472,9331,region,text and words,Preoperative consultation with an adult congenital heart disease o (AC,o Preoperative consultation with an adult congenital heart disease (AC
+472,9337,region,text and words,Initiation of postoperative anticoagulation therapy can be beneficial ,o Initiation of postoperative anticoagulation therapy can be beneficia
+473,9339,region,text and words,PREVIOUS STROKE OR TRANSIENT ISCHEMIC STROKE ➢,➢ PREVIOUS STROKE OR TRANSIENT ISCHEMIC STROKE
+473,9345,region,text and words,Timing of N CS after PCI : o,o Timing of N CS after PCI :
+473,9347,region,text and words,In patients with DES-PCI placed for ACS who require elective ▪ NCS wit,▪ In patients with DES-PCI placed for ACS who require elective NCS wit
+473,9351,region,text and words,In patients with CAD who require time sensitive NCS within ▪ 30 days o,▪ In patients with CAD who require time sensitive NCS within 30 days o
+473,9355,region,text and words,ORAL ANTICOAGULANT: multidisciplinary team-based approach to ➢ time-ba,➢ ORAL ANTICOAGULANT: multidisciplinary team-based approach to time-ba
+474,9357,region,text and words,BETA BLOCKER: beta blockers should be continued through the ➢ perioper,➢ BETA BLOCKER: beta blockers should be continued through the perioper
+474,9366,region,text and words,patients who underwent Roux-en-Y gastric bypass or sleeve o gastrectom,o patients who underwent Roux-en-Y gastric bypass or sleeve gastrectom
+474,9367,region,text and words,patients with obesity undergoing bariatric surgery reported that a o h,o patients with obesity undergoing bariatric surgery reported that a h

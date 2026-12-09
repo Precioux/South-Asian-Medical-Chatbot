@@ -1,0 +1,10 @@
+page,region_id,problem,what,detail,info
+4,32,outside page,region,"[0.0, 0.0, 841.9, 595.2]","(595, 842)"
+5,35,outside page,region,"[0.0, 0.0, 841.9, 595.2]","(595, 842)"
+6,38,outside page,region,"[0.0, 0.0, 841.9, 595.2]","(595, 842)"
+7,40,outside page,region,"[0.0, 0.0, 841.9, 595.2]","(595, 842)"
+8,42,outside page,region,"[0.0, 0.0, 841.9, 595.2]","(595, 842)"
+56,1215,cell outside l/t/r/b,r2c0,52.4,docling
+266,5363,cell outside l/t/r/b,r12c2,3.7,docling
+296,6041,cell outside l/t/r/b,r0c0,21.1,reference
+296,6041,cell outside l/t/r/b,r0c1,21.1,reference

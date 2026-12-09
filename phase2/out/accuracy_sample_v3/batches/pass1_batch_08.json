@@ -1,0 +1,395 @@
+[
+ {
+  "chunk_id": "s36_chronic_heart_failure_0007",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "36. Chronic Heart failure",
+  "pdf_pages": [
+   347
+  ],
+  "printed_pages": [
+   334
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 347,
+    "bbox_pt_topleft": [
+     90.0,
+     394.8,
+     507.1,
+     704.3
+    ]
+   }
+  ],
+  "text_shown": "But exertion causes shortness of breath or fatigue.\n- NYHA-III: It's difficult to complete everyday activities.\n- NYHA-IV: Shortness of breath occurs even at rest. This category includes the most severe heart failure.\ne. American College of Cardiology\n- Stage A. risk factors for heart failure but no signs or symptoms.\n- Stage B. There is heart disease but no signs or symptoms of heart failure.\n- Stage C. There is heart disease and signs or symptoms of heart failure.\n- Stage D. Advanced heart failure requires specialized treatments.\nf. Left-sided heart failure symptoms include:\n- Paroxysmal nocturnal shortness of breath.\n- Shortness of breath during exercise or when lying flat.\n- Chronic coughing or wheezing.\n- Difficulty concentrating.\n- Fatigue.\n- Fluid retention causing swelling, or edema, in the ankles, legs and/or feet.\n- Lack of appetite and nausea.\ng. Right sided heart failure symptoms include:\n- General or inferior limbs oedema,\n- Hepatomegalia, hepatalgia\n- Turgescence jugular,\n- Weight gain and increase abdominal girth.",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s36_chronic_heart_failure_0006",
+   "A. Clinical\na. Past medical history of CVDs?\nCVRF?\nb. Symptoms:\n- Breathlessness,\n- Orthopnea,\n- Paroxysmal nocturnal dyspnea,\n- Cough+/-wheezing\n- Reduce exercise tolerance,\n- Fatigue,\n- Tiredness,\n- Increased time to recover after exercise,\n- Leg/Ankle/foot swelling,\nc. Signs\n- Tachycardia or irregular heart pulse,\n- Elevated jugular venous pressure,\n- Hepatojugular reflux,\n- Third heart sound (gallop rhythm)\n- Laterally displaced apical impulse,\n- Cardiac murmur,\n- Abdominal swelling,\n- Rapid weight gain,\nd. York Heart Association (NYHA) classification\nThis system groups heart failure into "
+  ],
+  "next_chunk": [
+   "s36_chronic_heart_failure_0008",
+   "- General or inferior limbs oedema,\n- Hepatomegalia, hepatalgia\n- Turgescence jugular,\n- Weight gain and increase abdominal girth.\nh. Factors triggered acute HF:\nPatients with Chronic HF may occasionally develop acute decompensation. The more important causes that need to be recognised and treated appropriately are:\n- Acute myocardial infarction/myocardial ischaemia.\n- Arrhythmias (e.g. atrial fibrillation).\n- Hypertensive emergencies.\n- Infections (e.g. pneumonia).\n- Non-compliance to medications.\n- Excessive fluid and salt intake.\n- Anaemia.\n- Development of renal impairment.\n- Adverse effec"
+  ]
+ },
+ {
+  "chunk_id": "s06_stroke_syndrome_emergency_0013",
+  "stratum": "table",
+  "type": "table",
+  "section": "6. Stroke Syndrome in Emergency",
+  "pdf_pages": [
+   80
+  ],
+  "printed_pages": [
+   67
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 80,
+    "bbox_pt_topleft": [
+     71.7,
+     193.9,
+     540.0,
+     292.0
+    ]
+   }
+  ],
+  "text_shown": "Hunt & Hess Clinical classification of subarachnoid hemorrhage\n\n| Grade | Neurologic Status |\n| --- | --- |\n| I | Asymptomatic or mild headache and neck stiffness |\n| II | Moderate to severe headache and neck stiffness + cranial nerve palsy |\n| III | Mild focal deficit, lethargy, or confusion |\n| IV | Stupor, moderate to severe hemiparesis |\n| V | Deep coma, extensor posturing |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    4
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s06_stroke_syndrome_emergency_0012",
+   "After treatment, the severity of handicap was commonly measured by modified Rankin Score.\nThe National Institutes of Health stroke scale (NIHSS) for Ischemic stroke\nIt is composed of 11 items. A score of 0 indicates normal function and the higher score indicates impairment with maximum score of 42. Score of more than 25 indicate a severe stroke. (For details, see reference 1).\nAt the time of presentation, the severity of subarachnoid hemorrhage (SAH) is scored by Hunt & Hess scale or The WFNS scale.\nFisher Grade of Subarachnoid Hemorrhage on initial CT scan\n1. No blood detected\n2. Diffuse or v"
+  ],
+  "next_chunk": [
+   "s06_stroke_syndrome_emergency_0014",
+   "The World federation of neurosurgical surgeon (WFNS).\n\n|  |  |  |\n| --- | --- | --- |\n| Grade 1 | GCS: 15 | Risk of death or severe disability 13% |\n| Grade 2 | GCS: 13-14, and no motor deficit | Risk of death or severe disability 20% |\n| Grade 3 | GCS: 13-14, with motor deficit | Risk of death or severe disability 42% |\n| Grade 4 | GCS: 7-12, w/wo motor deficit | Risk of death or severe disability 51% |\n| Grade 5 | GCS: 3-6, w/wo motor deficit | Risk of death or severe disability 68% |"
+  ]
+ },
+ {
+  "chunk_id": "s51_cardiac_evaluation_before_0014",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "51. Cardiac Evaluation before NON-Cardiac Surgery (NCS)",
+  "pdf_pages": [
+   474
+  ],
+  "printed_pages": [
+   461
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 474,
+    "bbox_pt_topleft": [
+     64.3,
+     117.9,
+     519.0,
+     349.5
+    ]
+   }
+  ],
+  "text_shown": "➢ BETA BLOCKER: beta blockers should be continued through the perioperative period as appropriate based on the clinical circumstances.\nVII. MANAGEMENT OF POSTOPERATIVE STEMI/NSTEMI\n➢ Patients who develop STEMI after NCS should be considered for GDMT, including consideration of ICA, balancing bleeding, and thrombotic risks with the severity of the clinical presentation.\n➢ Patients who develop NSTEMI after NCS should receive medical therapy as recommended for patients with spontaneous MI but after consideration of postoperative bleeding risks and hemodynamic status.\nVIII. SPECIAL CASES\n➢ Preoperative evalu ati on before liver and k idney transplan tat ion : Data from the\nU.S. Renal Data System and Medicare claims reported that more frequent invasive or noninvasive CAD testing in the year before kidney transplantation was not associated with lower rates of 30-day posttransplant death or acute MI.",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s51_cardiac_evaluation_before_0013",
+   "▪ In patients with prior PCI undergoing NCS, it is recommended to continue aspirin^∗ (75-100 mg), if possible, to reduce the risk of cardiac events.\n▪ In patients with CAD who require time sensitive NCS within 30 days of PCI with BMS or <3 months of PCI with DES, DAPT should be continued unless the risk of bleeding outweighs the benefit of the prevention of stent thrombosis.\n▪ In patients with prior PCI in whom OAC monotherapy must be discontinued before NCS, aspirin should be substituted when feasible in the perioperative period until OAC can be safely reinitiated.\no P erioperativ e Antip la "
+  ],
+  "next_chunk": [
+   "s51_cardiac_evaluation_before_0015",
+   "Renal Data System and Medicare claims reported that more frequent invasive or noninvasive CAD testing in the year before kidney transplantation was not associated with lower rates of 30-day posttransplant death or acute MI.\n➢ Obes ity and baria tric careful attention to history and risk factors surgery:\nduring preoperative assessments is essential, because:\no patients who underwent Roux-en-Y gastric bypass or sleeve gastrectomy, prior cardiac history was associated with greater risks of perioperative cardiac arrest and 30-day mortality.\no patients with obesity undergoing bariatric surgery repo"
+  ]
+ },
+ {
+  "chunk_id": "s04_shock_0001",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "4. Shock",
+  "pdf_pages": [
+   49,
+   50
+  ],
+  "printed_pages": [
+   36,
+   37
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 49,
+    "bbox_pt_topleft": [
+     72.0,
+     264.2,
+     523.2,
+     382.9
+    ]
+   },
+   {
+    "page": 50,
+    "bbox_pt_topleft": [
+     71.9,
+     567.8,
+     508.7,
+     719.8
+    ]
+   }
+  ],
+  "text_shown": "There is circulatory failure manifested as hypotension (= reduced tissue perfusion); however, it is crucial to recognize that a patient in shock can present hypertensive, normotensive, or hypotensive.\nII. EPIDEMIOLOGY\nShock affects about one-third of patients admitted to the intensive care unit (ICU). Distributive shock is the most common type of shock, followed by hypovolemic and cardiogenic shock. Obstructive shock is relatively less common. The most common type of distributive shock is septic shock and has a mortality rate between 40 to 50%.\nIII. TIOLOGY\nFour types of shock are recognized: hypovolemic, distributive, cardiogenic and obstructive.\n4. Obstructive Shock\nObstructive shock is due to extracardiac cause of cardiac pump failure and often associated with poor right ventricular failure. It is divided into 2 categories:\n▪ Pulmonary vascular\n▪ Pulmonary embolus\n▪ Severe pulmonary hypertension\n▪ Acute obstruction of pulmonic or tricuspid valve\n▪ Mechanical\n▪ Tension pneumothorax / hemothorax (trauma, iatrogenic)\n▪ Pericardial tamponade (trauma, viral/bacterial infection, autoimmune…)\n▪ Constrictive pericarditis",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s04_shock_0000",
+   "SHOCK\nDr. HUN Vanasola, Dr. KROUCH Sophallyda, Prof. CHHOR Nareth, Prof. CHHUOY Meng, Asst. Prof. TAING Sovanna, Dr. PEN Phallkun, Dr. PHY Sopheak, Dr. SOEU Khemry, Dr. NGETH Sopanha, Dr. LY Chhuong, Dr. RA Vannak, Dr. OEUR Sovanratha, Dr. TES Sovannara, Dr. IM Sothy, Dr. THEANG Pheakdey, Dr. IM Virya\nI. DEFINITION\nShock is a life-threatening, generalized form of acute circulatory failure associated with inadequate oxygen utilization by the cells. Circulatory shock leads to cellular and tissue hypoxia resulting in cellular death and dysfunction of vital organs. There is circulatory failure man"
+  ],
+  "next_chunk": [
+   "s04_shock_0002",
+   "1. Hypovolemic Shock\n\n| Hemorrhagic | Non-hemorrhagic |\n| --- | --- |\n| - Trauma - Gastrointestinal bleeding (eg, varices, peptic ulcer) - Intraoperative and postoperative bleeding, retroperitoneal bleeding (eg, ruptured aortic aneurysm), - Ruptured ectopic pregnancy - Postpartum hemorrhage - Uterine or vaginal hemorrhage (eg, infection, tumors, lacerations) | - Gastrointestinal losses (eg, diarrhea, vomiting, external drainage) - Skin losses (eg, heat stroke, burns, dermatologic conditions) - Renal losses (eg, excessive drug-induced or osmotic diuresis, salt-wasting nephropathies, hypoaldoste"
+  ]
+ },
+ {
+  "chunk_id": "s40_mitral_regurgitation_mr_0005",
+  "stratum": "figure",
+  "type": "figure",
+  "section": "40. Mitral Regurgitation (MR)",
+  "pdf_pages": [
+   378
+  ],
+  "printed_pages": [
+   365
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 378,
+    "bbox_pt_topleft": [
+     116.8,
+     388.1,
+     297.9,
+     566.0
+    ]
+   }
+  ],
+  "text_shown": "Figure in section 40 (Mitral Regurgitation (MR)), page 365",
+  "image_shown": "out/figures_v1/png/7650.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s40_mitral_regurgitation_mr_0004",
+   "Over time, there is a positive feedback loop by which volume overload from MR causes ventricular dilatation, widening of the mitral annulus, and diminished coaptation of leaflets, leading to further worsening of MR.\n- Eventually, volume overload becomes so severe that excitation-contraction coupling becomes impaired and wall stress-related afterload on the left ventricle leading to dilatation and decreased contractility, resulting in a reduction of EF.\nB. Anatomy pathology: Any disease affection these anatomies can cause MR, - Mitral leaflets (anterior and posterior)\n- Mitral valve annulus,\n- "
+  ],
+  "next_chunk": [
+   "s40_mitral_regurgitation_mr_0006",
+   "Figure in section 40 (Mitral Regurgitation (MR)), page 365"
+  ]
+ },
+ {
+  "chunk_id": "s43_deep_venous_thrombosis_0013",
+  "stratum": "table",
+  "type": "table",
+  "section": "43. Deep Venous Thrombosis",
+  "pdf_pages": [
+   402
+  ],
+  "printed_pages": [
+   389
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 402,
+    "bbox_pt_topleft": [
+     71.3,
+     111.8,
+     509.3,
+     487.6
+    ]
+   }
+  ],
+  "text_shown": "Annex 1: The Wells Score\n\n| Clinical variable | Points |\n| --- | --- |\n| Active cancer (treatment ongoing or within previous 6 months or palliative) | +1 |\n| Paralysis, paresis or recent plaster immobilization of the lower extremities | +1 |\n| Recently bedridden for 3 days or more, or major surgery within the previous 12 weeks requiring general or regional anesthesia | +1 |\n| Localized tenderness along the distribution of the deep venous system | +1 |\n| Entire leg swelling | +1 |\n| Calf swelling at least 3 cm larger than that on the asymptomatic leg (measured 10 cm below the tibial tuberosity) | +1 |\n| Pitting edema confined to the symptomatic leg | +1 |\n| Collateral superficial veins (non varicose) | +1 |\n| Previously documented DVT | +1 |\n| Alternative diagnosis at least as likely as DVT | -2 |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    9
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s43_deep_venous_thrombosis_0012",
+   "• Pulmonary embolism (PE)\n• Post-thrombotic syndrome (PTS): resulting from damage to veins and valves\n• Recurrent DVT\n• Chronic venous insufficiency: long-term damage to veins lead to varicoses veins and skin ulcer\n• Phlegmasia Cerulea Dolens: a rare, severe condition where extensive thrombosis causes blue discoloration of the limb, leading to tissue ischemia and necrosis.\n• Venous gangrene: a rare but critical complication (death of tissue due to compromised blood flow)\nXl. PREVENTION AND RECOMMENDATION\n• Identify individuals at high risk (e.g. surgery patients, those with cancer, or prolonge"
+  ],
+  "next_chunk": [
+   "s43_deep_venous_thrombosis_0014",
+   "| 3-level Wells score |  |\n| --- | --- |\n| Low | <1 |\n| Intermediate | 1-2 |\n| High | >2 |"
+  ]
+ },
+ {
+  "chunk_id": "s24_sepsis_septic_shock_0006",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "24. Sepsis and Septic Shock, Empirical Antibiotherapy",
+  "pdf_pages": [
+   251
+  ],
+  "printed_pages": [
+   238
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 251,
+    "bbox_pt_topleft": [
+     69.0,
+     188.1,
+     526.2,
+     425.2
+    ]
+   }
+  ],
+  "text_shown": "• Echocardiogram if concern for endocarditis\nVI. DIFFERENTIAL DIAGNOSIS\n• Bacteremia without sepsis\n• Viral, rickettsial, spirochetal, and protozoal diseases\n• Collagen vascular diseases, vasculitis, pancreatitis, myocardial infarction, CHF, pulmonary embolism, thrombotic thrombocytopenic purpura (TTP), hemolytic uremic syndrome (HUS), thyrotoxicosis, adrenal insufficiency, poisoning, drug reaction.\nVII. MANAGEMENT\n1. Objectives\nThe treatment of patients with septic shock has the following major goals:\n• Start adequate antibiotic therapy (proper dosage and spectrum) as early as possible\n• Identify the source of infection, and treat with antimicrobial therapy, surgery, or both (source control)\n• Resuscitate the patient, using supportive measures to correct hypoxia, hypotension, and impaired tissue oxygenation (hypoperfusion)",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s24_sepsis_septic_shock_0005",
+   "• Complete blood count (CBC) with differential, comprehensive metabolic profile, coagulation studies, serum lactate, arterial blood gas, urinalysis\n• Peripheral blood cultures from two different sites (if possible) prior to antibiotic administration. It is important to not delay starting antibiotic therapy because positive blood cultures are not required for diagnosis; 50% of blood cultures are negative in severe sepsis/septic shock.\n• Cultures from potential sites of infection, including indwelling catheters if present.\n• Radiographic studies targeted at suspected source\n• Common findings: le"
+  ],
+  "next_chunk": [
+   "s24_sepsis_septic_shock_0007",
+   "• Resuscitate the patient, using supportive measures to correct hypoxia, hypotension, and impaired tissue oxygenation (hypoperfusion)\n• Maintain adequate organ system function by maintaining blood flow and arterial pressure, guided by cardiovascular monitoring, and interrupt the progression to multiple organ dysfunction syndrome (MODS) by appropriate antibiotics and surgical debridement, as needed\n2. Critical signs\nScore NEWS-2 ≥ 5 indicate possible severe sepsis\nThe (Quick Sequential [Sepsis-related] Organ Failure Assessment) qSOFA ≥ 2 The qSOFA score is a bedside tool used to quickly identif"
+  ]
+ },
+ {
+  "chunk_id": "s46_infectious_endocarditis_0003",
+  "stratum": "table",
+  "type": "table",
+  "section": "46. Infectious Endocarditis",
+  "pdf_pages": [
+   417
+  ],
+  "printed_pages": [
+   404
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 417,
+    "bbox_pt_topleft": [
+     84.3,
+     597.7,
+     552.6,
+     695.7
+    ]
+   }
+  ],
+  "text_shown": "| Cardiac risk factors | Non-cardiac risk factors |\n| --- | --- |\n| • Previous infective endocarditis • Valvular heart disease • Prosthetic heart valve • Central venous or arterial catheter • Transvenous cardiac implantable electronic device • Congenital heart disease | • Central venous catheter • People who inject drugs • Immunosuppression • Recent dental or surgical procedures • Recent hospitalization Haemodialysis |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    0
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s46_infectious_endocarditis_0002",
+   "| Bacteria | Source of Infection |\n| --- | --- |\n| Staphylococcus aureus | Skin |\n| Oral Streptococcus, HACEK | Oral, dental |\n| Group D Streptococcus | Gastro-intestinal tract (Coloscopy) |\n| Enterococcus | Gastro-intestinal tract (Coloscopy), Urinary tract |"
+  ],
+  "next_chunk": [
+   "s46_infectious_endocarditis_0004",
+   "Figure in section 46 (Infectious Endocarditis), page 405"
+  ]
+ },
+ {
+  "chunk_id": "s01_assessment_patients_emergency_0007",
+  "stratum": "image",
+  "type": "table",
+  "section": "1. Assessment the Patients in Emergency Room",
+  "pdf_pages": [
+   19
+  ],
+  "printed_pages": [
+   6
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 19,
+    "bbox_pt_topleft": [
+     88.5,
+     292.1,
+     505.7,
+     459.2
+    ]
+   }
+  ],
+  "text_shown": "Figure 2: Acute Life-Threatening Conditions\n\n| A | B | C | D | E |\n| --- | --- | --- | --- | --- |\n| • Obstruction: foreign body • Obstruction: burns • Obstruction: anaphylaxis • Obstruction: trauma | • Tension pneumothorax • Opiate overdose • Asthma/COPD • Large pleural effusion/haemothorax | • Pulselessness • Shock • Severe bleeding • Pericardial Tamponade | • Hypoglycaemia • Increased pressure on the brain • Seizures/convulsions | • Snake bite |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    0
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s01_assessment_patients_emergency_0006",
+   "It should be performed in the first 5 minutes and repeated whenever a patient’s condition changes or worsens.\n▪ A problem discovered (A-B-C-D-E) must be addressed immediately before moving on to the next step.\nA (Airway):\n▪ Can the patient talk normally? If YES, the airway is open.\n▪ If the patient cannot talk normally:\n▪ Look to see if the chest wall is moving and see if there is air movement from the mouth or nose.\n▪ Listen for abnormal sounds (such as stridor, grunting, or snoring) or a hoarse or raspy voice that indicates a partially obstructed airway. Stridor plus swelling and/or hives su"
+  ],
+  "next_chunk": [
+   "s01_assessment_patients_emergency_0008",
+   "▪ Look, listen, and feel to see if the patient is breathing.\n▪ Assess if breathing is very fast, very slow, or very shallow.\n▪ Look for signs of increased work of breathing (such as accessory muscle use, chest in drawing/retractions, nasal flaring) or abnormal chest wall movement.\n▪ Listen for abnormal breath sounds such as wheezing or crackles.\n▪ With severe wheezing, there may be limited/no breath sounds on examination because narrowing of the airways may be so severe that breathing cannot be heard.\n▪ Listen to see if breath sounds are equal on both sides.\n▪ Check for the absence of breath s"
+  ]
+ },
+ {
+  "chunk_id": "s10_paracetamol_poisoning_0018",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "10. Paracetamol Poisoning",
+  "pdf_pages": [
+   128
+  ],
+  "printed_pages": [
+   115
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 128,
+    "bbox_pt_topleft": [
+     58.3,
+     225.5,
+     514.8,
+     371.6
+    ]
+   }
+  ],
+  "text_shown": "Recovery after acute poisoning is complete, and sequelae are rare.\nXI. PREVENTION AND RECOMMENDATION\nIn the situation where plasmatic paracetamol level measurement is not available, consider administer NAC early, in the first 8h, based on history and suspect toxic dose.\n- 10g in adult, as single dose or in 24h, or > 6g per day for 2 consecutive days.\n- For children < 6y, ingestion of ≥ 200 milligrams/kg as a single ingestion or over an 8- hour period, or of 150 milligrams/kg per 24-hour period for the preceding 48 hours)\n- For people with liver disease (cirrhosis) the maximum dose is lower may be 2-3g/24 depend on the severity of liver disease.\nOutpatient management is adequate for nontoxic accidental ingestions.",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s10_paracetamol_poisoning_0017",
+   "Graphic_3_ Guideline for paracetamol ingestion;"
+  ],
+  "next_chunk": [
+   "s10_paracetamol_poisoning_0019",
+   "Outpatient management is adequate for nontoxic accidental ingestions.\nTransaminase elevation usually occurred from day 2, repeat measurement is necessary to follow up. The elevation of liver enzymes seen on the first few hours after paracetamol ingestion may indicate an anterior liver problem than the paracetamol-acquired one but, in patient with history liver disorders, standard dose of paracetamol can be toxic also. Educate parents/caregivers during well-child visits regarding appropriate OTC dosing and medication storage. Provide anticipatory guidance for caregivers, family, and cohabitants"
+  ]
+ }
+]

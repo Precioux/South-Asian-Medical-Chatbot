@@ -1,0 +1,400 @@
+[
+ {
+  "chunk_id": "s29_acute_coronary_syndrome_0024",
+  "stratum": "table",
+  "type": "table",
+  "section": "29. Acute Coronary Syndrome (ACS)NON-ST Elevation Myocardial Infarction (NSTEMI)",
+  "pdf_pages": [
+   297
+  ],
+  "printed_pages": [
+   284
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 297,
+    "bbox_pt_topleft": [
+     27.6,
+     571.9,
+     567.2,
+     616.2
+    ]
+   }
+  ],
+  "text_shown": "| Low-risk criteria | Noninvasive test if appropriate |\n| --- | --- |\n| • Non all criteria above |  |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    0
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s29_acute_coronary_syndrome_0023",
+   "| Intermediate-risk criteria | Invasive (<72H) |\n| --- | --- |\n| • Diabetes mellitus |  |\n| • Renal insufficiency (eGFR <60ml/mn/1.73m2) |  |\n| • LVEF < 40% or congestive heart failure |  |\n| • Early post-infarction angina |  |\n| • Prior percutaneous coronary intervention |  |\n| • Prior coronary artery bypass surgery |  |\n| • Grace score >109 and < 140 |  |"
+  ],
+  "next_chunk": [
+   "s29_acute_coronary_syndrome_0025",
+   "See the table image."
+  ]
+ },
+ {
+  "chunk_id": "s33_pulmonary_embolism_0018",
+  "stratum": "table",
+  "type": "table",
+  "section": "33. Pulmonary Embolism",
+  "pdf_pages": [
+   325
+  ],
+  "printed_pages": [
+   312
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 325,
+    "bbox_pt_topleft": [
+     72.2,
+     312.0,
+     523.2,
+     369.2
+    ]
+   }
+  ],
+  "text_shown": "| Clinical Probability | Score |\n| --- | --- |\n| Low | 0 - 3 |\n| Intermediate | 4 - 10 |\n| High | ≥ 11 |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    2
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s33_pulmonary_embolism_0017",
+   "Annex 2: Revised Geneva Score\n\n| Risk Factors | Points |\n| --- | --- |\n| Age older than 65 y | 1 |\n| Previous DVT or pulmonary embolism | 3 |\n| Surgery (under general anesthesia) or fracture (of the lower limbs) within 1 month | 2 |\n| Active malignant condition (solid or hematologic, currently active or considered cured < 1 y) | 2 |\n| Symptoms |  |\n| Unilateral lower limb pain | 3 |\n| Hemoptysis | 2 |\n| Clinical Signs |  |\n| Heart rate 75-94 beats/min | 3 |\n| Heart rate ≥95 beats/min | 5 |\n| Pain on lower limb deep venous palpation and unilateral edema | 4 |"
+  ],
+  "next_chunk": [
+   "s34_acute_pulmonary_edema_0000",
+   "ACUTE PULMONARY EDEMA\nDr. SAN Samrany, Dr. SOK Monghak, Dr. SOK Sorkhan, Dr. KHMAO Pichmanil, Dr. KIRY Samnang, Dr. KHUON Rithy, Dr. LIM Eaksrong, Dr. SRENG Dina, Dr. SUY Sovannara, Dr. MEN Sengleap, Dr. PHOUY Sonaroth, Dr. THENG Youdaline, Dr. SAING Leang, Dr. LIM Sivutha, Dr. SOK Phang, Ass Prof. CHAN Sokha, Ass Prof. CHHUN Lay,\nProf. SOK Chour\nI. DEFINITION\nAcute pulmonary edema refers to clinical syndrome of new or worsening symptoms and/or signs of heart failure, leading to an unplanned hospital admission or an emergency department visit.\nII. EPIDEMIOLOGY\n- Prevalence of heart failure in "
+  ]
+ },
+ {
+  "chunk_id": "s08_allergic_reaction_0012",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "8. Allergic Reaction",
+  "pdf_pages": [
+   102,
+   103
+  ],
+  "printed_pages": [
+   89,
+   90
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 103,
+    "bbox_pt_topleft": [
+     99.0,
+     74.2,
+     522.6,
+     377.6
+    ]
+   }
+  ],
+  "text_shown": "- Arrhythmias\n- Myocardial ischemia\n• Respiratory system:\n- Bronchospasm\n- Laryngeal edema\n- Asphyxia\n3. Mortality risk factor\nRisk factors for increased anaphylaxis severity and mortality:\n• Very young (under-recognition)\n• Elderly (Decrease physiologic reserves)\n• Comorbid conditions\n- Cardiovascular disease (heart failure, ischemic heart disease, hypertension)\n- Pulmonary disease (asthma, obstructive airway disease)\n• Others:\n- Concurrent use of anti-hypertensive agents, specifically beta-blockers and angiotensin-converting enzyme (ACE) inhibitors\n- Concurrent use of cognition-impairing drugs (e.g., alcohol, recreational drugs, sedatives, tranquilizers)\n- Recent anaphylaxis episode\n- Upright posture at the onset of symptoms\n4. Outpatient Management\nThe cornerstones of initial management are the following.\n• Removal of the inciting cause, if possible (stop infusion of a suspect medication).\n• Call for help\n• Intramuscular (IM) injection of epinephrine at the earliest opportunity, followed by additional epinephrine by IM or intravenous (IV) injection as needed.",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s08_allergic_reaction_0011",
+   "• Challenge or provocation tests can be performed but should be done with caution in a facility that has the resources to manage any subsequent anaphylaxis.\nVII. MANAGEMENT\n1. Objectives\nPrompt recognition and initiation of the appropriate interventions remain key in avoiding adverse outcomes. Treatment delays, even by a few minutes, could potentially lead to hypoxia, circulatory collapse, and even death. It is also important to treat anaphylaxis promptly because it appears to be most responsive to treatment in its early phases, based on the observation that delayed epinephrine injection is as"
+  ],
+  "next_chunk": [
+   "s08_allergic_reaction_0013",
+   "• Intramuscular (IM) injection of epinephrine at the earliest opportunity, followed by additional epinephrine by IM or intravenous (IV) injection as needed.\n• Placement of the patient in the supine position with the lower extremities elevated, unless there is prominent upper airway swelling prompting the patient to remain upright (and often leaning forward). If the patient is vomiting, placement of the patient semi recumbent with lower extremities elevated may be preferable. Place pregnant patients on their left side.\n• Supplemental oxygen.\n• Volume resuscitation with IV fluids.\n5. First line "
+  ]
+ },
+ {
+  "chunk_id": "s16_traumatism_adult_0013",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "16. Traumatism In Adult",
+  "pdf_pages": [
+   184,
+   185
+  ],
+  "printed_pages": [
+   171,
+   172
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 184,
+    "bbox_pt_topleft": [
+     162.0,
+     681.4,
+     429.7,
+     707.0
+    ]
+   },
+   {
+    "page": 185,
+    "bbox_pt_topleft": [
+     72.0,
+     75.4,
+     530.7,
+     295.6
+    ]
+   }
+  ],
+  "text_shown": "▪ Consider giving tranexamic acid (TXA) to all patients with hemorrhagic shock, as part of a massive transfusion protocol.\n▪ Pericardial tamponade:\n• Stable: Emergent pericardiocentesis window\n• Unstable; thoracotomy\n▪ Penetrating chest trauma and witnessed arrest: Consider thoracotomy (if an available surgeon); see “algorithm” below.\no Disability:\n▪ If Glasgow Coma Scale score of ≤ 8 + head injury: Treat elevated intracranial pressure with mannitol or hypertonic saline, controlled ventilation (ideal PCO2 30–35 mm Hg), and elevating head to 30 degrees (while maintaining spine immobilization)\n▪ Intracranial bleeding or spinal cord injury: Obtain neurosurgical consultation; high-dose steroids are generally not recommended.\nb. Emergency department Treatment/Procedures\nEmergency department Treatment/Procedures\n• Definitive treatment may require emergent surgery or interventional radiology.\n• Prompt stabilization, early recognition of the need for operative intervention, and appropriate surgical consultation are paramount.\n• Re-evaluation is key to identify occult/delayed injuries.",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s16_traumatism_adult_0012",
+   "▪ Open chest wounds: Cover with a 3-sided adherent dressing and consider tube thoracostomy.\n▪ Flail segment, pulmonary contusion, burns: Treat respiratory distress with mechanical ventilation (use low tidal volume + PEEP for lung protection)\no Circulation:\n▪ Place on a cardiac monitor.\n▪ Obtain IV access (ideally 2 large-bore peripheral IVs; alternatives include intraosseous lines, central lines, or venous cut down)\n▪ Control external bleeding with direct pressure or tourniquets temporarily.\n▪ Crystalloid fluid bolus (10–20 cc/kg) is controversial (e.g., allow permissive hypotension)\n▪ Replace"
+  ],
+  "next_chunk": [
+   "s16_traumatism_adult_0014",
+   "• Re-evaluation is key to identify occult/delayed injuries.\nMedication\n• Dictated by need for specific interventions.\n• TXA (Tranexamic acid) must be given before transfer/arrival to a trauma center in order to meet the time requirement of early administration. The dose is 1 gram of tranexamic acid IV bolus over 10 minutes, followed by 1 gram IV over 8 hours.\n• Consider short-acting, hemodynamically neutral medications.\n• Consider prophylactic antibiotics in penetrating trauma.\n• Ensure an updated tetanus status.\nc. Disposition\nAdmission Criteria\n• Many major trauma patients are routinely admi"
+  ]
+ },
+ {
+  "chunk_id": "s40_mitral_regurgitation_mr_0006",
+  "stratum": "figure",
+  "type": "figure",
+  "section": "40. Mitral Regurgitation (MR)",
+  "pdf_pages": [
+   378
+  ],
+  "printed_pages": [
+   365
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 378,
+    "bbox_pt_topleft": [
+     310.5,
+     388.2,
+     490.8,
+     565.6
+    ]
+   }
+  ],
+  "text_shown": "Figure in section 40 (Mitral Regurgitation (MR)), page 365",
+  "image_shown": "out/figures_v1/png/7651.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s40_mitral_regurgitation_mr_0005",
+   "Figure in section 40 (Mitral Regurgitation (MR)), page 365"
+  ],
+  "next_chunk": [
+   "s40_mitral_regurgitation_mr_0007",
+   ". rheumatic heart disease,\n. jet may be centrally or eccentrically directed,\n+ IIIb: leaflet motion restricted in diastole\n. papillary muscle dysfunction, LV dilation,\n. jet may be centrally or eccentrically directed.\nV. DIAGNOSIS\nA. Clinical presentation: normally patients asymptom for long decade for mild or moderated chronic MR (inferior than grad III)\nB. Symptoms:\n1. Acute severe MR:\n- Palpitation, chest discomfort,\n- Dyspnea NYHA III, IV,\n- Orthopnea, Acute pulmonary embolism,\n2. Chronic Rheumatic severe MR:\n- Long term compensated\n- For severe chronic Rheumatic MR superior than grade III"
+  ]
+ },
+ {
+  "chunk_id": "s08_allergic_reaction_0009",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "8. Allergic Reaction",
+  "pdf_pages": [
+   101,
+   102
+  ],
+  "printed_pages": [
+   88,
+   89
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 101,
+    "bbox_pt_topleft": [
+     99.0,
+     671.2,
+     523.5,
+     767.4
+    ]
+   },
+   {
+    "page": 102,
+    "bbox_pt_topleft": [
+     117.0,
+     73.8,
+     522.8,
+     155.2
+    ]
+   }
+  ],
+  "text_shown": "b. Adults: systolic BP of <90mmhg or greater than 30% decrease from that person’s baseline\n2. Investigation\n• There are currently no biomarkers or laboratory tests that can resolutely confirm or refute the diagnosis and no biomarker that increases in concentration irrespective of trigger.\n• Tryptase levels\n▪ These are now recommended for patients presenting with anaphylaxis, but this only needs to be done for one episode.\n▪ When present, the degree of rise in tryptase does correlate with severity of the symptoms, but a rise may not be found in all patients.\n• Skin prick tests and allergen-specific serum IgE levels can be performed by the allergy specialist after 3–4 weeks to avoid false-positive results.\n• Challenge or provocation tests can be performed but should be done with caution in a facility that has the resources to manage any subsequent anaphylaxis.",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s08_allergic_reaction_0008",
+   "b. Reduced BP or associated symptoms of end-organ dysfunction (e.g., hypotonia [collapse], syncope, or incontinence)\n2. Two or more of the following that occur rapidly after exposure to a likely allergen for that patient (minutes to several hours):\na. Involvement of the skin-mucosal tissue (e.g., generalized hives, itch-flush, or swollen lips- tongue-uvula)\nb. Respiratory compromise (e.g., dyspnea, wheeze-bronchospasm, stridor, or hypoxemia)\nc. Reduced BP or associated symptoms of end-organ dysfunction (e.g., hypotonia [collapse], syncope, or incontinence)\nd. Persistent gastrointestinal sympto"
+  ],
+  "next_chunk": [
+   "s08_allergic_reaction_0010",
+   "VI. DIFFERENTIAL DIAGNOSIS\n\n| Differential Diagnosis of Anaphylaxis |  |\n| --- | --- |\n| Acute generalized urticarial Asthma exacerbation Myocardial infarction Pulmonary embolus Syncope Adverse cutaneous drug reaction Anxiety/panic attacks Flush Syndrome Flushing associated with food Alcohol MSG Sulfites Scombroidosis Carcinoid tumor Peri- menopause Thyrotoxicosis Basophilic leukemia Mastocytosis (systemic mastocytosis and urticaria pigmentosa) Vasointestinal peptide tumors | Shock Syndromes Septic shock Hypovolemic shock Cardiogenic shock Distributive shock Miscellaneous Hypoglycemia Acquired"
+  ]
+ },
+ {
+  "chunk_id": "s14_cardiopulmonary_arrest_basic_0015",
+  "stratum": "figure",
+  "type": "figure",
+  "section": "14. Cardiopulmonary Arrest Basic and Advance Cardiac Life Support",
+  "pdf_pages": [
+   158
+  ],
+  "printed_pages": [
+   145
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 158,
+    "bbox_pt_topleft": [
+     456.2,
+     672.4,
+     548.3,
+     778.5
+    ]
+   }
+  ],
+  "text_shown": "Figure in section 14 (Cardiopulmonary Arrest Basic and Advance Cardiac Life Support), page 145",
+  "image_shown": "out/figures_v1/png/3178.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s14_cardiopulmonary_arrest_basic_0014",
+   "Figure in section 14 (Cardiopulmonary Arrest Basic and Advance Cardiac Life Support), page 145"
+  ],
+  "next_chunk": [
+   "s14_cardiopulmonary_arrest_basic_0016",
+   "- Laryngeal mask airway (D)\n- Laryngeal tube (E)\n- Esophageal-tracheal tube (F)\n6. Treatment adjustment A) Pharmacological tools\nB) Defibrillation\ni. Patient selection\n- Shockable rhythms: Ventricular fibrillation (VF) and Pulseless Ventricular tachycardia (VT)\n- Unshockable rhythms: Asystole or PEA\nDefibrillation is contraindicated for sinus rhythm, conscious patient with a pulse, or when there is danger to the operator or other (e.g., from a wet patient or wet surroundings).\nii. Equipment\nThere are two types of defibrillation’s waveforms: monophasic and biphasic. The amount of energy require"
+  ]
+ },
+ {
+  "chunk_id": "s33_pulmonary_embolism_0005",
+  "stratum": "flowchart",
+  "type": "figure",
+  "section": "33. Pulmonary Embolism",
+  "pdf_pages": [
+   321
+  ],
+  "printed_pages": [
+   308
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 321,
+    "bbox_pt_topleft": [
+     80.4,
+     74.2,
+     532.6,
+     455.5
+    ]
+   }
+  ],
+  "text_shown": "Diagnostic Algorithm for patient with suspected high-risk PE with hemodynamic instability",
+  "image_shown": "out/figures_v1/png/6437.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s33_pulmonary_embolism_0004",
+   "Diagnostic Algorithm for patient with suspected PE without hemodynamic instability"
+  ],
+  "next_chunk": [
+   "s33_pulmonary_embolism_0006",
+   "• Cardiac markers: Elevated troponins and brain natriuretic peptide (BNP) can indicate RV dysfunction and are associated with worse prognosis.\nVl. DIFFERENTIAL DIAGNOSIS\nThe differential diagnosis of pulmonary embolism (PE) includes conditions with similar symptoms such as myocardial infarction, pneumonia, pleuritis, pneumothorax, congestive heart failure, and pericarditis. Theses can present with chest pain, dyspnea, or tachycardia, mimicking PE. Careful evaluation of clinical history, risk factors and diagnostic imaging is essential to differentiate PE from these conditions.\nVll. MANAGEMENT\n"
+  ]
+ },
+ {
+  "chunk_id": "s45_infectious_endocarditis_0012",
+  "stratum": "image",
+  "type": "table",
+  "section": "45. Infectious Endocarditis",
+  "pdf_pages": [
+   410
+  ],
+  "printed_pages": [
+   397
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 410,
+    "bbox_pt_topleft": [
+     68.0,
+     311.3,
+     551.3,
+     638.2
+    ]
+   }
+  ],
+  "text_shown": "- Penicillin-susceptible oral streptococci and Streptococcus gallolyticus group and Oral streptococci and Streptococcus gallolyticus group susceptible, increased exposure or resistant to penicillin\n\n| Recommendations |  | Class^a | Level^b |\n| --- | --- | --- | --- |\n| Penicillin G | 200 000 U/kg/day i.v. in 4–6 divided doses | I | B |\n| Amoxicillin | 100–200^c mg/kg/day i.v. in 4–6 doses | I | B |\n| Ceftriaxone | 100 mg/kg/day i.v. in 1 dose | I | B |\n| Standard treatment: 2-week duration (not applicable to PVE) |  |  |  |\n| 2-week treatment with penicillin G, amoxicillin, ceftriaxone combined with gentamicin is recommended only for the treatment of non-complicated NVE due to oral streptococci and S. gallolyticus in patients with normal renal function using the following doses:^277,278 |  | I | B |\n| Adult antibiotic dosage and route |  | I | B |\n| Penicillin G | 12–18 million^c U/day i.v. either in 4–6 doses or continuously | I | B |\n| Amoxicillin | 100–200 mg/kg/day i.v. in 4–6 doses | I | B |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 2,
+   "of": 3,
+   "rows": [
+    8,
+    15
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s45_infectious_endocarditis_0011",
+   "- Penicillin-susceptible oral streptococci and Streptococcus gallolyticus group and Oral streptococci and Streptococcus gallolyticus group susceptible, increased exposure or resistant to penicillin\n\n| Recommendations |  | Class^a | Level^b |\n| --- | --- | --- | --- |\n| Penicillin-susceptible oral streptococci and Streptococcus gallolyticus group |  |  |  |\n| Standard treatment: 4-week duration in NVE or 6-week duration in PVE |  |  |  |\n| In patients with IE due to oral streptococci and S. gallolyticus group, penicillin G, amoxicillin, or ceftriaxone are recommended for 4 (in NVE) or 6 weeks ("
+  ],
+  "next_chunk": [
+   "s45_infectious_endocarditis_0013",
+   "- Penicillin-susceptible oral streptococci and Streptococcus gallolyticus group and Oral streptococci and Streptococcus gallolyticus group susceptible, increased exposure or resistant to penicillin\n\n| Recommendations |  | Class^a | Level^b |\n| --- | --- | --- | --- |\n| Ceftriaxone | 2 g/day i.v. in 1 dose | I | B |\n| Gentamicin^d | 3 mg/kg/day i.v. or i.m. in 1 dose^d | I | B |"
+  ]
+ },
+ {
+  "chunk_id": "s29_acute_coronary_syndrome_0006",
+  "stratum": "figure",
+  "type": "figure",
+  "section": "29. Acute Coronary Syndrome (ACS)NON-ST Elevation Myocardial Infarction (NSTEMI)",
+  "pdf_pages": [
+   294
+  ],
+  "printed_pages": [
+   281
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 294,
+    "bbox_pt_topleft": [
+     127.7,
+     417.3,
+     373.6,
+     533.2
+    ]
+   }
+  ],
+  "text_shown": "Normal, Inverted T waves, or ST depression",
+  "image_shown": "out/figures_v1/png/6001.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s29_acute_coronary_syndrome_0005",
+   "- Focused physical examination should include checking for the presence of all major pulses, measurement of blood pressure in both arms, auscultation of the heart and lungs, and assessing for signs of HF or circulatory compromise\n3. Investigation and risk stratification\n- It is recommended to base the diagnosis and initial short-term risk stratification of ACS on a combination of clinical history, symptoms, vital signs, other physical findings, EKG and hs-cTn.\n• 12 lead EKG with in 10mn at FMC:\no These patients may exhibit other ECG alterations, including transient ST-segment elevation, persis"
+  ],
+  "next_chunk": [
+   "s29_acute_coronary_syndrome_0007",
+   "o European Society of Cardiology 0 h/1 h and 0 h/2 h algorithms\n• Echocardiography:\no should not result in relevant delays in transfer to the cardiac catheterization laboratory if there is suspicion of an acute coronary artery occlusion\no can be useful to identify signs suggestive of ongoing ischaemia or prior MI.\no can also be useful to suggest alternative etiologies associated with chest pain.\n• Coronary CT angiography:\no Routine, early CCTA in patients with suspected ACS is not recommended.\no Diagnostic tool of choice for ruling out alternative potentially life-threatening differential diag"
+  ]
+ }
+]

@@ -1,0 +1,8 @@
+{
+ "region_id": 1215,
+ "agree": true,
+ "problems": [],
+ "minor": [
+  "Print has no sign before '10g/dl' (the line above reads '> 7g/dl'); grid copies the print. Possible source-document omission for clinical review."
+ ]
+}

@@ -1,0 +1,27 @@
+page,region_id,type,reason,n_unit_hits,figure_class,text
+1,3,picture,cover and front pages,0,other,
+1,4,picture,cover and front pages,0,other,
+1,8,picture,cover and front pages,0,other,
+1,10,picture,cover and front pages,0,other,
+2,17,picture,cover and front pages,0,other,
+2,20,picture,cover and front pages,0,other,
+3,23,picture,cover and front pages,0,other,
+3,25,picture,cover and front pages,0,other,
+3,28,picture,cover and front pages,0,other,
+4,32,picture,cover and front pages,0,other,
+4,33,picture,cover and front pages,0,other,
+4,34,picture,cover and front pages,0,other,
+5,35,picture,cover and front pages,0,other,
+5,36,picture,cover and front pages,0,other,
+5,37,picture,cover and front pages,0,other,
+6,38,picture,cover and front pages,0,other,
+6,39,picture,cover and front pages,0,other,
+7,40,picture,cover and front pages,0,other,
+7,41,picture,cover and front pages,0,other,
+8,42,picture,cover and front pages,0,other,
+8,43,picture,cover and front pages,0,other,
+8,44,picture,cover and front pages,0,other,
+171,3338,list_item,reference list,2,,"11- https://www.sciencedirect.com/science/article/pii/S0735675723006605#:~:text=Cardi ac%20arrest%20(CA)%20is%20a,%2C%20and%20hypothermia%20%5B2%5D."
+189,3768,list_item,reference list,1,,"1. Jorge Fernandez, Sam L. Frenkel, Peter L. Steinwald. Trauma multiple, In 5min Emergency consult, (2024) Unbound Medicine electronic platform, Editor: Wolters Kluwer Health Lippincott Williams & Wil"
+248,4967,list_item,reference list,1,,"21. Summer Chavez, DO, MPH, MPM. Hyponatremia in 5min Clinical consult, U-central platform, 2024, Wolters Kluwer Health Lippincott Williams & Wilkins. Access on Nov 2024"
+343,6904,text,reference list,1,,"Hyperaldosteronism%2%20coarctation%20of%20the%20aorta,be%20kept%2 0in%20the%20differential"

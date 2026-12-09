@@ -1,0 +1,17 @@
+map 9380: order type float
+map 9379: order type float
+map 9385: order type float
+map 9395: order type float
+map 9386: order type float
+map 9387: order type float
+map 9388: order type float
+map 9389: order type float
+map 9390: order type float
+map 9381: order type float
+map 9391: order type float
+map 9392: order type float
+map 9393: order type float
+map 9394: order type float
+map 9382: order type float
+map 9383: order type float
+map 9384: order type float

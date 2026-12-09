@@ -1,0 +1,9 @@
+{
+ "region_id": 8110,
+ "agree": true,
+ "problems": [],
+ "minor": [
+  "Each cell holds its own title ('1-point Factors' etc.), so header_rows 0 is right and no left item pairs with a right value.",
+  "List items inside each cell are joined by spaces, so item boundaries (line breaks) are lost."
+ ]
+}

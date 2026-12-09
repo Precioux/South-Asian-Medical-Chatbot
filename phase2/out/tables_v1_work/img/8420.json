@@ -1,0 +1,254 @@
+{
+ "rid": 8420,
+ "is_table": true,
+ "header_rows": 1,
+ "continuation": false,
+ "cells": [
+  {
+   "r": 0,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "Recommendations"
+  },
+  {
+   "r": 0,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "Class^a"
+  },
+  {
+   "r": 0,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "Level^b"
+  },
+  {
+   "r": 1,
+   "c": 0,
+   "rs": 1,
+   "cs": 4,
+   "text": "Penicillin-susceptible oral streptococci and Streptococcus gallolyticus group"
+  },
+  {
+   "r": 2,
+   "c": 0,
+   "rs": 1,
+   "cs": 4,
+   "text": "Standard treatment: 4-week duration in NVE or 6-week duration in PVE"
+  },
+  {
+   "r": 3,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "In patients with IE due to oral streptococci and S. gallolyticus group, penicillin G, amoxicillin, or ceftriaxone are recommended for 4 (in NVE) or 6 weeks (in PVE), using the following doses:^277,278"
+  },
+  {
+   "r": 3,
+   "c": 2,
+   "rs": 9,
+   "cs": 1,
+   "text": "I"
+  },
+  {
+   "r": 3,
+   "c": 3,
+   "rs": 9,
+   "cs": 1,
+   "text": "B"
+  },
+  {
+   "r": 4,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "Adult antibiotic dosage and route"
+  },
+  {
+   "r": 5,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Penicillin G"
+  },
+  {
+   "r": 5,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "12–18 million^c U/day i.v. either in 4–6 doses or continuously"
+  },
+  {
+   "r": 6,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Amoxicillin"
+  },
+  {
+   "r": 6,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "100–200 mg/kg/day i.v. in 4–6 doses"
+  },
+  {
+   "r": 7,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Ceftriaxone"
+  },
+  {
+   "r": 7,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "2 g/day i.v. in 1 dose"
+  },
+  {
+   "r": 8,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "Paediatric antibiotic dosage and route"
+  },
+  {
+   "r": 9,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Penicillin G"
+  },
+  {
+   "r": 9,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "200 000 U/kg/day i.v. in 4–6 divided doses"
+  },
+  {
+   "r": 10,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Amoxicillin"
+  },
+  {
+   "r": 10,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "100–200^c mg/kg/day i.v. in 4–6 doses"
+  },
+  {
+   "r": 11,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Ceftriaxone"
+  },
+  {
+   "r": 11,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "100 mg/kg/day i.v. in 1 dose"
+  },
+  {
+   "r": 12,
+   "c": 0,
+   "rs": 1,
+   "cs": 4,
+   "text": "Standard treatment: 2-week duration (not applicable to PVE)"
+  },
+  {
+   "r": 13,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "2-week treatment with penicillin G, amoxicillin, ceftriaxone combined with gentamicin is recommended only for the treatment of non-complicated NVE due to oral streptococci and S. gallolyticus in patients with normal renal function using the following doses:^277,278"
+  },
+  {
+   "r": 13,
+   "c": 2,
+   "rs": 6,
+   "cs": 1,
+   "text": "I"
+  },
+  {
+   "r": 13,
+   "c": 3,
+   "rs": 6,
+   "cs": 1,
+   "text": "B"
+  },
+  {
+   "r": 14,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "Adult antibiotic dosage and route"
+  },
+  {
+   "r": 15,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Penicillin G"
+  },
+  {
+   "r": 15,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "12–18 million^c U/day i.v. either in 4–6 doses or continuously"
+  },
+  {
+   "r": 16,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Amoxicillin"
+  },
+  {
+   "r": 16,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "100–200 mg/kg/day i.v. in 4–6 doses"
+  },
+  {
+   "r": 17,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Ceftriaxone"
+  },
+  {
+   "r": 17,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "2 g/day i.v. in 1 dose"
+  },
+  {
+   "r": 18,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Gentamicin^d"
+  },
+  {
+   "r": 18,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "3 mg/kg/day i.v. or i.m. in 1 dose^d"
+  }
+ ],
+ "notes": ""
+}

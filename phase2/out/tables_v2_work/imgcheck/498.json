@@ -1,0 +1,27 @@
+{
+ "rid": 498,
+ "agree": true,
+ "disagreements": [],
+ "numbers": [
+  {
+   "cell": [
+    3,
+    4
+   ],
+   "claude": "0,5",
+   "mineru": "0.5",
+   "printed": "0,5",
+   "winner": "claude"
+  },
+  {
+   "cell": [
+    3,
+    5
+   ],
+   "claude": "12",
+   "mineru": "0.5",
+   "printed": "12",
+   "winner": "claude"
+  }
+ ]
+}

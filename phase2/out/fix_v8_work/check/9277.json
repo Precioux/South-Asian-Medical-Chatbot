@@ -1,0 +1,13 @@
+{
+ "region_id": 9277,
+ "agree": false,
+ "problems": [
+  "header_rows is 2, should be 1: row 1 \"Anticoagulants (continued)\" is a section bar like rows 9 and 12, not a column header; as a header it would label the Inotropic and Antiarrhythmic rows too",
+  "cells 0,1 / 0,6 / 0,7 are blank and 0,2-0,5 hold only half titles: the first half of this header (\"Common examples\", \"FDA\", \"Teratogenic Risks\", \"Other pregnancy\", \"Suggested\", \"Lactation\", \"Notes\") is printed at the bottom of PDF page 466; without a continuation link the Yes/Unknown column has no \"Lactation\" title. continues_from is None in the packet. Not fixable in a one-page spec",
+  "row 20 (\"Common examples ... Notes\") is not a data row: it is the first half of the header of the continuation on PDF page 468; it must be treated as a header fragment (continues_to is None in the packet)"
+ ],
+ "minor": [
+  "cell 2,7: \"Teratogenicit y\" is a printed line break inside the word",
+  "cells 3,3-3,7: merged over Aspirin and Clopidogrel as printed (no rule line), although the texts refer to one drug each"
+ ]
+}

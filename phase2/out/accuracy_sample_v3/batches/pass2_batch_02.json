@@ -1,0 +1,398 @@
+[
+ {
+  "chunk_id": "s36_chronic_heart_failure_0021",
+  "stratum": "flowchart",
+  "type": "figure",
+  "section": "36. Chronic Heart failure",
+  "pdf_pages": [
+   355
+  ],
+  "printed_pages": [
+   342
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 355,
+    "bbox_pt_topleft": [
+     1.4,
+     72.9,
+     593.4,
+     763.0
+    ]
+   }
+  ],
+  "text_shown": "Management of HFrEF",
+  "image_shown": "out/figures_v1/png/7132.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s36_chronic_heart_failure_0020",
+   "|  | Starting dose | Target dose |\n| --- | --- | --- |\n| MRA |  |  |\n| Eplerenone | 25 mg o.d. | 50 mg o.d. |\n| Spironolactone | 25 mg o.d.^f | 50 mg o.d. |\n| SGLT2 inhibitor |  |  |\n| Dapagliflozin | 10 mg o.d. | 10 mg o.d. |\n| Empagliflozin | 10 mg o.d. | 10 mg o.d. |\n| Other agents |  |  |\n| Candesartan | 4 mg o.d. | 32 mg o.d. |\n| Losartan | 50 mg o.d. | 150 mg o.d. |\n| Valsartan | 40 mg b.i.d. | 160 mg b.i.d. |\n| Ivabradine | 5 mg b.i.d. | 7.5 mg b.i.d. |\n| Vericiguat | 2.5 mg o.d. | 10 mg o.d. |\n| Digoxin | 62.5 μg o.d. | 250 μg o.d. |\n| Hydralazine/Isosorbide dinitrate | 37.5 mg t.i.d./"
+  ],
+  "next_chunk": [
+   "s36_chronic_heart_failure_0022",
+   "• HF with CHD,\n• Diabetes and HF,\n• HF in pregnancy,\n• HF in adult congenital heart disease (ACHD),\n• Arrhythmia-induced HF,\n• Cardio-oncology and HF,\n• HF and kidney dysfunction,\n• HF with desynchronization\n• Advanced HF/Refractory Hf/Heart transplant,\n• HF with Mechanical circulatory support,\n• Palliative and end of life care.\nIX. EVOLUTION AND PROGNOSIS\n• The prognostic of HF depends on its comorbid-mortality.\n• Latest studies have shown that the survival rates of people with chronic HF were:\no 80% to 90% for one year,\no 50% to 60% for year five,\no Most people with end-stage HF have a life "
+  ]
+ },
+ {
+  "chunk_id": "s09_general_management_poisoning_0006",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "9. General Management of Poisoning",
+  "pdf_pages": [
+   109,
+   110,
+   111
+  ],
+  "printed_pages": [
+   96,
+   97,
+   98
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 109,
+    "bbox_pt_topleft": [
+     86.0,
+     498.2,
+     535.4,
+     563.7
+    ]
+   },
+   {
+    "page": 110,
+    "bbox_pt_topleft": [
+     36.0,
+     515.4,
+     503.4,
+     524.0
+    ]
+   },
+   {
+    "page": 111,
+    "bbox_pt_topleft": [
+     69.0,
+     75.1,
+     523.3,
+     216.5
+    ]
+   }
+  ],
+  "text_shown": "Many compounds medicine has multiple active ingredients, (e.g., Codalgin® = paracetamol + codeine) so overdose of main component may be associated with others.\nIn the case of Ethanol, sedative hypnotic or opioids, different scenario may happen, patient may enter ED because, experience side-effects / allergic reaction, or present with toxic effects of overdoses, or withdrawal syndrome. In chronic poisoning, it is a challenge to link a clinical feather to a toxic cause, as it may take several years for the symptoms and signs to be uncovered.\nSSRIs: Selective serotonin receptor inhibitors, MAOIs: monoamine oxidase inhibitors, TAD: tricyclic antidepressant\nVII. MANAGEMENT\n1. Objective of management\n• Stabilize the vital signs (Resuscitation)\n• Identify the substances, the amount, the route, the time of exposure or the present toxidrome.\n• Provide antidote, or antivenom, if available\n• Decontamination, and/or enhance the elimination.\n• Supportive treatment (hypotension, respiratory failure, renal failure)\n• Preventive treatment for recurrence poisoning.",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s09_general_management_poisoning_0005",
+   "- transaminases,\n- serum osmolarity if toxic alcohol is suspected;\n- blood gas for pH\nThe specific toxicology screens in general, are of limited utility and seldom impact care and outcome. False negative and positive results on urine drug screening may be confusing and potentially distract the clinician. It was indicated in some specific cases e.g., in mass poisoning or empoisoning cases or when the exact cause of poisoning was necessary.\nVI. DIFFERENTIAL DIAGNOSIS\nIn emergency, one should consider a poisoning as a possible cause of unexplained coma / seizure or shock. In practice, patient who"
+  ],
+  "next_chunk": [
+   "s09_general_management_poisoning_0007",
+   "Table-1_ Common toxidrome\n\n| Toxidrome physical exam | Cholinergic | Anti- cholinergic | Sympatho- mimetic | opioid | Sedative- hypnotic | Serotonin | Withdraw al opioid | Withdrawal Sedative- hypnotic |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Mental status | Awake | Obtunded or delirious | Awake | Depressed | Depressed | Altered mental status, Hypertonia hyperreflexia | Awake | Agitated, awake, delirious |\n| Pupils | Pinpoint Reactive | Dilated Unreactive | Dilated Reactive | Pinpoint reactive | Normal | Dilated | Dilated Reactive | Dilated reactive |\n| Mucous membranes | We"
+  ]
+ },
+ {
+  "chunk_id": "s28_acute_coronary_syndrome_0012",
+  "stratum": "flowchart",
+  "type": "figure",
+  "section": "28. Acute Coronary Syndrome St-elevation Myocardial Infarction (STEMI)",
+  "pdf_pages": [
+   288
+  ],
+  "printed_pages": [
+   275
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 288,
+    "bbox_pt_topleft": [
+     120.2,
+     516.2,
+     466.9,
+     784.7
+    ]
+   }
+  ],
+  "text_shown": "Fig. 3 Timing of choosing reperfusion treatment",
+  "image_shown": "out/figures_v1/png/5867.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s28_acute_coronary_syndrome_0011",
+   "o Or Ticagrelor 90mg: 2 cp then 1cp twice daily after PCI\no Or Prasugrel 10mg: 6 cp then 1 cp daily after PCI\n– Anticoagulant:\no Heparin: 60IU/kg (max. 4000 IU) i.v bolus then continues infusion: 400IU/kg/24H (max. 24.000IU). ACT monitoring 4 after with target treatment >250ms or ACT 2 times upper normal value.\no Or LWMH: Enoxaparin: 1mg(100IU)/Kg s.c, 2 times/day\n– Nitroglycerine: if present LV dysfunction signs (stop if SBP < 100mmHg)\n– Betablocker: for all patient if no contraindication\n– ACE-Is/ARBs: for all patient if no contraindication\n– High dose Statins: for all patient if no contrain"
+  ],
+  "next_chunk": [
+   "s28_acute_coronary_syndrome_0013",
+   "– STEMI post-thrombolysis\n– STEMI with shock state or post cardiac arrest and return of spontaneous circulation\n– STEMI with contraindication thrombolysis\nc. Indication Thrombolysis:\nc.1. Indication:\n• STEMI < 12hours with\no Door to Balloon time > 120min if transferred from non-PCI center\no Door to Balloon time > 90min in PCI center\no No contraindications to thrombolysis\nc.2. Choice of Fibrinolysis Agents:\n• Streptokinase: 1,5M IU in 90min\n• rt-PA: Actilyse: 15mg i.v bolus then 0.75mg/kg in 30min then 0.5mg/kg in 60min\nc.3. Contrindication to Thrombolysis:\nAbsolute\n– Previous intracranial hemo"
+  ]
+ },
+ {
+  "chunk_id": "s34_acute_pulmonary_edema_0003",
+  "stratum": "figure",
+  "type": "figure",
+  "section": "34. Acute Pulmonary Edema",
+  "pdf_pages": [
+   327
+  ],
+  "printed_pages": [
+   314
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 327,
+    "bbox_pt_topleft": [
+     111.3,
+     42.0,
+     519.7,
+     275.2
+    ]
+   }
+  ],
+  "text_shown": "Fig. 1 Pathophysiology of acute heart failure.",
+  "image_shown": "out/figures_v1/png/6523.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s34_acute_pulmonary_edema_0002",
+   "Table. 1 Etiology of acute heart failure\n\n| Cardiovascular | Non-Cardiovascular | Patient-related or iatrogenic |\n| --- | --- | --- |\n| - Acute coronary syndromes - Tachycardia (i.e., Afib) - Bradycardia (i.e. 3^rd degree AVB) - Uncontrolled hypertension or hypertensive crisis - Myocarditis - Acute pulmonary embolism - Acute valvular regurgitation (i.e. endocarditis, MI) - Aortic dissection - Cardiac tamponade | - Infections and febrile states - COPD exacerbation or asthma - Renal dysfunction - Anemia - Hyperthyroidism - Hypothyroidism - Strenuous exercise - Emotional stress - Pregnancy (perip"
+  ],
+  "next_chunk": [
+   "s34_acute_pulmonary_edema_0004",
+   "RASS, renin angiotensin aldosterone system; AKI, acute kidney injury; CO, cardiac output; CVP, central venous pressure; RAP, right atrial pressure\nV. DIAGNOSIS\n1.Clinical\n- Symptom:\no Dyspnea: paroxysmal nocturnal dyspnea, reduced exercise tolerance, orthopnea ! Evaluation dyspnea severity classification.\no Congestion: lower extremity swelling, ankle swelling, abdominal fullness, hepatic congestion\n- Physical finding:\no Vital sings: BP, HR, SpO2, Temperature, RR\no Heart sounds: Third heart sound (LV dysfunction), Murmur, Jugular venous distension\no Lung: rales (heart failure)\n2. Investigation:"
+  ]
+ },
+ {
+  "chunk_id": "s48_constrictive_pericarditis_0009",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "48. Constrictive Pericarditis",
+  "pdf_pages": [
+   434
+  ],
+  "printed_pages": [
+   421
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 434,
+    "bbox_pt_topleft": [
+     72.0,
+     485.7,
+     540.2,
+     702.8
+    ]
+   }
+  ],
+  "text_shown": "- The definitive cure for CP is primarily surgical in the form of complete pericardiectomy, where feasible.\n2. Critical signs:\nEnd-stage disease can include cachexia, markedly reduced resting cardiac output (cardiac index ≤1.2 L/m2 per min), hypoalbuminemia due to protein-losing enteropathy, and/or congestive hepatopathy including cardiac cirrhosis.\n3. Outpatient management\nOutpatient care may be appropriate during the early stages of the disease, particularly when the diagnosis is still uncertain and symptoms are relatively stable. It is important to emphasize and encourage a low salt and fluid-restricted diet as these are probably beneficial in order to avoid congestion and exacerbations of heart failure symptoms. Although no specific restrictions are needed, activity can often be severely limited by symptoms. However, decreased daily activities may be recommended in some patients.\n4. Pharmacologic therapy:\nMedical treatment may be considered as a trial of two to three months as conservative treatment if it is transient CP. The following specific treatment modalities should be considered for each of the special situations highlighted.\n- Subacute CP may respond to steroids if treated before pericardial fibrosis develops.",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s48_constrictive_pericarditis_0008",
+   "- Chest CT and MRI allow for precise measurement of pericardial thickness, with MRI in particular demonstrating excellent accuracy (93%) in detection of pericardial thickening >4 mm.\nVl. DIFFERENTIAL DIAGNOSIS\nThe differential diagnosis of constrictive pericarditis (CP) includes conditions with similar symptoms such as restrictive cardiomyopathy, cardiac tamponade, systolic or diastolic congestive heart failure (CHF), Right-sided valvular abnormalities, Right-sided atrial tumors, and Superior vena cava syndrome and nephrotic syndrome. Theses can present with dyspnea, edema, ascites, pleural ef"
+  ],
+  "next_chunk": [
+   "s48_constrictive_pericarditis_0010",
+   "- Subacute CP may respond to steroids if treated before pericardial fibrosis develops.\n- Diuretics, particularly loop diuretics, are the mainstay to relieve congestion and to optimise clinical volume status; however, they may decrease preload to the point of reducing cardiac output and thus require closer monitoring.\n- Any other medications used to treat patients with CP should be specifically directed to the underlying aetiology of the pericardial disease.\n- Any therapy directed towards the causative disease, e.g., antituberculosis therapy, is appropriate.\n- CP-related complications require t"
+  ]
+ },
+ {
+  "chunk_id": "s49_management_cardiovascular_diseases_0045",
+  "stratum": "table",
+  "type": "table",
+  "section": "49. Management of Cardiovascular Diseases During Pregnancy",
+  "pdf_pages": [
+   458
+  ],
+  "printed_pages": [
+   445
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 458,
+    "bbox_pt_topleft": [
+     65.5,
+     409.4,
+     535.3,
+     684.0
+    ]
+   }
+  ],
+  "text_shown": "Table 6. Surveillance levels at time of delivery in women with arrythmia\n\n| Descriptions of action to be planned | Surveillance level |  |  |\n| --- | --- | --- | --- |\n| **Descriptions of action to be planned** | **Low** | **Medium** | **High** |\n| Consult cardiologist | ☑ |  |  |\n| Consultation with multidisciplinary team including arrythmologists at specialized center |  | ☑ | ☑ |\n| Mode and location of delivery as advised by obstetricians. | ☑ | ☑ |  |\n| Cesarean delivery recommended |  |  | ☑ |\n| Monitor cardiac rhythm (telemetry, external rhythm monitor) |  | ☑ | ☑ |\n| Intravenous line |  | ☑ | ☑ |\n| Arterial line |  |  | ☑ |\n| Prepare for intravenous administration of adenosine |  | ☑ |  |\n| Prepare for intravenous administration of betablocker |  | ☑ | ☑ |\n| Prepare for intravenous administration of selected antiarrhythmic drugs |  |  | ☑ |\n| External cardioverter defibrillator at site |  | ☑ | ☑ |\n| Delivery at thoracic operating theatre |  |  | ☑ |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 2,
+   "rows": [
+    0,
+    11
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s49_management_cardiovascular_diseases_0044",
+   "Table 5. Risk of arrythmia with hemodynamic compromise at delivery\n\n|  |  |\n| --- | --- |\n| Low risk | PSVT, AF, idiopathic VT, low-risk LQTS, WPW syndrome |\n| Medium risk | Unstable SVT, VT, ICD carriers, VT and structural heart disease, Brugada syndrome; moderate risk: LQTS, catecholaminergic polymorphic VT |\n| High risk for life threatening arrythmia | Unstable VT in structural heart disease/ congenital heart disease, unstable VT/TdP in high risk LQTS patients, short QT syndrome, high risk catecholaminergic polymorphic VT |"
+  ],
+  "next_chunk": [
+   "s49_management_cardiovascular_diseases_0046",
+   "Table 6. Surveillance levels at time of delivery in women with arrythmia\n\n| Descriptions of action to be planned | Surveillance level |  |  |\n| --- | --- | --- | --- |\n| **Descriptions of action to be planned** | **Low** | **Medium** | **High** |\n| Prepare for transfer to cardiac intensive care unit post-partum if needed |  |  | ☑ |"
+  ]
+ },
+ {
+  "chunk_id": "s21_hypokalemia_0015",
+  "stratum": "flowchart",
+  "type": "figure",
+  "section": "21. Hypokalemia",
+  "pdf_pages": [
+   229
+  ],
+  "printed_pages": [
+   216
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 229,
+    "bbox_pt_topleft": [
+     62.1,
+     139.5,
+     548.3,
+     661.9
+    ]
+   }
+  ],
+  "text_shown": "Figure in section 21 (Hypokalemia), page 216",
+  "image_shown": "out/figures_v1/png/4553.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s21_hypokalemia_0014",
+   "o Central line preferred\n• If patient is hypomagnesemic\no First, give 4 mL MgSO4 50% (8 mmol) in 10 mL of NaCl 0.9% >20 minutes and then start first 40 mmol KCl infusion followed by magnesium replacement.\n7. Algorithm for treatment of hypokalemia (next page).\nAlgorithm for treatment of hypokalemia\nVIII-SPECIAL CASES\n1. Hypokalemia in Diabetic Ketoacidosis (DKA)\nIn diabetic ketoacidosis, potassium shifts from the intracellular to the extracellular space due to insulin deficiency and hyperglycemia. Despite normal or elevated serum potassium levels on initial presentation, total body potassium is"
+  ],
+  "next_chunk": [
+   "s21_hypokalemia_0016",
+   "Close monitoring of serum potassium is essential, and potassium replacement is continued until the patient is stable and potassium levels normalize.\n2. Hypokalemia in Hyperaldosteronism (Conn’s Syndrome)\nPrimary hyperaldosteronism is a condition where the adrenal glands produce too much aldosterone, leading to increased renal potassium excretion. Common symptoms include hypertension, muscle weakness, and hypokalemia with metabolic alkalosis. Treatment of the underlying condition, such as adrenalectomy in the case of adrenal adenoma or medical therapy with aldosterone antagonists (e.g., spirono"
+  ]
+ },
+ {
+  "chunk_id": "s03_early_warning_score_0000",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "3. Early Warning Score in Hospital",
+  "pdf_pages": [
+   42
+  ],
+  "printed_pages": [
+   29
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 42,
+    "bbox_pt_topleft": [
+     72.0,
+     73.1,
+     532.9,
+     292.3
+    ]
+   }
+  ],
+  "text_shown": "EARLY WARNING SCORE IN HOSPITAL\nProf. CHHUOY Meng, Dr. KROUCH Sophallyda, Dr. HUN Vanasola, Prof. CHHOR Nareth,\nDr. SOEU Khemry, Dr. IM Sothy, Dr. LY Chhuong, Dr. RA Vannak, Dr. OEUR Sovanratha, Dr. TES Sovannara, Dr. THEANG Pheakdey, Dr. IM Virya, Asst. Prof. TAING Sovanna, Dr. PHY Sopheak, Dr. PEN Phallkun, Dr. NGETH Sopanha\nI- INTRODUCTION\nPatients seldom deteriorate abruptly, even though clinicians may recognize the deterioration suddenly.\nIn early stages, some signs may be subtle, and clinicians may not fully appreciate the severity of the clinical picture.\nThe physiologic deterioration precedes many cardiopulmonary arrests by hours, suggesting that early intervention could prevent the need for resuscitation, admission to the ICU, and other sentinel events.",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s02_oxygen_therapy_respiratory_0033",
+   "• In general, patients at greatest risk of oxygen toxicity are those who are receiving mechanical ventilation for respiratory failure with a fraction of inspired oxygen (FiO2) greater than 0.6 for prolonged durations (e.g., >24 hours).\n• Efficient oxygen usage should be:\no Target Saturation Range: Oxygen should be prescribed according to a target saturation range. For most acutely ill patients, the goal is to achieve normal or near-normal oxygen saturation.\no Monitoring: Continuous monitoring of oxygen saturation using pulse oximetry is essential. This helps ensure that the patient remains wit"
+  ],
+  "next_chunk": [
+   "s03_early_warning_score_0001",
+   "The physiologic deterioration precedes many cardiopulmonary arrests by hours, suggesting that early intervention could prevent the need for resuscitation, admission to the ICU, and other sentinel events.\nII- EARLY RECOGNITION OF PATIENT WHO DETERIORATES IN HOSPITAL\nThe NEWS-2 score\nAssessment of vital signs correctly frequently plus observation of patient general condition may ensure good patient care. Based on the degree of change from normal range of the vital signs, the score NEWS (National Early Warning Score) categorizes the patient group who need more frequent assessment and escalation o"
+  ]
+ },
+ {
+  "chunk_id": "s47_pericarditis_0006",
+  "stratum": "table",
+  "type": "table",
+  "section": "47. Pericarditis",
+  "pdf_pages": [
+   430
+  ],
+  "printed_pages": [
+   417
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 430,
+    "bbox_pt_topleft": [
+     96.1,
+     75.1,
+     544.1,
+     190.8
+    ]
+   }
+  ],
+  "text_shown": "VI. DIFFERENTIAL DIAGNOSES\n\n| Common | Less common | Rare |\n| --- | --- | --- |\n| Myocardial infarction Acute gastritis Gastroesophageal reflux disease Pleuritis Pneumonia | Esophageal spasm Pulmonary embolism Pneumothorax | Aortic dissection Esophageal rupture |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    0
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s47_pericarditis_0005",
+   "Figure in section 47 (Pericarditis), page 416"
+  ],
+  "next_chunk": [
+   "s47_pericarditis_0007",
+   "| Drug | Dose | Duration |\n| --- | --- | --- |\n| Aspirin* | 750-1,000 mg every 8 h | 1-2 weeks |\n| Ibuprofen* | 600-800 mg every 8 h | 1-2 weeks |\n| Colchicine | 0.5-1.2 mg in one or divided doses | 3 months |\n* Tapering once inflammatory markers have normalized"
+  ]
+ },
+ {
+  "chunk_id": "s46_infectious_endocarditis_0003",
+  "stratum": "table",
+  "type": "table",
+  "section": "46. Infectious Endocarditis",
+  "pdf_pages": [
+   417
+  ],
+  "printed_pages": [
+   404
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 417,
+    "bbox_pt_topleft": [
+     84.3,
+     597.7,
+     552.6,
+     695.7
+    ]
+   }
+  ],
+  "text_shown": "| Cardiac risk factors | Non-cardiac risk factors |\n| --- | --- |\n| • Previous infective endocarditis • Valvular heart disease • Prosthetic heart valve • Central venous or arterial catheter • Transvenous cardiac implantable electronic device • Congenital heart disease | • Central venous catheter • People who inject drugs • Immunosuppression • Recent dental or surgical procedures • Recent hospitalization Haemodialysis |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    0
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s46_infectious_endocarditis_0002",
+   "| Bacteria | Source of Infection |\n| --- | --- |\n| Staphylococcus aureus | Skin |\n| Oral Streptococcus, HACEK | Oral, dental |\n| Group D Streptococcus | Gastro-intestinal tract (Coloscopy) |\n| Enterococcus | Gastro-intestinal tract (Coloscopy), Urinary tract |"
+  ],
+  "next_chunk": [
+   "s46_infectious_endocarditis_0004",
+   "Figure in section 46 (Infectious Endocarditis), page 405"
+  ]
+ }
+]

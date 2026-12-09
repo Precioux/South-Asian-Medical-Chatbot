@@ -1,0 +1,82 @@
+{
+ "mineru25": [
+  {
+   "rid": 5717,
+   "page": 282,
+   "cell": [
+    4,
+    1
+   ],
+   "ref": ">50x10^9 or >100x10^9 if ongoing bleeding and/or TBI",
+   "model": ">50x109or >100x109if ongoing bleeding and/or TBI",
+   "ref_numbers": [
+    "10^9",
+    "10^9"
+   ],
+   "model_numbers": [
+    "109",
+    "109"
+   ]
+  },
+  {
+   "rid": 5717,
+   "page": 282,
+   "cell": [
+    4,
+    2
+   ],
+   "ref": ">150x10^9/L",
+   "model": ">150x109/L",
+   "ref_numbers": [
+    "10^9"
+   ],
+   "model_numbers": [
+    "109"
+   ]
+  },
+  {
+   "rid": 6871,
+   "page": 341,
+   "cell": [
+    1,
+    4
+   ],
+   "ref": "Beta1 adrenergic block,",
+   "model": "Betal adrenergic block,",
+   "ref_numbers": [
+    "1"
+   ],
+   "model_numbers": []
+  },
+  {
+   "rid": 6871,
+   "page": 341,
+   "cell": [
+    2,
+    4
+   ],
+   "ref": "Beta1 adrenergic blocker",
+   "model": "Betal adrenergic blocker",
+   "ref_numbers": [
+    "1"
+   ],
+   "model_numbers": []
+  },
+  {
+   "rid": 8117,
+   "page": 405,
+   "cell": [
+    3,
+    0
+   ],
+   "ref": "Platelet count < 50 x 10^9 /L",
+   "model": "Platelet count < 50 x 109/L",
+   "ref_numbers": [
+    "10^9"
+   ],
+   "model_numbers": [
+    "109"
+   ]
+  }
+ ]
+}

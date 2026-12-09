@@ -1,0 +1,100 @@
+{
+ "rid": 6051,
+ "is_table": true,
+ "header_rows": 2,
+ "continuation": false,
+ "cells": [
+  {
+   "r": 0,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "Table 3 Antiplatelet agents in non–ST-elevation myocardial infarction"
+  },
+  {
+   "r": 1,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Drugs"
+  },
+  {
+   "r": 1,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Dosing and Special Considerations"
+  },
+  {
+   "r": 2,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Aspirin"
+  },
+  {
+   "r": 2,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Loading dose: 162 mg–325 mg Maintenance dose: 81 mg/d, continued indefinitely"
+  },
+  {
+   "r": 3,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Clopidogrel"
+  },
+  {
+   "r": 3,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Loading dose: 300 mg–600 mg Maintenance dose: 75 mg/d for 12 mo"
+  },
+  {
+   "r": 4,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Prasugrel"
+  },
+  {
+   "r": 4,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Loading dose: 60 mg Maintenance dose: 10 mg/d for 12 mo Only in patients triaged to early invasive strategy Loading dose at the time of percutaneous coronary intervention after coronary anatomy known Avoid in patients with prior history of stroke/transient ischemic attack, in patients >75 y, and/or weight <60 kg"
+  },
+  {
+   "r": 5,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Ticagrelor"
+  },
+  {
+   "r": 5,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Loading dose: 180 mg Maintenance dose: 90 mg twice daily Preferred over clopidogrel irrespective of strategy (early invasive or ischemia guided)"
+  },
+  {
+   "r": 6,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "GP IIb/IIIa inhibitors Abciximab Tirofiban Eptifibatide"
+  },
+  {
+   "r": 6,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Patients treated with an early invasive strategy and dual-antiplatelet therapy with intermediate/high-risk features Eptifibatide and tirofiban preferred due to their short offset time and reversibility with platelet transfusion"
+  }
+ ],
+ "notes": "Title bar inside the box kept as header row 0. Last block (GP IIb/IIIa inhibitors, Abciximab, Tirofiban, Eptifibatide) has no internal rules: one row; the draft's split/rowspan is not printed."
+}

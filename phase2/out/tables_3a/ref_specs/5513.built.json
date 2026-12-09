@@ -1,0 +1,19 @@
+{
+ "rid": 5513,
+ "page": 274,
+ "nrows": 1,
+ "ncols": 1,
+ "header_rows": 0,
+ "cells": [
+  {
+   "r": 0,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Snakebite | Is blood incoagulable? | No | Yes | Is neurotoxicity present? | No | Is there evidence of renal impairment? | Yes | Are the local effects very severe? | Yes | Is neurotoxicity the only clinical effect? | Yes | Russell’s viper | Malayan pit viper | Green pit viper | No | Yes | No | King cobra and cobra | Krait | Big eye pit viper Vogel’s pit viper"
+  }
+ ],
+ "image_table": true,
+ "notes": "NOT a table: a snakebite decision-tree flowchart (boxes + arrows, no grid). Single cell holds all node texts in reading order separated by ' | '. Only box-like list: right column of snake names (Russell's viper / Malayan pit viper / Green pit viper / Big eye pit viper / Vogel's pit viper) has no rulings.",
+ "mode": "typed"
+}

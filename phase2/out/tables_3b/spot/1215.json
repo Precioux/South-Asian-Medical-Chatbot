@@ -1,0 +1,1 @@
+{"rid": 1215, "wrong": true, "kind": ["rows", "spans", "text"], "why": "full-width 'Notes:' row (with MTP bullet) inside the same ruled frame is missing; table is 3 rows, last cell spans 2 columns"}

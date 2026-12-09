@@ -1,0 +1,167 @@
+{
+ "rid": 8432,
+ "agree": true,
+ "disagreements": [],
+ "numbers": [
+  {
+   "cell": [
+    4,
+    0
+   ],
+   "claude": "Amoxicillin",
+   "mineru": "Amoxicillin 200 mg/kg/day i.v. in 4-6 does",
+   "printed": "Amoxicillin",
+   "winner": "claude"
+  },
+  {
+   "cell": [
+    5,
+    0
+   ],
+   "claude": "Ampicillin",
+   "mineru": "Ampicillin 12 g/day i.v. in 4-6 doses",
+   "printed": "Ampicillin",
+   "winner": "claude"
+  },
+  {
+   "cell": [
+    6,
+    0
+   ],
+   "claude": "Ceftriaxone",
+   "mineru": "Ceftriaxone 4 g/day i.v. in 2 doses",
+   "printed": "Ceftriaxone",
+   "winner": "claude"
+  },
+  {
+   "cell": [
+    7,
+    0
+   ],
+   "claude": "Gentamicin^c",
+   "mineru": "Gentamicin ^c 3 mg/kg/day i.v. or i.m. in 1 dose",
+   "printed": "Gentamicin^c",
+   "winner": "claude"
+  },
+  {
+   "cell": [
+    9,
+    0
+   ],
+   "claude": "Ampicillin",
+   "mineru": "Ampicillin 12 g/day i.v. in 4-6 doses",
+   "printed": "Ampicillin",
+   "winner": "claude"
+  },
+  {
+   "cell": [
+    10,
+    0
+   ],
+   "claude": "Ceftriaxone",
+   "mineru": "Ceftriaxone 4 g/day i.v. in 2 doses",
+   "printed": "Ceftriaxone",
+   "winner": "claude"
+  },
+  {
+   "cell": [
+    11,
+    0
+   ],
+   "claude": "Gentamicin^c",
+   "mineru": "Gentamicin ^c 3 mg/kg/day i.v. or i.m. in 1 dose",
+   "printed": "Gentamicin^c",
+   "winner": "claude"
+  },
+  {
+   "cell": [
+    14,
+    0
+   ],
+   "claude": "Amoxicillin",
+   "mineru": "Amoxicillin 200 mg/kg/day i.v. in 4-6 does",
+   "printed": "Amoxicillin",
+   "winner": "claude"
+  },
+  {
+   "cell": [
+    15,
+    0
+   ],
+   "claude": "Ampicillin",
+   "mineru": "Ampicillin 12 g/day i.v. in 4-6 doses",
+   "printed": "Ampicillin",
+   "winner": "claude"
+  },
+  {
+   "cell": [
+    16,
+    0
+   ],
+   "claude": "Ceftriaxone",
+   "mineru": "Ceftriaxone 4 g/day i.v. in 2 doses",
+   "printed": "Ceftriaxone",
+   "winner": "claude"
+  },
+  {
+   "cell": [
+    17,
+    0
+   ],
+   "claude": "Gentamicin^c",
+   "mineru": "Gentamicin ^c 3 mg/kg/day i.v. or i.m. in 1 dose",
+   "printed": "Gentamicin^c",
+   "winner": "claude"
+  },
+  {
+   "cell": [
+    19,
+    0
+   ],
+   "claude": "Ampicillin",
+   "mineru": "Ampicillin 12 g/day i.v. in 4-6 doses",
+   "printed": "Ampicillin",
+   "winner": "claude"
+  },
+  {
+   "cell": [
+    20,
+    0
+   ],
+   "claude": "Amoxicillin",
+   "mineru": "Amoxicillin 200 mg/kg/day i.v. in 4-6 does",
+   "printed": "Amoxicillin",
+   "winner": "claude"
+  },
+  {
+   "cell": [
+    21,
+    0
+   ],
+   "claude": "Ceftriaxone",
+   "mineru": "Ceftriaxone 4 g/day i.v. in 2 doses",
+   "printed": "Ceftriaxone",
+   "winner": "claude"
+  },
+  {
+   "cell": [
+    22,
+    0
+   ],
+   "claude": "Gentamicin^c",
+   "mineru": "Gentamicin ^c 3 mg/kg/day i.v. or i.m. in 1 dose",
+   "printed": "Gentamicin^c",
+   "winner": "claude"
+  },
+  {
+   "cell": [
+    19,
+    1
+   ],
+   "claude": "300 mg/kg/day i.v. in 4–6 equally divided doses",
+   "mineru": "Ampicillin 30O mg/kg/day i.v. in 4-6 equally divided doses",
+   "printed": "300 mg/kg/day i.v. in 4–6 equally divided doses",
+   "winner": "claude"
+  }
+ ]
+}

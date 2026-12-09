@@ -1,0 +1,40 @@
+{
+ "rid": 8427,
+ "page": 422,
+ "only_claude": {},
+ "only_mineru": {},
+ "cells": [
+  {
+   "rid": 8427,
+   "page": 422,
+   "cell": [
+    38,
+    1
+   ],
+   "claude": "1800 mg/day i.v. in 3 doses OR 8–12 g/day i.v. in 4 doses",
+   "mineru": "1800 mg/day i.v. in 3 doses",
+   "claude_numbers": [
+    "12",
+    "4",
+    "8"
+   ],
+   "mineru_numbers": []
+  },
+  {
+   "rid": 8427,
+   "page": 422,
+   "cell": [
+    42,
+    1
+   ],
+   "claude": "1800 mg/day i.v. in 3 doses OR 8–12 g/day i.v. in 4 doses",
+   "mineru": "1800 mg/day i.v. in 3 doses",
+   "claude_numbers": [
+    "12",
+    "4",
+    "8"
+   ],
+   "mineru_numbers": []
+  }
+ ]
+}

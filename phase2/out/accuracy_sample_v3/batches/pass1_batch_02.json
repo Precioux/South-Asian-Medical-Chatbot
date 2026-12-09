@@ -1,0 +1,397 @@
+[
+ {
+  "chunk_id": "s14_cardiopulmonary_arrest_basic_0049",
+  "stratum": "image",
+  "type": "table",
+  "section": "14. Cardiopulmonary Arrest Basic and Advance Cardiac Life Support",
+  "pdf_pages": [
+   170
+  ],
+  "printed_pages": [
+   157
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 170,
+    "bbox_pt_topleft": [
+     23.6,
+     74.2,
+     573.1,
+     458.8
+    ]
+   }
+  ],
+  "text_shown": "e. Medication in pregnancy\n**Medications Used During Resuscitation: Considerations in Pregnancy**\n\n| Drug | Indications | Pregnancy Risk Category |\n| --- | --- | --- |\n| Ephedrine | Hypotension related to spinal anesthesia or unresponsive to fluids | Class C. Multiple reports of use during anesthesia-related hypotension in pregnancy. Maintains uterine blood flow. May cause dose-dependent increase in fetal acidosis, tachycardia, and abnormal variability in fetal heart rate (indicative of fetal stress), or an increase in metabolic activity. |\n| Phenylephrine | Hypotension related to spinal anesthesia or unresponsive to fluids | Class C. Superior to ephedrine for management of hypotension after spinal anesthesia with a decrease in fetal acidosis.^14 |\n| Vasopressin | No longer recommended for cardiac arrest | Class C. There are no controlled data in human pregnancy. |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 3,
+   "of": 3,
+   "rows": [
+    11,
+    13
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s14_cardiopulmonary_arrest_basic_0048",
+   "e. Medication in pregnancy\n**Medications Used During Resuscitation: Considerations in Pregnancy**\n\n| Drug | Indications | Pregnancy Risk Category |\n| --- | --- | --- |\n| Dobutamine | Short-term inotropic support of patients with depressed myocardial contractility | Category B. Not teratogenic in animal studies. |\n| Norepinephrine | Vasopressor for septic shock after adequate volume replacement | Category C. No animal reproductive studies done. Crosses the placenta. |\n| Amiodarone | Ventricular fibrillation, tachycardia, and supraventricular tachycardia | Category D. Is part of Advanced Cardiac"
+  ],
+  "next_chunk": [
+   "s14_cardiopulmonary_arrest_basic_0050",
+   "According to current advance life support guidelines, Perform defibrillation at recommended adult dose.\nIX. Evolution and prognosis\nSurvival rates vary significantly; favorable factors include:\n- Early and effective bystander-initiated CPR. The American Heart Association (AHA) estimates that the survival rate for cardiac arrest is estimated to be around 50% in cases, where the CPR is administered within 3–5 min. However, this survival decreases by 7–10% with each minute that defibrillation is delayed.\n- Witnessed arrest.\n- In-hospital location (particularly a monitored unit)\n- Initial rhythm o"
+  ]
+ },
+ {
+  "chunk_id": "s12_organophosphate_carbamate_insecticides_0013",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "12. Organophosphate and Carbamate Insecticides Poisoning",
+  "pdf_pages": [
+   141
+  ],
+  "printed_pages": [
+   128
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 141,
+    "bbox_pt_topleft": [
+     72.0,
+     215.2,
+     516.2,
+     424.0
+    ]
+   }
+  ],
+  "text_shown": "• Synergistic with atropine – muscarinic signs/symptoms will start to resolve in 10–40 min\n• 1–2 g (peds: 25–50 mg/kg) dissolved in 0.9% NS over 30 min IV; repeat in 1 hr if necessary, then q6h as needed:\no Some propose continuous infusion (500 mg/hr) for serum concentration of 4 mg/L\n• Side effects: Neuromuscular blockade with rapid infusion, respiratory arrest, HTN, nausea/vomiting, dizziness, blurred vision\n• End point is resolution of muscle weakness and fasciculations\n• Effective before enzyme aging occurs (permanent inactivation of cholinesterase)\n• Onset of aging varies among products\n• No restriction to its use even if 24–48 hr have passed\nSupportive care:\n• Dermal decontamination: Remove clothes and flush skin with water\n• Gastric lavage (early presentation of severe ingestion):\no Gastric emptying with continuous suction via a nasogastric tube\no Handle contents with care – avoid direct contact to prevent personal exposure",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s12_organophosphate_carbamate_insecticides_0012",
+   "• No effect on nicotinic receptors\n• Onset of action is 1–4 min, peaks at 8 min\n• Goal of therapy/end point:\no Drying secretions of tracheobronchial tree\n• Administer test dose 1–2 mg IV/IM:\no No clinical response: Double dose q5min until muscarinic findings subside\n• Dose: 1–4 mg IV q5min (peds: 0.05–0.2 mg/kg)\n• Common pitfalls in therapy:\no Not giving enough atropine\no Using pupillary findings (mydriasis) as end point of treatment\no Dilated pupils or tachycardia are not contraindications to atropine\nPralidoxime (2-PAM):\n• Regenerates cholinesterase by reversing the phosphorylation of the en"
+  ],
+  "next_chunk": [
+   "s12_organophosphate_carbamate_insecticides_0014",
+   "o Gastric emptying with continuous suction via a nasogastric tube\no Handle contents with care – avoid direct contact to prevent personal exposure\n• Respiratory difficulty:\no Frequent oropharyngeal suction\no Treat bronchospasm with atropine, not bronchodilators\no Tachycardia may result from hypoxia (pulmonary secretions and bronchospasm)\no Atropine will dry secretions and paradoxically lower the heart rate\no Intubate and ventilate if necessary\no Avoid succinylcholine; may have prolonged duration as it is metabolized by cholinesterase\n6. Treatment adjustment\n• In case of carbamate intoxication, "
+  ]
+ },
+ {
+  "chunk_id": "s49_management_cardiovascular_diseases_0006",
+  "stratum": "image",
+  "type": "table",
+  "section": "49. Management of Cardiovascular Diseases During Pregnancy",
+  "pdf_pages": [
+   443
+  ],
+  "printed_pages": [
+   430
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 443,
+    "bbox_pt_topleft": [
+     72.0,
+     74.0,
+     538.4,
+     542.9
+    ]
+   }
+  ],
+  "text_shown": "Table 1. How to differentiate common signs and symptoms of normal pregnancy versus those that are abnormal and indicative of underlying cardiac disease\n\n|  | ROUTINE CARE | CAUTION^*† | STOP^†‡ |\n| --- | --- | --- | --- |\n|  | **Reassurance** | **Nonemergent Evaluation** | **Prompt Evaluation Pregnancy Heart Team** |\n| History of CVD | None | None | Yes |\n| Self-reported symptoms | None or mild | Yes | Yes |\n| Shortness of breath | No interference with activities of daily living; with heavy exertion only | With moderate exertion, new-onset asthma, persistent cough, or moderate or severe OSA^§ | At rest; paroxysmal nocturnal dyspnea or orthopnea; bilateral chest infiltrates on CXR or refractory pneumonia |\n| Chest pain | Reflux related that resolves with treatment | Atypical | At rest or with minimal exertion |\n| Palpitations | Few seconds, self-limited | Brief, self-limited episodes; no lightheadedness or syncope | Associated with near syncope |\n| Syncope | Dizziness only with prolonged standing or dehydration | Vasovagal | Exertional or unprovoked |\n| Fatigue | Mild | Mild or moderate | Extreme |\n| Vital signs | Normal |  |  |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 2,
+   "rows": [
+    0,
+    7
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s49_management_cardiovascular_diseases_0005",
+   "- Asking for the history or family history of hypertension or pre-eclampsia\no Clinical assessment:\n- dyspnea: important for diagnosis a prognosis of valve lesions and for heart failure.\n- Auscultation: to detect ne murmur, changes in murmur\n- Oximetry: should be performed in patients with congenital heart disease\n▪ Paraclinical investigation:\n- ECG, Heart Ultrasound, proteinuria\n- Holter ECG (should be performed with known previous paroxysmal or persistent documented arrhythmia (VT, Afib or atrial flutter) or those reporting symptoms of palpitations.\n- TEE, Exercise testing may be indication i"
+  ],
+  "next_chunk": [
+   "s49_management_cardiovascular_diseases_0007",
+   "Table 1. How to differentiate common signs and symptoms of normal pregnancy versus those that are abnormal and indicative of underlying cardiac disease\n\n|  | ROUTINE CARE | CAUTION^*† | STOP^†‡ |\n| --- | --- | --- | --- |\n|  | **Reassurance** | **Nonemergent Evaluation** | **Prompt Evaluation Pregnancy Heart Team** |\n| HR (beats per minute) | <90 | 90–119 | ≥120 |\n| Systolic BP (mm Hg) | 120–139 | 140–159 | ≥160 (or symptomatic low BP) |\n| RR (per minute) | 12–15 | 16–25 | ≥25 |\n| Oxygen saturation | >97% | 95–97% | <95% (unless chronic) |\n| Physical examination | Normal |  |  |\n| JVP | Not vi"
+  ]
+ },
+ {
+  "chunk_id": "s21_hypokalemia_0015",
+  "stratum": "flowchart",
+  "type": "figure",
+  "section": "21. Hypokalemia",
+  "pdf_pages": [
+   229
+  ],
+  "printed_pages": [
+   216
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 229,
+    "bbox_pt_topleft": [
+     62.1,
+     139.5,
+     548.3,
+     661.9
+    ]
+   }
+  ],
+  "text_shown": "Figure in section 21 (Hypokalemia), page 216",
+  "image_shown": "out/figures_v1/png/4553.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s21_hypokalemia_0014",
+   "o Central line preferred\n• If patient is hypomagnesemic\no First, give 4 mL MgSO4 50% (8 mmol) in 10 mL of NaCl 0.9% >20 minutes and then start first 40 mmol KCl infusion followed by magnesium replacement.\n7. Algorithm for treatment of hypokalemia (next page).\nAlgorithm for treatment of hypokalemia\nVIII-SPECIAL CASES\n1. Hypokalemia in Diabetic Ketoacidosis (DKA)\nIn diabetic ketoacidosis, potassium shifts from the intracellular to the extracellular space due to insulin deficiency and hyperglycemia. Despite normal or elevated serum potassium levels on initial presentation, total body potassium is"
+  ],
+  "next_chunk": [
+   "s21_hypokalemia_0016",
+   "Close monitoring of serum potassium is essential, and potassium replacement is continued until the patient is stable and potassium levels normalize.\n2. Hypokalemia in Hyperaldosteronism (Conn’s Syndrome)\nPrimary hyperaldosteronism is a condition where the adrenal glands produce too much aldosterone, leading to increased renal potassium excretion. Common symptoms include hypertension, muscle weakness, and hypokalemia with metabolic alkalosis. Treatment of the underlying condition, such as adrenalectomy in the case of adrenal adenoma or medical therapy with aldosterone antagonists (e.g., spirono"
+  ]
+ },
+ {
+  "chunk_id": "s33_pulmonary_embolism_0017",
+  "stratum": "table",
+  "type": "table",
+  "section": "33. Pulmonary Embolism",
+  "pdf_pages": [
+   325
+  ],
+  "printed_pages": [
+   312
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 325,
+    "bbox_pt_topleft": [
+     71.4,
+     74.0,
+     523.6,
+     369.7
+    ]
+   }
+  ],
+  "text_shown": "Annex 2: Revised Geneva Score\n\n| Risk Factors | Points |\n| --- | --- |\n| Age older than 65 y | 1 |\n| Previous DVT or pulmonary embolism | 3 |\n| Surgery (under general anesthesia) or fracture (of the lower limbs) within 1 month | 2 |\n| Active malignant condition (solid or hematologic, currently active or considered cured < 1 y) | 2 |\n| Symptoms |  |\n| Unilateral lower limb pain | 3 |\n| Hemoptysis | 2 |\n| Clinical Signs |  |\n| Heart rate 75-94 beats/min | 3 |\n| Heart rate ≥95 beats/min | 5 |\n| Pain on lower limb deep venous palpation and unilateral edema | 4 |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    10
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s33_pulmonary_embolism_0016",
+   "| Clinical Probability of Pulmonary Embolism | Score |\n| --- | --- |\n| Low | 0 - 1 |\n| Intermediate | 2 - 6 |\n| High | ≥ 6 |"
+  ],
+  "next_chunk": [
+   "s33_pulmonary_embolism_0018",
+   "| Clinical Probability | Score |\n| --- | --- |\n| Low | 0 - 3 |\n| Intermediate | 4 - 10 |\n| High | ≥ 11 |"
+  ]
+ },
+ {
+  "chunk_id": "s31_emergency_tachy_arrhythmia_0005",
+  "stratum": "table",
+  "type": "table",
+  "section": "31. Emergency Tachy-Arrhythmia",
+  "pdf_pages": [
+   307
+  ],
+  "printed_pages": [
+   294
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 307,
+    "bbox_pt_topleft": [
+     65.7,
+     548.3,
+     493.3,
+     685.8
+    ]
+   }
+  ],
+  "text_shown": "2- Investigations [1,2]\n\n| 1^st line investigations | Further investigation (to consider) |\n| --- | --- |\n| 12 leads EKG | 24h holter EKG monitor |\n| Full blood screen | Event recorder/Loop recorder |\n|  | Echocardiogram |\n|  | Exercise testing |\n|  | Electrophysiology testing |\n|  | Coronary angiography |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    5
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s31_emergency_tachy_arrhythmia_0004",
+   "Causes of tachyarrhythmia: [6]\n\n| Cardiac | Extra-cardiac | Drug-induced |\n| --- | --- | --- |\n| Coronary artery disease Acute myocardial ischemia Chronic myocardial ischemia Cardiomyopathy (dilative, hypertrophic-obstructive, restrictive) Inflammatory heart disease Myocarditis Pericarditis Congenital heart disease in adult Aquired valvular disease Cardiac neoplasm Hypertrophy (arterial hypertension) Channelopathies | Electrolyte disturbances Toxic (alcohol) Hemochromatosis Renal diseases Hypo- and hyperthyroidism Autoimmune diseases Neoplasm Inflammatory diseases (sarcoidosis, amyoloidosis) |"
+  ],
+  "next_chunk": [
+   "s31_emergency_tachy_arrhythmia_0006",
+   "- Shortness of breath/dyspnoea\n- Dizziness/syncope/light-headedness\nVI. IFFERENTIAL DIAGNOSIS\nDifferential diagnosis for tachycardia depends on the type of tachycardia, such as wide QRS complex tachycardia or regular, narrow-QRS tachycardias.\n1- Narrow QRS tachycardia [1]\nA. Haemodynamically unstable patients: Synchronized DC cardioversion"
+  ]
+ },
+ {
+  "chunk_id": "s40_mitral_regurgitation_mr_0006",
+  "stratum": "figure",
+  "type": "figure",
+  "section": "40. Mitral Regurgitation (MR)",
+  "pdf_pages": [
+   378
+  ],
+  "printed_pages": [
+   365
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 378,
+    "bbox_pt_topleft": [
+     310.5,
+     388.2,
+     490.8,
+     565.6
+    ]
+   }
+  ],
+  "text_shown": "Figure in section 40 (Mitral Regurgitation (MR)), page 365",
+  "image_shown": "out/figures_v1/png/7651.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s40_mitral_regurgitation_mr_0005",
+   "Figure in section 40 (Mitral Regurgitation (MR)), page 365"
+  ],
+  "next_chunk": [
+   "s40_mitral_regurgitation_mr_0007",
+   ". rheumatic heart disease,\n. jet may be centrally or eccentrically directed,\n+ IIIb: leaflet motion restricted in diastole\n. papillary muscle dysfunction, LV dilation,\n. jet may be centrally or eccentrically directed.\nV. DIAGNOSIS\nA. Clinical presentation: normally patients asymptom for long decade for mild or moderated chronic MR (inferior than grad III)\nB. Symptoms:\n1. Acute severe MR:\n- Palpitation, chest discomfort,\n- Dyspnea NYHA III, IV,\n- Orthopnea, Acute pulmonary embolism,\n2. Chronic Rheumatic severe MR:\n- Long term compensated\n- For severe chronic Rheumatic MR superior than grade III"
+  ]
+ },
+ {
+  "chunk_id": "s14_cardiopulmonary_arrest_basic_0009",
+  "stratum": "table",
+  "type": "table",
+  "section": "14. Cardiopulmonary Arrest Basic and Advance Cardiac Life Support",
+  "pdf_pages": [
+   157
+  ],
+  "printed_pages": [
+   144
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 157,
+    "bbox_pt_topleft": [
+     72.1,
+     71.1,
+     540.6,
+     512.1
+    ]
+   }
+  ],
+  "text_shown": "|  |  |\n| --- | --- |\n| Circulation (Start chest compression) | High quality chest compression - Middle of chest and lower half of sternum - Depth: 5-6 cm - Rate: 100-120/mn - Full recoil after each compression - Minimize interruption. - 30 compressions / 2 ventilations - Each ventilation in 1 second. Ventilation methods: • Bag Valve Mask (BVM) • Mouth to mask • Mouth to mouth rescue breathing • Mouth to nose rescue breathing • Mouth to stoma |\n| Defibrillation (Assess for need to shock) | - Attach AED - Do not interrupt chest compression. - Follow AED voice prompt. - Immediately continue CPR |\n| Airway (Open the airway) | Perform head tilt-chin lift or Jaw thrust (if suspected cervical injury) Do Heimlich maneuver if we are suspecting a foreign body in the respiratory tract. |\n| Breathing (Assess for normal breathing) | Look for normal breathing in not more than 10 seconds. Start chest compressions if not breathing or abnormal breathing (gasping) is seen. |\n| Reassessment (Every 5 cycles or 2mn of CPR) | If the patient recovers with normal breathing? |\n| Recovery position | After the victim has normal breathing but is still unresponsive, place the victim in recovery position. |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    5
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s14_cardiopulmonary_arrest_basic_0008",
+   "|  |  |\n| --- | --- |\n| Danger (Make sure it’s safe to help) | Wear personal protective equipment (PPE) (gloves, apron, mask) if available Look out for blood spills, sharps, electric wire, etc. |\n| Responsiveness (Check the victim for a response) | Tap shoulder. Say ‘Hello, hello are you OK?’ |\n| Shout for help (Ask for help and defibrillator) | Emergency! Emergency! Bring the resus trolley and Defibrillator! |"
+  ],
+  "next_chunk": [
+   "s14_cardiopulmonary_arrest_basic_0010",
+   "Adult IHCA Chain of Survival"
+  ]
+ },
+ {
+  "chunk_id": "s17_initial_management_head_0009",
+  "stratum": "image",
+  "type": "table",
+  "section": "17. Initial Management of Head Trauma",
+  "pdf_pages": [
+   192
+  ],
+  "printed_pages": [
+   179
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 192,
+    "bbox_pt_topleft": [
+     107.4,
+     71.3,
+     540.6,
+     246.1
+    ]
+   }
+  ],
+  "text_shown": "Mild TBI: GCS of 13-15, Moderate TBI: GCS of 9-12 and Severe TBI: GCS of 3-8\nSee the table image.",
+  "image_shown": "out/tables_v5_images/3799.png",
+  "show_image_only": true,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": null,
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s17_initial_management_head_0008",
+   "Table 1: Glasgow Coma Scale\nSee the table image."
+  ],
+  "next_chunk": [
+   "s17_initial_management_head_0010",
+   "Coagulation studies are indicated in patients with coagulopathies (e.g., hemophilia, Von Willebrand disease), suspected liver disease, and those on anticoagulants.\nNeuroimaging\nSkull radiography: skull radiography after head trauma has long been replaced by cranial CT, which is the cornerstone of imaging for acute head trauma. Skull radiographs for adults with either mild or severe TBI are not recommended.\nComputed tomography: Noncontrast CT of the head is the diagnostic standard for identifying intracranial injury in the ED. This scan delineates acute intra- axial and extra- axial bleeding, c"
+  ]
+ },
+ {
+  "chunk_id": "s36_chronic_heart_failure_0021",
+  "stratum": "flowchart",
+  "type": "figure",
+  "section": "36. Chronic Heart failure",
+  "pdf_pages": [
+   355
+  ],
+  "printed_pages": [
+   342
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 355,
+    "bbox_pt_topleft": [
+     1.4,
+     72.9,
+     593.4,
+     763.0
+    ]
+   }
+  ],
+  "text_shown": "Management of HFrEF",
+  "image_shown": "out/figures_v1/png/7132.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s36_chronic_heart_failure_0020",
+   "|  | Starting dose | Target dose |\n| --- | --- | --- |\n| MRA |  |  |\n| Eplerenone | 25 mg o.d. | 50 mg o.d. |\n| Spironolactone | 25 mg o.d.^f | 50 mg o.d. |\n| SGLT2 inhibitor |  |  |\n| Dapagliflozin | 10 mg o.d. | 10 mg o.d. |\n| Empagliflozin | 10 mg o.d. | 10 mg o.d. |\n| Other agents |  |  |\n| Candesartan | 4 mg o.d. | 32 mg o.d. |\n| Losartan | 50 mg o.d. | 150 mg o.d. |\n| Valsartan | 40 mg b.i.d. | 160 mg b.i.d. |\n| Ivabradine | 5 mg b.i.d. | 7.5 mg b.i.d. |\n| Vericiguat | 2.5 mg o.d. | 10 mg o.d. |\n| Digoxin | 62.5 μg o.d. | 250 μg o.d. |\n| Hydralazine/Isosorbide dinitrate | 37.5 mg t.i.d./"
+  ],
+  "next_chunk": [
+   "s36_chronic_heart_failure_0022",
+   "• HF with CHD,\n• Diabetes and HF,\n• HF in pregnancy,\n• HF in adult congenital heart disease (ACHD),\n• Arrhythmia-induced HF,\n• Cardio-oncology and HF,\n• HF and kidney dysfunction,\n• HF with desynchronization\n• Advanced HF/Refractory Hf/Heart transplant,\n• HF with Mechanical circulatory support,\n• Palliative and end of life care.\nIX. EVOLUTION AND PROGNOSIS\n• The prognostic of HF depends on its comorbid-mortality.\n• Latest studies have shown that the survival rates of people with chronic HF were:\no 80% to 90% for one year,\no 50% to 60% for year five,\no Most people with end-stage HF have a life "
+  ]
+ }
+]

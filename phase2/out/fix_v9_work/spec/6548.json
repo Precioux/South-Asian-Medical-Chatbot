@@ -1,0 +1,1 @@
+{"region_id": 6548, "verdict": "correct", "notes": "Header + 5 ruled rows, bottom-left cell empty in print. The two columns are independent category lists (row neighbours are not pairs)."}

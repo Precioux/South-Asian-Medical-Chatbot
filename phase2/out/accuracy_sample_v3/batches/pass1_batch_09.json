@@ -1,0 +1,398 @@
+[
+ {
+  "chunk_id": "s29_acute_coronary_syndrome_0006",
+  "stratum": "figure",
+  "type": "figure",
+  "section": "29. Acute Coronary Syndrome (ACS)NON-ST Elevation Myocardial Infarction (NSTEMI)",
+  "pdf_pages": [
+   294
+  ],
+  "printed_pages": [
+   281
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 294,
+    "bbox_pt_topleft": [
+     127.7,
+     417.3,
+     373.6,
+     533.2
+    ]
+   }
+  ],
+  "text_shown": "Normal, Inverted T waves, or ST depression",
+  "image_shown": "out/figures_v1/png/6001.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s29_acute_coronary_syndrome_0005",
+   "- Focused physical examination should include checking for the presence of all major pulses, measurement of blood pressure in both arms, auscultation of the heart and lungs, and assessing for signs of HF or circulatory compromise\n3. Investigation and risk stratification\n- It is recommended to base the diagnosis and initial short-term risk stratification of ACS on a combination of clinical history, symptoms, vital signs, other physical findings, EKG and hs-cTn.\n• 12 lead EKG with in 10mn at FMC:\no These patients may exhibit other ECG alterations, including transient ST-segment elevation, persis"
+  ],
+  "next_chunk": [
+   "s29_acute_coronary_syndrome_0007",
+   "o European Society of Cardiology 0 h/1 h and 0 h/2 h algorithms\n• Echocardiography:\no should not result in relevant delays in transfer to the cardiac catheterization laboratory if there is suspicion of an acute coronary artery occlusion\no can be useful to identify signs suggestive of ongoing ischaemia or prior MI.\no can also be useful to suggest alternative etiologies associated with chest pain.\n• Coronary CT angiography:\no Routine, early CCTA in patients with suspected ACS is not recommended.\no Diagnostic tool of choice for ruling out alternative potentially life-threatening differential diag"
+  ]
+ },
+ {
+  "chunk_id": "s46_infectious_endocarditis_0036",
+  "stratum": "image",
+  "type": "table",
+  "section": "46. Infectious Endocarditis",
+  "pdf_pages": [
+   424
+  ],
+  "printed_pages": [
+   411
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 424,
+    "bbox_pt_topleft": [
+     72.0,
+     72.0,
+     543.2,
+     551.1
+    ]
+   }
+  ],
+  "text_shown": "HLAR, high-level aminoglycoside resistance; IE, Infective endocarditis; i.m., intramuscular; i.v., intravenous; NVE, native valve endocarditis; PBP, Penicillin-binding protein; PVE, prosthetic valve endocarditis. a Class of recommendation. b Level of evidence. c Maximum doses 240 mg/day. High doses are associated with increased risk of nephrotoxicity. Renal function and serum gentamicin concentrations should be monitored once a week. When given in a single daily dose, pre-dose (trough) concentrations should be\n\n| Recommendations |  | Class^a | Level^b |\n| --- | --- | --- | --- |\n| Daptomycin | 10–12 mg/kg/day i.v. in 1 dose (age-adjusted) | I | C |\n| Ampicillin | 300 mg/kg/day i.v. in 4–6 equally divided doses | I | C |\n| Fosfomycin | 2–3 g/day i.v. in 1 dose | I | C |\n| Ceftaroline | 24–36 mg/kg/day in 3 doses | I | C |\n| Ertapenem^g | 1 g/day i.v. or i.m. in 1 dose [if younger than 12 years, 15 mg/kg/dose (to a maximum of 500 mg) twice daily] | I | C |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 6,
+   "of": 6,
+   "rows": [
+    27,
+    31
+   ],
+   "header_from": 8432
+  },
+  "previous_chunk": [
+   "s46_infectious_endocarditis_0035",
+   "HLAR, high-level aminoglycoside resistance; IE, Infective endocarditis; i.m., intramuscular; i.v., intravenous; NVE, native valve endocarditis; PBP, Penicillin-binding protein; PVE, prosthetic valve endocarditis. a Class of recommendation. b Level of evidence. c Maximum doses 240 mg/day. High doses are associated with increased risk of nephrotoxicity. Renal function and serum gentamicin concentrations should be monitored once a week. When given in a single daily dose, pre-dose (trough) concentrations should be\n\n| Recommendations |  | Class^a | Level^b |\n| --- | --- | --- | --- |\n| Daptomycin |"
+  ],
+  "next_chunk": [
+   "s46_infectious_endocarditis_0037",
+   "Proposed surgical timing for infective endocarditis. HACEK, Haemophilus, Aggregatibacter, Cardiobacterium, Eikenella, and Kingella; PVE, prosthet ic valve endocarditis. Surgery timing: emergency, within 24 h. Urgent, within 3–5 days. Non-urgent, within same hospital admission. a Despite appropriate antibiotic therapy for >1 week and control of septic embolic foci. b E.g. patients with significant valvular dysfunction that is, or is not, a direct result of endo carditis process. c S. aureus (methicillin resistant and non-methicillin resistant), vancomycin-resistant enterococci, non-HACEK Gram-n"
+  ]
+ },
+ {
+  "chunk_id": "s32_emergency_bradycardia_0013",
+  "stratum": "figure",
+  "type": "figure",
+  "section": "32. Emergency Bradycardia",
+  "pdf_pages": [
+   318
+  ],
+  "printed_pages": [
+   305
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 318,
+    "bbox_pt_topleft": [
+     72.0,
+     301.4,
+     462.1,
+     381.5
+    ]
+   }
+  ],
+  "text_shown": "Figure (4). ECG normalized after potassium level correction.",
+  "image_shown": "out/figures_v1/png/6392.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s32_emergency_bradycardia_0012",
+   "Figure (3). Escape junctional rhythm, peaked T wave and shortened QTc consistent with hyperkalemia."
+  ],
+  "next_chunk": [
+   "s32_emergency_bradycardia_0014",
+   "The common complications include sudden cardiac death, syncope, trauma secondary to fall after syncope, worsening of heart failure, hypotension and/or shock, ventricular tachycardia/fibrillation, death.\nIX. EFERENCES\n1. Brignole M, Auricchio A, Baron-Esquivias G et al. 2013 ESC guidelines on cardiac pacing and cardiac resynchronization therapy: the Task Force on cardiac pacing and resynchronization therapy of the European Society of Cardiology (ESC). Developed in collaboration with the European Heart Rhythm Association (EHRA). Eur Heart J. 2013 Aug;34(29):2281-329.\n2. Panchal AR, Bartos JA, Ca"
+  ]
+ },
+ {
+  "chunk_id": "s42_management_surveillance_prosthetic_0001",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "42. Management And Surveillance of Prosthetic Valves",
+  "pdf_pages": [
+   392
+  ],
+  "printed_pages": [
+   379
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 392,
+    "bbox_pt_topleft": [
+     72.0,
+     259.5,
+     523.4,
+     421.6
+    ]
+   }
+  ],
+  "text_shown": "Prosthetic heart valves are designed to replicate the function of native valves by maintaining unidirectional blood flow and can be separated into two broad categories, mechanical and bioprosthetic (also called tissue) valves, each with different advantages and disadvantages.\nMechanical heart valves (MHV) are made entirely from non-biological (artificial) materials including metals (titanium, cobalt), pyrolytic carbon, and polymers in order to provide mechanical stability and durability.\nBioprosthetic valves (BPV) are, at least in part, made from animal (e.g., porcine, bovine or equine) (heterograft or xenograft) or human (homograft or allograft) tissue mounted onto a metal or polymer supporting structure with three pillars (also called struts or posts) and have a trileaflet configuration that resembles the geometry of a native aortic valve.\nII. SELECTION OF PROSTHETIC VALVES\nThe choice between a mechanical and a bioprosthetic valve is a complex decision based on prosthetic valve characteristics, patient-related factors (e.g., comorbidities) and patient preferences such as wishes and expectations.",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s42_management_surveillance_prosthetic_0000",
+   "MANAGEMENT AND SURVEILLANCE OF PROSTHETIC VALVES\nDr. KIRY Samnang, Dr. LIM Eaksrong, Dr. SAN Samrany, Dr. SOK Sorkhan, Dr. KHMAO Pichmanil, Dr. SRENG Dina, Ass Prof. SUY Sovannara, Dr. MEN Sengleap, Dr. PHOUY Sonaroth, Dr. THENG Youdaline, Dr. SAING Leang, Dr. LIM Sivutha, Dr. SOK Phang, Ass Prof CHAN Sokha, Ass Prof. CHHUN Lay, Prof. SOK Chour\nI. DEFINITION\nProsthetic heart valves are designed to replicate the function of native valves by maintaining unidirectional blood flow and can be separated into two broad categories, mechanical and bioprosthetic (also called tissue) valves, each with di"
+  ],
+  "next_chunk": [
+   "s42_management_surveillance_prosthetic_0002",
+   "Table 1. Factors to be considered for the choice of prosthetic heart valve\n\n| In favor of a bioprosthesis | In favor of a mechanical valve |\n| --- | --- |\n| For AVR: age >65 years | For AVR: age <60/50 years |\n| For MVR: age >70/65 years | For MVR: age <65 years |\n| Anticoagulation contraindicated, not desired, or cannot be monitored | Other indication for anticoagulation (e.g., atrial fibrillation) |\n| Desired pregnancy Limited life expectancy | Small aortic root size (preclusion of future transcatheter valve-in-valve [VIV] implantation for failed aortic bioprosthesis) |\n| Patient preference "
+  ]
+ },
+ {
+  "chunk_id": "s14_cardiopulmonary_arrest_basic_0035",
+  "stratum": "flowchart",
+  "type": "figure",
+  "section": "14. Cardiopulmonary Arrest Basic and Advance Cardiac Life Support",
+  "pdf_pages": [
+   166
+  ],
+  "printed_pages": [
+   153
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 166,
+    "bbox_pt_topleft": [
+     93.5,
+     31.6,
+     500.9,
+     493.1
+    ]
+   }
+  ],
+  "text_shown": "Algorithm for VF/ pulseless VT management",
+  "image_shown": "out/figures_v1/png/3250.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s14_cardiopulmonary_arrest_basic_0034",
+   "Figure in section 14 (Cardiopulmonary Arrest Basic and Advance Cardiac Life Support), page 152"
+  ],
+  "next_chunk": [
+   "s14_cardiopulmonary_arrest_basic_0036",
+   "Figure in section 14 (Cardiopulmonary Arrest Basic and Advance Cardiac Life Support), page 153"
+  ]
+ },
+ {
+  "chunk_id": "s14_cardiopulmonary_arrest_basic_0000",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "14. Cardiopulmonary Arrest Basic and Advance Cardiac Life Support",
+  "pdf_pages": [
+   154
+  ],
+  "printed_pages": [
+   141
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 154,
+    "bbox_pt_topleft": [
+     69.5,
+     72.1,
+     513.2,
+     267.5
+    ]
+   }
+  ],
+  "text_shown": "CARDIOPULMONARY ARREST BASIC AND ADVANCE CARDIAC LIFE SUPPORT\nDr. LY Chhuong, Dr. RA Vannak, Prof. CHHUOY Meng, Prof. CHHOR Nareth, Prof. Ass TAING Sovanna, Dr. PEN Phallkun, Dr. KROUCH Sophallyda, Dr. HUN Vanasola, Dr. PHY Sopheak, Dr. SOEU Khemry, Dr. NGETH Sopanha, Dr. OEUR Sovanratha , Dr. TES Sovannara , Dr. IM Sothy, Dr. THEANG Pheakdey, Dr. IM Virya\nI. DEFINITION\nCardiac arrest is the cessation of cardiac mechanical activity resulting in the absence of circulating blood flow, confirmed by the absence of a pulse, apnea or agonal breathing (“gasping”) and unconsciousness. Cardiac arrest stops blood from flowing to vital organs, depriving them of oxygen, and, if left untreated, results in death.",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s13_methanol_ethylene_glycol_0021",
+   "• fatal intracranial hemorrhage reported 46 hours after methanol poisoning from ingesting windshield wiper fluid.\nXI. PREVENTION AND RECOMMENDATION\n• Increase public awareness about the dangers of methanol poisoning and the importance of consuming safe alcoholic beverages\n• Strengthen regulations and enforcement to prevent the sale of illicit or adulterated alcohol.\n• Ensure healthcare facilities are equipped to diagnose and treat methanol poisoning promptly."
+  ],
+  "next_chunk": [
+   "s14_cardiopulmonary_arrest_basic_0001",
+   "Cardiac arrest stops blood from flowing to vital organs, depriving them of oxygen, and, if left untreated, results in death.\nII. EPIDEMIOLOGY\nCardiac arrest (or cardiocirculatory arrest) in adults is a common syndrome and constitutes an absolute life-threatening emergency. It occurs most often outside the hospital and affects twice as many men as women with an average age of 60 years. The main cause is coronary ischemia through a mechanism of ventricular rhythm disturbance (ventricular fibrillation or tachycardia).\nIII. ETIOLOGY\n• Acute coronary syndrome (40%-77% depending on the study)\n• Othe"
+  ]
+ },
+ {
+  "chunk_id": "s08_allergic_reaction_0009",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "8. Allergic Reaction",
+  "pdf_pages": [
+   101,
+   102
+  ],
+  "printed_pages": [
+   88,
+   89
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 101,
+    "bbox_pt_topleft": [
+     99.0,
+     671.2,
+     523.5,
+     767.4
+    ]
+   },
+   {
+    "page": 102,
+    "bbox_pt_topleft": [
+     117.0,
+     73.8,
+     522.8,
+     155.2
+    ]
+   }
+  ],
+  "text_shown": "b. Adults: systolic BP of <90mmhg or greater than 30% decrease from that person’s baseline\n2. Investigation\n• There are currently no biomarkers or laboratory tests that can resolutely confirm or refute the diagnosis and no biomarker that increases in concentration irrespective of trigger.\n• Tryptase levels\n▪ These are now recommended for patients presenting with anaphylaxis, but this only needs to be done for one episode.\n▪ When present, the degree of rise in tryptase does correlate with severity of the symptoms, but a rise may not be found in all patients.\n• Skin prick tests and allergen-specific serum IgE levels can be performed by the allergy specialist after 3–4 weeks to avoid false-positive results.\n• Challenge or provocation tests can be performed but should be done with caution in a facility that has the resources to manage any subsequent anaphylaxis.",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s08_allergic_reaction_0008",
+   "b. Reduced BP or associated symptoms of end-organ dysfunction (e.g., hypotonia [collapse], syncope, or incontinence)\n2. Two or more of the following that occur rapidly after exposure to a likely allergen for that patient (minutes to several hours):\na. Involvement of the skin-mucosal tissue (e.g., generalized hives, itch-flush, or swollen lips- tongue-uvula)\nb. Respiratory compromise (e.g., dyspnea, wheeze-bronchospasm, stridor, or hypoxemia)\nc. Reduced BP or associated symptoms of end-organ dysfunction (e.g., hypotonia [collapse], syncope, or incontinence)\nd. Persistent gastrointestinal sympto"
+  ],
+  "next_chunk": [
+   "s08_allergic_reaction_0010",
+   "VI. DIFFERENTIAL DIAGNOSIS\n\n| Differential Diagnosis of Anaphylaxis |  |\n| --- | --- |\n| Acute generalized urticarial Asthma exacerbation Myocardial infarction Pulmonary embolus Syncope Adverse cutaneous drug reaction Anxiety/panic attacks Flush Syndrome Flushing associated with food Alcohol MSG Sulfites Scombroidosis Carcinoid tumor Peri- menopause Thyrotoxicosis Basophilic leukemia Mastocytosis (systemic mastocytosis and urticaria pigmentosa) Vasointestinal peptide tumors | Shock Syndromes Septic shock Hypovolemic shock Cardiogenic shock Distributive shock Miscellaneous Hypoglycemia Acquired"
+  ]
+ },
+ {
+  "chunk_id": "s24_sepsis_septic_shock_0008",
+  "stratum": "image",
+  "type": "table",
+  "section": "24. Sepsis and Septic Shock, Empirical Antibiotherapy",
+  "pdf_pages": [
+   252
+  ],
+  "printed_pages": [
+   239
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 252,
+    "bbox_pt_topleft": [
+     77.6,
+     94.0,
+     532.8,
+     307.5
+    ]
+   }
+  ],
+  "text_shown": "| Physiological parameter | Score |  |  |  |  |  |  |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| **Physiological parameter** | **3** | **2** | **1** | **0** | **1** | **2** | **3** |\n| Respiration rate (per min) | ≤ 8 |  | 9-11 | 12-20 |  | 21-24 | ≥ 25 |\n| SpO2 scale-1 (%) | ≤ 91 | 92-93 | 94-95 | ≥ 96 |  |  |  |\n| SpO2 scale-2 (%) | ≤ 83 | 84-85 | 86-87 | 88-92 ≥ 93 on air | 93-94 on O2 | 95-96 on O2 | ≥ 97 on O2 |\n| Air or oxygen? |  | oxygen |  | Air |  |  |  |\n| Systolic BP (mmHg) | ≤ 90 | 91-100 | 101-110 | 111-219 |  |  | ≥ 220 |\n| Pulse (per min) | ≤ 40 |  | 41-50 | 51-90 | 91-110 | 111-130 | ≥ 131 |\n| Consciousness |  |  |  | Alert |  |  | CVPU |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 2,
+   "rows": [
+    0,
+    6
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s24_sepsis_septic_shock_0007",
+   "• Resuscitate the patient, using supportive measures to correct hypoxia, hypotension, and impaired tissue oxygenation (hypoperfusion)\n• Maintain adequate organ system function by maintaining blood flow and arterial pressure, guided by cardiovascular monitoring, and interrupt the progression to multiple organ dysfunction syndrome (MODS) by appropriate antibiotics and surgical debridement, as needed\n2. Critical signs\nScore NEWS-2 ≥ 5 indicate possible severe sepsis\nThe (Quick Sequential [Sepsis-related] Organ Failure Assessment) qSOFA ≥ 2 The qSOFA score is a bedside tool used to quickly identif"
+  ],
+  "next_chunk": [
+   "s24_sepsis_septic_shock_0009",
+   "| Physiological parameter | Score |  |  |  |  |  |  |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| **Physiological parameter** | **3** | **2** | **1** | **0** | **1** | **2** | **3** |\n| Temperature (°C) | ≤ 35.0 |  | 35.1-36.0 | 36.1-39.0 | 38.1-39.0 | ≥ 39.1 |  |"
+  ]
+ },
+ {
+  "chunk_id": "s45_infectious_endocarditis_0026",
+  "stratum": "image",
+  "type": "table",
+  "section": "45. Infectious Endocarditis",
+  "pdf_pages": [
+   413
+  ],
+  "printed_pages": [
+   400
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 413,
+    "bbox_pt_topleft": [
+     114.6,
+     65.8,
+     534.3,
+     348.2
+    ]
+   }
+  ],
+  "text_shown": "| Recommendations |  | Class^a | Level^b |\n| --- | --- | --- | --- |\n| Gentamicin^d | 3 mg/kg/day i.v. or i.m. in 1 (preferred) or 2 doses | I | B |\n| Paediatric antibiotic dosage and route |  | I | B |\n| Vancomycin^h | 30 mg/kg/day i.v. in 2–3 equally divided doses | I | B |\n| Rifampin | 20 mg/kg/day i.v. or orally in 2 or 3 divided doses | I | B |\n| Gentamicin^d | 3 mg/kg/day i.v. or i.m. in 1 (preferred) or 2 doses | I | B |\n| In patients with NVE due to methicillin-resistant staphylococci, daptomycin combined with cloxacillin, ceftaroline or fosfomycin may be considered using the following doses:^335,345–349 |  | IIb | C |\n| Adult antibiotic dosage and route |  | IIb | C |\n| Daptomycin | 10 mg/kg/day i.v. in 1 dose | IIb | C |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 2,
+   "of": 3,
+   "rows": [
+    10,
+    17
+   ],
+   "header_from": 8274
+  },
+  "previous_chunk": [
+   "s45_infectious_endocarditis_0025",
+   "| Recommendations |  | Class^a | Level^b |\n| --- | --- | --- | --- |\n| IE caused by methicillin-resistant staphylococci |  |  |  |\n| In patients with NVE due to methicillin-resistant staphylococci, vancomycin is recommended for 4–6 weeks using the following doses:^345 |  | I | B |\n| Adult antibiotic dosage and route |  | I | B |\n| Vancomycin^h | 30–60 mg/kg/day i.v. in 2–3 doses | I | B |\n| Paediatric antibiotic dosage and route |  | I | B |\n| Vancomycin^h | 30 mg/kg/day i.v. in 2–3 equally divided doses | I | B |\n| In patients with PVE due to methicillin-resistant staphylococci, vancomycin wi"
+  ],
+  "next_chunk": [
+   "s45_infectious_endocarditis_0027",
+   "| Recommendations |  | Class^a | Level^b |\n| --- | --- | --- | --- |\n| Cloxacillin^c OR Ceftaroline^f OR Fosfomycin^g | 12 g/day i.v. in 6 doses OR 1800 mg/day i.v. in 3 doses OR 8–12 g/day i.v. in 4 doses | IIb | C |"
+  ]
+ },
+ {
+  "chunk_id": "s07_coma_0012",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "7. Coma",
+  "pdf_pages": [
+   93,
+   94
+  ],
+  "printed_pages": [
+   80,
+   81
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 93,
+    "bbox_pt_topleft": [
+     72.0,
+     623.7,
+     491.0,
+     702.9
+    ]
+   },
+   {
+    "page": 94,
+    "bbox_pt_topleft": [
+     72.0,
+     74.9,
+     516.8,
+     209.5
+    ]
+   }
+  ],
+  "text_shown": "Maintain vital function, in the same time, find and correct the possible reversible causes Treat and prevent the structural and functional derangement caused by coma (elevation ICP, respiratory depression) and treat its cause.\n2. Critical signs\nDepth of coma, GCS lower or egal 8, the lower is the more severe Coma secondary to prolong shock, hypoxia or hypoglycemia Coma on Cardiac arrest with return of spontaneous circulation post resuscitation (CPR) Coma which GCS drops abruptly (secondary deterioration of brain injury, herniation)\n3. Mortality risk factor\nAge and medical conditions of patient\nComa associated with condition that deteriorates hemodynamic (hypotension/ bleeding) Coma associated with condition that deteriorates oxygenation (pneumonia, chest trauma) Systemic factors that exacerbated the secondary brain injury: fever, agitation, hypoxia, hypercapnia, hypotension, hyponatremia.\nLocalize factors that exacerbated the secondary brain injury: expansion of intracranial hematoma, cerebral edema, intracranial herniation, cerebral vasospasm, Intracranial Pressure elevation.",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s07_coma_0011",
+   "Compare Delirium with Dementia\n\n|  | Delirium | Dementia |\n| --- | --- | --- |\n| Onset | Acute (a few h, few days) | Insidious, many years |\n| Progress | Fluctuated during the day | Aggravated progressively |\n| Prognosis | May be recover, known cause & treat | Not reversible |\n| Signs & symptoms | a disturbance in a person’s thoughts, mood, and behavior. It causes inattention, distractibility disorganized thinking, and confusion. → inattention, or difficulty focusing, shifting, or maintaining attention In some case, a person may have altered mental status and delirium | Memory & decision-makin"
+  ],
+  "next_chunk": [
+   "s07_coma_0013",
+   "Localize factors that exacerbated the secondary brain injury: expansion of intracranial hematoma, cerebral edema, intracranial herniation, cerebral vasospasm, Intracranial Pressure elevation.\n4. Outpatient management\nAll patient with acute loss of consciousness should be evaluated and follow-up in emergency department. Coma is a Medical Emergency. While waiting for, and during the transport, be cautious about aspiration pneumonia (patient may vomit).\nCheck breathing and pulse. If breathing OR pulse is absent then start first aid CPR. If breathing AND pulse is present then put the patient on re"
+  ]
+ }
+]

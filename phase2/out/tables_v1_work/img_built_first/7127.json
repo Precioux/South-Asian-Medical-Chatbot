@@ -1,0 +1,261 @@
+{
+ "rid": 7127,
+ "is_table": true,
+ "header_rows": 1,
+ "continuation": false,
+ "cells": [
+  {
+   "r": 0,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": ""
+  },
+  {
+   "r": 0,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Starting dose"
+  },
+  {
+   "r": 0,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "Target dose"
+  },
+  {
+   "r": 1,
+   "c": 0,
+   "rs": 1,
+   "cs": 3,
+   "text": "ACE-I"
+  },
+  {
+   "r": 2,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Captopril^a"
+  },
+  {
+   "r": 2,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "6.25 mg t.i.d."
+  },
+  {
+   "r": 2,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "50 mg t.i.d."
+  },
+  {
+   "r": 3,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Enalapril"
+  },
+  {
+   "r": 3,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "2.5 mg b.i.d."
+  },
+  {
+   "r": 3,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "10–20 mg b.i.d."
+  },
+  {
+   "r": 4,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Lisinopril^b"
+  },
+  {
+   "r": 4,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "2.5–5 mg o.d."
+  },
+  {
+   "r": 4,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "20–35 mg o.d."
+  },
+  {
+   "r": 5,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Ramipril"
+  },
+  {
+   "r": 5,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "2.5 mg b.i.d."
+  },
+  {
+   "r": 5,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "5 mg b.i.d."
+  },
+  {
+   "r": 6,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Trandolapril^a"
+  },
+  {
+   "r": 6,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "0.5 mg o.d."
+  },
+  {
+   "r": 6,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "4 mg o.d."
+  },
+  {
+   "r": 7,
+   "c": 0,
+   "rs": 1,
+   "cs": 3,
+   "text": "ARNI"
+  },
+  {
+   "r": 8,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Sacubitril/valsartan"
+  },
+  {
+   "r": 8,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "49/51 mg b.i.d.^c"
+  },
+  {
+   "r": 8,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "97/103 mg b.i.d."
+  },
+  {
+   "r": 9,
+   "c": 0,
+   "rs": 1,
+   "cs": 3,
+   "text": "Beta-blockers"
+  },
+  {
+   "r": 10,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Bisoprolol"
+  },
+  {
+   "r": 10,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "1.25 mg o.d."
+  },
+  {
+   "r": 10,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "10 mg o.d."
+  },
+  {
+   "r": 11,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Carvedilol"
+  },
+  {
+   "r": 11,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "3.125 mg b.i.d."
+  },
+  {
+   "r": 11,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "25 mg b.i.d.^e"
+  },
+  {
+   "r": 12,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Metoprolol succinate (CR/XL)"
+  },
+  {
+   "r": 12,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "12.5–25 mg o.d."
+  },
+  {
+   "r": 12,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "200 mg o.d."
+  },
+  {
+   "r": 13,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Nebivolol^d"
+  },
+  {
+   "r": 13,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "1.25 mg o.d."
+  },
+  {
+   "r": 13,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "10 mg o.d."
+  }
+ ],
+ "notes": "Range dashes look long and spaced in the stretched image; written as en dash without spaces."
+}

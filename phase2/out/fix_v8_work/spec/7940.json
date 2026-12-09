@@ -1,0 +1,2 @@
+{"region_id":7940,"verdict":"fixed","notes":"'Prosthesis thrombogenicity' is one cell spanning both header rows (no ruling line between); it was split into a cell plus an empty cell","tables":[
+ {"cols":[135.8,285.8,374.0,459.5],"rows":[265.6,281.8,297.9,313.9,330.1,346.2],"header_rows":2,"merges":[[0,0,2,1],[0,1,1,2]]}]}

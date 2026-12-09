@@ -1,0 +1,10 @@
+{
+ "region_id": 795,
+ "agree": true,
+ "problems": [],
+ "minor": [
+  "cell 0,0: the group label 'Non-invasive O2 delivery devices' spans the header row and rows 1-4 (as printed, no rule), so with header_rows=1 it starts inside the header row",
+  "O2 / FiO2: the small 2 carries no subscript mark",
+  "'Nasal canular' is as printed"
+ ]
+}

@@ -1,0 +1,39 @@
+page,printed_page,table_or_text,printed,conflicts_with,kept_as_printed,status
+21,8,"table picture 498, column header",MEASSURE,spelling (MEASURE),yes,
+43,30,"table 965 (NEWS-2), respiratory rate, score 3",>= 75,p252 table 5039 (same score) prints >= 25,yes,
+44,31,table 974,escalation of care in necessary,"wording (""is necessary"")",yes,
+115,102,"table 2303, calcium gluconate 10%, initial pediatric dose",0.5 – 0.45 ml/kg IV,range runs from the higher number to the lower one,yes,
+159,146,"table 3189, epinephrine",Titrate to desire blood pressure,"wording (""desired"")",yes,
+194,181,"flowchart picture 3822, moderate head injury box",GCS = 9-163,Glasgow Coma Scale has a maximum of 15; the next box is GCS 3-8 and mild is 14-15,yes,
+252,239,"table 5039 (NEWS-2), temperature, score 0",36.1-39.0,"overlaps score 1 ""38.1-39.0""; p43 table 965 prints 36.1-38.0",yes,
+284,271,page footer,288,the printed page is 271 (PDF page - 13),yes,
+295,282,heading above table 6013,VI. IFFERENTIAL DIAGNOSIS,spelling (DIFFERENTIAL),yes,
+297,284,"text and table, high-risk early invasive strategy",Early invasive (<24H),"p299 figure prints ""Early Invasive (<2H)"" (same erratum as the p299 row)",yes,
+298,285,"table 6052, bivalirudin",Loading dose 0.10 mg/kg loading dose,"words ""loading dose"" repeated",yes,
+299,286,"algorithm picture 6065, high-risk box",Early Invasive (<2H),"p297 prints ""Early invasive (<24H)""; the neighbouring immediate invasive box is also <2H",yes,
+411,398,"table 8269, paediatric ceftriaxone, first block",100 mg/kg i.v. in 1 dose,"no ""/day""; p410 table (first block, same drug and schedule) prints ""100 mg/kg/day i.v. in 1 dose""",yes,
+411,398,footnote under the table (text region 8271),... pre-dose (trough) concentrations should be,sentence ends without the value,yes,
+413,400,"table 8280, paediatric ceftriaxone, first block",100 mg/kg i.v. in 2 doses,"no ""/day""; the second block of the same table prints ""100 mg/kg/day i.v. in 2 doses""",yes,
+413,400,footnote under the table (text region 8277),... pre- dose (trough) concentrations should be,sentence ends without the value,yes,
+414,401,footnote under the table (caption region 8283),... pre-dose (trough) concentrations should be,sentence ends without the value,yes,
+414,401,"table 9383, paediatric ceftriaxone",100 mg/kg i.v. or i.m. in 2 doses,"no ""/day""",yes,
+414,401,"table 9383, paediatric ceftaroline",24–36 mg/kg/day in 3 doses,"no route; the adult line of the same drug prints ""i.v.""",yes,
+421,408,"table 8423, paediatric ceftriaxone, first block (copy of p411)",100 mg/kg i.v. in 1 dose,"no ""/day""; p420 prints ""100 mg/kg/day i.v. in 1 dose""",yes,
+421,408,footnote under the table (region 8424),... pre-dose (trough) concentrations should be,sentence ends without the value,yes,
+423,410,"table 8432, paediatric ceftriaxone, first block (copy of p413)",100 mg/kg i.v. in 2 doses,"no ""/day""; the second block of the same table prints ""100 mg/kg/day i.v. in 2 doses""",yes,
+423,410,footnote under the table (text region 8430),... pre- dose (trough) concentrations should be,sentence ends without the value,yes,
+424,411,footnote under the table (caption region 8435),... pre-dose (trough) concentrations should be,sentence ends without the value,yes,
+424,411,"table 9384, paediatric ceftriaxone",100 mg/kg i.v. or i.m. in 2 doses,"no ""/day""",yes,
+424,411,"table 9384, paediatric ceftaroline",24–36 mg/kg/day in 3 doses,"no route; the adult line of the same drug prints ""i.v.""",yes,
+443,430,"table 8809, RR (per minute)","CAUTION ""16–25"", STOP ""≥25""",both bands contain 25,yes,
+469,456,heading above table 9289,I. DEFINITIONS OF SRUGICAL TIMING AND RISK,spelling (SURGICAL),yes,
+355,342,"figure 7132 ""Management of HFrEF"" (page damaged in the PDF itself)","Di; Anticoa lat; Heart transplantati on; Ferric ca altose; ""/ 50 ms"" with no >= sign before 150 ms","damaged labels; confirmed with two renderers (Poppler, user; PyMuPDF)",yes,
+191-192,178-179,"Glasgow Coma Scale table 3797 (p191) + 3799 (p192), Verbal block, Significance column","Significance of score 4 wraps to a second line (""Well- articulated, organized, but"" / ""disoriented""), so each later Significance sits one line too low: score 3 ""Inappropriate words"" is printed beside ""disoriented"", score 2 ""Incomprehensible"" beside ""Random exclamatory words"", score 1 ""No verbal response"" beside ""Moaning, no recognizable words""; ""No response or intubated"" is alone at the top of p192","the print itself is misaligned: a reader or a grid that copies the lines pairs the wrong text with the score (general GCS knowledge: ""Random exclamatory words"" = score 3, ""Moaning, no recognizable words"" = score 2, ""No response or intubated"" = score 1)","yes (text not changed; tables marked show_image_only, app must show the picture)",print misaligned; needs clinician
+297,284,table 6043,"items 7-13: ""8. Betablocker"" has a bare ""9."" under it with no drug name and one description for both",print layout ambiguous: pairing of items with values cannot be read reliably from a line-by-line grid,yes (marked show_image_only),print misaligned (ambiguous)
+298,285,table 6051,"last row: left column lists GP IIb/IIIa inhibitors, Abciximab, Tirofiban, Eptifibatide; right column has two statements that are not paired line by line",print layout ambiguous: pairing of items with values cannot be read reliably from a line-by-line grid,yes (marked show_image_only),print misaligned (ambiguous)
+466,453,table 9275,"Vasodilators row lists six drugs but only three FDA-category letters, printed on lines 1, 2 and 6",print layout ambiguous: pairing of items with values cannot be read reliably from a line-by-line grid,yes (marked show_image_only),print misaligned (ambiguous)
+341,328,table 6871,"esmolol ""50-300 mg/kg/min as continuous infusion""",usual unit is micrograms/kg/min (possible 1000-fold),yes,needs clinician
+342,329,table 6873,"glyceryl trinitrate ""5-200 mg/min, 5 mg/min increase""",usual unit is micrograms/min (possible 1000-fold),yes,needs clinician
+342,329,table 6873,"sodium nitroprusside ""0.3-10 mg/kg/min, increase by 0.5 mg/kg/min""",usual unit is micrograms/kg/min (possible 1000-fold),yes,needs clinician
+419,406,"regions 8376, 8377, 8378, major criteria (b), second bullet",3 j ≥4 w w ≥1 apart).,p409 prints: All of 3 or a majority of ≥4 separate cultures of blood (with first and last samples drawn ≥1 h apart),yes,printed damaged; use p409
+419,406,"region 8395, minor criteria, vascular signs, last bullet",J w ’,p409 prints: Janeway’s lesions,yes,printed damaged; use p409

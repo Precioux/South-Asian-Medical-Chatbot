@@ -1,0 +1,8 @@
+{
+ "region_id": 8144,
+ "agree": true,
+ "problems": [],
+ "minor": [
+  "cell 2,0: 'Orthopedics Hip/Knee replacement Hip Fracture' is one merged cell as printed (line breaks lost); it applies to both the Enoxaparin and Rivaroxaban rows"
+ ]
+}

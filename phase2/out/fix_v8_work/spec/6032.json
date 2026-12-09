@@ -1,0 +1,4 @@
+{"region_id":6032,"verdict":"fixed","notes":"Cells were shifted/scrambled. Two stacked tables, each with its own header row (in-hospital death; post-discharge 6 month death), split.","tables":[
+{"cols":[93.7,201.4,327.4,453.4],"rows":[244.9,259.2,273.5,287.8,302.1],"header_rows":1},
+{"cols":[93.7,201.4,327.4,453.4],"rows":[302.1,330.2,344.5,358.8,373.1],"header_rows":1}
+]}

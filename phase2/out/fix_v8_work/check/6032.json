@@ -1,0 +1,8 @@
+{
+ "region_id": 6032,
+ "agree": true,
+ "problems": [],
+ "minor": [
+  "one ruled frame split into two tables, each with its own header row; correct, the third column changes meaning (in-hospital vs post-discharge death)"
+ ]
+}

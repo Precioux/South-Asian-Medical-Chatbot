@@ -1,0 +1,1 @@
+{"region_id": 6650, "verdict": "correct", "notes": "ABPM block has no inner rules; sub-items are paired with their values row by row, as built."}

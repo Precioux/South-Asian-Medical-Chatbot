@@ -1,0 +1,68 @@
+page,table,row,col,grid_source,verified,stored,read_in_box,kind
+443,8809,3,2,image_table,False,Yes,,text missing from box
+443,8809,3,3,image_table,False,Yes,,text missing from box
+422,8427,3,0,image_table,False,Adult antibiotic dosage and route,,text missing from box
+353,7127,13,2,reference,False,10 mg o.d.,,text missing from box
+424,9384,13,1,image_table,False,30 mg/kg/day i.v. in 2 doses,,text missing from box
+412,8274,20,0,image_table,False,Allergy to beta-lactams,,text missing from box
+412,8274,9,0,image_table,False,"In patients with PVE due to methicillin-susceptible staphylococci, (flu)cloxacillin or cefazolin with rifampin for at least 6 weeks and gentamicin for 2 weeks is recommended using the following doses:^264,314,316–318,320",,text missing from box
+410,9382,11,1,image_table,False,100 mg/kg/day i.v. in 1 dose,,text missing from box
+443,8809,5,0,image_table,False,Chest pain,,text missing from box
+420,8420,6,1,image_table,False,100–200 mg/kg/day i.v. in 4–6 doses,,text missing from box
+34,867,0,4,image_table,False,G,,text missing from box
+443,8809,5,3,image_table,False,At rest or with minimal exertion,,text missing from box
+424,9384,20,0,image_table,False,Adult antibiotic dosage and route,,text missing from box
+423,8432,16,1,image_table,False,4 g/day i.v. in 2 doses,,text missing from box
+252,5039,4,3,image_table,False,86-87,,text missing from box
+423,8432,20,0,image_table,False,Amoxicillin,,text missing from box
+422,8427,9,0,image_table,False,"In patients with PVE due to methicillin-susceptible staphylococci, (flu)cloxacillin or cefazolin with rifampin for at least 6 weeks and gentamicin for 2 weeks is recommended using the following doses:^264,314,316–318,320",,text missing from box
+411,8269,32,1,image_table,False,30 mg/kg/day i.v. in 2 doses^e,,text missing from box
+43,971,1,1,image_table,False,Low,,text missing from box
+413,8280,14,1,image_table,False,200 mg/kg/day i.v. in 4–6 doses,,text missing from box
+252,5039,7,7,image_table,False,≥ 131,,text missing from box
+411,8269,23,1,image_table,False,3 mg/kg/day i.v. or i.m. in 1 dose^d,,text missing from box
+170,3300,3,0,image_table,False,Lidocaine,,text missing from box
+43,965,4,0,image_table,False,SpO2 scale 2 (%) [COPD],,text missing from box
+21,9380,3,2,image_table,False,• Pulse • Capillary Refill Time (CRT) • Sweating or Cold Skin • Tender Distended Abdomen,,text missing from box
+422,8427,23,0,image_table,False,Cefazolin^e,,text missing from box
+353,7127,12,1,reference,False,12.5–25 mg o.d.,,text missing from box
+421,8423,27,1,reference,False,30 mg/kg/day i.v. in 2 doses^e,,text missing from box
+422,8427,20,0,image_table,False,Allergy to beta-lactams,,text missing from box
+412,8274,4,1,image_table,False,12 g/day i.v. in 4–6 doses,,text missing from box
+452,9022,0,5,image_table,False,Vascular Ehlers-Danlos,,text missing from box
+424,9384,23,0,image_table,False,Fosfomycin,,text missing from box
+421,8423,23,0,reference,False,Gentamicin^d,,text missing from box
+252,5039,5,2,image_table,False,oxygen,,text missing from box
+443,8809,11,3,image_table,False,≥160 (or symptomatic low BP),,text missing from box
+412,8274,21,0,image_table,False,"In patients with NVE due to methicillin-susceptible staphylococci who are allergic to penicillin, cefazolin for 4–6 weeks is recommended using the following doses:^322–327",,text missing from box
+443,8809,10,2,image_table,False,90–119,,text missing from box
+443,8809,6,3,image_table,False,Associated with near syncope,,text missing from box
+423,8432,0,2,image_table,False,Class^a,,text missing from box
+411,8269,0,0,image_table,False,Paediatric antibiotic dosage and route,,text missing from box
+386,7803,6,1,image_table,False,42,,text missing from box
+159,3189,1,2,image_table,False,"• 6 mg IV bolus, may repeat with 12 mg in 1 to 2 min.",,text missing from box
+412,8274,12,0,image_table,False,Cefazolin,,text missing from box
+414,9383,7,1,image_table,False,300 mg/kg/day i.v. in 4–6 equally divided doses,,text missing from box
+379,7668,1,2,image_table,False,Annular dilation (secondary MR) or leaflet perforation,,text missing from box
+47,1031,6,2,reference,False,< 40,,text missing from box
+252,5039,6,2,image_table,False,91-100,,text missing from box
+411,8269,25,0,image_table,False,"In patients with NVE due to oral streptococci and S. gallolyticus and who are allergic to beta-lactams, vancomycin for 4 weeks is recommended using the following doses:",,text missing from box
+159,3189,10,1,image_table,False,• Wide complex tachycardia with pulse,,text missing from box
+159,3189,3,3,image_table,False,• Cardiac and BP monitoring • Do not use in glaucoma or tachyarrhythmias • Minimum dose 1 mg,,text missing from box
+421,8423,1,0,reference,False,Penicillin G,,text missing from box
+413,8280,7,0,image_table,False,Gentamicin^c,,text missing from box
+170,3300,0,0,image_table,False,Medications Used During Resuscitation: Considerations in Pregnancy,,text missing from box
+170,3300,15,1,image_table,False,No longer recommended for cardiac arrest,,text missing from box
+34,867,5,0,image_table,False,Valve outlet connection (and specification),,text missing from box
+421,8423,22,0,reference,False,Ceftriaxone,,text missing from box
+298,6052,3,1,image_table,False,Initial loading dose 60 IU/kg (maximum 4000 IU) with initial infusion 12 IU/kg/h (maximum 1000 IU/h) for 48 h or until PCI is performed Adjust infusion dose to therapeutic aPTT range,,text missing from box
+452,9022,2,0,image_table,False,Risk of dissection,,text missing from box
+44,974,1,0,image_table,False,0,,text missing from box
+412,8274,2,0,image_table,False,"In patients with NVE due to methicillin-susceptible staphylococci, (flu)cloxacillin or cefazolin is recommended for 4–6 weeks using the following doses:^264,314,316–318",,text missing from box
+304,9381,3,3,image_table,False,DHP-CCB +LAN,,text missing from box
+413,8276,15,0,image_table,False,"In patients with NVE due to methicillin-resistant staphylococci, daptomycin combined with cloxacillin, ceftaroline or fosfomycin may be considered using the following doses:^335,345–349",,text missing from box
+412,8274,40,0,image_table,False,Adult antibiotic dosage and route,,text missing from box
+443,8809,4,0,image_table,False,Shortness of breath,,text missing from box
+423,8432,5,1,image_table,False,12 g/day i.v. in 4–6 doses,,text missing from box
+443,8809,18,0,image_table,False,Edema,,text missing from box
+379,7668,4,1,image_table,False,Restricted opening (during systole & diastole),,text missing from box

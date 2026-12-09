@@ -1,0 +1,9 @@
+{
+ "region_id": 8630,
+ "agree": true,
+ "problems": [],
+ "minor": [
+  "Row 12: the print has a ruled line under 'Colchicine | 0.5 to 0.6 mg | 3 months or more | Usually not tapered'; the grid merges both ruled rows into one. This is right for meaning (dose and duration sentences continue across the line).",
+  "Superscript 's' after 'daily' is printed as 's' (text layer agrees). The footnote texts for * Δ s † are not on p435 or in the top part of p436."
+ ]
+}

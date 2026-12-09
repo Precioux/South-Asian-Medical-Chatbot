@@ -1,0 +1,4 @@
+# Spot check of automatic table grids
+For each region id: view out/tables_3b/pkg/<rid>/page.png (the table, full resolution; Read tool), then read pkg/<rid>/info.txt, section "AUTO grid" (cells [row,col] span, text, header_rows). auto.png shows the cell boxes (they are tight text boxes, not the ruled cell: do not judge box size).
+Judge against the page image only. WRONG if any of: number of rows or columns; a row/column span; a word in the wrong cell, missing or out of order; header_rows (number of printed header rows at the top; 0 if none). Ignore whitespace and a missing space/hyphenation that is also in print.
+Do NOT open anything in out/tables_3a/. Write out/tables_3b/spot/<rid>.json = {"rid":N,"wrong":true|false,"kind":[subset of "rows","cols","spans","text","header"],"why":"short"}. Reply with one line per table.

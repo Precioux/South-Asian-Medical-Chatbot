@@ -1,0 +1,86 @@
+{
+ "rid": 6052,
+ "is_table": true,
+ "header_rows": 2,
+ "continuation": false,
+ "cells": [
+  {
+   "r": 0,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "Table 4 Anticoagulants for non–ST-elevation myocardial infarction"
+  },
+  {
+   "r": 1,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Drugs"
+  },
+  {
+   "r": 1,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Dosing and Special Considerations"
+  },
+  {
+   "r": 2,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Enoxaparin"
+  },
+  {
+   "r": 2,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "1 mg/kg SC every 12 h for duration of hospitalization or until PCI is performed Reduce dose to 1 mg/kg/d SC in patients with CrCl <30 mL/min (strongly consider unfractionated heparin as an option)"
+  },
+  {
+   "r": 3,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Unfractionated heparin"
+  },
+  {
+   "r": 3,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Initial loading dose 60 IU/kg (maximum 4000 IU) with initial infusion 12 IU/kg/h (maximum 1000 IU/h) for 48 h or until PCI is performed Adjust infusion dose to therapeutic aPTT range"
+  },
+  {
+   "r": 4,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Fondaparinux"
+  },
+  {
+   "r": 4,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "2.5 mg SC daily for the duration of hospitalization or until PCI is performed Administer additional anticoagulant if PCI is performed while patient is on fondaparinux. Contraindicated if CrCl is <30 mL/min Does not affect usual anticoagulant parameters, such as aPTT or ACT"
+  },
+  {
+   "r": 5,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Bivalirudin"
+  },
+  {
+   "r": 5,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Loading dose 0.10 mg/kg loading dose followed by 0.25 mg/kg/h Until diagnostic angiography or PCI is performed in patients with early invasive strategy only"
+  }
+ ],
+ "notes": "Title bar counted as a header row. \"Loading dose 0.10 mg/kg loading dose\" is printed with the repetition."
+}

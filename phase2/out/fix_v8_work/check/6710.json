@@ -1,0 +1,8 @@
+{
+ "region_id": 6710,
+ "agree": true,
+ "problems": [],
+ "minor": [
+  "The >= in 'SBP ≥180', 'DBP ≥110' and 'CKD grade ≥4' is printed as '>' with underline; built text correctly shows ≥. Any rebuild from the text layer must keep this."
+ ]
+}

@@ -1,0 +1,4 @@
+page,region_id,type,why_it_would_have_been_excluded
+324,6496,table,after a REFERENCES heading; not excluded
+325,6499,table,after a REFERENCES heading; not excluded
+402,8084,table,after a REFERENCES heading; not excluded

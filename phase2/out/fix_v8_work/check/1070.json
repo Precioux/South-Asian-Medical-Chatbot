@@ -1,0 +1,8 @@
+{
+ "region_id": 1070,
+ "agree": true,
+ "problems": [],
+ "minor": [
+  "Not a grid error: the table continues at the top of p50 (no repeated header; the Septic cell breaks off after 'Legionella,'). No continues_to link is set in packets/info.txt; the p50 table should be linked, otherwise both cells are incomplete and p50 has no Septic/Non-septic header."
+ ]
+}

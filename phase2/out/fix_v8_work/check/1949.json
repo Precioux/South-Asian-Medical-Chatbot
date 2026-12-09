@@ -1,0 +1,8 @@
+{
+ "region_id": 1949,
+ "agree": true,
+ "problems": [],
+ "minor": [
+  "Printed title 'Glasgow Coma Scale (GCS)' is above the top rule and not a grid row; it is kept as caption region 1948. header_rows 0; 'Eye/Verbal/Motor Response' are full-width section rows."
+ ]
+}

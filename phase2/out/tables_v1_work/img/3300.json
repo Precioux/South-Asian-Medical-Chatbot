@@ -1,0 +1,331 @@
+{
+ "rid": 3300,
+ "is_table": true,
+ "header_rows": 2,
+ "continuation": false,
+ "cells": [
+  {
+   "r": 0,
+   "c": 0,
+   "rs": 1,
+   "cs": 3,
+   "text": "Medications Used During Resuscitation: Considerations in Pregnancy"
+  },
+  {
+   "r": 1,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Drug"
+  },
+  {
+   "r": 1,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Indications"
+  },
+  {
+   "r": 1,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "Pregnancy Risk Category"
+  },
+  {
+   "r": 2,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Epinephrine"
+  },
+  {
+   "r": 2,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Potentially beneficial in all forms of cardiac arrest"
+  },
+  {
+   "r": 2,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "Category C. Teratogenic in animals in large doses; may induce uteroplacental vasoconstriction and fetal anoxia."
+  },
+  {
+   "r": 3,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Lidocaine"
+  },
+  {
+   "r": 3,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Ventricular ectopy, tachycardia, and fibrillation"
+  },
+  {
+   "r": 3,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "Category B. Use during pregnancy is not well studied; crosses the placenta, but in therapeutic doses has no teratogenic effect on the fetus; may cause fetal bradycardia."
+  },
+  {
+   "r": 4,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Atropine"
+  },
+  {
+   "r": 4,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Symptomatic bradycardia"
+  },
+  {
+   "r": 4,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "Category C. Crosses placenta but results in no fetal abnormalities; can cause fetal tachycardia."
+  },
+  {
+   "r": 5,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Sodium bicarbonate"
+  },
+  {
+   "r": 5,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Cardiac arrest unresponsive to other measures; documented preexisting metabolic acidosis"
+  },
+  {
+   "r": 5,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "Category C. No studies of risk. Use for hyperkalemia and selected toxic overdoses."
+  },
+  {
+   "r": 6,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Calcium chloride or gluconate"
+  },
+  {
+   "r": 6,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Cardiac arrest due to hyperkalemia, or as antidote to magnesium toxicity (a potential complication when giving high doses of magnesium for eclampsia)"
+  },
+  {
+   "r": 6,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": ""
+  },
+  {
+   "r": 7,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Dopamine"
+  },
+  {
+   "r": 7,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Hemodynamically significant hypotension in the absence of hypovolemia"
+  },
+  {
+   "r": 7,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "Category C. No teratogenic effects in animals, but sufficient studies in humans are lacking; use only when clearly indicated."
+  },
+  {
+   "r": 8,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Dobutamine"
+  },
+  {
+   "r": 8,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Short-term inotropic support of patients with depressed myocardial contractility"
+  },
+  {
+   "r": 8,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "Category B. Not teratogenic in animal studies."
+  },
+  {
+   "r": 9,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Norepinephrine"
+  },
+  {
+   "r": 9,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Vasopressor for septic shock after adequate volume replacement"
+  },
+  {
+   "r": 9,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "Category C. No animal reproductive studies done. Crosses the placenta."
+  },
+  {
+   "r": 10,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Amiodarone"
+  },
+  {
+   "r": 10,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Ventricular fibrillation, tachycardia, and supraventricular tachycardia"
+  },
+  {
+   "r": 10,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "Category D. Is part of Advanced Cardiac Life Support algorithm in pregnancy; use if benefit outweighs risk; serious fetal adverse effects of congenital goiter and hypothyroidism."
+  },
+  {
+   "r": 11,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Adenosine"
+  },
+  {
+   "r": 11,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Supraventricular tachycardia"
+  },
+  {
+   "r": 11,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "Class C. Multiple case reports of the safe use of adenosine to treat maternal and fetal supraventricular tachycardia."
+  },
+  {
+   "r": 12,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Magnesium sulfate"
+  },
+  {
+   "r": 12,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Torsades de pointes; prevention or treatment of seizures in severe preeclampsia or eclampsia"
+  },
+  {
+   "r": 12,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "Class D. Crosses the placenta, and levels in fetus are similar to the mother. Neonatal neurologic depression may occur with respiratory depression, muscle weakness, and loss of reflexes. Continuous maternal use for >5 days may cause fetal hypocalcemia or bone abnormalities."
+  },
+  {
+   "r": 13,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Ephedrine"
+  },
+  {
+   "r": 13,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Hypotension related to spinal anesthesia or unresponsive to fluids"
+  },
+  {
+   "r": 13,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "Class C. Multiple reports of use during anesthesia-related hypotension in pregnancy. Maintains uterine blood flow. May cause dose-dependent increase in fetal acidosis, tachycardia, and abnormal variability in fetal heart rate (indicative of fetal stress), or an increase in metabolic activity."
+  },
+  {
+   "r": 14,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Phenylephrine"
+  },
+  {
+   "r": 14,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Hypotension related to spinal anesthesia or unresponsive to fluids"
+  },
+  {
+   "r": 14,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "Class C. Superior to ephedrine for management of hypotension after spinal anesthesia with a decrease in fetal acidosis.^14"
+  },
+  {
+   "r": 15,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Vasopressin"
+  },
+  {
+   "r": 15,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "No longer recommended for cardiac arrest"
+  },
+  {
+   "r": 15,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "Class C. There are no controlled data in human pregnancy."
+  }
+ ],
+ "notes": "Title bar inside the box counted as header row. Line-wrap hyphens joined (outweighs, supraventricular, Continuous, abnormal). Pregnancy category of calcium chloride is blank in print. Print mixes \"Category\" and \"Class\"."
+}

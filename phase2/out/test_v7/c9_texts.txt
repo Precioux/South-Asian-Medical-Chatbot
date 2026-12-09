@@ -1,0 +1,183 @@
+### 0 text s28_acute_coronary_syndrome_0011 pages [288, 289] nreg 17 verified auto
+o Or Ticagrelor 90mg: 2 cp then 1cp twice daily after PCI
+o Or Prasugrel 10mg: 6 cp then 1 cp daily after PCI
+– Anticoagulant:
+o Heparin: 60IU/kg (max. 4000 IU) i.v bolus then continues infusion: 400IU/kg/24H (max. 24.000IU). ACT monitoring 4 after with target treatment >250ms or ACT 2 times upper normal value.
+o Or LWMH: Enoxaparin: 1mg(100IU)/Kg s.c, 2 times/day
+– Nitroglycerine: if present LV dysfunction signs (st
+
+### 0 table s47_pericarditis_0001 pages [428] nreg 2 verified reviewed
+Type of pericarditis
+
+|  | Definition of Pericarditis According to the Time of Presentation |
+| --- | --- |
+| Acute | Even lasting <4 weeks |
+| Incessant | Even lasting >4 to 6 weeks without remission But <3 months |
+| Recurrent (20-30%) | Symptoms occur about 4 to 6 weeks after an episode of acute pericarditis with no symptoms in between |
+| Chronic constrictive | Lasting >3 months |
+
+### 0 figure s14_cardiopulmonary_arrest_basic_0006 pages [156] nreg 2 verified false
+Adult OHCA Chain of Survival
+4- Out hospital management of Out hospital cardiac arrest (OHCA) Adult chain of survival
+
+### 1 text s08_allergic_reaction_0011 pages [102] nreg 13 verified auto
+• Challenge or provocation tests can be performed but should be done with caution in a facility that has the resources to manage any subsequent anaphylaxis.
+VII. MANAGEMENT
+1. Objectives
+Prompt recognition and initiation of the appropriate interventions remain key in avoiding adverse outcomes. Treatment delays, even by a few minutes, could potentially lead to hypoxia, circulatory collapse, and even death. It is also 
+
+### 1 table s33_pulmonary_embolism_0017 pages [325] nreg 2 verified reviewed
+Annex 2: Revised Geneva Score
+
+| Risk Factors | Points |
+| --- | --- |
+| Age older than 65 y | 1 |
+| Previous DVT or pulmonary embolism | 3 |
+| Surgery (under general anesthesia) or fracture (of the lower limbs) within 1 month | 2 |
+| Active malignant condition (solid or hematologic, currently active or considered cured < 1 y) | 2 |
+| Symptoms |  |
+| Unilateral lower limb pain | 3 |
+| Hemoptysis | 2 |
+| Clinical Sign
+
+### 1 figure s28_acute_coronary_syndrome_0003 pages [286] nreg 2 verified auto
+Fig. 2 Mechanism physiopathology of acute coronary syndrome
+
+### 2 text s45_infectious_endocarditis_0040 pages [415, 416] nreg 7 verified auto
+VIII. EVOLUTION AND PROGNOSIS
+• Relapse is a repeat episode of IE caused by the same microorganism and represents a failure of treatment and mandates a search for a persistent focus of infection and an evaluation towards surgical therapy.
+• Reinfection is an infection caused by a different microorganism, usually more than 6 months after the initial episode.
+• Once antibiotic treatment has been completed, blood cultur
+
+### 2 table s35_hypertension_0019 pages [342] nreg 1 verified reviewed
+| Drug | Ons et of actio | Durat ion of action | Dosing (by IV route) | Mechanism of action | Contraindications | Adverse effects |
+| --- | --- | --- | --- | --- | --- | --- |
+| Clonidine | 30 min | 4-6 h | 150-300 mcg over 5-10 min | Centrally acting imidazoline I2 receptor blocker and alpha adrenergic agonist |  | Sedation, rebound hypertension |
+| Clevidipine | 2-3 min | 5-15 min | 2 mg/h, increase with 2 mg/h eve
+
+### 2 figure s09_general_management_poisoning_0027 pages [117] nreg 2 verified auto
+Graphic 1: Management step for poisoning
+
+### 3 text s01_assessment_patients_emergency_0026 pages [26, 27, 28] nreg 8 verified auto
+▪ If the patient is able to cough or make noises, keep the patient calm and encourage coughing.
+▪ If the patient is choking (unable to cough, not making sounds) use age-appropriate chest thrusts/ abdominal thrusts/back blows.
+▪ If the patient becomes unconscious while choking, follow relevant CPR protocols.
+▪ If secretions or vomit are present, suction when available, or wipe clean. Consider placing patient in the re
+
+### 3 table s46_infectious_endocarditis_0034 pages [424] nreg 3 verified false
+HLAR, high-level aminoglycoside resistance; IE, Infective endocarditis; i.m., intramuscular; i.v., intravenous; NVE, native valve endocarditis; PBP, Penicillin-binding protein; PVE, prosthetic valve endocarditis. a Class of recommendation. b Level of evidence. c Maximum doses 240 mg/day. High doses are associated with increased risk of nephrotoxicity. Renal function and serum gentamicin concentrations should be monit
+
+### 3 figure s06_stroke_syndrome_emergency_0005 pages [77] nreg 2 verified auto
+Figure in section 6 (Stroke Syndrome in Emergency), page 64
+B. Investigation
+
+### 4 text s31_emergency_tachy_arrhythmia_0000 pages [306] nreg 5 verified auto
+EMERGENCY TACHY-ARRHYTHMIA
+Dr. Sok Sorkhan, Dr. Khmao Pichmanil, Dr. Kiry Samnang, Dr. San Samrany, Dr. Lim Eaksrong, Dr. Sreng Dina, Asst. Prof. Suy Sovannara, Dr. Men Sengleap, Dr. Phouy Sonaroth, Dr. Theng Youdaline, Dr. Saing Leang, Dr. Lim Sivutha, Dr. Sok Phang, Asst. Prof. Chan Sokha, Ass Prof. Chhun Lay, Prof. Sok Chour
+I. INTRODUCTION
+Arrhythmias (cardiac arrhythmias or dysrhythmias) are irregularities in th
+
+### 4 table s46_infectious_endocarditis_0013 pages [421] nreg 2 verified false
+| Recommendations |  | Class^a | Level^b |
+| --- | --- | --- | --- |
+| Paediatric antibiotic dosage and route |  |  |  |
+| Penicillin G | 200 000 U/kg/day i.v. in 4–6 divided doses |  |  |
+| Amoxicillin | 100–200 mg/kg/day^c i.v. in 4–6 doses |  |  |
+| Ceftriaxone | 100 mg/kg i.v. in 1 dose |  |  |
+| Gentamicin^d | 3 mg/kg/day i.v. or i.m. in 1 dose or 3 equally divided doses^d |  |  |
+
+### 4 figure s36_chronic_heart_failure_0009 pages [348] nreg 1 verified false
+Diagnostic algorithm for heart failure
+
+### 5 text s46_infectious_endocarditis_0000 pages [417] nreg 6 verified auto
+INFECTIOUS ENDOCARDITIS
+Dr. SOK Monghak, Dr. SAN Samrany, Dr. SOK Sorkhan, Dr. KHMAO Pichmanil, Dr. KHUON Rithy, Dr. KIRY Samnang, Dr. LIM Eaksrong, Dr. SUY Sovannara, Dr. MEN Sengleap, Dr. PHOUY Sonaroth, Dr. THENG Youdaline, Dr. SAING Leang, Dr. LIM Sivutha, Dr. SOK Phang, Asst.prof. CHAN Sokha, Asst.prof. CHHUN Lay, Prof. SOK Chour
+I. DEFINITION
+Infectious Endocarditis (IE) refers to infection of the endocardial s
+
+### 5 table s45_infectious_endocarditis_0035 pages [414] nreg 3 verified false
+HLAR, high-level aminoglycoside resistance; IE, Infective endocarditis; i.m., intramuscular; i.v., intravenous; NVE, native valve endocarditis; PBP, Penicillin-binding protein; PVE, prosthetic valve endocarditis. a Class of recommendation. b Level of evidence. c Maximum doses 240 mg/day. High doses are associated with increased risk of nephrotoxicity. Renal function and serum gentamicin concentrations should be monit
+
+### 5 figure s26_snake_bites_0021 pages [271] nreg 1 verified auto
+Figure in section 26 (Snake Bites), page 258
+
+### 6 text s19_acute_abdominal_syndrome_0016 pages [211] nreg 11 verified auto
+- Abdominal Aortic Aneurysm (AAA) Rupture: Sudden, severe abdominal or back pain, with hypotension and pulsatile abdominal mass, more common in older male.
+VII. ANAGEMENT
+The acute abdomen consists of several intrabdominal processes that require rapid intervention in both diagnosis and treatment. An acute abdomen may present in an obvious or subtle manner, but must always be recognized. Rapid, appropriate testing and
+
+### 6 table s07_coma_0017 pages [95] nreg 2 verified reviewed
+6. Treatment adjustment
+
+| Problem | Management |
+| --- | --- |
+| Acute hyponatremia | should be treated with 3% hypertonic saline (raise natremia about 8-10mmol/l for first 24h) |
+| Endocrine emergencies, including myxedema coma | should be treated with thyroid hormone and supportive measures to correct hypothermia and hyponatremia |
+| diabetic ketoacidosis (DKA) | fluids, electrolyte repletion, and insulin |
+| Infe
+
+### 6 figure s43_deep_venous_thrombosis_0010 pages [400] nreg 1 verified auto
+Figure in section 43 (Deep Venous Thrombosis), page 387
+
+### 7 text s16_traumatism_adult_0016 pages [186, 187] nreg 3 verified auto
+For patients in traumatic arrest upon arrival to the ED, a critical decision must be made regarding the appropriate level of intervention and, specifically, the use of emergent thoracotomy.
+The strongest recommendation for performing ED thoracotomy can be made for patients with penetrating chest trauma with witnessed signs of life during transport to or in the ED and at least cardiac electrical activity upon arrival.
+
+### 7 table s07_coma_0002 pages [89] nreg 1 verified reviewed
+| Etiology | N (%) |
+| --- | --- |
+| Systemic infection | 581 (28.6) |
+| Metabolic cause | 455 (22.4) |
+| Stroke | 271 (13.4) |
+| Toxicity | 222 (10.9) |
+| Cardiovascular | 149 (7.3) |
+| Seizure | 128 (6.3) |
+| Psychiatric disorder | 39 (1.9) |
+| Head trauma | 17 (0.8) |
+| CNS infection | 22 (1.1) |
+| Undetermined | 144 (7.1) |
+
+### 7 figure s49_management_cardiovascular_diseases_0042 pages [457] nreg 2 verified auto
+Figure 6. Management of acute heart failure during/after pregnancy
+
+### 8 text s06_stroke_syndrome_emergency_0002 pages [76] nreg 3 verified auto
+The transient ischemic attack (TIA): A transient episode of neurological dysfunction caused by focal brain, spinal cord, or retinal ischemia, without acute infarction.
+IV. PHYSIOPATHOLOGY
+In ischemic stroke, the lower or absence perfusion to a brain territory due to emboli, thrombosis or systemic hypotension may produce an ischemic zone that evolve to necrosis. The center of the ischemic zone, called “ischemic penumb
+
+### 8 table s29_acute_coronary_syndrome_0025 pages [298] nreg 1 verified false
+See the table image.
+
+### 8 figure s14_cardiopulmonary_arrest_basic_0022 pages [160] nreg 1 verified false
+Pulseness ventricular tachycardia
+
+### 9 text s39_management_aortic_aneurysm_0007 pages [374] nreg 23 verified auto
+• Chest pain
+o Acute myocardial infarction
+o Pulmonary embolism
+o Spontaneous pneumothorax
+o Esophageal rupture
+• Abdominal pain
+o Renal/biliary colic
+o Bowel obstruction/perforation
+o Non-dissection-related mesenteric ischemia
+• Back pain
+o Renal colic
+o Musculoskeletal pain
+o Intervertebral disc herniation
+• Focal neurologic deficit
+o Primary ischemic cerebrovascular accident
+o Cauda equina syndrome
+VII. MANAGEMENT
+
+### 9 table s49_management_cardiovascular_diseases_0054 pages [461] nreg 2 verified reviewed
+Table 8. Risk stratification and indication for anticoagulation prophylaxis
+
+| Risk group |  |  |
+| --- | --- | --- |
+| High risk | Patient with: - previous recurrent VTE (>1) or - VTE unprovoked / estrogen related or - single previous VTE + thrombophilia or family history | - should receive antenatal prophylaxis with LMWH as well as post-partum for the duration of 6 weeks - graduated compression stoking are also rec
+
+### 9 figure s04_shock_0031 pages [59] nreg 3 verified auto
+7. Algorithm
+Algorithm 1: Management of shock
+

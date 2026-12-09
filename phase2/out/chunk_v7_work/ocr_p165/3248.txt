@@ -1,0 +1,68 @@
+T: THROMBOSIS (PULMONARY EMBOLISM)
+
+Pulmonary embolism causing cardiac arrest requires fibrinolysis or
+embolectomy. However, the diagnosis is rarely made at time of col-
+lapse, and even then, most systems are not geared to make such prompt
+diagnosis and initiate the necessary procedures for embolectomy. Fibri-
+nolytic agents could be considered during cardiac arrest from suspected
+pulmonary embolism on a case-by-case basis.” A single-center case
+series of patients with diagnosed pulmonary embolism suffering PEA
+arrest found that rapid administration of alteplase 50 milligrams IV to
+be safe and effective, with 20 of 23 patients demonstrating ROSC.”>7*
+High-quality compressions should be continued after thrombolytic
+therapy is administered, with several studies recommending 60 to
+90 seconds of compression after the drug is given. Factors suggestive of
+pulmonary embolism causing cardiac arrest include two of three signs
+or symptoms (prearrest respiratory distress, altered mental status, or
+shock); arrest witnessed by a physician or emergency medical techni-
+cian; and PEA as the first or primary arrest rhythm.
+
+T: “TABLETS” (DRUG OVERDOSE)
+
+Drug overdose is rarely identified as a cause of cardiac arrest during the
+resuscitation process. In the event of antidepressant overdose, admin-
+ister IV sodium bicarbonate. Lipid emulsion infusion may be useful in
+cardiac arrest associated with cyclic antidepressants or local anesthetics.
+B-Blocker or calcium channel-blocker overdose may require high-dose
+insulin therapy and lipid emulsion infusion.
+
+T: CARDIAC TAMPONADE
+
+Cardiac tamponade is best identified during resuscitation by bedside
+transthoracic US. This requires brief interruption of chest compres-
+sions. Treatment of tamponade causing cardiac arrest is bedside
+pericardiocentesis.
+
+T: CORONARY THROMBOSIS
+
+Acute coronary thrombosis or acute myocardial infarction is one of the
+most common causes of cardiac arrest. Risk factors are a history of coro-
+nary artery disease and initial rhythm of VF/VT.®*¢ Cardiac catheteriza-
+tion after resuscitation is an underused procedure.” A 12-lead ECG in the
+immediate post-cardiac arrest state can identify an ST-segment elevation
+acute myocardial infarction and allow arrangements for immediate coro-
+nary angiography. Myocardial and neurologic function can improve after
+percutaneous coronary intervention following cardiac arrest.*® The 2015
+American Heart Association/American College of Cardiology guidelines’
+provide a class I recommendation to activate the cardiac catheteriza-
+tion laboratory in patients with OHCA with ST-segment elevation acute
+myocardial infarction on ECG. Thus, after ROSC, especially in the face
+of post-ROSC ECG evidence of acute myocardial infarction, advocate
+for cardiac catheterization and percutaneous coronary revascularization
+if available and appropriate. A few case reports describe fibrinolysis dur-
+ing CPR with resultant ROSC and good neurologic outcome.” Coronary
+angiography is reasonable in select patients with suspected cardiac origin
+of arrest but without ST elevation or in those electrically unstable patients
+without ST-segment elevation with suspected cardiovascular lesions. The
+absence of ST-segment elevation on postarrest ECG does not exclude
+acute coronary thrombus, as approximately one third of patients without
+ST-segment elevation myocardial infarction on postarrest ECG demon-
+strate a culprit lesion on angiography.” Reports are too few to determine
+whether thrombolysis together with CPR results in more severe bleeding
+than thrombolysis without CPR.”
+
+T: TENSION PNEUMOTHORAX
+
+Suspect tension pneumothorax during cardiac resuscitation if breath
+sounds are unequal on chest auscultation after verifying correct endo-
+tracheal tube placement. Treatment is immediate needle decompression.

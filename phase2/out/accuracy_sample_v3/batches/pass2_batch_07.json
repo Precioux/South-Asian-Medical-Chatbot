@@ -1,0 +1,392 @@
+[
+ {
+  "chunk_id": "s14_cardiopulmonary_arrest_basic_0049",
+  "stratum": "image",
+  "type": "table",
+  "section": "14. Cardiopulmonary Arrest Basic and Advance Cardiac Life Support",
+  "pdf_pages": [
+   170
+  ],
+  "printed_pages": [
+   157
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 170,
+    "bbox_pt_topleft": [
+     23.6,
+     74.2,
+     573.1,
+     458.8
+    ]
+   }
+  ],
+  "text_shown": "e. Medication in pregnancy\n**Medications Used During Resuscitation: Considerations in Pregnancy**\n\n| Drug | Indications | Pregnancy Risk Category |\n| --- | --- | --- |\n| Ephedrine | Hypotension related to spinal anesthesia or unresponsive to fluids | Class C. Multiple reports of use during anesthesia-related hypotension in pregnancy. Maintains uterine blood flow. May cause dose-dependent increase in fetal acidosis, tachycardia, and abnormal variability in fetal heart rate (indicative of fetal stress), or an increase in metabolic activity. |\n| Phenylephrine | Hypotension related to spinal anesthesia or unresponsive to fluids | Class C. Superior to ephedrine for management of hypotension after spinal anesthesia with a decrease in fetal acidosis.^14 |\n| Vasopressin | No longer recommended for cardiac arrest | Class C. There are no controlled data in human pregnancy. |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 3,
+   "of": 3,
+   "rows": [
+    11,
+    13
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s14_cardiopulmonary_arrest_basic_0048",
+   "e. Medication in pregnancy\n**Medications Used During Resuscitation: Considerations in Pregnancy**\n\n| Drug | Indications | Pregnancy Risk Category |\n| --- | --- | --- |\n| Dobutamine | Short-term inotropic support of patients with depressed myocardial contractility | Category B. Not teratogenic in animal studies. |\n| Norepinephrine | Vasopressor for septic shock after adequate volume replacement | Category C. No animal reproductive studies done. Crosses the placenta. |\n| Amiodarone | Ventricular fibrillation, tachycardia, and supraventricular tachycardia | Category D. Is part of Advanced Cardiac"
+  ],
+  "next_chunk": [
+   "s14_cardiopulmonary_arrest_basic_0050",
+   "According to current advance life support guidelines, Perform defibrillation at recommended adult dose.\nIX. Evolution and prognosis\nSurvival rates vary significantly; favorable factors include:\n- Early and effective bystander-initiated CPR. The American Heart Association (AHA) estimates that the survival rate for cardiac arrest is estimated to be around 50% in cases, where the CPR is administered within 3–5 min. However, this survival decreases by 7–10% with each minute that defibrillation is delayed.\n- Witnessed arrest.\n- In-hospital location (particularly a monitored unit)\n- Initial rhythm o"
+  ]
+ },
+ {
+  "chunk_id": "s22_hypernatremia_0001",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "22. Hypernatremia",
+  "pdf_pages": [
+   232
+  ],
+  "printed_pages": [
+   219
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 232,
+    "bbox_pt_topleft": [
+     86.0,
+     257.0,
+     546.1,
+     391.3
+    ]
+   }
+  ],
+  "text_shown": "Hypernatremia is a condition characterized by an elevated concentration of sodium in the blood, typically defined as a serum sodium level greater than 145 mEq/L.\nII. EPIDEMIOLOGY\nHypernatremia occurs in approximately 1-3% of hospitalized patients, and 9% in ICU patients frequently linked to mechanical ventilation and diuretic use. The mortality rate from hypernatremia is high, especially among elderly patients. Hypernatremia will not develop in patients with intact thirst mechanisms who are able to access water.\nIII. ETIOLOGY\n1. Water Loss: Hypovolemic hypernatremia:\n• Insensible Water Loss: Water loss through skin (sweating) or respiratory tract\n• Gastrointestinal Loss: Excessive loss of water via vomiting or diarrhea",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s22_hypernatremia_0000",
+   "HYPERNATREMIA\nDr. IM Sothy, Dr. THEANG Pheakdey, Dr. IM Virya, Prof. CHHUOY Meng, Prof. CHHOR Nareth, Prof. Ass TAING Sovanna, Dr. PEN Phallkun, Dr. KROUCH Sophallyda, Dr. HUN Vanasola, Dr. PHY Sopheak, Dr. SOEU Khemry, Dr. NGETH Sopanha , Dr. LY Chhuong, Dr. RA Vannak, Dr. OEUR Sovanratha , Dr. TES Sovannara\nI. DEFINITION\nHypernatremia is a condition characterized by an elevated concentration of sodium in the blood, typically defined as a serum sodium level greater than 145 mEq/L."
+  ],
+  "next_chunk": [
+   "s22_hypernatremia_0002",
+   "• Gastrointestinal Loss: Excessive loss of water via vomiting or diarrhea\n• Renal Losses: Increased urine output due to:\n- Diabetes Insipidus (DI)\n- Diuretics: Loop diuretics or osmotic diuretics\n• Hypodipsia/Adipsia\n• Burns or severe skin damage\n2. Sodium Gain (Absolute Hypernatremia): Hypervolemic Hypernatremia\n• Hypertonic Saline Administration • Sodium Bicarbonate Administration\n• Salt Poisoning (Salt Ingestion) • Mineralocorticoid Excess\n3. Isovolemic Hypernatremia:\n• Hypothalamic Diabetes Insipidus (DI): Head trauma, Tumor, Infection, Cerebrovascular disease, Granulomatous diseases\n• Nep"
+  ]
+ },
+ {
+  "chunk_id": "s49_management_cardiovascular_diseases_0019",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "49. Management of Cardiovascular Diseases During Pregnancy",
+  "pdf_pages": [
+   448
+  ],
+  "printed_pages": [
+   435
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 448,
+    "bbox_pt_topleft": [
+     90.0,
+     397.0,
+     523.4,
+     730.1
+    ]
+   }
+  ],
+  "text_shown": "- If pregnancy occurs, termination should be offered (to be noted, termination also carries a risk)\n- If patients choose to continue pregnancy despite the risk, care should be based in a specialist unit.\n- Bed rest may be beneficial.\n- Anticoagulant: prevention for thrombo-embolism should be considered after hematology review and investigations for blood hemostasis (anticoagulation should be use with caution, as patients with Eisenmenger syndrome are also prone to hemoptysis and thrombocytopenia).\n- Diuretic should be used in patients with heart failure at the lowest effective dose (to avoid hemoconcentration and intravascular volume depletion)\n- Supplement oral or IV iron: use in case of microcytosis and iron deficiency.\n☛ Delivery:\n- An early caesarean delivery should be planned if the maternal or fetal condition deteriorates.\n- Incremental regional anesthesia may improve maternal outcome.\n1.3. Cyanotic heart disease without pulmonary hypertension\n☛ Management:\n- Women with an oxygen saturation below 85% at rest should be advised against pregnancy.\n- Restriction of physical activity and supplemental oxygen (monitoring oxygen are recommended)",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s49_management_cardiovascular_diseases_0018",
+   "- Goal is to maintain circulating volume, avoid systemic hypotension, hypoxia and acidosis which may precipitate refractory heart failure.\n- Supplemental oxygen therapy, IV prostacyclin or aerosolized iloprost are occasionally used antenatally and peripartum to improve hemodynamic during delivery.\n- In patients who are already taking drug therapy for PAH before becoming pregnant, continuation of this therapy should be considered, but patients should be informed about the teratogenic effects of some therapies, such as bosentan.\n- In the patients where the indication of anticoagulation outsides "
+  ],
+  "next_chunk": [
+   "s49_management_cardiovascular_diseases_0020",
+   "- Women with an oxygen saturation below 85% at rest should be advised against pregnancy.\n- Restriction of physical activity and supplemental oxygen (monitoring oxygen are recommended)\n- Use of compression stocking and avoiding the supine position to prevent venous stasis.\n- Prophylactic heparin administration should be considered (after hematology review and investigations for blood hemostasis.\n- Diuretic and iron therapy are indicated and manage in the same way as in patients with Eisenmenger syndrome.\n☛ Delivery:\n- Vaginal delivery is advised in most cases.\n- If the maternal or fetal conditi"
+  ]
+ },
+ {
+  "chunk_id": "s49_management_cardiovascular_diseases_0006",
+  "stratum": "image",
+  "type": "table",
+  "section": "49. Management of Cardiovascular Diseases During Pregnancy",
+  "pdf_pages": [
+   443
+  ],
+  "printed_pages": [
+   430
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 443,
+    "bbox_pt_topleft": [
+     72.0,
+     74.0,
+     538.4,
+     542.9
+    ]
+   }
+  ],
+  "text_shown": "Table 1. How to differentiate common signs and symptoms of normal pregnancy versus those that are abnormal and indicative of underlying cardiac disease\n\n|  | ROUTINE CARE | CAUTION^*† | STOP^†‡ |\n| --- | --- | --- | --- |\n|  | **Reassurance** | **Nonemergent Evaluation** | **Prompt Evaluation Pregnancy Heart Team** |\n| History of CVD | None | None | Yes |\n| Self-reported symptoms | None or mild | Yes | Yes |\n| Shortness of breath | No interference with activities of daily living; with heavy exertion only | With moderate exertion, new-onset asthma, persistent cough, or moderate or severe OSA^§ | At rest; paroxysmal nocturnal dyspnea or orthopnea; bilateral chest infiltrates on CXR or refractory pneumonia |\n| Chest pain | Reflux related that resolves with treatment | Atypical | At rest or with minimal exertion |\n| Palpitations | Few seconds, self-limited | Brief, self-limited episodes; no lightheadedness or syncope | Associated with near syncope |\n| Syncope | Dizziness only with prolonged standing or dehydration | Vasovagal | Exertional or unprovoked |\n| Fatigue | Mild | Mild or moderate | Extreme |\n| Vital signs | Normal |  |  |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 2,
+   "rows": [
+    0,
+    7
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s49_management_cardiovascular_diseases_0005",
+   "- Asking for the history or family history of hypertension or pre-eclampsia\no Clinical assessment:\n- dyspnea: important for diagnosis a prognosis of valve lesions and for heart failure.\n- Auscultation: to detect ne murmur, changes in murmur\n- Oximetry: should be performed in patients with congenital heart disease\n▪ Paraclinical investigation:\n- ECG, Heart Ultrasound, proteinuria\n- Holter ECG (should be performed with known previous paroxysmal or persistent documented arrhythmia (VT, Afib or atrial flutter) or those reporting symptoms of palpitations.\n- TEE, Exercise testing may be indication i"
+  ],
+  "next_chunk": [
+   "s49_management_cardiovascular_diseases_0007",
+   "Table 1. How to differentiate common signs and symptoms of normal pregnancy versus those that are abnormal and indicative of underlying cardiac disease\n\n|  | ROUTINE CARE | CAUTION^*† | STOP^†‡ |\n| --- | --- | --- | --- |\n|  | **Reassurance** | **Nonemergent Evaluation** | **Prompt Evaluation Pregnancy Heart Team** |\n| HR (beats per minute) | <90 | 90–119 | ≥120 |\n| Systolic BP (mm Hg) | 120–139 | 140–159 | ≥160 (or symptomatic low BP) |\n| RR (per minute) | 12–15 | 16–25 | ≥25 |\n| Oxygen saturation | >97% | 95–97% | <95% (unless chronic) |\n| Physical examination | Normal |  |  |\n| JVP | Not vi"
+  ]
+ },
+ {
+  "chunk_id": "s14_cardiopulmonary_arrest_basic_0010",
+  "stratum": "flowchart",
+  "type": "figure",
+  "section": "14. Cardiopulmonary Arrest Basic and Advance Cardiac Life Support",
+  "pdf_pages": [
+   157
+  ],
+  "printed_pages": [
+   144
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 157,
+    "bbox_pt_topleft": [
+     97.4,
+     556.6,
+     497.3,
+     722.4
+    ]
+   }
+  ],
+  "text_shown": "Adult IHCA Chain of Survival",
+  "image_shown": "out/figures_v1/png/3160.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s14_cardiopulmonary_arrest_basic_0009",
+   "|  |  |\n| --- | --- |\n| Circulation (Start chest compression) | High quality chest compression - Middle of chest and lower half of sternum - Depth: 5-6 cm - Rate: 100-120/mn - Full recoil after each compression - Minimize interruption. - 30 compressions / 2 ventilations - Each ventilation in 1 second. Ventilation methods: • Bag Valve Mask (BVM) • Mouth to mask • Mouth to mouth rescue breathing • Mouth to nose rescue breathing • Mouth to stoma |\n| Defibrillation (Assess for need to shock) | - Attach AED - Do not interrupt chest compression. - Follow AED voice prompt. - Immediately continue CPR "
+  ],
+  "next_chunk": [
+   "s14_cardiopulmonary_arrest_basic_0011",
+   "|  |  |\n| --- | --- |\n| Airway (Open the airway) | - Maintain an open airway at all times. - Decide if the benefit of adding an advanced airway outweighs the risk of pausing CPR. If the individual’s chest is rising without using an advanced airway, continue giving CPR without pausing. - if you are in a hospital or near trained professionals who can efficiently insert and use the airway, consider pausing CPR. |\n| Breathing (Assess for normal breathing) | - Administer 100% oxygen (SaO2 ≥ 94%). - High-quality CPR should produce an End-Tidal CO2 (ETCO2) between 10 to 20 mmHg (if < 10 mmHg after 20"
+  ]
+ },
+ {
+  "chunk_id": "s01_assessment_patients_emergency_0003",
+  "stratum": "image",
+  "type": "table",
+  "section": "1. Assessment the Patients in Emergency Room",
+  "pdf_pages": [
+   17
+  ],
+  "printed_pages": [
+   4
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 17,
+    "bbox_pt_topleft": [
+     84.8,
+     495.1,
+     510.4,
+     682.8
+    ]
+   }
+  ],
+  "text_shown": "Figure 1: Emergency Department Triage and Acuity Scale colour scheme\n\n|  |  |  |\n| --- | --- | --- |\n| Level I | Resuscitation | see patient immediately |\n| Level II | Emergency | within 15 minutes |\n| Level III | Urgency | within 30 minutes |\n| Level IV | Less Urgency | within 60 minutes |\n| Level V | Non Urgency | within 120 minutes |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    4
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s01_assessment_patients_emergency_0002",
+   "▪ Standardized triage categories are usually developed within each ER.\n▪ Most common triage systems consist of five levels of acuity:\n▪ Triage Level I - Resuscitation\n▪ Triage Level II - Emergent.\n▪ Triage Level III - Urgent.\n▪ Triage Level IV - Less Urgent.\n▪ Triage Level V - Non-urgent.\nTriage Level I - Resuscitation:\n▪ Conditions requiring IMMEDIATE nursing and physician assessment.\n▪ Any delay in treatment is potentially life - or limb - threatening.\n▪ Includes conditions such as:\n▪ Airway compromise.\n▪ Cardiac arrest.\n▪ Severe shock.\n▪ Cervical spine injury.\n▪ Multisystem trauma.\n▪ Altere"
+  ],
+  "next_chunk": [
+   "s01_assessment_patients_emergency_0004",
+   "▪ Conditions requiring nursing assessment and physician assessment within 15 MINUTES of arrival.\n▪ Conditions include:\n▪ Head injuries\n▪ Severe trauma\n▪ Severe asthma\n▪ Lethargy or agitation\n▪ Severe allergic reaction\n▪ Chest pain\n▪ Back pain\n▪ GI bleed with unstable vital signs\n▪ Stroke with deficit\n▪ Abdominal pain in patients older than 50\n▪ Severe headache\n▪ Vomiting and diarrhea with dehydration\n▪ Any pain greater than 7 on a scale of 10\nTriage Level III - Urgency:\n▪ Conditions requiring nursing and physician assessment within 30 MINUTES of arrival.\n▪ Conditions include:\n▪ Alert head inju"
+  ]
+ },
+ {
+  "chunk_id": "s42_management_surveillance_prosthetic_0002",
+  "stratum": "table",
+  "type": "table",
+  "section": "42. Management And Surveillance of Prosthetic Valves",
+  "pdf_pages": [
+   392
+  ],
+  "printed_pages": [
+   379
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 392,
+    "bbox_pt_topleft": [
+     94.6,
+     431.1,
+     500.6,
+     607.7
+    ]
+   }
+  ],
+  "text_shown": "Table 1. Factors to be considered for the choice of prosthetic heart valve\n\n| In favor of a bioprosthesis | In favor of a mechanical valve |\n| --- | --- |\n| For AVR: age >65 years | For AVR: age <60/50 years |\n| For MVR: age >70/65 years | For MVR: age <65 years |\n| Anticoagulation contraindicated, not desired, or cannot be monitored | Other indication for anticoagulation (e.g., atrial fibrillation) |\n| Desired pregnancy Limited life expectancy | Small aortic root size (preclusion of future transcatheter valve-in-valve [VIV] implantation for failed aortic bioprosthesis) |\n| Patient preference (avoidance of risk or inconvenience of anticoagulation) | Patient preference (avoidance of risk of reintervention) |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    4
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s42_management_surveillance_prosthetic_0001",
+   "Prosthetic heart valves are designed to replicate the function of native valves by maintaining unidirectional blood flow and can be separated into two broad categories, mechanical and bioprosthetic (also called tissue) valves, each with different advantages and disadvantages.\nMechanical heart valves (MHV) are made entirely from non-biological (artificial) materials including metals (titanium, cobalt), pyrolytic carbon, and polymers in order to provide mechanical stability and durability.\nBioprosthetic valves (BPV) are, at least in part, made from animal (e.g., porcine, bovine or equine) (heter"
+  ],
+  "next_chunk": [
+   "s42_management_surveillance_prosthetic_0003",
+   "The choice between a mechanical and a bioprosthetic valve is a complex decision based on prosthetic valve characteristics, patient-related factors (e.g., comorbidities) and patient preferences such as wishes and expectations.\nIII. BASELINE ASSESSMENT AND FOLLOW-UP\nAll patients with prosthetic valves require lifelong follow-up to detect early deterioration in prosthetic function or ventricular function, or progressive disease of another heart valve. Clinical assessment should be performed yearly or as soon as possible if new cardiac symptoms occur. TTE should be performed if any new symptoms oc"
+  ]
+ },
+ {
+  "chunk_id": "s14_cardiopulmonary_arrest_basic_0013",
+  "stratum": "figure",
+  "type": "figure",
+  "section": "14. Cardiopulmonary Arrest Basic and Advance Cardiac Life Support",
+  "pdf_pages": [
+   158
+  ],
+  "printed_pages": [
+   145
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 158,
+    "bbox_pt_topleft": [
+     80.4,
+     674.7,
+     302.6,
+     778.3
+    ]
+   }
+  ],
+  "text_shown": "Figure in section 14 (Cardiopulmonary Arrest Basic and Advance Cardiac Life Support), page 145",
+  "image_shown": "out/figures_v1/png/3180.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s14_cardiopulmonary_arrest_basic_0012",
+   "Figure in section 14 (Cardiopulmonary Arrest Basic and Advance Cardiac Life Support), page 145"
+  ],
+  "next_chunk": [
+   "s14_cardiopulmonary_arrest_basic_0014",
+   "Figure in section 14 (Cardiopulmonary Arrest Basic and Advance Cardiac Life Support), page 145"
+  ]
+ },
+ {
+  "chunk_id": "s02_oxygen_therapy_respiratory_0021",
+  "stratum": "flowchart",
+  "type": "figure",
+  "section": "2. Oxygen Therapy and Respiratory Supports",
+  "pdf_pages": [
+   37
+  ],
+  "printed_pages": [
+   24
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 37,
+    "bbox_pt_topleft": [
+     90.0,
+     72.0,
+     522.5,
+     720.0
+    ]
+   }
+  ],
+  "text_shown": "Titrate oxygen in children",
+  "image_shown": "out/figures_v1/png/878.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s02_oxygen_therapy_respiratory_0020",
+   "Titrate oxygen in adult"
+  ],
+  "next_chunk": [
+   "s02_oxygen_therapy_respiratory_0022",
+   "Titrate oxygen in neonates"
+  ]
+ },
+ {
+  "chunk_id": "s49_management_cardiovascular_diseases_0054",
+  "stratum": "table",
+  "type": "table",
+  "section": "49. Management of Cardiovascular Diseases During Pregnancy",
+  "pdf_pages": [
+   461
+  ],
+  "printed_pages": [
+   448
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 461,
+    "bbox_pt_topleft": [
+     65.4,
+     200.8,
+     520.7,
+     486.0
+    ]
+   }
+  ],
+  "text_shown": "Table 8. Risk stratification and indication for anticoagulation prophylaxis\n\n| Risk group |  |  |\n| --- | --- | --- |\n| High risk | Patient with: - previous recurrent VTE (>1) or - VTE unprovoked / estrogen related or - single previous VTE + thrombophilia or family history | - should receive antenatal prophylaxis with LMWH as well as post-partum for the duration of 6 weeks - graduated compression stoking are also recommended during pregnancy and post-partum |\n| Intermediate risk | Patients with: - 3 or more risk factors other than listed above as high risk or - 2 or more risk factors other than listed as high risk if patient is admitted to hospital | - antenatal prophylaxis with LMWH should be considered - prophylaxis is recommended postpartum for at least 7 days or longer if > 3 risk factors persist. - graduated compression stoking should be considered during pregnancy and post-partum |\n| Low risk | Patient with: < 3 risk factors | - early mobilization and avoidance of dehydration is recommended. |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    2
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s49_management_cardiovascular_diseases_0053",
+   "| Pre-existing risk factors | Obstetric risk factors | Transient risk factors |\n| --- | --- | --- |\n| cancer, inflammatory conditions, nephritic syndrome, sickle cell disease - Ange ≥ 35 years - Obesity BMI > 30kg/m^2 - Parity ≥ 3 - Smoker - Gross various veins | section - Elective cesarean section - Mid cavity or rotational forceps - Peripartum hemorrhage (> 1L or transfusion) |  |"
+  ],
+  "next_chunk": [
+   "s49_management_cardiovascular_diseases_0055",
+   "• Bilateral compression ultrasonography is indicated follow by measurement of D-dimer.\n• MRI may be used to rule out iliac vein thrombosis\n• CT pulmonary angiography should be performed with the diagnosis cannot be confirmed or excluded with the above-discussed tool.\n- Treatment:\n• LMWH:\no Enoxaparin 1mg/kg body weight bid.\no Dalteparin 100iu/kg body weight bid.\no Aiming for 4-6h peak anti Xa values of 0.6-1.2 IU/mL\n• UFH (used in patients with renal failure and when urgent reversal of anticoagulation by protamine is needed, as well as in the acute treatment of massive pulmonary emboli:\no Load"
+  ]
+ }
+]

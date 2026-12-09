@@ -1,0 +1,604 @@
+{
+ "rid": 8274,
+ "is_table": true,
+ "header_rows": 1,
+ "continuation": false,
+ "cells": [
+  {
+   "r": 0,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "Recommendations"
+  },
+  {
+   "r": 0,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "Class^a"
+  },
+  {
+   "r": 0,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "Level^b"
+  },
+  {
+   "r": 1,
+   "c": 0,
+   "rs": 1,
+   "cs": 4,
+   "text": "IE caused by methicillin-susceptible staphylococci"
+  },
+  {
+   "r": 2,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "In patients with NVE due to methicillin-susceptible staphylococci, (flu)cloxacillin or cefazolin is recommended for 4–6 weeks using the following doses:^264,314,316–318"
+  },
+  {
+   "r": 2,
+   "c": 2,
+   "rs": 7,
+   "cs": 1,
+   "text": "I"
+  },
+  {
+   "r": 2,
+   "c": 3,
+   "rs": 7,
+   "cs": 1,
+   "text": "B"
+  },
+  {
+   "r": 3,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "Adult antibiotic dosage and route"
+  },
+  {
+   "r": 4,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "(Flu)cloxacillin^c"
+  },
+  {
+   "r": 4,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "12 g/day i.v. in 4–6 doses"
+  },
+  {
+   "r": 5,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Cefazolin^e"
+  },
+  {
+   "r": 5,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "6 g/day i.v. in 3 doses"
+  },
+  {
+   "r": 6,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "Paediatric antibiotic dosage and route"
+  },
+  {
+   "r": 7,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "(Flu)cloxacillin^c"
+  },
+  {
+   "r": 7,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "200–300 mg/kg/day i.v. in 4–6 equally divided doses"
+  },
+  {
+   "r": 8,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Cefazolin^e"
+  },
+  {
+   "r": 8,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "300–600 mg/kg/day in 3–4 doses"
+  },
+  {
+   "r": 9,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "In patients with PVE due to methicillin-susceptible staphylococci, (flu)cloxacillin or cefazolin with rifampin for at least 6 weeks and gentamicin for 2 weeks is recommended using the following doses:^264,314,316–318,320"
+  },
+  {
+   "r": 9,
+   "c": 2,
+   "rs": 11,
+   "cs": 1,
+   "text": "I"
+  },
+  {
+   "r": 9,
+   "c": 3,
+   "rs": 11,
+   "cs": 1,
+   "text": "B"
+  },
+  {
+   "r": 10,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "Adult antibiotic dosage and route"
+  },
+  {
+   "r": 11,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "(Flu)cloxacillin^c"
+  },
+  {
+   "r": 11,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "12 g/day i.v. in 4–6 doses"
+  },
+  {
+   "r": 12,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Cefazolin"
+  },
+  {
+   "r": 12,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "6 g/day i.v. in 3 doses"
+  },
+  {
+   "r": 13,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Rifampin"
+  },
+  {
+   "r": 13,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "900 mg/day i.v. or orally in 3 equally divided doses"
+  },
+  {
+   "r": 14,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Gentamicin^d"
+  },
+  {
+   "r": 14,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "3 mg/kg/day i.v. or i.m. in 1 (preferred) or 2 doses"
+  },
+  {
+   "r": 15,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "Paediatric antibiotic dosage and route"
+  },
+  {
+   "r": 16,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "(Flu)cloxacillin^c"
+  },
+  {
+   "r": 16,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "200–300 mg/kg/day i.v. in 4–6 equally divided doses"
+  },
+  {
+   "r": 17,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Cefazolin"
+  },
+  {
+   "r": 17,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "300–600 mg/kg/day in 3–4 doses"
+  },
+  {
+   "r": 18,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Rifampin"
+  },
+  {
+   "r": 18,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "20 mg/kg/day i.v. or orally in 3 equally divided doses"
+  },
+  {
+   "r": 19,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Gentamicin^d"
+  },
+  {
+   "r": 19,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "3 mg/kg/day i.v. or i.m. in 1 (preferred) or 2 doses"
+  },
+  {
+   "r": 20,
+   "c": 0,
+   "rs": 1,
+   "cs": 4,
+   "text": "Allergy to beta-lactams"
+  },
+  {
+   "r": 21,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "In patients with NVE due to methicillin-susceptible staphylococci who are allergic to penicillin, cefazolin for 4–6 weeks is recommended using the following doses:^322–327"
+  },
+  {
+   "r": 21,
+   "c": 2,
+   "rs": 5,
+   "cs": 1,
+   "text": "I"
+  },
+  {
+   "r": 21,
+   "c": 3,
+   "rs": 5,
+   "cs": 1,
+   "text": "B"
+  },
+  {
+   "r": 22,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "Adult antibiotic dosage and route"
+  },
+  {
+   "r": 23,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Cefazolin^e"
+  },
+  {
+   "r": 23,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "6 g/day i.v. in 3 doses"
+  },
+  {
+   "r": 24,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "Paediatric antibiotic dosage and route"
+  },
+  {
+   "r": 25,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Cefazolin^e"
+  },
+  {
+   "r": 25,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "300–600 mg/kg/day in 3–4 doses"
+  },
+  {
+   "r": 26,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "In patients with PVE due to methicillin-susceptible staphylococci who are allergic to penicillin, cefazolin combined with rifampin for at least 6 weeks and gentamicin for 2 weeks is recommended using the following doses:^344"
+  },
+  {
+   "r": 26,
+   "c": 2,
+   "rs": 9,
+   "cs": 1,
+   "text": "I"
+  },
+  {
+   "r": 26,
+   "c": 3,
+   "rs": 9,
+   "cs": 1,
+   "text": "B"
+  },
+  {
+   "r": 27,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "Adult antibiotic dosage and route"
+  },
+  {
+   "r": 28,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Cefazolin^e"
+  },
+  {
+   "r": 28,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "6 g/day i.v. in 3 doses"
+  },
+  {
+   "r": 29,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Rifampin"
+  },
+  {
+   "r": 29,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "900 mg/day i.v. or orally in 3 equally divided doses"
+  },
+  {
+   "r": 30,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Gentamicin^d"
+  },
+  {
+   "r": 30,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "3 mg/kg/day i.v. or i.m. in 1 (preferred) or 2 doses"
+  },
+  {
+   "r": 31,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "Paediatric antibiotic dosage and route"
+  },
+  {
+   "r": 32,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Cefazolin^e"
+  },
+  {
+   "r": 32,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "300–600 mg/kg/day in 3–4 doses"
+  },
+  {
+   "r": 33,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Rifampin"
+  },
+  {
+   "r": 33,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "20 mg/kg/day i.v. or orally in 3 equally divided doses"
+  },
+  {
+   "r": 34,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Gentamicin^d"
+  },
+  {
+   "r": 34,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "3 mg/kg/day i.v. or i.m. in 1 (preferred) or 2 doses"
+  },
+  {
+   "r": 35,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "In patients with NVE due to methicillin-susceptible staphylococci who are allergic to penicillin, daptomycin combined with ceftaroline or fosfomycin may be considered.^322–327"
+  },
+  {
+   "r": 35,
+   "c": 2,
+   "rs": 4,
+   "cs": 1,
+   "text": "IIb"
+  },
+  {
+   "r": 35,
+   "c": 3,
+   "rs": 4,
+   "cs": 1,
+   "text": "C"
+  },
+  {
+   "r": 36,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "Adult antibiotic dosage and route"
+  },
+  {
+   "r": 37,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Daptomycin"
+  },
+  {
+   "r": 37,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "10 mg/kg/day i.v. in 1 dose"
+  },
+  {
+   "r": 38,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Ceftaroline^f OR Fosfomycin^g"
+  },
+  {
+   "r": 38,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "1800 mg/day i.v. in 3 doses OR 8–12 g/day i.v. in 4 doses"
+  },
+  {
+   "r": 39,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "In patients with PVE due to methicillin-susceptible staphylococci who are allergic to penicillin, daptomycin combined with ceftaroline or fosfomycin or gentamicin with rifampin for at least 6 weeks and gentamicin for 2 weeks may be considered using the following doses:^344"
+  },
+  {
+   "r": 39,
+   "c": 2,
+   "rs": 6,
+   "cs": 1,
+   "text": "IIb"
+  },
+  {
+   "r": 39,
+   "c": 3,
+   "rs": 6,
+   "cs": 1,
+   "text": "C"
+  },
+  {
+   "r": 40,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "Adult antibiotic dosage and route"
+  },
+  {
+   "r": 41,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Daptomycin"
+  },
+  {
+   "r": 41,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "10 mg/kg/day i.v. in 1 dose"
+  },
+  {
+   "r": 42,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Ceftaroline^f OR Fosfomycin^g"
+  },
+  {
+   "r": 42,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "1800 mg/day i.v. in 3 doses OR 8–12 g/day i.v. in 4 doses"
+  },
+  {
+   "r": 43,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Rifampin"
+  },
+  {
+   "r": 43,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "900 mg/day i.v. or orally in 3 equally divided doses"
+  },
+  {
+   "r": 44,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Gentamicin^d"
+  },
+  {
+   "r": 44,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "3 mg/kg/day i.v. or i.m. in 1 (preferred) or 2 doses"
+  }
+ ],
+ "notes": "Columns: drug | dose | Class | Level; full-width recommendation/subheading rows span drug+dose. Ceftaroline OR Fosfomycin is one printed row (no rule between lines). The PVE daptomycin sentence reads \"or gentamicin with rifampin\" as printed."
+}

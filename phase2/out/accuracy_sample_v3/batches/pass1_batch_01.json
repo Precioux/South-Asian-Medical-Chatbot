@@ -1,0 +1,408 @@
+[
+ {
+  "chunk_id": "s23_hyponatremia_0016",
+  "stratum": "flowchart",
+  "type": "figure",
+  "section": "23. Hyponatremia",
+  "pdf_pages": [
+   246
+  ],
+  "printed_pages": [
+   233
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 246,
+    "bbox_pt_topleft": [
+     90.0,
+     36.0,
+     525.8,
+     657.8
+    ]
+   }
+  ],
+  "text_shown": "Treatment of Severe Symptomatic Hyponatremia",
+  "image_shown": "out/figures_v1/png/4921.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s23_hyponatremia_0015",
+   "Figure in section 23 (Hyponatremia), page 232"
+  ],
+  "next_chunk": [
+   "s23_hyponatremia_0017",
+   "• Associated with poor prognosis in patients with acute pulmonary embolism\n• Associated with poor prognosis in patients with liver cirrhosis and those waiting for liver transplant; it is associated with significant postoperative risk and short- term graft loss.\nX. COMPLICATIONS\n• Occult tumor may be present if SIADH is identified.\n• Hypervolemia if isotonic saline solution is used\n• Osmotic demyelination (central pontine and extrapontine irreversible myelinolysis) if the Na+ is corrected too quickly.\n• Hyponatremia is the cause of 30% new-onset seizures in intensive care settings.\n• Can cause "
+  ]
+ },
+ {
+  "chunk_id": "s50_cardiovascular_drugs_pregnancy_0002",
+  "stratum": "table",
+  "type": "table",
+  "section": "50. Cardiovascular Drugs and Pregnancy",
+  "pdf_pages": [
+   464
+  ],
+  "printed_pages": [
+   451
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 464,
+    "bbox_pt_topleft": [
+     65.5,
+     408.0,
+     521.4,
+     706.8
+    ]
+   }
+  ],
+  "text_shown": "Table 1. FDA Drug Classifications\n\n|  |  |\n| --- | --- |\n| Rating A | Controlled study in women fall to demonstrate a risk to the fetus in the first trimester; no evidence of a risk |\n| Rating B | Either animal-reproduction studies have note demonstrate a fetal risk but there are no controlled studies in pregnant women or animal-reproduction studies have shown adverse effect (other than a decrease in fertility) that was not confirmed in controlled studies in women in the first trimester (and there is no evidence of a risk in later trimesters) |\n| Rating C | Either studies in animals have revealed adverse effects on the fetus (teratogenic, embryocidal, or other) and there are no controlled studies in women or studies in women and animal are not available. Drugs should be given only if the potential benefits justify the potential risk to the fetus. |\n| Rating D | There is positive evidence of human fetal risk, but the benefits from use in pregnant women may be acceptable despite the risk (eg, if the drug is needed in a life-threating situation or for a serious disease for which safer drugs cannot be used or are ineffective). |\n| Rating X | Studies in animals or human beings have demonstrated fetal abnormalities, there is evidence of fetal risk based on human experience, or both, and the risk of the use of the drug in pregnant women clearly outweigh any possible benefit. There drug is contraindicated in women who are or may become pregnant. |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    4
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s50_cardiovascular_drugs_pregnancy_0001",
+   "The potential risk of a drug and the possible benefit of the therapy must be weighed against each other.\nBefore pharmacological treatment in pregnancy is started, it is recommended to check table below (Table 2) for clinical safety data.\nIn the absence of clinical safety data, it is recommended to check the electronic drug table (www.safefetus.com) for pre-clinical safety data.\nIn the absence of adequate human safety data, decision-making should be based on individual drug efficacy and safety profiles, and the available animal data, and the decision must be made together with the patient.\nDeci"
+  ],
+  "next_chunk": [
+   "s50_cardiovascular_drugs_pregnancy_0003",
+   "Decision making based on former US Food and Drug Administration (FAD) categories alone is no longer recommended.\nII. RECOMMENDATION FOR DRUGS USES\nAngiotensin-converting enzyme (ACE) inhibitors and angiotensin receptor blockers (ARB) are pregnancy category D drugs because of the risk of reduced fetal renal function and increased fetal and neonatal morbidity and death, especially with use during the 2^nd and 3^rd trimester. Women taking ACE inhibitors or ARB who desire to become pregnant should be advised to stop taking these drugs before conception to minimize the risk of fetal abnormality.\nß-"
+  ]
+ },
+ {
+  "chunk_id": "s49_management_cardiovascular_diseases_0054",
+  "stratum": "table",
+  "type": "table",
+  "section": "49. Management of Cardiovascular Diseases During Pregnancy",
+  "pdf_pages": [
+   461
+  ],
+  "printed_pages": [
+   448
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 461,
+    "bbox_pt_topleft": [
+     65.4,
+     200.8,
+     520.7,
+     486.0
+    ]
+   }
+  ],
+  "text_shown": "Table 8. Risk stratification and indication for anticoagulation prophylaxis\n\n| Risk group |  |  |\n| --- | --- | --- |\n| High risk | Patient with: - previous recurrent VTE (>1) or - VTE unprovoked / estrogen related or - single previous VTE + thrombophilia or family history | - should receive antenatal prophylaxis with LMWH as well as post-partum for the duration of 6 weeks - graduated compression stoking are also recommended during pregnancy and post-partum |\n| Intermediate risk | Patients with: - 3 or more risk factors other than listed above as high risk or - 2 or more risk factors other than listed as high risk if patient is admitted to hospital | - antenatal prophylaxis with LMWH should be considered - prophylaxis is recommended postpartum for at least 7 days or longer if > 3 risk factors persist. - graduated compression stoking should be considered during pregnancy and post-partum |\n| Low risk | Patient with: < 3 risk factors | - early mobilization and avoidance of dehydration is recommended. |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    2
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s49_management_cardiovascular_diseases_0053",
+   "| Pre-existing risk factors | Obstetric risk factors | Transient risk factors |\n| --- | --- | --- |\n| cancer, inflammatory conditions, nephritic syndrome, sickle cell disease - Ange ≥ 35 years - Obesity BMI > 30kg/m^2 - Parity ≥ 3 - Smoker - Gross various veins | section - Elective cesarean section - Mid cavity or rotational forceps - Peripartum hemorrhage (> 1L or transfusion) |  |"
+  ],
+  "next_chunk": [
+   "s49_management_cardiovascular_diseases_0055",
+   "• Bilateral compression ultrasonography is indicated follow by measurement of D-dimer.\n• MRI may be used to rule out iliac vein thrombosis\n• CT pulmonary angiography should be performed with the diagnosis cannot be confirmed or excluded with the above-discussed tool.\n- Treatment:\n• LMWH:\no Enoxaparin 1mg/kg body weight bid.\no Dalteparin 100iu/kg body weight bid.\no Aiming for 4-6h peak anti Xa values of 0.6-1.2 IU/mL\n• UFH (used in patients with renal failure and when urgent reversal of anticoagulation by protamine is needed, as well as in the acute treatment of massive pulmonary emboli:\no Load"
+  ]
+ },
+ {
+  "chunk_id": "s08_allergic_reaction_0014",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "8. Allergic Reaction",
+  "pdf_pages": [
+   103,
+   104
+  ],
+  "printed_pages": [
+   90,
+   91
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 103,
+    "bbox_pt_topleft": [
+     117.0,
+     592.9,
+     523.6,
+     729.5
+    ]
+   },
+   {
+    "page": 104,
+    "bbox_pt_topleft": [
+     99.0,
+     74.7,
+     523.6,
+     155.2
+    ]
+   }
+  ],
+  "text_shown": "Delay may lead to complete obstruction.\nIntubation can be difficult and should be performed by the most experienced clinician available.\nCricothyrotomy may be necessary.\n• IM epinephrine\n- Adult: give epinephrine 0.3 to 0.5 mg IM in the mid-outer thigh. Can repeat every 5 to 15 minutes (or more frequently), as needed. If epinephrine is injected promptly IM, most patients respond to 1, 2, or at most, 3 doses. If symptoms are not responding to epinephrine injections, prepare IV epinephrine for infusion.\n- Pediatric: 0.01mg/kg (0.01ml/kg of 1:1000 dilution).\n• Position – Place patient in recumbent position, if tolerated, and elevated lower extremities\n• Oxygen – Give 8-10l/MN via facemask or up to 100% oxygen, as needed.\n• Normal Saline or Ringer lactate rapid bolus – Rapid infusion of 1 to 2 liters IV or 10-20ml/kg in pediatric. Repeat, as needed. Massive fluid shifts with severe loss of intravascular volume can occur. Monitor urine output.\n6. Treatment adjustment\n• Albuterol (salbutamol) – For bronchospasm resistant to IM epinephrine.",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s08_allergic_reaction_0013",
+   "• Intramuscular (IM) injection of epinephrine at the earliest opportunity, followed by additional epinephrine by IM or intravenous (IV) injection as needed.\n• Placement of the patient in the supine position with the lower extremities elevated, unless there is prominent upper airway swelling prompting the patient to remain upright (and often leaning forward). If the patient is vomiting, placement of the patient semi recumbent with lower extremities elevated may be preferable. Place pregnant patients on their left side.\n• Supplemental oxygen.\n• Volume resuscitation with IV fluids.\n5. First line "
+  ],
+  "next_chunk": [
+   "s08_allergic_reaction_0015",
+   "• Albuterol (salbutamol) – For bronchospasm resistant to IM epinephrine.\n- Adult: 2.5-5mg in 3 mL saline via nebulizer, or 4 to 6 puffs by metered dose inhaler (MDI). Repeat every 20mn as needed.\n- Pediatric: 1.25-2.5mg nebulized, or 4-6 puffs from MDI with holding chamber. Repeated every 20mn as needed\n• H1 antihistamine – for relief of urticarial and itching only.\n- Adult: Cetirizine (Zyrtec) 10 mg IV or chlorpheniramine 10mg IM/IV or diphenhydramine (Polaramine) 25 to 50 mg IV/IM/PO.\n- Pediatric: Diphenhydramine (Polaramine) 1mg/kg IV/IM/PO.\n• H2 antihistamine – for relief of urticarial and"
+  ]
+ },
+ {
+  "chunk_id": "s47_pericarditis_0006",
+  "stratum": "table",
+  "type": "table",
+  "section": "47. Pericarditis",
+  "pdf_pages": [
+   430
+  ],
+  "printed_pages": [
+   417
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 430,
+    "bbox_pt_topleft": [
+     96.1,
+     75.1,
+     544.1,
+     190.8
+    ]
+   }
+  ],
+  "text_shown": "VI. DIFFERENTIAL DIAGNOSES\n\n| Common | Less common | Rare |\n| --- | --- | --- |\n| Myocardial infarction Acute gastritis Gastroesophageal reflux disease Pleuritis Pneumonia | Esophageal spasm Pulmonary embolism Pneumothorax | Aortic dissection Esophageal rupture |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    0
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s47_pericarditis_0005",
+   "Figure in section 47 (Pericarditis), page 416"
+  ],
+  "next_chunk": [
+   "s47_pericarditis_0007",
+   "| Drug | Dose | Duration |\n| --- | --- | --- |\n| Aspirin* | 750-1,000 mg every 8 h | 1-2 weeks |\n| Ibuprofen* | 600-800 mg every 8 h | 1-2 weeks |\n| Colchicine | 0.5-1.2 mg in one or divided doses | 3 months |\n* Tapering once inflammatory markers have normalized"
+  ]
+ },
+ {
+  "chunk_id": "s01_assessment_patients_emergency_0023",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "1. Assessment the Patients in Emergency Room",
+  "pdf_pages": [
+   25
+  ],
+  "printed_pages": [
+   12
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 25,
+    "bbox_pt_topleft": [
+     144.0,
+     284.9,
+     515.0,
+     572.8
+    ]
+   }
+  ],
+  "text_shown": "▪ Level of consciousness\n▪ Orientation to time, place, person and situation\n▪ Attention/Cognition – Counts backward from 100, subtracting 7 each time\n▪ Memory- 3 objects (Ex. cat, number 7 and table) repeat immediately and after 5 minutes\n▪ Abstract thinking- similarity and difference between orange and ball.\n▪ Mental Status Exam\n▪ Mood- as described by patient\n▪ Affect- observed by examiner could be congruent or incongruent to described mood\n▪ Speech- rate, tone, production\n▪ Thought process- linear, goal directed or circumstantial, tangential, disorganized\n▪ Thought content- delusions, suicidal or homicidal ideations/intent/plan\n▪ Insight- good, partial, poor\n▪ Judgment- what would you do if you found a sealed, addressed, stamped envelope on the ground?\n▪ Cranial Nerves – A few covered (above) in Eye and Head/Neck sections. Described 1 thru 12 here:\n▪ CN 1 – assess smell\n▪ CN 2 – visual acuity, visual fields\n▪ CN 2 & 3 pupillary response to light\n▪ CN 3, 4, & 6 – extra-ocular movements\n▪ CN 5 sensory & motor face; corneal reflex",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s01_assessment_patients_emergency_0022",
+   "▪ Shape, scars, color, symmetry, protrusions\n▪ Auscultation\n▪ Listen w/diaphragm to 4 quadrants\n▪ Note quantity and quality of bowel sounds\n▪ Listen for bruits centrally & over renal arteries\n▪ Percussion\n▪ Percuss all quadrants\n▪ Percuss liver span\n▪ Percuss area of spleen, stomach\n▪ Palpation\n▪ Palpate all quadrants superficially\n▪ Palpate all deeply\n▪ Try to identify liver edge (w/inspiration)\n▪ Palpate region of spleen\n▪ Palpate area of aorta\n▪ Lower Extremities\n▪ Assess femoral area\n▪ Palpation for nodes\n▪ Palpate femoral pulse\n▪ Auscultation femoral artery (for bruits)\n▪ Assess knees (no"
+  ],
+  "next_chunk": [
+   "s01_assessment_patients_emergency_0024",
+   "▪ CN 3, 4, & 6 – extra-ocular movements\n▪ CN 5 sensory & motor face; corneal reflex\n▪ (sensory 5, motor 7) – (Describe only)\n▪ CN7 – facial expression; smile, puff cheeks, close eyes against resistance\n▪ CN8 – hearing assessment\n▪ CN 9 & 10 – gag, palate rise\n▪ CN 11 – neck turn/shoulder shrug\n▪ CN12 – tongue movement\n▪ Motor testing (patient seated):\n▪ Muscle bulk of major groups (see below)\n▪ Tone of major groups (see below)\n▪ Strength of major groups – shoulders, elbows, wrists, hand, hips, knees, ankle\n▪ Sensory testing - in distal lower extremities:\n▪ Pain\n▪ Light touch\n▪ Proprioception\n▪"
+  ]
+ },
+ {
+  "chunk_id": "s17_initial_management_head_0015",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "17. Initial Management of Head Trauma",
+  "pdf_pages": [
+   194,
+   195
+  ],
+  "printed_pages": [
+   181,
+   182
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 194,
+    "bbox_pt_topleft": [
+     108.0,
+     324.1,
+     537.2,
+     362.0
+    ]
+   },
+   {
+    "page": 195,
+    "bbox_pt_topleft": [
+     90.4,
+     74.9,
+     516.7,
+     304.1
+    ]
+   }
+  ],
+  "text_shown": "Normal ventilation is currently the goal for severe TBI patients in the absence of cerebral herniation, and Paco2 should be maintained in the normal range of 35 to 45 mm Hg.\nCranial decompression: In patients with impending herniation who do not respond to first- line therapies, cranial decompression may temporarily reverse or arrest the herniation syndrome.\n(*) Risk factors:\n• Severe headache\n• Persistent altered mental status/acting abnormally\n• Abnormal neurology\n• Suspected child abuse\n• Palpable skull fracture\n• Signs of base of skull fracture\n• Non-frontal scalp hematoma (occipital, parietal or temporal) in child <2 years\n• Severe mechanism\n• Post-traumatic seizure\n• Loss of consciousness\n• Persistent vomiting\n• Known bleeding disorder/anticoagulation\n• Ventriculoperitoneal shunt\n• Neurodevelopmental disability\n(Adapted from: https://www.rch.org.au/clinicalguide/guideline_index/Head_injury/)",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s17_initial_management_head_0014",
+   "As such, fluids or blood transfusion should be delivered to maintain a blood pressure as close to normal as possible, with a SBP of at least 110 mm Hg for those 15 to 49 and over 70 years of age, and at least 100 mm Hg for those 50 to 69 years old.\nBrain- directed osmotic therapies should be reserved for patients with signs of transtentorial herniation or progressive neurologic deterioration not attributable to extracranial causes. If there are signs of impending herniation syndrome, such as deepening coma, a newly asymmetric pupil, or other substantially diminishing neurologic parameters, osm"
+  ],
+  "next_chunk": [
+   "s17_initial_management_head_0016",
+   "Figure in section 17 (Initial Management of Head Trauma), page 181"
+  ]
+ },
+ {
+  "chunk_id": "s27_massive_blood_transfusion_0005",
+  "stratum": "table",
+  "type": "table",
+  "section": "27. Massive blood Transfusion",
+  "pdf_pages": [
+   277
+  ],
+  "printed_pages": [
+   264
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 277,
+    "bbox_pt_topleft": [
+     54.9,
+     75.1,
+     540.7,
+     691.0
+    ]
+   }
+  ],
+  "text_shown": "III. BLOOD PRODUCTS IN CLINICAL USE\n\n| Component | Content | Indication and dose |\n| --- | --- | --- |\n| Cryoprecipitate, also called \"cryo\" (1 unit = 10 to 20 mL) | Fibrinogen; factors VIII and XIII; VWF | Bleeding patients with acquired hypofibrinogenemia, which may be due to cardiac surgery, liver transplant, postpartum hemorrhage, or trauma with massive transfusion. DIC. Uremia if DDAVP (desmopressin) is ineffective. The increase in plasma fibrinogen from 1 unit of Cryoprecipitate per 10 kg body weight will be approximately 50 mg/dL. Cryoprecipitate is generally provided in pools containing 5 units, and most patients receive 1 to 2 pools. |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 3,
+   "of": 3,
+   "rows": [
+    3,
+    3
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s27_massive_blood_transfusion_0004",
+   "III. BLOOD PRODUCTS IN CLINICAL USE\n\n| Component | Content | Indication and dose |\n| --- | --- | --- |\n| Fresh Frozen plasma (FFP) or other plasma product (1 unit = 200 to 300 mL) | All soluble plasma proteins and clotting factors | Bleeding or expected bleeding (e.g., emergency surgery) in individuals with deficiencies of multiple coagulation factors (e.g., DIC, liver disease, massive transfusion, anticoagulation with warfarin or warfarin overdose if not corrected by vitamin K and/or PCC, depending on the clinical setting). Bleeding in individuals with isolated factor deficiencies (most often"
+  ],
+  "next_chunk": [
+   "s27_massive_blood_transfusion_0006",
+   "| Component | Content | Indication and dose |\n| --- | --- | --- |\n| Platelets (derived from whole blood or apheresis) (1 unit of apheresis platelets or a 5 to 6 units pool of platelets from whole blood = 200 to 300 mL) | Platelets | The platelet count increase from 5 to 6 units of whole blood- derived platelets or 1 unit of apheresis platelets will be approximately 30,000/microL in an average-sized adult. |"
+  ]
+ },
+ {
+  "chunk_id": "s08_allergic_reaction_0012",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "8. Allergic Reaction",
+  "pdf_pages": [
+   102,
+   103
+  ],
+  "printed_pages": [
+   89,
+   90
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 103,
+    "bbox_pt_topleft": [
+     99.0,
+     74.2,
+     522.6,
+     377.6
+    ]
+   }
+  ],
+  "text_shown": "- Arrhythmias\n- Myocardial ischemia\n• Respiratory system:\n- Bronchospasm\n- Laryngeal edema\n- Asphyxia\n3. Mortality risk factor\nRisk factors for increased anaphylaxis severity and mortality:\n• Very young (under-recognition)\n• Elderly (Decrease physiologic reserves)\n• Comorbid conditions\n- Cardiovascular disease (heart failure, ischemic heart disease, hypertension)\n- Pulmonary disease (asthma, obstructive airway disease)\n• Others:\n- Concurrent use of anti-hypertensive agents, specifically beta-blockers and angiotensin-converting enzyme (ACE) inhibitors\n- Concurrent use of cognition-impairing drugs (e.g., alcohol, recreational drugs, sedatives, tranquilizers)\n- Recent anaphylaxis episode\n- Upright posture at the onset of symptoms\n4. Outpatient Management\nThe cornerstones of initial management are the following.\n• Removal of the inciting cause, if possible (stop infusion of a suspect medication).\n• Call for help\n• Intramuscular (IM) injection of epinephrine at the earliest opportunity, followed by additional epinephrine by IM or intravenous (IV) injection as needed.",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s08_allergic_reaction_0011",
+   "• Challenge or provocation tests can be performed but should be done with caution in a facility that has the resources to manage any subsequent anaphylaxis.\nVII. MANAGEMENT\n1. Objectives\nPrompt recognition and initiation of the appropriate interventions remain key in avoiding adverse outcomes. Treatment delays, even by a few minutes, could potentially lead to hypoxia, circulatory collapse, and even death. It is also important to treat anaphylaxis promptly because it appears to be most responsive to treatment in its early phases, based on the observation that delayed epinephrine injection is as"
+  ],
+  "next_chunk": [
+   "s08_allergic_reaction_0013",
+   "• Intramuscular (IM) injection of epinephrine at the earliest opportunity, followed by additional epinephrine by IM or intravenous (IV) injection as needed.\n• Placement of the patient in the supine position with the lower extremities elevated, unless there is prominent upper airway swelling prompting the patient to remain upright (and often leaning forward). If the patient is vomiting, placement of the patient semi recumbent with lower extremities elevated may be preferable. Place pregnant patients on their left side.\n• Supplemental oxygen.\n• Volume resuscitation with IV fluids.\n5. First line "
+  ]
+ },
+ {
+  "chunk_id": "s28_acute_coronary_syndrome_0003",
+  "stratum": "flowchart",
+  "type": "figure",
+  "section": "28. Acute Coronary Syndrome St-elevation Myocardial Infarction (STEMI)",
+  "pdf_pages": [
+   286
+  ],
+  "printed_pages": [
+   273
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 286,
+    "bbox_pt_topleft": [
+     79.7,
+     41.2,
+     422.4,
+     199.8
+    ]
+   }
+  ],
+  "text_shown": "Fig. 2 Mechanism physiopathology of acute coronary syndrome",
+  "image_shown": "out/figures_v1/png/5806.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s28_acute_coronary_syndrome_0002",
+   "STEMI is ACS with persistent ST-segment elevation or new left bundle-branch block.\nII. EPIDEMIOLOGY\n- Most recent data from WHO in 2019, ischemic heart disease (IHD) was the principal cause of death (62,22 per 100 000 population) in Cambodia.\n- In Cambodia:\no Mean age: 59,71 years\no Female: 26,3%\no In-hospital mortality: 11,14% (PCI: 4,7% vs non-PCI: 15,73%)\no Primary PCI rate: 78%\nIII. ETIOLOGY\nAcute coronary syndrome (ACS) cause by the rupture or erosion of atherosclerotic plaques in the coronary arteries, leading to the formation of blood clots that block blood flow partially or completely."
+  ],
+  "next_chunk": [
+   "s28_acute_coronary_syndrome_0004",
+   "STEMI reflects transmural necrosis caused by acute thrombotic occlusion and longer duration of a coronary artery.\nV. DIAGNOSIS\n1. Clinical\n- Symptom:\no Chest pain Ischemic-type (Angina): retro-sternal, intense, at rest, longer (>30min), irradiate to jaw and neck, trinitro-resistant.\n- Physical finding:\no Vital sings: BP, HR, SpO2\no Heart sounds: Third heart sound (LV dysfunction), Systolic murmur (mechanical complication)\no Lung: rales (heart failure)\n2. Investigation\n- ECG: ST segment elevation > 2mm in 2 contiguous leads or a new onset LBBB in the resting ECG\n- Cardiac Biomarkers- should not"
+  ]
+ }
+]

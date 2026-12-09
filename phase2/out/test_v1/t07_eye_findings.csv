@@ -1,0 +1,16 @@
+page,table,found_in,severity,problem
+296,6032,sample,critical,GRACE risk table scrambled: sign and number in different cells
+435,8630,sample,critical,"Indomethacin dose written as false superscripts ""^25 ^to ^50 ^mg ^orally""; last colchicine row split"
+406,8144,sample,critical,merged Orthopedics cell split; changes which rows LMWH/Rivaroxaban belong to
+269,5392,sample,structure,bullets split into own column; category-row spans lost
+273,5501,sample,structure,"4 columns, print has 3"
+49,1070,sample,header,"header_rows 0, a header is printed"
+290,5908,sample,header,"header_rows 2, should be 1"
+297,6049,extra,critical,"high/intermediate/low risk criteria merged into one cell; ""Invasive (<72H)"" and ""Noninvasive test"" merged; 4 words in no cell"
+297,6043,extra,critical,"""If no contre-indication"" (ACE/ARB) moved into the Betablocker cell; rows 10-11 broken"
+287,5837,extra,critical,TIMI STEMI score completely scrambled
+461,9197,extra,critical,VTE prophylaxis Table 8: criteria and management interleaved across rows/cells; columns merged
+157,3157,extra,critical,"""Mouth to stoma"" moved from the Circulation row to the Defibrillation row"
+296,6030,extra,critical,two independent side-by-side tables merged; rows pair unrelated values
+466,9275,extra,critical,"""sildenafil)"" merged into the ""Diuretics"" section row; footer row merged"
+465,9273,extra,header,header_rows = 4

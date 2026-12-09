@@ -1,0 +1,9 @@
+{
+ "region_id": 3157,
+ "agree": true,
+ "problems": [],
+ "minor": [
+  "continues_to=3164 in the packet info is a false link: p158 is the ACLS A-B-C-D table, introduced by its own heading 'Advance cardiac life support (ACLS) for adult (A-B-C-D)' at the bottom of p157; this table is BLS. Outside the grid, but should be removed",
+  "continues_from=3155 (p156) is right"
+ ]
+}

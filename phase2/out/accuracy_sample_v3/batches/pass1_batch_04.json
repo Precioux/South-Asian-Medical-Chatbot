@@ -1,0 +1,376 @@
+[
+ {
+  "chunk_id": "s09_general_management_poisoning_0011",
+  "stratum": "table",
+  "type": "table",
+  "section": "9. General Management of Poisoning",
+  "pdf_pages": [
+   111
+  ],
+  "printed_pages": [
+   98
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 111,
+    "bbox_pt_topleft": [
+     71.7,
+     299.5,
+     562.8,
+     535.8
+    ]
+   }
+  ],
+  "text_shown": "Table 2: Severity grade of poisoning, for stimulant and depressant substances\n**Physiologic grading of poisoning severity**\n\n| Severity | Stimulant poisoning | Depressant poisoning |\n| --- | --- | --- |\n| Grade 1 | Agitation, anxiety, diaphoresis, Hyperreflexia, mydriasis, tremors | Ataxia, confusion, lethargy, weakness, able to follow verbal commands |\n| Grade 2 | Confusion, fever, hyperactivity, Hypertension, tachycardia, tachypnea | Mild coma (non-verbal but responsive to pain); brainstem and deep tendon reflexes intact |\n| Grade 3 | Delirium, hallucinations, hyperpyrexia, tachyarrhythmias | Moderate coma (respiratory depression, unresponsive to pain); some but not all reflexes absent |\n| Grade 4 | Coma, Cardiovascular collapse, seizures | Deep coma (apnea, cardiovascular depression); all reflexes absent |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    3
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s09_general_management_poisoning_0010",
+   "• Supportive treatment (hypotension, respiratory failure, renal failure)\n• Preventive treatment for recurrence poisoning.\n2. Critical signs\nThe severity grading of poisoning depends on whether the poison is stimulant or depressant. Coma and cardiovascular collapse are common in the most severe, grade 4, of stimulant as well as depressant poisoning.\n3. Mortality risk factor\nMultiple factors contributed to the risk of mortality\n- Type of poisoning, intentional (suicide, of empoisoning)\n- The dose of poison or duration of exposure to the toxic substances\n- The degree or intensity of toxicity of t"
+  ],
+  "next_chunk": [
+   "s09_general_management_poisoning_0012",
+   "Only people who exposed to a known non-toxic substance and asymptomatic may be observed at home and contact with emergency personal for any abnormality.\n5. First-line treatment\nIn all case, consider the supportive treatment first. The shock state, depressed respiration should be the first measure to be taken. If the poison was identified and it has antidote, it should be administered as soon as possible.\nA. Gastrointestinal decontamination\ni. Gastric lavage\nIf performed because of a potentially life-threatening poison ingestion, an experienced provider should perform the lavage based on the co"
+  ]
+ },
+ {
+  "chunk_id": "s22_hypernatremia_0001",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "22. Hypernatremia",
+  "pdf_pages": [
+   232
+  ],
+  "printed_pages": [
+   219
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 232,
+    "bbox_pt_topleft": [
+     86.0,
+     257.0,
+     546.1,
+     391.3
+    ]
+   }
+  ],
+  "text_shown": "Hypernatremia is a condition characterized by an elevated concentration of sodium in the blood, typically defined as a serum sodium level greater than 145 mEq/L.\nII. EPIDEMIOLOGY\nHypernatremia occurs in approximately 1-3% of hospitalized patients, and 9% in ICU patients frequently linked to mechanical ventilation and diuretic use. The mortality rate from hypernatremia is high, especially among elderly patients. Hypernatremia will not develop in patients with intact thirst mechanisms who are able to access water.\nIII. ETIOLOGY\n1. Water Loss: Hypovolemic hypernatremia:\n• Insensible Water Loss: Water loss through skin (sweating) or respiratory tract\n• Gastrointestinal Loss: Excessive loss of water via vomiting or diarrhea",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s22_hypernatremia_0000",
+   "HYPERNATREMIA\nDr. IM Sothy, Dr. THEANG Pheakdey, Dr. IM Virya, Prof. CHHUOY Meng, Prof. CHHOR Nareth, Prof. Ass TAING Sovanna, Dr. PEN Phallkun, Dr. KROUCH Sophallyda, Dr. HUN Vanasola, Dr. PHY Sopheak, Dr. SOEU Khemry, Dr. NGETH Sopanha , Dr. LY Chhuong, Dr. RA Vannak, Dr. OEUR Sovanratha , Dr. TES Sovannara\nI. DEFINITION\nHypernatremia is a condition characterized by an elevated concentration of sodium in the blood, typically defined as a serum sodium level greater than 145 mEq/L."
+  ],
+  "next_chunk": [
+   "s22_hypernatremia_0002",
+   "• Gastrointestinal Loss: Excessive loss of water via vomiting or diarrhea\n• Renal Losses: Increased urine output due to:\n- Diabetes Insipidus (DI)\n- Diuretics: Loop diuretics or osmotic diuretics\n• Hypodipsia/Adipsia\n• Burns or severe skin damage\n2. Sodium Gain (Absolute Hypernatremia): Hypervolemic Hypernatremia\n• Hypertonic Saline Administration • Sodium Bicarbonate Administration\n• Salt Poisoning (Salt Ingestion) • Mineralocorticoid Excess\n3. Isovolemic Hypernatremia:\n• Hypothalamic Diabetes Insipidus (DI): Head trauma, Tumor, Infection, Cerebrovascular disease, Granulomatous diseases\n• Nep"
+  ]
+ },
+ {
+  "chunk_id": "s35_hypertension_0002",
+  "stratum": "table",
+  "type": "table",
+  "section": "35. Hypertension",
+  "pdf_pages": [
+   333
+  ],
+  "printed_pages": [
+   320
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 333,
+    "bbox_pt_topleft": [
+     89.8,
+     358.9,
+     522.4,
+     480.7
+    ]
+   }
+  ],
+  "text_shown": "| Classification | SBP (mmHg) |  | DBP (mmHg) |\n| --- | --- | --- | --- |\n| Optimal | <120 | and | <80 |\n| Normal | 120-129 | and/or | 80-84 |\n| High normal | 130-139 | and/or | 85-89 |\n| Hypertension Grade 1 (Mild) | 140-159 | and/or | 90-99 |\n| Hypertension Grade 2 (Moderate) | 160-179 | and/or | 100-109 |\n| Hypertension Grade 3 (Severe) | ≥180 | and/or | ≥110 |\n| Isolated systolic hypertension | ≥140 | and | <90 |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    6
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s35_hypertension_0001",
+   "| Thresholds for diagnosing HTN based on clinic and out-of-clinic BP | Asia |\n| --- | --- |\n| Clinic | 140/90 |\n| Home | 135/85 |\n| ABPM (ambulatory BP measurements) |  |\n| Daytime | 135/85 |\n| Nighttime | 120/70 |\n| 24h average | 130/80 |"
+  ],
+  "next_chunk": [
+   "s35_hypertension_0003",
+   "Recent estimates have suggested the number of patients with hypertension in Cambodia could increase to 26% among 30-79 years in both sexes (WHO 2019).\nIII. AETIOLOGY\nOver 90% of all cases of hypertension are of unknown aetiology (essential hypertension). One of the described risk factors for the development of essential hypertension is:\n- Age\n- Family history\n- Being overweight or obese\n- Sedentary lifestyle (lack of exercise)\n- Using tobacco of any kind\n- Too much salt (sodium) in the diet\n- Excessive alcohol intake\nIV. PATHOPHYSIOLOGY\nThere are various mechanisms described for the developmen"
+  ]
+ },
+ {
+  "chunk_id": "s38_aortic_stenosis_as_0007",
+  "stratum": "figure",
+  "type": "figure",
+  "section": "38. Aortic Stenosis (AS)",
+  "pdf_pages": [
+   368
+  ],
+  "printed_pages": [
+   355
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 368,
+    "bbox_pt_topleft": [
+     107.0,
+     325.9,
+     594.1,
+     713.0
+    ]
+   }
+  ],
+  "text_shown": "Figure in section 38 (Aortic Stenosis (AS)), page 355",
+  "image_shown": "out/figures_v1/png/7395.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s38_aortic_stenosis_as_0006",
+   "Figure in section 38 (Aortic Stenosis (AS)), page 355"
+  ],
+  "next_chunk": [
+   "s38_aortic_stenosis_as_0008",
+   "2D and M-mode,\n• Diagnosis mechanism and etiology bas on 2D echocardiography,\n• Selection patient for surgery indications\na. Chest X-ray:\n. A chest X-ray is a picture of the heart and lungs. It can show whether the heart is enlarged, which can be a sign of certain types of heart valve disease.\nb. Blood test: CBC, Diabetes screanning (Fasting Glucose, HbA1C), Kidney function (Iono, urea, creat), Uric acide, lipid (TC, HDL, LD, TG), liver functions (Transaminases, GGT, Bilirubines, PAL, Albumine), Thyroid function (TSH, T4), Cortisol, Calcium, Magnesium,\nVI. DIFFERENTIAL DIAGNOSIS\na. Pulmonary s"
+  ]
+ },
+ {
+  "chunk_id": "s14_cardiopulmonary_arrest_basic_0013",
+  "stratum": "figure",
+  "type": "figure",
+  "section": "14. Cardiopulmonary Arrest Basic and Advance Cardiac Life Support",
+  "pdf_pages": [
+   158
+  ],
+  "printed_pages": [
+   145
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 158,
+    "bbox_pt_topleft": [
+     80.4,
+     674.7,
+     302.6,
+     778.3
+    ]
+   }
+  ],
+  "text_shown": "Figure in section 14 (Cardiopulmonary Arrest Basic and Advance Cardiac Life Support), page 145",
+  "image_shown": "out/figures_v1/png/3180.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s14_cardiopulmonary_arrest_basic_0012",
+   "Figure in section 14 (Cardiopulmonary Arrest Basic and Advance Cardiac Life Support), page 145"
+  ],
+  "next_chunk": [
+   "s14_cardiopulmonary_arrest_basic_0014",
+   "Figure in section 14 (Cardiopulmonary Arrest Basic and Advance Cardiac Life Support), page 145"
+  ]
+ },
+ {
+  "chunk_id": "s31_emergency_tachy_arrhythmia_0017",
+  "stratum": "figure",
+  "type": "figure",
+  "section": "31. Emergency Tachy-Arrhythmia",
+  "pdf_pages": [
+   312
+  ],
+  "printed_pages": [
+   299
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 312,
+    "bbox_pt_topleft": [
+     70.9,
+     357.7,
+     525.0,
+     668.7
+    ]
+   }
+  ],
+  "text_shown": "Figure 6. After 6mg of adenosine IV, her ECG is converted to sinus rhythm and the patient was diagnosed with ‘Slow-Fast AVNRT’ (Atrioventricular Nodal Reentrant Tachycardia) by electrophysiological study and successfully treated by RF catheter ablation. [5]",
+  "image_shown": "out/figures_v1/png/6317.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s31_emergency_tachy_arrhythmia_0016",
+   "Figure 5. Regular narrow QRS complex tachycardia with short RP’. [5]"
+  ],
+  "next_chunk": [
+   "s31_emergency_tachy_arrhythmia_0018",
+   "She had a normal physical exam; non-invasive evaluation showed no structural heart disease.\nShe was referred for catheter ablation of her SVT. [4]\nCase 2: The patient was a 28-year-old woman referred for management of palpitations for the last 2 years. Episodes began after birth of the eighth child and often worsened when she was upset. Ambulatory recorder showed sustained ventricular tachycardia originated from right ventricular outflow tract (having a left bundle branch block (LBBB) and right-inferior axis with a precordial R-wave transition at V3 and smooth R-wave contours in inferior leads"
+  ]
+ },
+ {
+  "chunk_id": "s33_pulmonary_embolism_0005",
+  "stratum": "flowchart",
+  "type": "figure",
+  "section": "33. Pulmonary Embolism",
+  "pdf_pages": [
+   321
+  ],
+  "printed_pages": [
+   308
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 321,
+    "bbox_pt_topleft": [
+     80.4,
+     74.2,
+     532.6,
+     455.5
+    ]
+   }
+  ],
+  "text_shown": "Diagnostic Algorithm for patient with suspected high-risk PE with hemodynamic instability",
+  "image_shown": "out/figures_v1/png/6437.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s33_pulmonary_embolism_0004",
+   "Diagnostic Algorithm for patient with suspected PE without hemodynamic instability"
+  ],
+  "next_chunk": [
+   "s33_pulmonary_embolism_0006",
+   "• Cardiac markers: Elevated troponins and brain natriuretic peptide (BNP) can indicate RV dysfunction and are associated with worse prognosis.\nVl. DIFFERENTIAL DIAGNOSIS\nThe differential diagnosis of pulmonary embolism (PE) includes conditions with similar symptoms such as myocardial infarction, pneumonia, pleuritis, pneumothorax, congestive heart failure, and pericarditis. Theses can present with chest pain, dyspnea, or tachycardia, mimicking PE. Careful evaluation of clinical history, risk factors and diagnostic imaging is essential to differentiate PE from these conditions.\nVll. MANAGEMENT\n"
+  ]
+ },
+ {
+  "chunk_id": "s08_allergic_reaction_0018",
+  "stratum": "flowchart",
+  "type": "figure",
+  "section": "8. Allergic Reaction",
+  "pdf_pages": [
+   105
+  ],
+  "printed_pages": [
+   92
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 105,
+    "bbox_pt_topleft": [
+     72.0,
+     95.3,
+     519.9,
+     748.0
+    ]
+   }
+  ],
+  "text_shown": "Figure in section 8 (Allergic Reaction), page 92",
+  "image_shown": "out/figures_v1/png/2156.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s08_allergic_reaction_0017",
+   "Urine output should be monitored in patients receiving IV fluid resuscitation for severe hypotension or shock.\n7. Algorithm\nVIII. SPECIAL CASE\n1. Urticarial and Angioedema\nUrticarial is commonly encountered in the ED. It is characterized by the presence of wheals, angioedema, or both. Urticarial appears as papules or wheals that consist of central swelling with surrounding reflex erythema and is associated with itching or a burning type sensation. These lesions are a result of mediators (predominately histamine) released from mast cells. They tend to occur on the extremities and are usually tr"
+  ],
+  "next_chunk": [
+   "s08_allergic_reaction_0019",
+   "There are also several types of inducible urticarial including cold contact, delayed pressure, heat contact, solar, aquagenic, or cholinergic.\nAngioedema is characterized by edema of the subcutaneous or submucosal tissues, commonly involving the face, mouth, lips, tongue, extremities, or genitalia. It is a result of abrupt vasodilation and increased vascular permeability, allowing fluid to move from the vascular to the interstitial space. As the swelling is located in the deeper layers of the skin, the appearance is often normal in color and patients often complain of pain or a pressure sensat"
+  ]
+ },
+ {
+  "chunk_id": "s04_shock_0026",
+  "stratum": "table",
+  "type": "table",
+  "section": "4. Shock",
+  "pdf_pages": [
+   56
+  ],
+  "printed_pages": [
+   43
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 56,
+    "bbox_pt_topleft": [
+     67.7,
+     619.4,
+     531.6,
+     764.5
+    ]
+   }
+  ],
+  "text_shown": "i. Septic shock\n\n| Supportive Treatment | Etiologic Treatment |\n| --- | --- |\n| ▪ Oxygen therapy (6-10L/min) - Intubation - Ventilation ▪ 2 larges peripheral IV, Central venous catheter (CVC) if needed ▪ Measure serum lactate ▪ Fluid therapy: | ▪ BLOOD CULTURE prior to antibiotic use ▪ Empiric antibiotic therapy: ▪ IV - dual therapy ▪ Choice according to clinical context, suspected infectious source |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    0
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s04_shock_0025",
+   "A. Hypovolemic Shock\n\n| Supportive Treatment | Etiologic Treatment |\n| --- | --- |\n| Notes: ▪ The presence or likelihood of severe, ongoing hemorrhage, Massive Transfusion Protocol (MTP) in a 1:1:1 ratio of plasma to platelets to pRBCs is generally used. |  |\nNotes:\n▪ The presence or likelihood of severe, ongoing hemorrhage, Massive Transfusion Protocol (MTP) in a 1:1:1 ratio of plasma to platelets to pRBCs is generally used."
+  ],
+  "next_chunk": [
+   "s04_shock_0027",
+   "|  |  |\n| --- | --- |\n| ▪ Crystalloids: 30 ml/kg (usually 500 to 1000ml) ▪ Red blood cells if Hb < 8g/dl ▪ Norepinephrine: Goal MAP > 65 mmHg, dose 5-30 mcg/min IV ▪ If no response: Acute adrenal insufficiency ▪ Hydrocortisone: 200 to 300mg IV or 3 to 4 injections (during 5 days then titrated) | ▪ Nosocomial pneumonia: ▪ Carbapenem + Vancomycin ▪ Urinary or biliary infections: ▪ C3G or Quinolones + Aminosides ▪ Soft tissue infections ▪ C3G + Flagyl + Aminosides ▪ Fulminant purpuras: ▪ Carbapenem +/- Vancomycin ▪ Source control: close-space infection drained or debrided (eg, empyema, abscess) |"
+  ]
+ },
+ {
+  "chunk_id": "s23_hyponatremia_0015",
+  "stratum": "flowchart",
+  "type": "figure",
+  "section": "23. Hyponatremia",
+  "pdf_pages": [
+   245
+  ],
+  "printed_pages": [
+   232
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 245,
+    "bbox_pt_topleft": [
+     89.8,
+     353.8,
+     521.5,
+     689.8
+    ]
+   }
+  ],
+  "text_shown": "Figure in section 23 (Hyponatremia), page 232",
+  "image_shown": "out/figures_v1/png/4919.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s23_hyponatremia_0014",
+   "MRI may not be positive until 4 weeks after symptom onset.\n• Caution: If severe, consider hypertonic saline (3% Na^+ chloride) with central line access, exercise extreme caution, and monitor serum Na^+ as frequently as every 1 to 2 hours.\n7. Algorithm\nVIII. SPECIAL CASES\nGeriatric Considerations\nElderly patients have a decreased renal mass placing them at risk for decreased urinary concentration and decreased response to antidiuretic hormone. Presenting symptoms may be frequent falls and gait disturbances. Clinicians should also consider the impact of comorbidities and acute disease.\nPediatric"
+  ],
+  "next_chunk": [
+   "s23_hyponatremia_0016",
+   "Treatment of Severe Symptomatic Hyponatremia"
+  ]
+ }
+]

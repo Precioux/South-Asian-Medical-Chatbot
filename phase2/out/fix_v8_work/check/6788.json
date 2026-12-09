@@ -1,0 +1,10 @@
+{
+ "region_id": 6788,
+ "agree": true,
+ "problems": [],
+ "minor": [
+  "cell 1,1: unit stored with the math-italic character U+1D45A in '1.73m^2', so a plain-text search for 'm^2' will not match",
+  "'Theazides' is a typo in the print, kept",
+  "overlay cell boxes are tight text boxes, not the ruled cells"
+ ]
+}

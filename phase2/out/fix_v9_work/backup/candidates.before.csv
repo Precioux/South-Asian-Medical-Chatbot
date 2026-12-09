@@ -1,0 +1,14 @@
+page,table,as_printed,concern,how_seen
+342,6873,"glyceryl trinitrate ""5-200 mg/min, 5 mg/min increase""",usual unit is micrograms/min (possible 1000-fold),seen on page image
+342,6873,"sodium nitroprusside ""0.3-10 mg/kg/min, increase by 0.5 mg/kg/min""",usual unit is micrograms/kg/min (possible 1000-fold),cell text read; unit as printed per reviewer
+341,6871,"esmolol ""50-300 mg/kg/min as continuous infusion""",usual unit is micrograms/kg/min (possible 1000-fold),"cell text read, not re-viewed on image"
+341,6871,"fenoldopam ""Dopamine D1 receptor blocker""",fenoldopam is a D1 agonist,reviewer
+191,3797,GCS verbal block: Significance column one line out of step with the scores,"""disoriented"" is paired with score 3; ""No response or intubated"" (p192) belongs with score 1",seen on page image; grid copies the print
+324,6496,"Wells: Intermediate ""2 - 6"", High ""≥ 6""",score 6 is in both,reviewer+checker
+295,6026,"HEART: ""> 3 or history of CAD"" vs ""1 or 2""; troponin ""> 3x"" vs ""1-<3x""",exactly 3 is in no row,reviewer+checker
+296,6030,"TIMI ""Age >65 y"", ""> 3 risk factors"" (plain >, not underlined)",standard score uses at least 65 / at least 3,"reviewer+checker, from general knowledge"
+181,3577,"Class IV blood loss ""40"" without "">""","probably ""> 40""",reviewer+checker
+287,5837,"""Age >75"" next to ""65-74""",age 75 unassigned,reviewer
+54,1147,"SOFA score 7 to 9 mortality ""0 – 10%"" after ""< 2%""",ranges overlap,reviewer+checker
+56,1215,"""10g/dl: heart failure..."" without a comparison sign",sign may be missing,reviewer+checker
+257,,"body text ""fever of = 38 °C"", table says ""≥ 38 °C""",sign may be wrong,reviewer

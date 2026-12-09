@@ -1,0 +1,219 @@
+{
+ "rid": 9022,
+ "is_table": true,
+ "header_rows": 1,
+ "continuation": false,
+ "cells": [
+  {
+   "r": 0,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": ""
+  },
+  {
+   "r": 0,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Marfan"
+  },
+  {
+   "r": 0,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "Bicuspid aortic valve"
+  },
+  {
+   "r": 0,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "LoeysDietz"
+  },
+  {
+   "r": 0,
+   "c": 4,
+   "rs": 1,
+   "cs": 1,
+   "text": "Turner"
+  },
+  {
+   "r": 0,
+   "c": 5,
+   "rs": 1,
+   "cs": 1,
+   "text": "Vascular Ehlers-Danlos"
+  },
+  {
+   "r": 1,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Location of aneurysm/dissection"
+  },
+  {
+   "r": 1,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Everywhere (sinus of Valsalva)"
+  },
+  {
+   "r": 1,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "Ascending aorta"
+  },
+  {
+   "r": 1,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "Everywhere"
+  },
+  {
+   "r": 1,
+   "c": 4,
+   "rs": 1,
+   "cs": 1,
+   "text": "Ascending aorta, arch and descending aorta"
+  },
+  {
+   "r": 1,
+   "c": 5,
+   "rs": 1,
+   "cs": 1,
+   "text": "Everywhere"
+  },
+  {
+   "r": 2,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Risk of dissection"
+  },
+  {
+   "r": 2,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "High: 1-10%"
+  },
+  {
+   "r": 2,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "Low: <1%"
+  },
+  {
+   "r": 2,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "High: 1-10%"
+  },
+  {
+   "r": 2,
+   "c": 4,
+   "rs": 1,
+   "cs": 1,
+   "text": "High: 1-10%"
+  },
+  {
+   "r": 2,
+   "c": 5,
+   "rs": 1,
+   "cs": 1,
+   "text": "High: 1-10%"
+  },
+  {
+   "r": 3,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Comorbidity"
+  },
+  {
+   "r": 3,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Dural abnormalities, Mitral regurgitation, heart failure, arrhythmias"
+  },
+  {
+   "r": 3,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "Aortic stenosis or regurgitation"
+  },
+  {
+   "r": 3,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "Dural abnormalities, Mitral regurgitation."
+  },
+  {
+   "r": 3,
+   "c": 4,
+   "rs": 1,
+   "cs": 1,
+   "text": "Low height, infertility, hypertension, diabetes, bicuspid aortic valve, Coarctation"
+  },
+  {
+   "r": 3,
+   "c": 5,
+   "rs": 1,
+   "cs": 1,
+   "text": "Dural abnormalities, uterine rupture"
+  },
+  {
+   "r": 4,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Advise not to become pregnant"
+  },
+  {
+   "r": 4,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Ascending aorta > 45mm (or >40mm in family history of dissection or sudden death)"
+  },
+  {
+   "r": 4,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "Ascending aorta > 50mm"
+  },
+  {
+   "r": 4,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "Ascending aorta > 45mm (or > 40mm in family history of dissection or sudden death)"
+  },
+  {
+   "r": 4,
+   "c": 4,
+   "rs": 1,
+   "cs": 1,
+   "text": "ASI > 25mm/m^2"
+  },
+  {
+   "r": 4,
+   "c": 5,
+   "rs": 1,
+   "cs": 1,
+   "text": "All patients"
+  }
+ ],
+ "notes": "'LoeysDietz' printed without hyphen."
+}

@@ -1,0 +1,631 @@
+{
+ "rid": 1989,
+ "page": 95,
+ "nrows": 13,
+ "ncols": 2,
+ "header_rows": 1,
+ "cells": [
+  {
+   "r": 0,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    71.4,
+    98.6,
+    305.9,
+    127.9
+   ],
+   "text": "Problem",
+   "word_ids": [
+    0
+   ]
+  },
+  {
+   "r": 0,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    305.9,
+    98.6,
+    540.7,
+    127.9
+   ],
+   "text": "Management",
+   "word_ids": [
+    1
+   ]
+  },
+  {
+   "r": 1,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    71.4,
+    127.9,
+    305.9,
+    169.7
+   ],
+   "text": "In cases of severe facial trauma",
+   "word_ids": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "r": 1,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    305.9,
+    127.9,
+    540.7,
+    169.7
+   ],
+   "text": "Intubation is indicated for airway protection.",
+   "word_ids": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "r": 2,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    71.4,
+    169.7,
+    305.9,
+    211.4
+   ],
+   "text": "If the patient is hypotensive and not responsive to fluid resuscitation",
+   "word_ids": [
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    26,
+    27,
+    28,
+    29
+   ]
+  },
+  {
+   "r": 2,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    305.9,
+    169.7,
+    540.7,
+    211.4
+   ],
+   "text": "Start vasopressors to avoid cerebral hypoperfusion",
+   "word_ids": [
+    21,
+    22,
+    23,
+    24,
+    25,
+    30
+   ]
+  },
+  {
+   "r": 3,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    71.4,
+    211.4,
+    305.9,
+    253.2
+   ],
+   "text": "In cases of traumatic coma",
+   "word_ids": [
+    31,
+    32,
+    33,
+    34,
+    35
+   ]
+  },
+  {
+   "r": 3,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    305.9,
+    211.4,
+    540.7,
+    253.2
+   ],
+   "text": "the cervical spine should be immobilized until it can be cleared",
+   "word_ids": [
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46
+   ]
+  },
+  {
+   "r": 4,
+   "c": 0,
+   "rs": 2,
+   "cs": 1,
+   "box": [
+    71.4,
+    253.2,
+    305.9,
+    364.8
+   ],
+   "text": "If the patient is hypertensive (And Intracranial hemorrhage or acute ischemic stroke) if there is clinical suspicion for raised intracranial pressure (with HTN)",
+   "word_ids": [
+    47,
+    48,
+    49,
+    50,
+    51,
+    57,
+    58,
+    59,
+    60,
+    61,
+    69,
+    70,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    87,
+    88,
+    89,
+    90
+   ]
+  },
+  {
+   "r": 4,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    305.9,
+    253.2,
+    540.7,
+    309.7
+   ],
+   "text": "consider beta-blockers and calcium channel blockers such as labetalol, or nicardipine for strict blood pressure control.",
+   "word_ids": [
+    52,
+    53,
+    54,
+    55,
+    56,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    71,
+    72,
+    73,
+    74
+   ]
+  },
+  {
+   "r": 5,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    305.9,
+    309.7,
+    540.7,
+    364.8
+   ],
+   "text": "Avoid sodium nitroprusside and nitroglycerin because of the risk of worsening intracranial pressure through cerebral vasodilation",
+   "word_ids": [
+    82,
+    83,
+    84,
+    85,
+    86,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101
+   ]
+  },
+  {
+   "r": 6,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    71.4,
+    364.8,
+    305.9,
+    420.6
+   ],
+   "text": "If the patient had a cardiac arrest",
+   "word_ids": [
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108
+   ]
+  },
+  {
+   "r": 6,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    305.9,
+    364.8,
+    540.7,
+    420.6
+   ],
+   "text": "therapeutic hypothermia should be initiated, regardless of whether the patient had a shockable or non-shockable rhythm",
+   "word_ids": [
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124
+   ]
+  },
+  {
+   "r": 7,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    71.4,
+    420.6,
+    305.9,
+    449
+   ],
+   "text": "In cases of hypothermia and coma",
+   "word_ids": [
+    125,
+    126,
+    127,
+    128,
+    129,
+    130
+   ]
+  },
+  {
+   "r": 7,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    305.9,
+    420.6,
+    540.7,
+    449
+   ],
+   "text": "warm the patient with a warming blanket.",
+   "word_ids": [
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137
+   ]
+  },
+  {
+   "r": 8,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    71.4,
+    449,
+    305.9,
+    477
+   ],
+   "text": "hyperthermic patients",
+   "word_ids": [
+    138,
+    139
+   ]
+  },
+  {
+   "r": 8,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    305.9,
+    449,
+    540.7,
+    477
+   ],
+   "text": "should be placed on cooling blankets.",
+   "word_ids": [
+    140,
+    141,
+    142,
+    143,
+    144,
+    145
+   ]
+  },
+  {
+   "r": 9,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    71.4,
+    477,
+    305.9,
+    518.9
+   ],
+   "text": "Acute hyponatremia",
+   "word_ids": [
+    146,
+    147
+   ]
+  },
+  {
+   "r": 9,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    305.9,
+    477,
+    540.7,
+    518.9
+   ],
+   "text": "should be treated with 3% hypertonic saline (raise natremia about 8-10mmol/l for first 24h)",
+   "word_ids": [
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161
+   ]
+  },
+  {
+   "r": 10,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    71.4,
+    518.9,
+    305.9,
+    574.3
+   ],
+   "text": "Endocrine emergencies, including myxedema coma",
+   "word_ids": [
+    162,
+    163,
+    164,
+    165,
+    173
+   ]
+  },
+  {
+   "r": 10,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    305.9,
+    518.9,
+    540.7,
+    574.3
+   ],
+   "text": "should be treated with thyroid hormone and supportive measures to correct hypothermia and hyponatremia",
+   "word_ids": [
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180
+   ]
+  },
+  {
+   "r": 11,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    71.4,
+    574.3,
+    305.9,
+    602.4
+   ],
+   "text": "diabetic ketoacidosis (DKA)",
+   "word_ids": [
+    181,
+    182,
+    183
+   ]
+  },
+  {
+   "r": 11,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    305.9,
+    574.3,
+    540.7,
+    602.4
+   ],
+   "text": "fluids, electrolyte repletion, and insulin",
+   "word_ids": [
+    184,
+    185,
+    186,
+    187,
+    188
+   ]
+  },
+  {
+   "r": 12,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    71.4,
+    602.4,
+    305.9,
+    700.5
+   ],
+   "text": "Infectious cause is suspect",
+   "word_ids": [
+    189,
+    190,
+    191,
+    192
+   ]
+  },
+  {
+   "r": 12,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    305.9,
+    602.4,
+    540.7,
+    700.5
+   ],
+   "text": "broad coverage with antibiotics is recommended. If there is suspicion for meningoencephalitis, empiric treatment should be started at dosing adequate for CNS penetration with concomitant administration of dexamethasone.",
+   "word_ids": [
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    220
+   ]
+  }
+ ],
+ "words_total": 221,
+ "words_unassigned": [],
+ "image_table": false,
+ "notes": "Row 'If the patient is hypertensive ... / if there is clinical suspicion...' : problem cell spans two management rows. Hyphenless text as printed; 'Infectious cause is suspect' as printed.",
+ "mode": "geometry",
+ "rows": [
+  98.6,
+  127.9,
+  169.7,
+  211.4,
+  253.2,
+  309.7,
+  364.8,
+  420.6,
+  449,
+  477,
+  518.9,
+  574.3,
+  602.4,
+  700.5
+ ],
+ "cols": [
+  71.4,
+  305.9,
+  540.7
+ ]
+}

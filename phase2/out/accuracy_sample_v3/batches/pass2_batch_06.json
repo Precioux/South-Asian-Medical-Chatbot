@@ -1,0 +1,395 @@
+[
+ {
+  "chunk_id": "s09_general_management_poisoning_0011",
+  "stratum": "table",
+  "type": "table",
+  "section": "9. General Management of Poisoning",
+  "pdf_pages": [
+   111
+  ],
+  "printed_pages": [
+   98
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 111,
+    "bbox_pt_topleft": [
+     71.7,
+     299.5,
+     562.8,
+     535.8
+    ]
+   }
+  ],
+  "text_shown": "Table 2: Severity grade of poisoning, for stimulant and depressant substances\n**Physiologic grading of poisoning severity**\n\n| Severity | Stimulant poisoning | Depressant poisoning |\n| --- | --- | --- |\n| Grade 1 | Agitation, anxiety, diaphoresis, Hyperreflexia, mydriasis, tremors | Ataxia, confusion, lethargy, weakness, able to follow verbal commands |\n| Grade 2 | Confusion, fever, hyperactivity, Hypertension, tachycardia, tachypnea | Mild coma (non-verbal but responsive to pain); brainstem and deep tendon reflexes intact |\n| Grade 3 | Delirium, hallucinations, hyperpyrexia, tachyarrhythmias | Moderate coma (respiratory depression, unresponsive to pain); some but not all reflexes absent |\n| Grade 4 | Coma, Cardiovascular collapse, seizures | Deep coma (apnea, cardiovascular depression); all reflexes absent |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    3
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s09_general_management_poisoning_0010",
+   "• Supportive treatment (hypotension, respiratory failure, renal failure)\n• Preventive treatment for recurrence poisoning.\n2. Critical signs\nThe severity grading of poisoning depends on whether the poison is stimulant or depressant. Coma and cardiovascular collapse are common in the most severe, grade 4, of stimulant as well as depressant poisoning.\n3. Mortality risk factor\nMultiple factors contributed to the risk of mortality\n- Type of poisoning, intentional (suicide, of empoisoning)\n- The dose of poison or duration of exposure to the toxic substances\n- The degree or intensity of toxicity of t"
+  ],
+  "next_chunk": [
+   "s09_general_management_poisoning_0012",
+   "Only people who exposed to a known non-toxic substance and asymptomatic may be observed at home and contact with emergency personal for any abnormality.\n5. First-line treatment\nIn all case, consider the supportive treatment first. The shock state, depressed respiration should be the first measure to be taken. If the poison was identified and it has antidote, it should be administered as soon as possible.\nA. Gastrointestinal decontamination\ni. Gastric lavage\nIf performed because of a potentially life-threatening poison ingestion, an experienced provider should perform the lavage based on the co"
+  ]
+ },
+ {
+  "chunk_id": "s24_sepsis_septic_shock_0008",
+  "stratum": "image",
+  "type": "table",
+  "section": "24. Sepsis and Septic Shock, Empirical Antibiotherapy",
+  "pdf_pages": [
+   252
+  ],
+  "printed_pages": [
+   239
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 252,
+    "bbox_pt_topleft": [
+     77.6,
+     94.0,
+     532.8,
+     307.5
+    ]
+   }
+  ],
+  "text_shown": "| Physiological parameter | Score |  |  |  |  |  |  |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| **Physiological parameter** | **3** | **2** | **1** | **0** | **1** | **2** | **3** |\n| Respiration rate (per min) | ≤ 8 |  | 9-11 | 12-20 |  | 21-24 | ≥ 25 |\n| SpO2 scale-1 (%) | ≤ 91 | 92-93 | 94-95 | ≥ 96 |  |  |  |\n| SpO2 scale-2 (%) | ≤ 83 | 84-85 | 86-87 | 88-92 ≥ 93 on air | 93-94 on O2 | 95-96 on O2 | ≥ 97 on O2 |\n| Air or oxygen? |  | oxygen |  | Air |  |  |  |\n| Systolic BP (mmHg) | ≤ 90 | 91-100 | 101-110 | 111-219 |  |  | ≥ 220 |\n| Pulse (per min) | ≤ 40 |  | 41-50 | 51-90 | 91-110 | 111-130 | ≥ 131 |\n| Consciousness |  |  |  | Alert |  |  | CVPU |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 2,
+   "rows": [
+    0,
+    6
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s24_sepsis_septic_shock_0007",
+   "• Resuscitate the patient, using supportive measures to correct hypoxia, hypotension, and impaired tissue oxygenation (hypoperfusion)\n• Maintain adequate organ system function by maintaining blood flow and arterial pressure, guided by cardiovascular monitoring, and interrupt the progression to multiple organ dysfunction syndrome (MODS) by appropriate antibiotics and surgical debridement, as needed\n2. Critical signs\nScore NEWS-2 ≥ 5 indicate possible severe sepsis\nThe (Quick Sequential [Sepsis-related] Organ Failure Assessment) qSOFA ≥ 2 The qSOFA score is a bedside tool used to quickly identif"
+  ],
+  "next_chunk": [
+   "s24_sepsis_septic_shock_0009",
+   "| Physiological parameter | Score |  |  |  |  |  |  |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| **Physiological parameter** | **3** | **2** | **1** | **0** | **1** | **2** | **3** |\n| Temperature (°C) | ≤ 35.0 |  | 35.1-36.0 | 36.1-39.0 | 38.1-39.0 | ≥ 39.1 |  |"
+  ]
+ },
+ {
+  "chunk_id": "s06_stroke_syndrome_emergency_0013",
+  "stratum": "table",
+  "type": "table",
+  "section": "6. Stroke Syndrome in Emergency",
+  "pdf_pages": [
+   80
+  ],
+  "printed_pages": [
+   67
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 80,
+    "bbox_pt_topleft": [
+     71.7,
+     193.9,
+     540.0,
+     292.0
+    ]
+   }
+  ],
+  "text_shown": "Hunt & Hess Clinical classification of subarachnoid hemorrhage\n\n| Grade | Neurologic Status |\n| --- | --- |\n| I | Asymptomatic or mild headache and neck stiffness |\n| II | Moderate to severe headache and neck stiffness + cranial nerve palsy |\n| III | Mild focal deficit, lethargy, or confusion |\n| IV | Stupor, moderate to severe hemiparesis |\n| V | Deep coma, extensor posturing |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    4
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s06_stroke_syndrome_emergency_0012",
+   "After treatment, the severity of handicap was commonly measured by modified Rankin Score.\nThe National Institutes of Health stroke scale (NIHSS) for Ischemic stroke\nIt is composed of 11 items. A score of 0 indicates normal function and the higher score indicates impairment with maximum score of 42. Score of more than 25 indicate a severe stroke. (For details, see reference 1).\nAt the time of presentation, the severity of subarachnoid hemorrhage (SAH) is scored by Hunt & Hess scale or The WFNS scale.\nFisher Grade of Subarachnoid Hemorrhage on initial CT scan\n1. No blood detected\n2. Diffuse or v"
+  ],
+  "next_chunk": [
+   "s06_stroke_syndrome_emergency_0014",
+   "The World federation of neurosurgical surgeon (WFNS).\n\n|  |  |  |\n| --- | --- | --- |\n| Grade 1 | GCS: 15 | Risk of death or severe disability 13% |\n| Grade 2 | GCS: 13-14, and no motor deficit | Risk of death or severe disability 20% |\n| Grade 3 | GCS: 13-14, with motor deficit | Risk of death or severe disability 42% |\n| Grade 4 | GCS: 7-12, w/wo motor deficit | Risk of death or severe disability 51% |\n| Grade 5 | GCS: 3-6, w/wo motor deficit | Risk of death or severe disability 68% |"
+  ]
+ },
+ {
+  "chunk_id": "s00_introduction_0001",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "Introduction",
+  "pdf_pages": [
+   14
+  ],
+  "printed_pages": [
+   1
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 14,
+    "bbox_pt_topleft": [
+     76.0,
+     364.6,
+     535.1,
+     501.9
+    ]
+   }
+  ],
+  "text_shown": "By adhering to CPGs, healthcare providers can offer consistent, high-quality care that meets national and international standards.\nThe 1st Clinical Practice Guidelines (CPGs) for Medicine and Pediatrics were published in 2013. They are the only existing CPGs in Cambodia. Since then, many new developments have taken place, especially in the area of laboratory tests, medical imaging, diagnosis tools and treatment options. Regularly reviewing and updating the CPGs offer up-to-date and more evidence-based recommendations for health services and interventions tailored to Cambodia's current and future needs. Updating the clinical practice guidelines aims to enhance both quality and coverage by providing a solid evidence-based foundation for changes in services. This includes the diagnosing, treatments, and support necessary to deliver these services as defined in the essential packages of care under the CPA guidelines.",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s00_introduction_0000",
+   "INTRODUCTION\nI. BACKPROUND\nThe Ministry of Health of Kingdom of Cambodia is committed to improving the health and well-being of all Cambodian population through the provision of quality, safe, acceptable, equitable and affordable healthcare services. Implementing evidence-based, appropriate, and cost-effective health interventions within care packages at various levels of the health system, guided by contextually relevant best practices in clinical practice guidelines (CPGs), can significantly enhance population health.\nClinical Practice Guidelines (CPGs) are essential diagnostic and care tool"
+  ],
+  "next_chunk": [
+   "s00_introduction_0002",
+   "This includes the diagnosing, treatments, and support necessary to deliver these services as defined in the essential packages of care under the CPA guidelines.\nII. DEVELOPMENT PROCESS\nThis Clinical Practice Guidelines was formulated by “Technical Working Group of Clinical Practice Guidelines for General Medicine “of the Ministry of Health through face-to- face and online meeting of the working group and small group meeting and discussions with guidance and endorsements from the Steering Committee for National Medical Care and Therapy of the Ministry of Health mainly through its meeting .The d"
+  ]
+ },
+ {
+  "chunk_id": "s42_management_surveillance_prosthetic_0001",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "42. Management And Surveillance of Prosthetic Valves",
+  "pdf_pages": [
+   392
+  ],
+  "printed_pages": [
+   379
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 392,
+    "bbox_pt_topleft": [
+     72.0,
+     259.5,
+     523.4,
+     421.6
+    ]
+   }
+  ],
+  "text_shown": "Prosthetic heart valves are designed to replicate the function of native valves by maintaining unidirectional blood flow and can be separated into two broad categories, mechanical and bioprosthetic (also called tissue) valves, each with different advantages and disadvantages.\nMechanical heart valves (MHV) are made entirely from non-biological (artificial) materials including metals (titanium, cobalt), pyrolytic carbon, and polymers in order to provide mechanical stability and durability.\nBioprosthetic valves (BPV) are, at least in part, made from animal (e.g., porcine, bovine or equine) (heterograft or xenograft) or human (homograft or allograft) tissue mounted onto a metal or polymer supporting structure with three pillars (also called struts or posts) and have a trileaflet configuration that resembles the geometry of a native aortic valve.\nII. SELECTION OF PROSTHETIC VALVES\nThe choice between a mechanical and a bioprosthetic valve is a complex decision based on prosthetic valve characteristics, patient-related factors (e.g., comorbidities) and patient preferences such as wishes and expectations.",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s42_management_surveillance_prosthetic_0000",
+   "MANAGEMENT AND SURVEILLANCE OF PROSTHETIC VALVES\nDr. KIRY Samnang, Dr. LIM Eaksrong, Dr. SAN Samrany, Dr. SOK Sorkhan, Dr. KHMAO Pichmanil, Dr. SRENG Dina, Ass Prof. SUY Sovannara, Dr. MEN Sengleap, Dr. PHOUY Sonaroth, Dr. THENG Youdaline, Dr. SAING Leang, Dr. LIM Sivutha, Dr. SOK Phang, Ass Prof CHAN Sokha, Ass Prof. CHHUN Lay, Prof. SOK Chour\nI. DEFINITION\nProsthetic heart valves are designed to replicate the function of native valves by maintaining unidirectional blood flow and can be separated into two broad categories, mechanical and bioprosthetic (also called tissue) valves, each with di"
+  ],
+  "next_chunk": [
+   "s42_management_surveillance_prosthetic_0002",
+   "Table 1. Factors to be considered for the choice of prosthetic heart valve\n\n| In favor of a bioprosthesis | In favor of a mechanical valve |\n| --- | --- |\n| For AVR: age >65 years | For AVR: age <60/50 years |\n| For MVR: age >70/65 years | For MVR: age <65 years |\n| Anticoagulation contraindicated, not desired, or cannot be monitored | Other indication for anticoagulation (e.g., atrial fibrillation) |\n| Desired pregnancy Limited life expectancy | Small aortic root size (preclusion of future transcatheter valve-in-valve [VIV] implantation for failed aortic bioprosthesis) |\n| Patient preference "
+  ]
+ },
+ {
+  "chunk_id": "s49_management_cardiovascular_diseases_0040",
+  "stratum": "flowchart",
+  "type": "figure",
+  "section": "49. Management of Cardiovascular Diseases During Pregnancy",
+  "pdf_pages": [
+   456
+  ],
+  "printed_pages": [
+   443
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 456,
+    "bbox_pt_topleft": [
+     71.6,
+     566.1,
+     530.6,
+     758.9
+    ]
+   }
+  ],
+  "text_shown": "Figure 5. Rapid interdisciplinary workup and treatment of mother and foetus",
+  "image_shown": "out/figures_v1/png/9104.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s49_management_cardiovascular_diseases_0039",
+   "Breastfeeding is not recommended in mother who take antiplatelet agents other than low dose aspirin due to lack of data.\nVI. ARDIOMYOPATHIES AND HEART FAILURE\nIt is recommended to treat women with HF during pregnancy according to current guideline for non-pregnant patients, respecting contraindications for some drugs in pregnancy\nIn patients with PPCM and DCM, subsequent pregnancy is not recommended if LVEF does not normalize, counselling for recurrent risk during subsequent pregnancy is recommended in all cases, even after recovery of LV function.\nIn this case bromocriptine treatment may be c"
+  ],
+  "next_chunk": [
+   "s49_management_cardiovascular_diseases_0041",
+   "Cardioversion should be considered for persistent atrial fibrillation.\nTherapeutic anticoagulation with LMWH or VKA according to stage of pregnancy is recommended for patients with atrial fibrillation or with intracardiac thrombus detected by imaging or with evidence of systemic embolism.\nVII. RRTHMIAS\n1. SVT and AF\n▪ Acute management\n- Stable hemodynamic => vagal maneuvers followed by adenosine if these fail (other drugs: beta -1- selective blockers should be considered if adenosine fail or not available)\n- Instable hemodynamic => immediate electrical cardioversion\n▪ Long term management\n- SV"
+  ]
+ },
+ {
+  "chunk_id": "s17_initial_management_head_0015",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "17. Initial Management of Head Trauma",
+  "pdf_pages": [
+   194,
+   195
+  ],
+  "printed_pages": [
+   181,
+   182
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 194,
+    "bbox_pt_topleft": [
+     108.0,
+     324.1,
+     537.2,
+     362.0
+    ]
+   },
+   {
+    "page": 195,
+    "bbox_pt_topleft": [
+     90.4,
+     74.9,
+     516.7,
+     304.1
+    ]
+   }
+  ],
+  "text_shown": "Normal ventilation is currently the goal for severe TBI patients in the absence of cerebral herniation, and Paco2 should be maintained in the normal range of 35 to 45 mm Hg.\nCranial decompression: In patients with impending herniation who do not respond to first- line therapies, cranial decompression may temporarily reverse or arrest the herniation syndrome.\n(*) Risk factors:\n• Severe headache\n• Persistent altered mental status/acting abnormally\n• Abnormal neurology\n• Suspected child abuse\n• Palpable skull fracture\n• Signs of base of skull fracture\n• Non-frontal scalp hematoma (occipital, parietal or temporal) in child <2 years\n• Severe mechanism\n• Post-traumatic seizure\n• Loss of consciousness\n• Persistent vomiting\n• Known bleeding disorder/anticoagulation\n• Ventriculoperitoneal shunt\n• Neurodevelopmental disability\n(Adapted from: https://www.rch.org.au/clinicalguide/guideline_index/Head_injury/)",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s17_initial_management_head_0014",
+   "As such, fluids or blood transfusion should be delivered to maintain a blood pressure as close to normal as possible, with a SBP of at least 110 mm Hg for those 15 to 49 and over 70 years of age, and at least 100 mm Hg for those 50 to 69 years old.\nBrain- directed osmotic therapies should be reserved for patients with signs of transtentorial herniation or progressive neurologic deterioration not attributable to extracranial causes. If there are signs of impending herniation syndrome, such as deepening coma, a newly asymmetric pupil, or other substantially diminishing neurologic parameters, osm"
+  ],
+  "next_chunk": [
+   "s17_initial_management_head_0016",
+   "Figure in section 17 (Initial Management of Head Trauma), page 181"
+  ]
+ },
+ {
+  "chunk_id": "s08_allergic_reaction_0018",
+  "stratum": "flowchart",
+  "type": "figure",
+  "section": "8. Allergic Reaction",
+  "pdf_pages": [
+   105
+  ],
+  "printed_pages": [
+   92
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 105,
+    "bbox_pt_topleft": [
+     72.0,
+     95.3,
+     519.9,
+     748.0
+    ]
+   }
+  ],
+  "text_shown": "Figure in section 8 (Allergic Reaction), page 92",
+  "image_shown": "out/figures_v1/png/2156.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s08_allergic_reaction_0017",
+   "Urine output should be monitored in patients receiving IV fluid resuscitation for severe hypotension or shock.\n7. Algorithm\nVIII. SPECIAL CASE\n1. Urticarial and Angioedema\nUrticarial is commonly encountered in the ED. It is characterized by the presence of wheals, angioedema, or both. Urticarial appears as papules or wheals that consist of central swelling with surrounding reflex erythema and is associated with itching or a burning type sensation. These lesions are a result of mediators (predominately histamine) released from mast cells. They tend to occur on the extremities and are usually tr"
+  ],
+  "next_chunk": [
+   "s08_allergic_reaction_0019",
+   "There are also several types of inducible urticarial including cold contact, delayed pressure, heat contact, solar, aquagenic, or cholinergic.\nAngioedema is characterized by edema of the subcutaneous or submucosal tissues, commonly involving the face, mouth, lips, tongue, extremities, or genitalia. It is a result of abrupt vasodilation and increased vascular permeability, allowing fluid to move from the vascular to the interstitial space. As the swelling is located in the deeper layers of the skin, the appearance is often normal in color and patients often complain of pain or a pressure sensat"
+  ]
+ },
+ {
+  "chunk_id": "s38_aortic_stenosis_as_0007",
+  "stratum": "figure",
+  "type": "figure",
+  "section": "38. Aortic Stenosis (AS)",
+  "pdf_pages": [
+   368
+  ],
+  "printed_pages": [
+   355
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 368,
+    "bbox_pt_topleft": [
+     107.0,
+     325.9,
+     594.1,
+     713.0
+    ]
+   }
+  ],
+  "text_shown": "Figure in section 38 (Aortic Stenosis (AS)), page 355",
+  "image_shown": "out/figures_v1/png/7395.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s38_aortic_stenosis_as_0006",
+   "Figure in section 38 (Aortic Stenosis (AS)), page 355"
+  ],
+  "next_chunk": [
+   "s38_aortic_stenosis_as_0008",
+   "2D and M-mode,\n• Diagnosis mechanism and etiology bas on 2D echocardiography,\n• Selection patient for surgery indications\na. Chest X-ray:\n. A chest X-ray is a picture of the heart and lungs. It can show whether the heart is enlarged, which can be a sign of certain types of heart valve disease.\nb. Blood test: CBC, Diabetes screanning (Fasting Glucose, HbA1C), Kidney function (Iono, urea, creat), Uric acide, lipid (TC, HDL, LD, TG), liver functions (Transaminases, GGT, Bilirubines, PAL, Albumine), Thyroid function (TSH, T4), Cortisol, Calcium, Magnesium,\nVI. DIFFERENTIAL DIAGNOSIS\na. Pulmonary s"
+  ]
+ },
+ {
+  "chunk_id": "s44_prevention_deep_venous_0010",
+  "stratum": "table",
+  "type": "table",
+  "section": "44. Prevention Of Deep Venous Thrombosis",
+  "pdf_pages": [
+   406
+  ],
+  "printed_pages": [
+   393
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 406,
+    "bbox_pt_topleft": [
+     119.7,
+     217.1,
+     518.2,
+     308.6
+    ]
+   }
+  ],
+  "text_shown": "2. Surgical patients\n\n| Clinical situation | Prophylactic agents | Timing of initiation |\n| --- | --- | --- |\n| General Surgery | LMWH: Enoxaparin 40 mg OD | 12 – 24 h post-op |\n| Orthopedics Hip/Knee replacement Hip Fracture | LMWH: Enoxaparin 40 mg OD | 12 – 24 h post-op |\n| Orthopedics Hip/Knee replacement Hip Fracture | Rivaroxaban 10 mg OD | 6 – 10 h post-op |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    2
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s44_prevention_deep_venous_0009",
+   "• Indication: prophylaxis is indicated for hospitalized medical patients with a Padua Prediction Score ≥ 4\n• Timing:\n▪ Initiate on admission and continue throughout hospitalization\n▪ Avoid prophylaxis in patients with active bleeding or high bleeding risk\n• Option: LMWH is preferred (Enoxaparin)\nVll. DURATION OF PROPHYLAXIS\n1. Medical patients\n• Duration: Until the patient is fully ambulatory or discharged from hospital\n• Extended prophylaxis: not routinely recommended after hospital discharge unless they are at very high risk of venous thrombo- embolism and low risk of bleeding"
+  ],
+  "next_chunk": [
+   "s44_prevention_deep_venous_0011",
+   "2. Surgical patients\n\n| Indication | Duration |\n| --- | --- |\n| Major General Surgery | Until hospital discharge (7 – 10 days) |\n| Orthopedic Surgery Hip/Knee Replacement Hip Fracture repair | Minimum duration: 10 – 14 days Extended duration: up to 35 days post-operatively is recommended |"
+  ]
+ }
+]

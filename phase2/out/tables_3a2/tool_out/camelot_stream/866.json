@@ -1,0 +1,1 @@
+{"rid": 866, "tool": "camelot_stream", "runtime_s": 0.337125301361084, "error": "Traceback (most recent call last):\n  File \"/mnt/__STORAGE__/scratch/__USERNAME__/ml/phase2/out/tables_3a2/rerun_camelot.py\", line 15, in <module>\n    try: cells=R.t_camelot(rid,fl)\n  File \"<string>\", line 4, in t_camelot\nTypeError: cannot unpack non-iterable NoneType object\n", "cells": []}

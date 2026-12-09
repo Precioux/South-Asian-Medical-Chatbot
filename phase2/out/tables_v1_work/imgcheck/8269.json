@@ -1,0 +1,77 @@
+{
+ "rid": 8269,
+ "agree": true,
+ "disagreements": [],
+ "numbers": [
+  {
+   "cell": [
+    6,
+    2
+   ],
+   "claude": "I",
+   "mineru": "In patients with NVE due to oral streptococci and S. galolyticus and who are allergic to beta-lactams, vancomycin for 4 weeks is recommended using the following doses:",
+   "printed": "I",
+   "winner": "claude"
+  },
+  {
+   "cell": [
+    12,
+    2
+   ],
+   "claude": "I",
+   "mineru": "In patients with NVE due to oral streptococci and S. galolyticus and who are allergic to beta-lactams, vancomycin for 4 weeks is recommended using the following doses:",
+   "printed": "I",
+   "winner": "claude"
+  },
+  {
+   "cell": [
+    12,
+    3
+   ],
+   "claude": "B",
+   "mineru": "In patients with NVE due to oral streptococci and S. galolyticus, penicillin G, amoxicillin, or ceftriaxone for 4 weeks in combination with gentamicin for 2 weeks is recommended using the following doses:285-290",
+   "printed": "B",
+   "winner": "claude"
+  },
+  {
+   "cell": [
+    18,
+    2
+   ],
+   "claude": "I",
+   "mineru": "In patients with NVE due to oral streptococci and S. galolyticus and who are allergic to beta-lactams, vancomycin for 4 weeks is recommended using the following doses:",
+   "printed": "I",
+   "winner": "claude"
+  },
+  {
+   "cell": [
+    18,
+    3
+   ],
+   "claude": "B",
+   "mineru": "3 mg/kg/day i.v. or i.m. in 1 dose",
+   "printed": "B",
+   "winner": "claude"
+  },
+  {
+   "cell": [
+    25,
+    2
+   ],
+   "claude": "I",
+   "mineru": "In patients with NVE due to oral streptococci and S. galolyticus and who are allergic to beta-lactams, vancomycin for 4 weeks is recommended using the following doses:",
+   "printed": "I",
+   "winner": "claude"
+  },
+  {
+   "cell": [
+    30,
+    2
+   ],
+   "claude": "I",
+   "mineru": "In patients with NVE due to oral streptococci and S. galolyticus and who are allergic to beta-lactams, vancomycin for 4 weeks is recommended using the following doses:",
+   "printed": "I",
+   "winner": "claude"
+  }
+ ]
+}

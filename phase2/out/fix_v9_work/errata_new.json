@@ -1,0 +1,58 @@
+[
+ {
+  "page": "191-192",
+  "table_or_text": "Glasgow Coma Scale table 3797 (p191) + 3799 (p192), Verbal block, Significance column",
+  "printed": "Significance of score 4 wraps to a second line (\"Well- articulated, organized, but\" / \"disoriented\"), so each later Significance sits one line too low: score 3 \"Inappropriate words\" is printed beside \"disoriented\", score 2 \"Incomprehensible\" beside \"Random exclamatory words\", score 1 \"No verbal response\" beside \"Moaning, no recognizable words\"; \"No response or intubated\" is alone at the top of p192",
+  "conflicts_with": "the print itself is misaligned: a reader or a grid that copies the lines pairs the wrong text with the score (general GCS knowledge: \"Random exclamatory words\" = score 3, \"Moaning, no recognizable words\" = score 2, \"No response or intubated\" = score 1)",
+  "kept_as_printed": "yes (text not changed; tables marked show_image_only, app must show the picture)",
+  "status": "print misaligned; needs clinician"
+ },
+ {
+  "page": "297",
+  "table_or_text": "table 6043",
+  "printed": "items 7-13: \"8. Betablocker\" has a bare \"9.\" under it with no drug name and one description for both",
+  "conflicts_with": "print layout ambiguous: pairing of items with values cannot be read reliably from a line-by-line grid",
+  "kept_as_printed": "yes (marked show_image_only)",
+  "status": "print misaligned (ambiguous)"
+ },
+ {
+  "page": "298",
+  "table_or_text": "table 6051",
+  "printed": "last row: left column lists GP IIb/IIIa inhibitors, Abciximab, Tirofiban, Eptifibatide; right column has two statements that are not paired line by line",
+  "conflicts_with": "print layout ambiguous: pairing of items with values cannot be read reliably from a line-by-line grid",
+  "kept_as_printed": "yes (marked show_image_only)",
+  "status": "print misaligned (ambiguous)"
+ },
+ {
+  "page": "453",
+  "table_or_text": "table 9275",
+  "printed": "Vasodilators row lists six drugs but only three FDA-category letters, printed on lines 1, 2 and 6",
+  "conflicts_with": "print layout ambiguous: pairing of items with values cannot be read reliably from a line-by-line grid",
+  "kept_as_printed": "yes (marked show_image_only)",
+  "status": "print misaligned (ambiguous)"
+ },
+ {
+  "page": "341",
+  "table_or_text": "table 6871",
+  "printed": "esmolol \"50-300 mg/kg/min as continuous infusion\"",
+  "conflicts_with": "usual unit is micrograms/kg/min (possible 1000-fold)",
+  "kept_as_printed": "yes",
+  "status": "needs clinician"
+ },
+ {
+  "page": "342",
+  "table_or_text": "table 6873",
+  "printed": "glyceryl trinitrate \"5-200 mg/min, 5 mg/min increase\"",
+  "conflicts_with": "usual unit is micrograms/min (possible 1000-fold)",
+  "kept_as_printed": "yes",
+  "status": "needs clinician"
+ },
+ {
+  "page": "342",
+  "table_or_text": "table 6873",
+  "printed": "sodium nitroprusside \"0.3-10 mg/kg/min, increase by 0.5 mg/kg/min\"",
+  "conflicts_with": "usual unit is micrograms/kg/min (possible 1000-fold)",
+  "kept_as_printed": "yes",
+  "status": "needs clinician"
+ }
+]

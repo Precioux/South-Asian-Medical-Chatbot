@@ -1,0 +1,221 @@
+{
+ "rid": 8034,
+ "page": 398,
+ "nrows": 5,
+ "ncols": 2,
+ "header_rows": 1,
+ "cells": [
+  {
+   "r": 0,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "box": [
+    71.4,
+    649.075,
+    523.6,
+    663.7
+   ],
+   "text": "Key points about UFH for DVT treatment",
+   "word_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "r": 1,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    71.4,
+    663.7,
+    205,
+    677.9
+   ],
+   "text": "Administration",
+   "word_ids": [
+    7
+   ]
+  },
+  {
+   "r": 1,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    205,
+    663.7,
+    523.6,
+    677.9
+   ],
+   "text": "IV bolus followed by continuous infusion",
+   "word_ids": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "r": 2,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    71.4,
+    677.9,
+    205,
+    721.6
+   ],
+   "text": "Dosing protocol",
+   "word_ids": [
+    14,
+    15
+   ]
+  },
+  {
+   "r": 2,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    205,
+    677.9,
+    523.6,
+    721.6
+   ],
+   "text": "• Initial bolus: 80 units/kg (usually 5000 – 10000 units) • Continuous infusion: 18 units/kg/h, adjusted based on aPTT results (target: 1.5 – 2.5 times normal value)",
+   "word_ids": [
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42
+   ],
+   "overridden": true
+  },
+  {
+   "r": 3,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    71.4,
+    721.6,
+    205,
+    735.9
+   ],
+   "text": "Monitoring",
+   "word_ids": [
+    43
+   ]
+  },
+  {
+   "r": 3,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    205,
+    721.6,
+    523.6,
+    735.9
+   ],
+   "text": "aPTT measured every 6 hours initially to ensure target level",
+   "word_ids": [
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53
+   ]
+  },
+  {
+   "r": 4,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    71.4,
+    735.9,
+    205,
+    750.19
+   ],
+   "text": "Reversal (antidote)",
+   "word_ids": [
+    54,
+    55
+   ]
+  },
+  {
+   "r": 4,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    205,
+    735.9,
+    523.6,
+    750.19
+   ],
+   "text": "Protamine sulfate",
+   "word_ids": [
+    56,
+    57
+   ]
+  }
+ ],
+ "words_total": 58,
+ "words_unassigned": [],
+ "image_table": false,
+ "notes": "table may continue on next page (ends at page bottom)",
+ "mode": "geometry",
+ "rows": [
+  649.075,
+  663.7,
+  677.9,
+  721.6,
+  735.9,
+  750.19
+ ],
+ "cols": [
+  71.4,
+  205,
+  523.6
+ ]
+}

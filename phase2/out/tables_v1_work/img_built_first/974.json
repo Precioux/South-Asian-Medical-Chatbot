@@ -1,0 +1,135 @@
+{
+ "rid": 974,
+ "is_table": true,
+ "header_rows": 1,
+ "continuation": false,
+ "cells": [
+  {
+   "r": 0,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "New score"
+  },
+  {
+   "r": 0,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Frequency of monitoring"
+  },
+  {
+   "r": 0,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "Clinical response"
+  },
+  {
+   "r": 1,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "0"
+  },
+  {
+   "r": 1,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Minimum 12 hourly"
+  },
+  {
+   "r": 1,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "• Continue routine NEWS monitoring"
+  },
+  {
+   "r": 2,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Total 1-4"
+  },
+  {
+   "r": 2,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Minimum 4-6 hourly"
+  },
+  {
+   "r": 2,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "• Inform registered nurse (RN), who must assess the patient • RN decides whether increase frequency of monitoring and /or escalation of care is required"
+  },
+  {
+   "r": 3,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "3 in single parameter"
+  },
+  {
+   "r": 3,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Minimum 1 hourly"
+  },
+  {
+   "r": 3,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "• RN to inform medical team caring for the patient, who will review and decide whether escalation of care in necessary"
+  },
+  {
+   "r": 4,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Total 5 or more Urgent response threshold"
+  },
+  {
+   "r": 4,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Minimum 1 hourly"
+  },
+  {
+   "r": 4,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "• RN to immediately inform the medical team caring for the patient • RN to request urgent assessment by a clinician or team with core competencies in the care of acutely ill patients • Provide clinical care in an environment with monitoring facilities"
+  },
+  {
+   "r": 5,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Total 7 or more Emergency response threshold"
+  },
+  {
+   "r": 5,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Continuous monitoring of vital signs"
+  },
+  {
+   "r": 5,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "• RN to immediately inform the medical team caring for the patient_ this should be at least at specialist registrar level • Emergency assessment by a team with Critical care competencies including practitioners with airway management skills. • Consider transfer of care to a level 2 or 3 clinical care facility, ie. Higher-dependency unit or ICU • Clinical care in an environment with monitoring facilities"
+  }
+ ],
+ "notes": "Printed as is: \"care in necessary\", \"and /or\", \"ie.\". The \"_\" in \"patient_ this\" is a literal printed underscore, not a subscript marker."
+}

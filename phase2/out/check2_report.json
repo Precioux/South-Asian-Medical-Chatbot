@@ -1,0 +1,110 @@
+{
+  "check_pages": [
+    1,
+    16,
+    38,
+    165,
+    169,
+    341,
+    385
+  ],
+  "n_pages_ok": 6,
+  "per_page": [
+    {
+      "page": 1,
+      "n_regions": 15,
+      "type_counts": {
+        "section_header": 3,
+        "text": 8,
+        "picture": 1,
+        "pdf_image": 3
+      },
+      "n_pdf_image": 3,
+      "n_sh_as_cap": 1,
+      "issues": [
+        "degenerate bboxes: [1, 6, 7, 14]"
+      ],
+      "image": "/mnt/__STORAGE__/scratch/__USERNAME__/ml/phase2/out/check2_pages/page_001.png"
+    },
+    {
+      "page": 16,
+      "n_regions": 33,
+      "type_counts": {
+        "pdf_image": 3,
+        "section_header": 1,
+        "list_item": 28,
+        "text": 1
+      },
+      "n_pdf_image": 3,
+      "n_sh_as_cap": 0,
+      "issues": [],
+      "image": "/mnt/__STORAGE__/scratch/__USERNAME__/ml/phase2/out/check2_pages/page_016.png"
+    },
+    {
+      "page": 38,
+      "n_regions": 6,
+      "type_counts": {
+        "pdf_image": 1,
+        "picture": 4,
+        "page_footer": 1
+      },
+      "n_pdf_image": 1,
+      "n_sh_as_cap": 0,
+      "issues": [],
+      "image": "/mnt/__STORAGE__/scratch/__USERNAME__/ml/phase2/out/check2_pages/page_038.png"
+    },
+    {
+      "page": 165,
+      "n_regions": 3,
+      "type_counts": {
+        "pdf_image": 2,
+        "page_footer": 1
+      },
+      "n_pdf_image": 2,
+      "n_sh_as_cap": 0,
+      "issues": [],
+      "image": "/mnt/__STORAGE__/scratch/__USERNAME__/ml/phase2/out/check2_pages/page_165.png"
+    },
+    {
+      "page": 169,
+      "n_regions": 7,
+      "type_counts": {
+        "section_header": 2,
+        "text": 2,
+        "picture": 1,
+        "pdf_image": 1,
+        "page_footer": 1
+      },
+      "n_pdf_image": 1,
+      "n_sh_as_cap": 0,
+      "issues": [],
+      "image": "/mnt/__STORAGE__/scratch/__USERNAME__/ml/phase2/out/check2_pages/page_169.png"
+    },
+    {
+      "page": 341,
+      "n_regions": 3,
+      "type_counts": {
+        "section_header": 1,
+        "table": 1,
+        "page_footer": 1
+      },
+      "n_pdf_image": 0,
+      "n_sh_as_cap": 1,
+      "issues": [],
+      "image": "/mnt/__STORAGE__/scratch/__USERNAME__/ml/phase2/out/check2_pages/page_341.png"
+    },
+    {
+      "page": 385,
+      "n_regions": 5,
+      "type_counts": {
+        "pdf_image": 3,
+        "picture": 1,
+        "page_footer": 1
+      },
+      "n_pdf_image": 3,
+      "n_sh_as_cap": 0,
+      "issues": [],
+      "image": "/mnt/__STORAGE__/scratch/__USERNAME__/ml/phase2/out/check2_pages/page_385.png"
+    }
+  ]
+}

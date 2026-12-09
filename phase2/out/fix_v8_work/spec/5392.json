@@ -1,0 +1,1 @@
+{"region_id":5392,"verdict":"fixed","notes":"The bullet dashes had been split into their own column (4 cols, printed 3); Category 1 and Category 2 each span two rows (were followed by empty cells). No header row printed.","tables":[{"cols":[148.3,211.5,274.5,523.2],"rows":[195.6,237.4,279.4,307.5,349.3],"header_rows":0,"merges":[[0,0,2,1],[2,0,2,1]]}]}

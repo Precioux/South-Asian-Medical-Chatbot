@@ -1,0 +1,8 @@
+{
+ "region_id": 3164,
+ "agree": true,
+ "problems": [],
+ "minor": [
+  "Not a grid error, but needs fixing: continues_from=3157 (packets/info.txt) is false. p157 ends with its own C-D-A-B basic life support table; p158 is the separate ACLS A-B-C-D table, whose heading is printed at the bottom of p157. The link should be removed."
+ ]
+}

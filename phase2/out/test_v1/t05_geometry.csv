@@ -1,0 +1,41 @@
+page,region_id,problem,what,detail,info
+4,32,outside page,region,"[0.0, 0.0, 841.9, 595.2]","(595, 842)"
+5,35,outside page,region,"[0.0, 0.0, 841.9, 595.2]","(595, 842)"
+6,38,outside page,region,"[0.0, 0.0, 841.9, 595.2]","(595, 842)"
+7,40,outside page,region,"[0.0, 0.0, 841.9, 595.2]","(595, 842)"
+8,42,outside page,region,"[0.0, 0.0, 841.9, 595.2]","(595, 842)"
+56,1215,cell outside l/t/r/b,r2c0,52.4,docling
+266,5363,cell outside grid_box,r12c2,3.7,docling
+266,5363,cell outside l/t/r/b,r12c2,3.7,docling
+266,5363,cells overlap,r1c2 x r2c2,51.6x2.1pt frac 0.08,docling
+266,5363,cells overlap,r2c2 x r3c2,51.6x5.6pt frac 0.22,docling
+266,5363,cells overlap,r3c2 x r4c2,61.5x2.8pt frac 0.11,docling
+266,5363,cells overlap,r4c2 x r5c2,118.3x4.3pt frac 0.19,docling
+266,5363,cells overlap,r5c2 x r6c2,105.3x4.9pt frac 0.19,docling
+266,5363,cells overlap,r6c2 x r7c2,51.7x2.8pt frac 0.12,docling
+266,5363,cells overlap,r7c2 x r8c2,51.7x2.8pt frac 0.12,docling
+266,5363,cells overlap,r8c2 x r9c2,59.6x2.7pt frac 0.12,docling
+266,5363,cells overlap,r9c2 x r10c2,34.6x2.6pt frac 0.12,docling
+266,5363,cells overlap,r10c2 x r11c2,34.6x2.3pt frac 0.10,docling
+266,5363,cells overlap,r11c2 x r12c2,54.0x2.3pt frac 0.10,docling
+273,5501,cells overlap,r0c1 x r0c2,58.6x10.3pt frac 1.00,docling
+287,5837,cells overlap,r0c0 x r1c0,60.8x2.7pt frac 0.32,docling
+287,5837,cells overlap,r0c1 x r1c1,29.2x8.4pt frac 0.99,docling
+287,5837,cells overlap,r2c2 x r3c2,5.0x48.7pt frac 0.29,docling
+287,5837,cells overlap,r2c2 x r4c2,5.0x8.6pt frac 0.22,docling
+287,5837,cells overlap,r2c3 x r3c3,17.5x48.7pt frac 1.00,docling
+287,5837,cells overlap,r2c3 x r4c3,17.5x8.6pt frac 1.00,docling
+287,5837,cells overlap,r2c4 x r3c4,12.5x48.7pt frac 0.29,docling
+287,5837,cells overlap,r2c4 x r4c4,12.5x8.6pt frac 0.22,docling
+296,6032,cells overlap,r1c0 x r1c1,6.6x10.3pt frac 0.06,docling
+296,6032,cells overlap,r1c1 x r1c2,132.2x10.3pt frac 1.00,docling
+296,6032,cells overlap,r3c1 x r3c2,6.8x10.3pt frac 1.00,docling
+296,6032,cells overlap,r4c1 x r4c2,97.1x17.0pt frac 0.71,docling
+296,6041,cell outside l/t/r/b,r0c0,21.1,reference
+296,6041,cell outside l/t/r/b,r0c1,21.1,reference
+297,6043,cells overlap,r1c2 x r3c0,92.5x10.3pt frac 0.41,docling
+297,6049,cells overlap,r6c0 x r7c0,54.1x9.3pt frac 0.12,docling
+297,6049,cells overlap,r7c0 x r8c0,54.1x10.1pt frac 0.15,docling
+297,6049,cells overlap,r10c0 x r11c0,105.6x10.8pt frac 1.00,docling
+297,6049,cells overlap,r10c0 x r12c0,156.7x10.8pt frac 0.62,docling
+458,9138,cells overlap,r0c0 x r1c0,183.3x3.1pt frac 0.30,docling

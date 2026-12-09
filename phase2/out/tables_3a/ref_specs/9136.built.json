@@ -1,0 +1,175 @@
+{
+ "rid": 9136,
+ "page": 458,
+ "nrows": 3,
+ "ncols": 2,
+ "header_rows": 0,
+ "cells": [
+  {
+   "r": 0,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    65,
+    293.6,
+    200.7,
+    308.6
+   ],
+   "text": "Low risk",
+   "word_ids": [
+    0,
+    1
+   ]
+  },
+  {
+   "r": 0,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    200.7,
+    293.6,
+    535,
+    308.6
+   ],
+   "text": "PSVT, AF, idiopathic VT, low-risk LQTS, WPW syndrome",
+   "word_ids": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "r": 1,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    65,
+    308.6,
+    200.7,
+    350.8
+   ],
+   "text": "Medium risk",
+   "word_ids": [
+    20,
+    21
+   ]
+  },
+  {
+   "r": 1,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    200.7,
+    308.6,
+    535,
+    350.8
+   ],
+   "text": "Unstable SVT, VT, ICD carriers, VT and structural heart disease, Brugada syndrome; moderate risk: LQTS, catecholaminergic polymorphic VT",
+   "word_ids": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+   ]
+  },
+  {
+   "r": 2,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    65,
+    350.8,
+    200.7,
+    393
+   ],
+   "text": "High risk for life threatening arrythmia",
+   "word_ids": [
+    39,
+    40,
+    41,
+    42,
+    53,
+    54
+   ]
+  },
+  {
+   "r": 2,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    200.7,
+    350.8,
+    535,
+    393
+   ],
+   "text": "Unstable VT in structural heart disease/ congenital heart disease, unstable VT/TdP in high risk LQTS patients, short QT syndrome, high risk catecholaminergic polymorphic VT",
+   "word_ids": [
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    55,
+    56,
+    57,
+    58,
+    59
+   ]
+  }
+ ],
+ "words_total": 60,
+ "words_unassigned": [],
+ "image_table": false,
+ "notes": "no header row; first column is shaded grey (row labels); ruled grid",
+ "mode": "geometry",
+ "rows": [
+  293.6,
+  308.6,
+  350.8,
+  393
+ ],
+ "cols": [
+  65,
+  200.7,
+  535
+ ]
+}

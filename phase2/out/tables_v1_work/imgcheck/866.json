@@ -1,0 +1,14 @@
+{
+ "rid": 866,
+ "agree": true,
+ "disagreements": [],
+ "numbers": [
+  {
+   "cell": null,
+   "claude": "",
+   "mineru": "1.80",
+   "printed": "1.80 m (figure height label at the end of the baseline, not a table cell)",
+   "winner": "claude"
+  }
+ ]
+}

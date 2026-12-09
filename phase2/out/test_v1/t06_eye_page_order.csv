@@ -1,0 +1,13 @@
+page,problem
+12,"one merged region ""Hemoglobin Hemoglobin A1c"" breaks abbreviation/meaning pairs"
+167,ruled table not detected; row labels CPR/Defibrillate fall mid-content
+299,flowchart: multi-line boxes interleaved row by row
+334,flowchart: multi-line boxes interleaved row by row
+336,flowchart: multi-line boxes interleaved row by row
+340,table 9377 (order parent+0.5) comes before 17 flowchart texts although it is at the page bottom
+353,table 9378 comes before the title above it
+408,flowchart: multi-line boxes interleaved row by row
+418,flowchart: multi-line boxes interleaved row by row
+437,flowchart: multi-line boxes interleaved row by row
+438,flowchart: multi-line boxes interleaved row by row
+439,flowchart: multi-line boxes interleaved row by row

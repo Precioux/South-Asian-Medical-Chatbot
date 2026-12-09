@@ -1,0 +1,381 @@
+[
+ {
+  "chunk_id": "s41_mitral_stenosis_ms_0003",
+  "stratum": "figure",
+  "type": "figure",
+  "section": "41. Mitral Stenosis (MS)",
+  "pdf_pages": [
+   385
+  ],
+  "printed_pages": [
+   372
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 385,
+    "bbox_pt_topleft": [
+     42.0,
+     72.5,
+     274.4,
+     275.8
+    ]
+   }
+  ],
+  "text_shown": "Figure 1. A, Normal left ventricular (LV), left atrial, and aortic (Ao) pressure tracings are shown.",
+  "image_shown": "out/figures_v1/png/7797.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s41_mitral_stenosis_ms_0002",
+   "This creates a presser gradient across the MV.\nAs the gradient across the MV increases, the LV requires the atrial kick to fill with blood.\n• MS causes an increase int LA pressure. The normal LV diastolic pressure is 5 mmHg. A pressure gradient across the MV of 20 mmHg due to severe MS will cause a LA pressure of about 25 mmHg. This LA pressure is transmitted to the pulmonary vasculature resulting in pulmonary hypertension.\n• A LA pressure remains elevated, the LA will increase in size. As the LA increases in size, there is a greater chance of developing Afib. If Afib develops, the atrial kick"
+  ],
+  "next_chunk": [
+   "s41_mitral_stenosis_ms_0004",
+   "Figure 1. A, Normal left ventricular (LV), left atrial, and aortic (Ao) pressure tracings are shown."
+  ]
+ },
+ {
+  "chunk_id": "s14_cardiopulmonary_arrest_basic_0019",
+  "stratum": "image",
+  "type": "table",
+  "section": "14. Cardiopulmonary Arrest Basic and Advance Cardiac Life Support",
+  "pdf_pages": [
+   159
+  ],
+  "printed_pages": [
+   146
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 159,
+    "bbox_pt_topleft": [
+     33.5,
+     127.5,
+     553.2,
+     740.0
+    ]
+   }
+  ],
+  "text_shown": "| DRUG | MAIN ACLS USE | DOSE/ROUTE | NOTES |\n| --- | --- | --- | --- |\n| Lidocaine (Lidocaine is recommended when Amiodarone is not available) | • Cardiac Arrest (VF/VT) | • Initial: 1 to 1.5 mg/kg IV loading • Second: Half of first dose in 5 to 10 min • Maintain: 1 to 4 mg/min | • Cardiac and BP monitoring • Rapid bolus can cause hypotension and bradycardia • Use with caution in renal failure |\n| Lidocaine (Lidocaine is recommended when Amiodarone is not available) | • Wide complex tachycardia with pulse | • Initial: 0.5 to 1.5 mg/kg IV • Second: Half of first dose in 5 to 10 min • Maintain: 1 to 4 mg/min | • Cardiac and BP monitoring • Rapid bolus can cause hypotension and bradycardia • Use with caution in renal failure |\n| Magnesium Sulfate | • Cardiac arrest/Pulseless torsades | • Cardiac Arrest: 1 to 2 gm diluted in 10 mL D5W IVP | • Cardiac and BP monitoring • Rapid bolus can cause hypotension and bradycardia • Use with caution in renal failure • Calcium chloride can reverse hypermagnesemia |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 3,
+   "of": 4,
+   "rows": [
+    8,
+    10
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s14_cardiopulmonary_arrest_basic_0018",
+   "| DRUG | MAIN ACLS USE | DOSE/ROUTE | NOTES |\n| --- | --- | --- | --- |\n| Atropine | • Specific toxins/overdose (e.g. organophosphates) | • 2 to 4 mg IV/IO may be needed | • Cardiac and BP monitoring • Do not use in glaucoma or tachyarrhythmias • Minimum dose 1 mg |\n| Dopamine | • Shock/CHF • Symptomatic bradycardia | • 2 to 20 mcg/kg/min • Titrate to desired blood pressure | • Fluid resuscitation first • Cardiac and BP monitoring |\n| Epinephrine | • Cardiac Arrest | • Initial: 1.0 mg (1:10000) IV or 2 to 2.5 mg (1:1000) • Maintain: 0.1 to 0.5 mcg/kg/min Titrate to desire blood pressure | • Co"
+  ],
+  "next_chunk": [
+   "s14_cardiopulmonary_arrest_basic_0020",
+   "| DRUG | MAIN ACLS USE | DOSE/ROUTE | NOTES |\n| --- | --- | --- | --- |\n| Magnesium Sulfate | • Torsades de Pointes with pulse | • If not cardiac arrest: 1 to 2 gm IV over 5 to 60 min • Maintain: 0.5 to 1 gm/hr IV | • Cardiac and BP monitoring • Rapid bolus can cause hypotension and bradycardia • Use with caution in renal failure • Calcium chloride can reverse hypermagnesemia |\n| Procainamide | • Wide QRS tachycardia • Preferred for VT with pulse (stable) | • 20 to 50 mg/min IV until rhythm improves, hypotension occurs, QRS widens by 50% or MAX dose is given • MAX dose: 17 mg/kg • Drip: 1 to 2"
+  ]
+ },
+ {
+  "chunk_id": "s26_snake_bites_0029",
+  "stratum": "flowchart",
+  "type": "figure",
+  "section": "26. Snake Bites",
+  "pdf_pages": [
+   274
+  ],
+  "printed_pages": [
+   261
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 274,
+    "bbox_pt_topleft": [
+     79.7,
+     305.2,
+     500.7,
+     589.4
+    ]
+   }
+  ],
+  "text_shown": "Figure in section 26 (Snake Bites), page 261",
+  "image_shown": "out/figures_v1/png/5513.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s26_snake_bites_0028",
+   "• Children and pregnant woman must therefore be given exactly the same dose of antivenom as adult\n• No absolute contraindication to antivenom treatment.\n6. Treatment adjustment\nA. Antivenom treatment can be expected to neutralize free circulating venom, prevent progression of envenoming and allow recovery. However, these processes take time and the severely envenomed patient may require life support system such as reduction of pain, treatment of shock, assisted ventilation and renal dialysis until the severely damaged organs and tissue have had time to recover.\nB. Treatment of the bitten part\n"
+  ],
+  "next_chunk": [
+   "s26_snake_bites_0030",
+   "In case antivenom reaction\n• Epinephrine (Adrenaline) is given intramuscularly in an initial dose of 0,5 mg for adult, 0,01 mg/kg body weight for child, can be repeated every 5-10 minutes if the reaction persists or the symptoms become worse\n• Additional treatment: inhaled short acting 2 agonist bronchodilator such as salbutamol or terbutaline, antihistamine anti-H1 blocker such as chlorphenamine maleate (adult 10mg, children 0,2 mg/Kg by intravenous injection), intravenous hydrocortisone (adult 100 mg, children 2mg/kg)\nIX. EVOLUTION AND PROGNOSIS\nObservation of the response to antivenom, in g"
+  ]
+ },
+ {
+  "chunk_id": "s04_shock_0026",
+  "stratum": "table",
+  "type": "table",
+  "section": "4. Shock",
+  "pdf_pages": [
+   56
+  ],
+  "printed_pages": [
+   43
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 56,
+    "bbox_pt_topleft": [
+     67.7,
+     619.4,
+     531.6,
+     764.5
+    ]
+   }
+  ],
+  "text_shown": "i. Septic shock\n\n| Supportive Treatment | Etiologic Treatment |\n| --- | --- |\n| ▪ Oxygen therapy (6-10L/min) - Intubation - Ventilation ▪ 2 larges peripheral IV, Central venous catheter (CVC) if needed ▪ Measure serum lactate ▪ Fluid therapy: | ▪ BLOOD CULTURE prior to antibiotic use ▪ Empiric antibiotic therapy: ▪ IV - dual therapy ▪ Choice according to clinical context, suspected infectious source |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    0
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s04_shock_0025",
+   "A. Hypovolemic Shock\n\n| Supportive Treatment | Etiologic Treatment |\n| --- | --- |\n| Notes: ▪ The presence or likelihood of severe, ongoing hemorrhage, Massive Transfusion Protocol (MTP) in a 1:1:1 ratio of plasma to platelets to pRBCs is generally used. |  |\nNotes:\n▪ The presence or likelihood of severe, ongoing hemorrhage, Massive Transfusion Protocol (MTP) in a 1:1:1 ratio of plasma to platelets to pRBCs is generally used."
+  ],
+  "next_chunk": [
+   "s04_shock_0027",
+   "|  |  |\n| --- | --- |\n| ▪ Crystalloids: 30 ml/kg (usually 500 to 1000ml) ▪ Red blood cells if Hb < 8g/dl ▪ Norepinephrine: Goal MAP > 65 mmHg, dose 5-30 mcg/min IV ▪ If no response: Acute adrenal insufficiency ▪ Hydrocortisone: 200 to 300mg IV or 3 to 4 injections (during 5 days then titrated) | ▪ Nosocomial pneumonia: ▪ Carbapenem + Vancomycin ▪ Urinary or biliary infections: ▪ C3G or Quinolones + Aminosides ▪ Soft tissue infections ▪ C3G + Flagyl + Aminosides ▪ Fulminant purpuras: ▪ Carbapenem +/- Vancomycin ▪ Source control: close-space infection drained or debrided (eg, empyema, abscess) |"
+  ]
+ },
+ {
+  "chunk_id": "s40_mitral_regurgitation_mr_0017",
+  "stratum": "figure",
+  "type": "figure",
+  "section": "40. Mitral Regurgitation (MR)",
+  "pdf_pages": [
+   381
+  ],
+  "printed_pages": [
+   368
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 381,
+    "bbox_pt_topleft": [
+     301.1,
+     126.5,
+     505.4,
+     329.3
+    ]
+   }
+  ],
+  "text_shown": "Figure in section 40 (Mitral Regurgitation (MR)), page 368",
+  "image_shown": "out/figures_v1/png/7708.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s40_mitral_regurgitation_mr_0016",
+   "Figure in section 40 (Mitral Regurgitation (MR)), page 368"
+  ],
+  "next_chunk": [
+   "s40_mitral_regurgitation_mr_0018",
+   "It can show whether the heart is enlarged, which can be a sign of certain types of heart valve disease.\n4, Blood test: CBC, Diabetes screanning (Fasting Glucose, HbA1C), Kidney function (Iono, urea, creat), Uric acide, TC, HDL, LD, TG, liver functions (Transaminases, GGT, Bilirubines, PAL, Albumine), TSH, T4, Cortisol, Calcium, Magnesium,\nVI. DIFFERENTIAL DIAGNOSIS\n• Aortic stenosis (AS)\n• Tricuspid Regurgitation (TR)\n• Obstructive Hypertrophic cardiomyopathy (OHCM)\n• Congestive heart failure\nVII. MANAGEMENT: MR IS LONG TERM TOLERANCE\n• Mild to Moderate: Follow up and prevention of endocarditi"
+  ]
+ },
+ {
+  "chunk_id": "s32_emergency_bradycardia_0013",
+  "stratum": "figure",
+  "type": "figure",
+  "section": "32. Emergency Bradycardia",
+  "pdf_pages": [
+   318
+  ],
+  "printed_pages": [
+   305
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 318,
+    "bbox_pt_topleft": [
+     72.0,
+     301.4,
+     462.1,
+     381.5
+    ]
+   }
+  ],
+  "text_shown": "Figure (4). ECG normalized after potassium level correction.",
+  "image_shown": "out/figures_v1/png/6392.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s32_emergency_bradycardia_0012",
+   "Figure (3). Escape junctional rhythm, peaked T wave and shortened QTc consistent with hyperkalemia."
+  ],
+  "next_chunk": [
+   "s32_emergency_bradycardia_0014",
+   "The common complications include sudden cardiac death, syncope, trauma secondary to fall after syncope, worsening of heart failure, hypotension and/or shock, ventricular tachycardia/fibrillation, death.\nIX. EFERENCES\n1. Brignole M, Auricchio A, Baron-Esquivias G et al. 2013 ESC guidelines on cardiac pacing and cardiac resynchronization therapy: the Task Force on cardiac pacing and resynchronization therapy of the European Society of Cardiology (ESC). Developed in collaboration with the European Heart Rhythm Association (EHRA). Eur Heart J. 2013 Aug;34(29):2281-329.\n2. Panchal AR, Bartos JA, Ca"
+  ]
+ },
+ {
+  "chunk_id": "s36_chronic_heart_failure_0018",
+  "stratum": "table",
+  "type": "table",
+  "section": "36. Chronic Heart failure",
+  "pdf_pages": [
+   353
+  ],
+  "printed_pages": [
+   340
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 353,
+    "bbox_pt_topleft": [
+     2.7,
+     70.5,
+     591.5,
+     390.2
+    ]
+   }
+  ],
+  "text_shown": "| Recommendations | Class | Level |\n| --- | --- | --- |\nSacubitril/valsartan is recommended as a replacement for an ACE-I in patients\nwith HFrEF to reduce the risk of HF hospitalization and death.\nI\nB\nACE-I = angiotensin-converting enzyme inhibitor; HF = heart failure; HFrEF = heart failure with reduced ejection fraction; LVEF = left ventricular ejection fraction;\nMRA = mineralocorticoid receptor antagonist; NYHA= New York Heart Association.\n©ESC\nwww.escardio.org/guidelines\n2021 ESC Guidelines for the diagnosis and treatment of acute and chronic heart failure\n(European Heart Journal 2021 – doi:10.1093/eurheartj/ehab368)",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 2,
+   "of": 2,
+   "rows": null,
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s36_chronic_heart_failure_0017",
+   "| Recommendations | Class | Level |\n| --- | --- | --- |\n| An ACE-I is recommended for patients with HFrEF to reduce the risk of HF hospitalization and death. | I | A |\n| A beta-blocker is recommended for patients with stable HFrEF to reduce the risk of HF hospitalization and death. | I | A |\n| An MRA is recommended for patients with HFrEF to reduce the risk of HF hospitalization and death. | I | A |\n| Dapagliflozin or empagliflozin are recommended for patients with HFrEF to reduce the risk of HF hospitalization and death. | I | A |\n| Sacubitril/valsartan is recommended as a replacement for an "
+  ],
+  "next_chunk": [
+   "s36_chronic_heart_failure_0019",
+   "|  | Starting dose | Target dose |\n| --- | --- | --- |\n| ACE-I |  |  |\n| Captopril^a | 6.25 mg t.i.d. | 50 mg t.i.d. |\n| Enalapril | 2.5 mg b.i.d. | 10–20 mg b.i.d. |\n| Lisinopril^b | 2.5–5 mg o.d. | 20–35 mg o.d. |\n| Ramipril | 2.5 mg b.i.d. | 5 mg b.i.d. |\n| Trandolapril^a | 0.5 mg o.d. | 4 mg o.d. |\n| ARNI |  |  |\n| Sacubitril/valsartan | 49/51 mg b.i.d.^c | 97/103 mg b.i.d. |\n| Beta-blockers |  |  |\n| Bisoprolol | 1.25 mg o.d. | 10 mg o.d. |\n| Carvedilol | 3.125 mg b.i.d. | 25 mg b.i.d.^e |\n| Metoprolol succinate (CR/XL) | 12.5–25 mg o.d. | 200 mg o.d. |\n| Nebivolol^d | 1.25 mg o.d. | 10 m"
+  ]
+ },
+ {
+  "chunk_id": "s14_cardiopulmonary_arrest_basic_0035",
+  "stratum": "flowchart",
+  "type": "figure",
+  "section": "14. Cardiopulmonary Arrest Basic and Advance Cardiac Life Support",
+  "pdf_pages": [
+   166
+  ],
+  "printed_pages": [
+   153
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 166,
+    "bbox_pt_topleft": [
+     93.5,
+     31.6,
+     500.9,
+     493.1
+    ]
+   }
+  ],
+  "text_shown": "Algorithm for VF/ pulseless VT management",
+  "image_shown": "out/figures_v1/png/3250.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s14_cardiopulmonary_arrest_basic_0034",
+   "Figure in section 14 (Cardiopulmonary Arrest Basic and Advance Cardiac Life Support), page 152"
+  ],
+  "next_chunk": [
+   "s14_cardiopulmonary_arrest_basic_0036",
+   "Figure in section 14 (Cardiopulmonary Arrest Basic and Advance Cardiac Life Support), page 153"
+  ]
+ },
+ {
+  "chunk_id": "s04_shock_0033",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "4. Shock",
+  "pdf_pages": [
+   61
+  ],
+  "printed_pages": [
+   48
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 61,
+    "bbox_pt_topleft": [
+     71.9,
+     266.3,
+     520.2,
+     468.9
+    ]
+   }
+  ],
+  "text_shown": "▪ Patients with trauma to the spinal cord can have distributive shock from injury-related autonomic dysfunction and cardiogenic shock from myocardial depression.\n▪ Patients with a ruptured left ventricular free wall aneurysm can have cardiogenic shock from primary pump failure, obstructive shock from cardiac tamponade when blood loss is contained by the pericardial sac, and hemorrhagic shock when blood loss is not contained by the pericardial sac.\n▪ Patients with septic shock may transition from a distributive (low systemic vascular resistance) shock state to multifactorial shock state after massive volume resuscitation that results in abdominal compartment syndrome and/or acute right heart syndrome.\nIX. EVOLUTION AND PROGNOSIS\nEffects of shock are reversible in the early stages and a delay in diagnosis and/or timely initiation of treatment can lead to irreversible changes including multiorgan failure (MOF) and death. Even with treatment, mortality from cardiogenic shock after MI (60 to 65%) and septic shock (30 to 40%) is high. Prognosis depends on the cause, preexisting or complicating illness, time between onset and diagnosis, and promptness and adequacy of therapy.",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s04_shock_0032",
+   "Algorithm 2: Management of anaphylaxis"
+  ],
+  "next_chunk": [
+   "s04_shock_0034",
+   "Prognosis depends on the cause, preexisting or complicating illness, time between onset and diagnosis, and promptness and adequacy of therapy.\nX. COMPLICATIONS\nAs global tissue hypoxia progresses, shock ensues, followed by the multiorgan dysfunction syndrome (MODS), which is manifested by:\n▪ Acute renal failure (ARF)\n▪ Respiratory failure: Acute respiratory distress syndrome (ARDS)\n▪ Myocardial depression\n▪ Liver failure\n▪ Disseminated intravascular coagulation (DIC)\n▪ Anoxic encephalopathy.\nOnce MODS progresses, in some cases, death is inevitable despite proper eradication of the inciting cau"
+  ]
+ },
+ {
+  "chunk_id": "s50_cardiovascular_drugs_pregnancy_0002",
+  "stratum": "table",
+  "type": "table",
+  "section": "50. Cardiovascular Drugs and Pregnancy",
+  "pdf_pages": [
+   464
+  ],
+  "printed_pages": [
+   451
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 464,
+    "bbox_pt_topleft": [
+     65.5,
+     408.0,
+     521.4,
+     706.8
+    ]
+   }
+  ],
+  "text_shown": "Table 1. FDA Drug Classifications\n\n|  |  |\n| --- | --- |\n| Rating A | Controlled study in women fall to demonstrate a risk to the fetus in the first trimester; no evidence of a risk |\n| Rating B | Either animal-reproduction studies have note demonstrate a fetal risk but there are no controlled studies in pregnant women or animal-reproduction studies have shown adverse effect (other than a decrease in fertility) that was not confirmed in controlled studies in women in the first trimester (and there is no evidence of a risk in later trimesters) |\n| Rating C | Either studies in animals have revealed adverse effects on the fetus (teratogenic, embryocidal, or other) and there are no controlled studies in women or studies in women and animal are not available. Drugs should be given only if the potential benefits justify the potential risk to the fetus. |\n| Rating D | There is positive evidence of human fetal risk, but the benefits from use in pregnant women may be acceptable despite the risk (eg, if the drug is needed in a life-threating situation or for a serious disease for which safer drugs cannot be used or are ineffective). |\n| Rating X | Studies in animals or human beings have demonstrated fetal abnormalities, there is evidence of fetal risk based on human experience, or both, and the risk of the use of the drug in pregnant women clearly outweigh any possible benefit. There drug is contraindicated in women who are or may become pregnant. |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    4
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s50_cardiovascular_drugs_pregnancy_0001",
+   "The potential risk of a drug and the possible benefit of the therapy must be weighed against each other.\nBefore pharmacological treatment in pregnancy is started, it is recommended to check table below (Table 2) for clinical safety data.\nIn the absence of clinical safety data, it is recommended to check the electronic drug table (www.safefetus.com) for pre-clinical safety data.\nIn the absence of adequate human safety data, decision-making should be based on individual drug efficacy and safety profiles, and the available animal data, and the decision must be made together with the patient.\nDeci"
+  ],
+  "next_chunk": [
+   "s50_cardiovascular_drugs_pregnancy_0003",
+   "Decision making based on former US Food and Drug Administration (FAD) categories alone is no longer recommended.\nII. RECOMMENDATION FOR DRUGS USES\nAngiotensin-converting enzyme (ACE) inhibitors and angiotensin receptor blockers (ARB) are pregnancy category D drugs because of the risk of reduced fetal renal function and increased fetal and neonatal morbidity and death, especially with use during the 2^nd and 3^rd trimester. Women taking ACE inhibitors or ARB who desire to become pregnant should be advised to stop taking these drugs before conception to minimize the risk of fetal abnormality.\nß-"
+  ]
+ }
+]

@@ -1,0 +1,75 @@
+page,region_id,verified,verdict,changes
+31,795,reviewed,fixed,spans
+31,798,reviewed,correct,
+49,1070,reviewed,header,header rows 0 -> 1
+53,1145,reviewed,header,header rows 0 -> 2
+54,1147,reviewed,header,header rows 0 -> 1
+56,1215,reviewed,header,header rows 0 -> 1
+56,1220,reviewed,header,header rows 0 -> 1
+57,1222,reviewed,correct,
+57,1231,reviewed,header,header rows 0 -> 1
+81,1730,reviewed,fixed,spans
+92,1949,reviewed,fixed,spans; header rows 1 -> 0
+96,1991,reviewed,correct,
+111,2258,reviewed,correct,
+130,2504,reviewed,correct,
+157,3157,reviewed,fixed,words moved between cells
+158,3164,reviewed,correct,
+175,3445,reviewed,fixed,spans; header rows 2 -> 1
+181,3577,reviewed,correct,
+192,3799,reviewed,fixed,spans
+252,5041,reviewed,correct,
+257,5169,reviewed,correct,
+261,5283,reviewed,header,header rows 0 -> 1
+269,5392,reviewed,fixed,rows/cols 4x4 -> 4x3; spans; words moved between cells
+273,5501,reviewed,fixed,rows/cols 13x4 -> 13x3; header rows 0 -> 1; words moved between cells
+277,5598,reviewed,correct,
+278,5600,reviewed,correct,
+287,5835,reviewed,correct,
+287,5837,reviewed,fixed,split into 2; rows/cols 7x5 -> 14x2; spans; header rows 2 -> 1; words moved between cells
+290,5908,reviewed,header,header rows 2 -> 1
+295,6026,reviewed,correct,
+295,6027,reviewed,correct,
+296,6030,reviewed,fixed,split into 2; rows/cols 8x5 -> 8x2; spans; header rows 1 -> 2; words moved between cells
+296,6032,reviewed,fixed,split into 2; rows/cols 8x3 -> 4x3; header rows 0 -> 1; words moved between cells
+296,6034,reviewed,correct,
+297,6043,reviewed,fixed,rows/cols 6x3 -> 6x2; spans; words moved between cells
+297,6049,reviewed,fixed,split into 4; rows/cols 13x2 -> 7x2; spans; header rows 0 -> 1; words moved between cells
+322,6450,reviewed,correct,
+322,6452,reviewed,correct,
+322,6454,reviewed,correct,
+323,6459,reviewed,correct,
+324,6496,reviewed,fixed,split into 2; rows/cols 12x2 -> 8x2; words moved between cells
+325,6499,reviewed,fixed,split into 2; rows/cols 16x2 -> 12x2; words moved between cells
+328,6550,reviewed,fixed,spans; header rows 2 -> 1
+333,6650,reviewed,correct,
+333,6651,reviewed,correct,
+335,6710,reviewed,fixed,header rows 0 -> 2; words moved between cells
+337,6788,reviewed,correct,
+338,6794,reviewed,fixed,rows/cols 7x3 -> 26x3; spans; words moved between cells
+342,6873,reviewed,correct,
+392,7931,reviewed,correct,
+393,7940,reviewed,fixed,spans
+395,7959,reviewed,correct,
+398,8032,reviewed,correct,
+399,8037,reviewed,correct,
+399,8039,reviewed,correct,
+402,8084,reviewed,fixed,split into 3; rows/cols 18x2 -> 11x2; words moved between cells
+403,8104,reviewed,correct,
+404,8107,reviewed,correct,
+404,8110,reviewed,correct,
+404,8112,reviewed,header,header rows 0 -> 1
+406,8144,reviewed,fixed,spans; header rows 0 -> 1; words moved between cells
+406,8150,reviewed,correct,
+428,8469,reviewed,header,header rows 0 -> 1
+430,8517,reviewed,correct,
+435,8630,reviewed,fixed,rows/cols 14x4 -> 13x4; header rows 2 -> 1; words moved between cells; false superscript removed
+456,9089,reviewed,fixed,spans; header rows 0 -> 2; words moved between cells
+460,9193,reviewed,correct,
+461,9195,reviewed,fixed,rows/cols 1x2 -> 1x3
+461,9197,reviewed,fixed,rows/cols 4x2 -> 4x3; words moved between cells
+465,9273,reviewed,fixed,rows/cols 5x8 -> 8x8; spans; header rows 4 -> 1; words moved between cells
+466,9275,reviewed,fixed,rows/cols 13x8 -> 19x8; spans; header rows 2 -> 1; words moved between cells
+467,9277,reviewed,fixed,rows/cols 16x8 -> 21x8; spans; header rows 2 -> 1; words moved between cells
+469,9289,reviewed,header,header rows 0 -> 1
+469,9290,reviewed,header,header rows 0 -> 1

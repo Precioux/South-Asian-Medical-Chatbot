@@ -1,0 +1,77 @@
+# installed libraries and environments
+libs/
+conda_pkgs/
+poppler_env/
+conda_envs/
+venv/
+.venv/
+env/
+site-packages/
+*.so
+*.so.*
+
+# caches
+__pycache__/
+*.pyc
+.cache/
+.conda/
+.ipynb_checkpoints/
+
+# logs, pid files, tmp
+logs/
+*.log
+*.pid
+tmp/
+
+# render folders (page renders, crops, review images; delivered images are kept:
+# figures_v*/webp, tables_v5_images)
+out/check_pages/
+out/check2_pages/
+out/order_check/
+figs/
+crops/
+sheets/
+cards/
+view/
+judge/
+boxes/
+packets/
+blind/
+scan/
+built/
+pages/
+out/fix_v8_work/glyphs/
+out/fix_v12_work/*.png
+out/fix_v12_work/ocr2/*.png
+out/chunk_v7_work/ocr_p165/*.png
+out/figures_v*/png/
+out/tables_3b/pkg/
+out/tables_3b/*.png
+out/tables_3b/spot/*.png
+out/tables_3a/ref_specs/*.png
+out/tables_v1_work/img/*.png
+out/tables_v1_work/img_crops/
+out/tables_v2_work/img/*.png
+out/tables_v2_work/img_crops/
+out/test_v4/*.png
+out/test_v5/tables/
+out/test_v6/tables/
+
+# test reproduction copies
+repro*/
+recheck/
+
+# secrets
+.env
+*.env
+*credential*
+*secret*
+aau_token*
+*.token
+*.pem
+*.key
+.netrc
+id_rsa*
+id_ed25519*
+
+# anything over 50 MB (none left after the rules above; checked before commit)

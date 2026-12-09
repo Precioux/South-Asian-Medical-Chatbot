@@ -1,0 +1,1082 @@
+{
+ "violations": [
+  {
+   "table": 8269,
+   "page": 411,
+   "kind": "label",
+   "group_rows": [
+    11,
+    23
+   ],
+   "group_tokens": 471,
+   "merged_tokens": 396,
+   "justified": true,
+   "cut_after_row": 17,
+   "label_repeated_in_next": true,
+   "chunks": [
+    "s45_infectious_endocarditis_0016",
+    "s45_infectious_endocarditis_0017"
+   ]
+  },
+  {
+   "table": 8269,
+   "page": 411,
+   "kind": "label",
+   "group_rows": [
+    24,
+    36
+   ],
+   "group_tokens": 431,
+   "merged_tokens": 358,
+   "justified": true,
+   "cut_after_row": 29,
+   "label_repeated_in_next": true,
+   "chunks": [
+    "s45_infectious_endocarditis_0044",
+    "s45_infectious_endocarditis_0045"
+   ]
+  },
+  {
+   "table": 8274,
+   "page": 412,
+   "kind": "label",
+   "group_rows": [
+    0,
+    18
+   ],
+   "group_tokens": 685,
+   "merged_tokens": 511,
+   "justified": true,
+   "cut_after_row": 7,
+   "label_repeated_in_next": true,
+   "chunks": [
+    "s45_infectious_endocarditis_0019",
+    "s45_infectious_endocarditis_0020"
+   ]
+  },
+  {
+   "table": 8274,
+   "page": 412,
+   "kind": "span",
+   "group_rows": [
+    8,
+    18
+   ],
+   "group_tokens": 412,
+   "merged_tokens": 448,
+   "justified": true,
+   "cut_after_row": 15,
+   "label_repeated_in_next": null,
+   "chunks": [
+    "s45_infectious_endocarditis_0020",
+    "s45_infectious_endocarditis_0021"
+   ]
+  },
+  {
+   "table": 8274,
+   "page": 412,
+   "kind": "label",
+   "group_rows": [
+    0,
+    18
+   ],
+   "group_tokens": 685,
+   "merged_tokens": 448,
+   "justified": true,
+   "cut_after_row": 15,
+   "label_repeated_in_next": true,
+   "chunks": [
+    "s45_infectious_endocarditis_0020",
+    "s45_infectious_endocarditis_0021"
+   ]
+  },
+  {
+   "table": 8274,
+   "page": 412,
+   "kind": "label",
+   "group_rows": [
+    19,
+    43
+   ],
+   "group_tokens": 949,
+   "merged_tokens": 418,
+   "justified": true,
+   "cut_after_row": 24,
+   "label_repeated_in_next": true,
+   "chunks": [
+    "s45_infectious_endocarditis_0022",
+    "s45_infectious_endocarditis_0023"
+   ]
+  },
+  {
+   "table": 8274,
+   "page": 412,
+   "kind": "span",
+   "group_rows": [
+    25,
+    33
+   ],
+   "group_tokens": 327,
+   "merged_tokens": 526,
+   "justified": true,
+   "cut_after_row": 32,
+   "label_repeated_in_next": null,
+   "chunks": [
+    "s45_infectious_endocarditis_0023",
+    "s45_infectious_endocarditis_0024"
+   ]
+  },
+  {
+   "table": 8274,
+   "page": 412,
+   "kind": "label",
+   "group_rows": [
+    19,
+    43
+   ],
+   "group_tokens": 949,
+   "merged_tokens": 526,
+   "justified": true,
+   "cut_after_row": 32,
+   "label_repeated_in_next": true,
+   "chunks": [
+    "s45_infectious_endocarditis_0023",
+    "s45_infectious_endocarditis_0024"
+   ]
+  },
+  {
+   "table": 8274,
+   "page": 412,
+   "kind": "label",
+   "group_rows": [
+    19,
+    43
+   ],
+   "group_tokens": 949,
+   "merged_tokens": 453,
+   "justified": true,
+   "cut_after_row": 37,
+   "label_repeated_in_next": true,
+   "chunks": [
+    "s45_infectious_endocarditis_0024",
+    "s45_infectious_endocarditis_0046"
+   ]
+  },
+  {
+   "table": 8276,
+   "page": 413,
+   "kind": "label",
+   "group_rows": [
+    0,
+    18
+   ],
+   "group_tokens": 717,
+   "merged_tokens": 401,
+   "justified": true,
+   "cut_after_row": 5,
+   "label_repeated_in_next": true,
+   "chunks": [
+    "s45_infectious_endocarditis_0025",
+    "s45_infectious_endocarditis_0026"
+   ]
+  },
+  {
+   "table": 8276,
+   "page": 413,
+   "kind": "span",
+   "group_rows": [
+    6,
+    14
+   ],
+   "group_tokens": 332,
+   "merged_tokens": 543,
+   "justified": true,
+   "cut_after_row": 13,
+   "label_repeated_in_next": null,
+   "chunks": [
+    "s45_infectious_endocarditis_0026",
+    "s45_infectious_endocarditis_0027"
+   ]
+  },
+  {
+   "table": 8276,
+   "page": 413,
+   "kind": "label",
+   "group_rows": [
+    0,
+    18
+   ],
+   "group_tokens": 717,
+   "merged_tokens": 543,
+   "justified": true,
+   "cut_after_row": 13,
+   "label_repeated_in_next": true,
+   "chunks": [
+    "s45_infectious_endocarditis_0026",
+    "s45_infectious_endocarditis_0027"
+   ]
+  },
+  {
+   "table": 8280,
+   "page": 413,
+   "kind": "span",
+   "group_rows": [
+    1,
+    10
+   ],
+   "group_tokens": 341,
+   "merged_tokens": 422,
+   "justified": true,
+   "cut_after_row": 9,
+   "label_repeated_in_next": null,
+   "chunks": [
+    "s45_infectious_endocarditis_0029",
+    "s45_infectious_endocarditis_0030"
+   ]
+  },
+  {
+   "table": 8280,
+   "page": 413,
+   "kind": "label",
+   "group_rows": [
+    0,
+    21
+   ],
+   "group_tokens": 755,
+   "merged_tokens": 422,
+   "justified": true,
+   "cut_after_row": 9,
+   "label_repeated_in_next": true,
+   "chunks": [
+    "s45_infectious_endocarditis_0029",
+    "s45_infectious_endocarditis_0030"
+   ]
+  },
+  {
+   "table": 8280,
+   "page": 413,
+   "kind": "label",
+   "group_rows": [
+    0,
+    21
+   ],
+   "group_tokens": 755,
+   "merged_tokens": 406,
+   "justified": true,
+   "cut_after_row": 10,
+   "label_repeated_in_next": true,
+   "chunks": [
+    "s45_infectious_endocarditis_0030",
+    "s45_infectious_endocarditis_0031"
+   ]
+  },
+  {
+   "table": 8280,
+   "page": 413,
+   "kind": "span",
+   "group_rows": [
+    11,
+    21
+   ],
+   "group_tokens": 390,
+   "merged_tokens": 471,
+   "justified": true,
+   "cut_after_row": 18,
+   "label_repeated_in_next": null,
+   "chunks": [
+    "s45_infectious_endocarditis_0031",
+    "s45_infectious_endocarditis_0047"
+   ]
+  },
+  {
+   "table": 8280,
+   "page": 413,
+   "kind": "label",
+   "group_rows": [
+    0,
+    21
+   ],
+   "group_tokens": 755,
+   "merged_tokens": 471,
+   "justified": true,
+   "cut_after_row": 18,
+   "label_repeated_in_next": true,
+   "chunks": [
+    "s45_infectious_endocarditis_0031",
+    "s45_infectious_endocarditis_0047"
+   ]
+  },
+  {
+   "table": 8423,
+   "page": 421,
+   "kind": "label",
+   "group_rows": [
+    11,
+    23
+   ],
+   "group_tokens": 471,
+   "merged_tokens": 396,
+   "justified": true,
+   "cut_after_row": 17,
+   "label_repeated_in_next": true,
+   "chunks": [
+    "s46_infectious_endocarditis_0015",
+    "s46_infectious_endocarditis_0016"
+   ]
+  },
+  {
+   "table": 8423,
+   "page": 421,
+   "kind": "label",
+   "group_rows": [
+    24,
+    36
+   ],
+   "group_tokens": 431,
+   "merged_tokens": 358,
+   "justified": true,
+   "cut_after_row": 29,
+   "label_repeated_in_next": true,
+   "chunks": [
+    "s46_infectious_endocarditis_0017",
+    "s46_infectious_endocarditis_0042"
+   ]
+  },
+  {
+   "table": 8427,
+   "page": 422,
+   "kind": "label",
+   "group_rows": [
+    0,
+    18
+   ],
+   "group_tokens": 685,
+   "merged_tokens": 511,
+   "justified": true,
+   "cut_after_row": 7,
+   "label_repeated_in_next": true,
+   "chunks": [
+    "s46_infectious_endocarditis_0018",
+    "s46_infectious_endocarditis_0019"
+   ]
+  },
+  {
+   "table": 8427,
+   "page": 422,
+   "kind": "span",
+   "group_rows": [
+    8,
+    18
+   ],
+   "group_tokens": 412,
+   "merged_tokens": 448,
+   "justified": true,
+   "cut_after_row": 15,
+   "label_repeated_in_next": null,
+   "chunks": [
+    "s46_infectious_endocarditis_0019",
+    "s46_infectious_endocarditis_0020"
+   ]
+  },
+  {
+   "table": 8427,
+   "page": 422,
+   "kind": "label",
+   "group_rows": [
+    0,
+    18
+   ],
+   "group_tokens": 685,
+   "merged_tokens": 448,
+   "justified": true,
+   "cut_after_row": 15,
+   "label_repeated_in_next": true,
+   "chunks": [
+    "s46_infectious_endocarditis_0019",
+    "s46_infectious_endocarditis_0020"
+   ]
+  },
+  {
+   "table": 8427,
+   "page": 422,
+   "kind": "label",
+   "group_rows": [
+    19,
+    43
+   ],
+   "group_tokens": 949,
+   "merged_tokens": 418,
+   "justified": true,
+   "cut_after_row": 24,
+   "label_repeated_in_next": true,
+   "chunks": [
+    "s46_infectious_endocarditis_0021",
+    "s46_infectious_endocarditis_0022"
+   ]
+  },
+  {
+   "table": 8427,
+   "page": 422,
+   "kind": "span",
+   "group_rows": [
+    25,
+    33
+   ],
+   "group_tokens": 327,
+   "merged_tokens": 526,
+   "justified": true,
+   "cut_after_row": 32,
+   "label_repeated_in_next": null,
+   "chunks": [
+    "s46_infectious_endocarditis_0022",
+    "s46_infectious_endocarditis_0023"
+   ]
+  },
+  {
+   "table": 8427,
+   "page": 422,
+   "kind": "label",
+   "group_rows": [
+    19,
+    43
+   ],
+   "group_tokens": 949,
+   "merged_tokens": 526,
+   "justified": true,
+   "cut_after_row": 32,
+   "label_repeated_in_next": true,
+   "chunks": [
+    "s46_infectious_endocarditis_0022",
+    "s46_infectious_endocarditis_0023"
+   ]
+  },
+  {
+   "table": 8427,
+   "page": 422,
+   "kind": "label",
+   "group_rows": [
+    19,
+    43
+   ],
+   "group_tokens": 949,
+   "merged_tokens": 453,
+   "justified": true,
+   "cut_after_row": 37,
+   "label_repeated_in_next": true,
+   "chunks": [
+    "s46_infectious_endocarditis_0023",
+    "s46_infectious_endocarditis_0044"
+   ]
+  },
+  {
+   "table": 8429,
+   "page": 423,
+   "kind": "label",
+   "group_rows": [
+    0,
+    18
+   ],
+   "group_tokens": 717,
+   "merged_tokens": 401,
+   "justified": true,
+   "cut_after_row": 5,
+   "label_repeated_in_next": true,
+   "chunks": [
+    "s46_infectious_endocarditis_0024",
+    "s46_infectious_endocarditis_0025"
+   ]
+  },
+  {
+   "table": 8429,
+   "page": 423,
+   "kind": "span",
+   "group_rows": [
+    6,
+    14
+   ],
+   "group_tokens": 332,
+   "merged_tokens": 543,
+   "justified": true,
+   "cut_after_row": 13,
+   "label_repeated_in_next": null,
+   "chunks": [
+    "s46_infectious_endocarditis_0025",
+    "s46_infectious_endocarditis_0026"
+   ]
+  },
+  {
+   "table": 8429,
+   "page": 423,
+   "kind": "label",
+   "group_rows": [
+    0,
+    18
+   ],
+   "group_tokens": 717,
+   "merged_tokens": 543,
+   "justified": true,
+   "cut_after_row": 13,
+   "label_repeated_in_next": true,
+   "chunks": [
+    "s46_infectious_endocarditis_0025",
+    "s46_infectious_endocarditis_0026"
+   ]
+  },
+  {
+   "table": 8432,
+   "page": 423,
+   "kind": "span",
+   "group_rows": [
+    1,
+    10
+   ],
+   "group_tokens": 341,
+   "merged_tokens": 422,
+   "justified": true,
+   "cut_after_row": 9,
+   "label_repeated_in_next": null,
+   "chunks": [
+    "s46_infectious_endocarditis_0028",
+    "s46_infectious_endocarditis_0029"
+   ]
+  },
+  {
+   "table": 8432,
+   "page": 423,
+   "kind": "label",
+   "group_rows": [
+    0,
+    21
+   ],
+   "group_tokens": 755,
+   "merged_tokens": 422,
+   "justified": true,
+   "cut_after_row": 9,
+   "label_repeated_in_next": true,
+   "chunks": [
+    "s46_infectious_endocarditis_0028",
+    "s46_infectious_endocarditis_0029"
+   ]
+  },
+  {
+   "table": 8432,
+   "page": 423,
+   "kind": "label",
+   "group_rows": [
+    0,
+    21
+   ],
+   "group_tokens": 755,
+   "merged_tokens": 406,
+   "justified": true,
+   "cut_after_row": 10,
+   "label_repeated_in_next": true,
+   "chunks": [
+    "s46_infectious_endocarditis_0029",
+    "s46_infectious_endocarditis_0030"
+   ]
+  },
+  {
+   "table": 8432,
+   "page": 423,
+   "kind": "span",
+   "group_rows": [
+    11,
+    21
+   ],
+   "group_tokens": 390,
+   "merged_tokens": 471,
+   "justified": true,
+   "cut_after_row": 18,
+   "label_repeated_in_next": null,
+   "chunks": [
+    "s46_infectious_endocarditis_0030",
+    "s46_infectious_endocarditis_0045"
+   ]
+  },
+  {
+   "table": 8432,
+   "page": 423,
+   "kind": "label",
+   "group_rows": [
+    0,
+    21
+   ],
+   "group_tokens": 755,
+   "merged_tokens": 471,
+   "justified": true,
+   "cut_after_row": 18,
+   "label_repeated_in_next": true,
+   "chunks": [
+    "s46_infectious_endocarditis_0030",
+    "s46_infectious_endocarditis_0045"
+   ]
+  },
+  {
+   "table": 9273,
+   "page": 465,
+   "kind": "span",
+   "group_rows": [
+    1,
+    4
+   ],
+   "group_tokens": 394,
+   "merged_tokens": 546,
+   "justified": true,
+   "cut_after_row": 2,
+   "label_repeated_in_next": null,
+   "chunks": [
+    "s50_cardiovascular_drugs_pregnancy_0006",
+    "s50_cardiovascular_drugs_pregnancy_0007"
+   ]
+  },
+  {
+   "table": 9273,
+   "page": 465,
+   "kind": "label",
+   "group_rows": [
+    0,
+    6
+   ],
+   "group_tokens": 493,
+   "merged_tokens": 546,
+   "justified": true,
+   "cut_after_row": 2,
+   "label_repeated_in_next": true,
+   "chunks": [
+    "s50_cardiovascular_drugs_pregnancy_0006",
+    "s50_cardiovascular_drugs_pregnancy_0007"
+   ]
+  },
+  {
+   "table": 9273,
+   "page": 465,
+   "kind": "label",
+   "group_rows": [
+    0,
+    6
+   ],
+   "group_tokens": 493,
+   "merged_tokens": 389,
+   "justified": true,
+   "cut_after_row": 5,
+   "label_repeated_in_next": true,
+   "chunks": [
+    "s50_cardiovascular_drugs_pregnancy_0007",
+    "s50_cardiovascular_drugs_pregnancy_0016"
+   ]
+  },
+  {
+   "table": 9277,
+   "page": 467,
+   "kind": "label",
+   "group_rows": [
+    0,
+    7
+   ],
+   "group_tokens": 497,
+   "merged_tokens": 482,
+   "justified": true,
+   "cut_after_row": 1,
+   "label_repeated_in_next": true,
+   "chunks": [
+    "s50_cardiovascular_drugs_pregnancy_0009",
+    "s50_cardiovascular_drugs_pregnancy_0010"
+   ]
+  },
+  {
+   "table": 9277,
+   "page": 467,
+   "kind": "label",
+   "group_rows": [
+    0,
+    7
+   ],
+   "group_tokens": 497,
+   "merged_tokens": 620,
+   "justified": true,
+   "cut_after_row": 5,
+   "label_repeated_in_next": true,
+   "chunks": [
+    "s50_cardiovascular_drugs_pregnancy_0010",
+    "s50_cardiovascular_drugs_pregnancy_0011"
+   ]
+  },
+  {
+   "table": 9277,
+   "page": 467,
+   "kind": "span",
+   "group_rows": [
+    12,
+    15
+   ],
+   "group_tokens": 386,
+   "merged_tokens": 600,
+   "justified": true,
+   "cut_after_row": 14,
+   "label_repeated_in_next": null,
+   "chunks": [
+    "s50_cardiovascular_drugs_pregnancy_0012",
+    "s50_cardiovascular_drugs_pregnancy_0013"
+   ]
+  },
+  {
+   "table": 9277,
+   "page": 467,
+   "kind": "label",
+   "group_rows": [
+    11,
+    19
+   ],
+   "group_tokens": 537,
+   "merged_tokens": 600,
+   "justified": true,
+   "cut_after_row": 14,
+   "label_repeated_in_next": true,
+   "chunks": [
+    "s50_cardiovascular_drugs_pregnancy_0012",
+    "s50_cardiovascular_drugs_pregnancy_0013"
+   ]
+  },
+  {
+   "table": 9382,
+   "page": 410,
+   "kind": "span",
+   "group_rows": [
+    2,
+    10
+   ],
+   "group_tokens": 316,
+   "merged_tokens": 430,
+   "justified": true,
+   "cut_after_row": 8,
+   "label_repeated_in_next": null,
+   "chunks": [
+    "s45_infectious_endocarditis_0012",
+    "s45_infectious_endocarditis_0013"
+   ]
+  },
+  {
+   "table": 9382,
+   "page": 410,
+   "kind": "label",
+   "group_rows": [
+    1,
+    10
+   ],
+   "group_tokens": 344,
+   "merged_tokens": 430,
+   "justified": true,
+   "cut_after_row": 8,
+   "label_repeated_in_next": true,
+   "chunks": [
+    "s45_infectious_endocarditis_0012",
+    "s45_infectious_endocarditis_0013"
+   ]
+  },
+  {
+   "table": 9383,
+   "page": 414,
+   "kind": "span",
+   "group_rows": [
+    1,
+    9
+   ],
+   "group_tokens": 303,
+   "merged_tokens": 506,
+   "justified": true,
+   "cut_after_row": 5,
+   "label_repeated_in_next": null,
+   "chunks": [
+    "s45_infectious_endocarditis_0032",
+    "s45_infectious_endocarditis_0033"
+   ]
+  },
+  {
+   "table": 9383,
+   "page": 414,
+   "kind": "label",
+   "group_rows": [
+    0,
+    9
+   ],
+   "group_tokens": 324,
+   "merged_tokens": 506,
+   "justified": true,
+   "cut_after_row": 5,
+   "label_repeated_in_next": true,
+   "chunks": [
+    "s45_infectious_endocarditis_0032",
+    "s45_infectious_endocarditis_0033"
+   ]
+  },
+  {
+   "table": 9383,
+   "page": 414,
+   "kind": "span",
+   "group_rows": [
+    11,
+    17
+   ],
+   "group_tokens": 239,
+   "merged_tokens": 420,
+   "justified": true,
+   "cut_after_row": 15,
+   "label_repeated_in_next": null,
+   "chunks": [
+    "s45_infectious_endocarditis_0034",
+    "s45_infectious_endocarditis_0035"
+   ]
+  },
+  {
+   "table": 9383,
+   "page": 414,
+   "kind": "label",
+   "group_rows": [
+    10,
+    17
+   ],
+   "group_tokens": 271,
+   "merged_tokens": 420,
+   "justified": true,
+   "cut_after_row": 15,
+   "label_repeated_in_next": true,
+   "chunks": [
+    "s45_infectious_endocarditis_0034",
+    "s45_infectious_endocarditis_0035"
+   ]
+  },
+  {
+   "table": 9383,
+   "page": 414,
+   "kind": "span",
+   "group_rows": [
+    19,
+    31
+   ],
+   "group_tokens": 461,
+   "merged_tokens": 518,
+   "justified": true,
+   "cut_after_row": 22,
+   "label_repeated_in_next": null,
+   "chunks": [
+    "s45_infectious_endocarditis_0036",
+    "s45_infectious_endocarditis_0037"
+   ]
+  },
+  {
+   "table": 9383,
+   "page": 414,
+   "kind": "label",
+   "group_rows": [
+    18,
+    31
+   ],
+   "group_tokens": 488,
+   "merged_tokens": 518,
+   "justified": true,
+   "cut_after_row": 22,
+   "label_repeated_in_next": true,
+   "chunks": [
+    "s45_infectious_endocarditis_0036",
+    "s45_infectious_endocarditis_0037"
+   ]
+  },
+  {
+   "table": 9383,
+   "page": 414,
+   "kind": "span",
+   "group_rows": [
+    19,
+    31
+   ],
+   "group_tokens": 461,
+   "merged_tokens": 510,
+   "justified": true,
+   "cut_after_row": 27,
+   "label_repeated_in_next": null,
+   "chunks": [
+    "s45_infectious_endocarditis_0037",
+    "s45_infectious_endocarditis_0048"
+   ]
+  },
+  {
+   "table": 9383,
+   "page": 414,
+   "kind": "label",
+   "group_rows": [
+    18,
+    31
+   ],
+   "group_tokens": 488,
+   "merged_tokens": 510,
+   "justified": true,
+   "cut_after_row": 27,
+   "label_repeated_in_next": true,
+   "chunks": [
+    "s45_infectious_endocarditis_0037",
+    "s45_infectious_endocarditis_0048"
+   ]
+  },
+  {
+   "table": 9384,
+   "page": 424,
+   "kind": "span",
+   "group_rows": [
+    1,
+    9
+   ],
+   "group_tokens": 303,
+   "merged_tokens": 506,
+   "justified": true,
+   "cut_after_row": 5,
+   "label_repeated_in_next": null,
+   "chunks": [
+    "s46_infectious_endocarditis_0031",
+    "s46_infectious_endocarditis_0032"
+   ]
+  },
+  {
+   "table": 9384,
+   "page": 424,
+   "kind": "label",
+   "group_rows": [
+    0,
+    9
+   ],
+   "group_tokens": 324,
+   "merged_tokens": 506,
+   "justified": true,
+   "cut_after_row": 5,
+   "label_repeated_in_next": true,
+   "chunks": [
+    "s46_infectious_endocarditis_0031",
+    "s46_infectious_endocarditis_0032"
+   ]
+  },
+  {
+   "table": 9384,
+   "page": 424,
+   "kind": "span",
+   "group_rows": [
+    11,
+    17
+   ],
+   "group_tokens": 239,
+   "merged_tokens": 420,
+   "justified": true,
+   "cut_after_row": 15,
+   "label_repeated_in_next": null,
+   "chunks": [
+    "s46_infectious_endocarditis_0033",
+    "s46_infectious_endocarditis_0034"
+   ]
+  },
+  {
+   "table": 9384,
+   "page": 424,
+   "kind": "label",
+   "group_rows": [
+    10,
+    17
+   ],
+   "group_tokens": 271,
+   "merged_tokens": 420,
+   "justified": true,
+   "cut_after_row": 15,
+   "label_repeated_in_next": true,
+   "chunks": [
+    "s46_infectious_endocarditis_0033",
+    "s46_infectious_endocarditis_0034"
+   ]
+  },
+  {
+   "table": 9384,
+   "page": 424,
+   "kind": "span",
+   "group_rows": [
+    19,
+    31
+   ],
+   "group_tokens": 461,
+   "merged_tokens": 518,
+   "justified": true,
+   "cut_after_row": 22,
+   "label_repeated_in_next": null,
+   "chunks": [
+    "s46_infectious_endocarditis_0035",
+    "s46_infectious_endocarditis_0036"
+   ]
+  },
+  {
+   "table": 9384,
+   "page": 424,
+   "kind": "label",
+   "group_rows": [
+    18,
+    31
+   ],
+   "group_tokens": 488,
+   "merged_tokens": 518,
+   "justified": true,
+   "cut_after_row": 22,
+   "label_repeated_in_next": true,
+   "chunks": [
+    "s46_infectious_endocarditis_0035",
+    "s46_infectious_endocarditis_0036"
+   ]
+  },
+  {
+   "table": 9384,
+   "page": 424,
+   "kind": "span",
+   "group_rows": [
+    19,
+    31
+   ],
+   "group_tokens": 461,
+   "merged_tokens": 510,
+   "justified": true,
+   "cut_after_row": 27,
+   "label_repeated_in_next": null,
+   "chunks": [
+    "s46_infectious_endocarditis_0036",
+    "s46_infectious_endocarditis_0046"
+   ]
+  },
+  {
+   "table": 9384,
+   "page": 424,
+   "kind": "label",
+   "group_rows": [
+    18,
+    31
+   ],
+   "group_tokens": 488,
+   "merged_tokens": 510,
+   "justified": true,
+   "cut_after_row": 27,
+   "label_repeated_in_next": true,
+   "chunks": [
+    "s46_infectious_endocarditis_0036",
+    "s46_infectious_endocarditis_0046"
+   ]
+  }
+ ],
+ "not_justified": [],
+ "label_not_repeated": [],
+ "empty": [
+  [
+   "s45_infectious_endocarditis_0011",
+   "only label rows"
+  ],
+  [
+   "s46_infectious_endocarditis_0011",
+   "only label rows"
+  ],
+  [
+   "s46_infectious_endocarditis_0043",
+   "no row below the header"
+  ]
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "1663": {
+  "page": 77,
+  "title_region": 1662,
+  "title_page": 77,
+  "old": "B. Investigation",
+  "old_source": "heading",
+  "new": "Non-contrast-enhanced brain CT imaging"
+ },
+ "1675": {
+  "page": 78,
+  "title_region": 1676,
+  "title_page": 78,
+  "old": "b. Hemorrhagic stroke",
+  "old_source": "heading",
+  "new": "CT Scans Showing Common Locations of Spontaneous Hypertensive Intracranial Hemorrhage. A, Thalamus, B, caudate/putamen, C, pons, and D, cerebellum."
+ },
+ "3242": {
+  "page": 163,
+  "title_region": 3241,
+  "title_page": 163,
+  "old": "Adult BLS Algorithm",
+  "old_source": "heading",
+  "new": "Adult BLS Algorithm"
+ },
+ "3245": {
+  "page": 164,
+  "title_region": 3244,
+  "title_page": 164,
+  "old": "Adult ACLS Algorithm",
+  "old_source": "heading",
+  "new": "Adult ACLS Algorithm"
+ },
+ "3253": {
+  "page": 166,
+  "title_region": 3252,
+  "title_page": 166,
+  "old": "Algorithm for PEA management",
+  "old_source": "heading",
+  "new": "Algorithm for PEA management"
+ },
+ "3254": {
+  "page": 166,
+  "title_region": 3252,
+  "title_page": 166,
+  "old": "Algorithm for PEA management",
+  "old_source": "heading",
+  "new": "Algorithm for PEA management"
+ },
+ "3271": {
+  "page": 167,
+  "title_region": 3269,
+  "title_page": 167,
+  "old": "Child/infant mouth-to-mask ventilation",
+  "old_source": "heading",
+  "new": "Child/infant mouth-to-mask ventilation"
+ },
+ "3272": {
+  "page": 167,
+  "title_region": 3270,
+  "title_page": 167,
+  "old": "child/infant bag-valve-mask ventilation",
+  "old_source": "heading",
+  "new": "child/infant bag-valve-mask ventilation"
+ },
+ "4177": {
+  "page": 212,
+  "title_region": 4175,
+  "title_page": 211,
+  "old": "Acute Abdominal Syndrome",
+  "old_source": "section",
+  "new": "Algorithm: Diagnosis of Right Lower quadrant tenderness"
+ },
+ "4375": {
+  "page": 220,
+  "title_region": 4372,
+  "title_page": 219,
+  "old": "Hyperkalemia",
+  "old_source": "section",
+  "new": "Management of Adults with Hyperkalemia (K> 5.5 mEq/L)"
+ },
+ "4431": {
+  "page": 224,
+  "title_region": 4432,
+  "title_page": 224,
+  "old": "Hypokalemia",
+  "old_source": "section",
+  "new": "Etiology of hypokalemia based on urinary electrolytes, Blood pressure, and serum bicarbonate."
+ },
+ "4553": {
+  "page": 229,
+  "title_region": 4552,
+  "title_page": 229,
+  "old": "Algorithm for treatment of hypokalemia",
+  "old_source": "heading",
+  "new": "Algorithm for treatment of hypokalemia"
+ },
+ "5440": {
+  "page": 271,
+  "title_region": 5439,
+  "title_page": 271,
+  "old": "Clotting time using test tube method",
+  "old_source": "heading",
+  "new": "Clotting time using test tube method"
+ },
+ "5441": {
+  "page": 271,
+  "title_region": 5439,
+  "title_page": 271,
+  "old": "Clotting time using test tube method",
+  "old_source": "heading",
+  "new": "Clotting time using test tube method"
+ },
+ "5442": {
+  "page": 271,
+  "title_region": 5439,
+  "title_page": 271,
+  "old": "Clotting time using test tube method",
+  "old_source": "heading",
+  "new": "Clotting time using test tube method"
+ },
+ "5513": {
+  "page": 274,
+  "title_region": 5512,
+  "title_page": 274,
+  "old": "Snake Bites",
+  "old_source": "section",
+  "new": "Algorithm: Recognize species via clinicals/symptoms"
+ },
+ "6713": {
+  "page": 336,
+  "title_region": 6712,
+  "title_page": 336,
+  "old": "Pharmacological treatment",
+  "old_source": "heading",
+  "new": "Pharmacological treatment"
+ },
+ "6815": {
+  "page": 340,
+  "title_region": 6814,
+  "title_page": 340,
+  "old": "Management of hypertensive emergencies",
+  "old_source": "heading",
+  "new": "Management of hypertensive emergencies"
+ },
+ "6970": {
+  "page": 346,
+  "title_region": 6969,
+  "title_page": 346,
+  "old": "Pathophysiology",
+  "old_source": "heading",
+  "new": "Pathophysiology"
+ },
+ "8050": {
+  "page": 400,
+  "title_region": 8049,
+  "title_page": 400,
+  "old": "Deep Venous Thrombosis",
+  "old_source": "section",
+  "new": "Algorithm for deep venous thrombosis assessment and management"
+ },
+ "8689": {
+  "page": 438,
+  "title_region": 8688,
+  "title_page": 438,
+  "old": "Diagnosis and therapeutic approach for relapsing pericarditis",
+  "old_source": "heading",
+  "new": "Diagnosis and therapeutic approach for relapsing pericarditis"
+ },
+ "8709": {
+  "page": 438,
+  "title_region": 8708,
+  "title_page": 438,
+  "old": "Therapeutic overview for constrictive pericarditis",
+  "old_source": "heading",
+  "new": "Therapeutic overview for constrictive pericarditis"
+ },
+ "8724": {
+  "page": 439,
+  "title_region": 8723,
+  "title_page": 439,
+  "old": "Approach to treatment of subacute constrictive pericarditis in adults",
+  "old_source": "heading",
+  "new": "Approach to treatment of subacute constrictive pericarditis in adults"
+ }
+}

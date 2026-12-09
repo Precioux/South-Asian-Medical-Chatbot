@@ -1,0 +1,8 @@
+{
+ "region_id": 3445,
+ "agree": true,
+ "problems": [],
+ "minor": [
+  "The '*' in cells 13,0 / 13,1 refers to the footnote below the table (mg/dL to mmol/L: divide by 18), which is outside the grid; it should stay attached when the table is shown."
+ ]
+}

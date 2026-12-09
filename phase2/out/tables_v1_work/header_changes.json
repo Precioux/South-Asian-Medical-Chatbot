@@ -1,0 +1,378 @@
+[
+ {
+  "region_id": 1068,
+  "page": 49,
+  "docling": 1,
+  "rule": 0,
+  "why": []
+ },
+ {
+  "region_id": 1070,
+  "page": 49,
+  "docling": 1,
+  "rule": 0,
+  "why": []
+ },
+ {
+  "region_id": 1145,
+  "page": 53,
+  "docling": 2,
+  "rule": 0,
+  "why": []
+ },
+ {
+  "region_id": 1147,
+  "page": 54,
+  "docling": 1,
+  "rule": 0,
+  "why": []
+ },
+ {
+  "region_id": 1215,
+  "page": 56,
+  "docling": 1,
+  "rule": 0,
+  "why": []
+ },
+ {
+  "region_id": 1220,
+  "page": 56,
+  "docling": 1,
+  "rule": 0,
+  "why": []
+ },
+ {
+  "region_id": 1231,
+  "page": 57,
+  "docling": 1,
+  "rule": 0,
+  "why": []
+ },
+ {
+  "region_id": 1716,
+  "page": 80,
+  "docling": 1,
+  "rule": 0,
+  "why": []
+ },
+ {
+  "region_id": 1949,
+  "page": 92,
+  "docling": 0,
+  "rule": 1,
+  "why": [
+   "bold"
+  ]
+ },
+ {
+  "region_id": 1991,
+  "page": 96,
+  "docling": 1,
+  "rule": 0,
+  "why": []
+ },
+ {
+  "region_id": 2067,
+  "page": 101,
+  "docling": 1,
+  "rule": 2,
+  "why": [
+   "bold",
+   "bold"
+  ]
+ },
+ {
+  "region_id": 3445,
+  "page": 175,
+  "docling": 1,
+  "rule": 2,
+  "why": [
+   "bold",
+   "bold"
+  ]
+ },
+ {
+  "region_id": 3797,
+  "page": 191,
+  "docling": 2,
+  "rule": 1,
+  "why": [
+   "bold"
+  ]
+ },
+ {
+  "region_id": 3799,
+  "page": 192,
+  "docling": 1,
+  "rule": 0,
+  "why": []
+ },
+ {
+  "region_id": 5283,
+  "page": 261,
+  "docling": 1,
+  "rule": 0,
+  "why": []
+ },
+ {
+  "region_id": 5363,
+  "page": 266,
+  "docling": 1,
+  "rule": 0,
+  "why": []
+ },
+ {
+  "region_id": 5501,
+  "page": 273,
+  "docling": 1,
+  "rule": 0,
+  "why": []
+ },
+ {
+  "region_id": 5908,
+  "page": 290,
+  "docling": 1,
+  "rule": 2,
+  "why": [
+   "bold",
+   "size"
+  ]
+ },
+ {
+  "region_id": 6026,
+  "page": 295,
+  "docling": 0,
+  "rule": 1,
+  "why": [
+   "size"
+  ]
+ },
+ {
+  "region_id": 6030,
+  "page": 296,
+  "docling": 2,
+  "rule": 1,
+  "why": [
+   "bold"
+  ]
+ },
+ {
+  "region_id": 6032,
+  "page": 296,
+  "docling": 1,
+  "rule": 0,
+  "why": []
+ },
+ {
+  "region_id": 6041,
+  "page": 296,
+  "docling": 1,
+  "rule": 0,
+  "why": []
+ },
+ {
+  "region_id": 6049,
+  "page": 297,
+  "docling": 1,
+  "rule": 0,
+  "why": []
+ },
+ {
+  "region_id": 6450,
+  "page": 322,
+  "docling": 2,
+  "rule": 1,
+  "why": [
+   "bold"
+  ]
+ },
+ {
+  "region_id": 6452,
+  "page": 322,
+  "docling": 0,
+  "rule": 1,
+  "why": [
+   "bold"
+  ]
+ },
+ {
+  "region_id": 6459,
+  "page": 323,
+  "docling": 0,
+  "rule": 1,
+  "why": [
+   "bold"
+  ]
+ },
+ {
+  "region_id": 6462,
+  "page": 323,
+  "docling": 0,
+  "rule": 1,
+  "why": [
+   "bold"
+  ]
+ },
+ {
+  "region_id": 6550,
+  "page": 328,
+  "docling": 1,
+  "rule": 2,
+  "why": [
+   "bold",
+   "bold"
+  ]
+ },
+ {
+  "region_id": 6710,
+  "page": 335,
+  "docling": 2,
+  "rule": 0,
+  "why": []
+ },
+ {
+  "region_id": 6871,
+  "page": 341,
+  "docling": 1,
+  "rule": 0,
+  "why": []
+ },
+ {
+  "region_id": 8032,
+  "page": 398,
+  "docling": 0,
+  "rule": 1,
+  "why": [
+   "bold"
+  ]
+ },
+ {
+  "region_id": 8034,
+  "page": 398,
+  "docling": 2,
+  "rule": 1,
+  "why": [
+   "bold"
+  ]
+ },
+ {
+  "region_id": 8037,
+  "page": 399,
+  "docling": 0,
+  "rule": 1,
+  "why": [
+   "bold"
+  ]
+ },
+ {
+  "region_id": 8104,
+  "page": 403,
+  "docling": 0,
+  "rule": 2,
+  "why": [
+   "bold",
+   "bold"
+  ]
+ },
+ {
+  "region_id": 8112,
+  "page": 404,
+  "docling": 1,
+  "rule": 0,
+  "why": []
+ },
+ {
+  "region_id": 8117,
+  "page": 405,
+  "docling": 1,
+  "rule": 0,
+  "why": []
+ },
+ {
+  "region_id": 8144,
+  "page": 406,
+  "docling": 1,
+  "rule": 0,
+  "why": []
+ },
+ {
+  "region_id": 8630,
+  "page": 435,
+  "docling": 1,
+  "rule": 2,
+  "why": [
+   "bold",
+   "bold"
+  ]
+ },
+ {
+  "region_id": 9089,
+  "page": 456,
+  "docling": 2,
+  "rule": 0,
+  "why": []
+ },
+ {
+  "region_id": 9136,
+  "page": 458,
+  "docling": 1,
+  "rule": 0,
+  "why": []
+ },
+ {
+  "region_id": 9273,
+  "page": 465,
+  "docling": 1,
+  "rule": 4,
+  "why": [
+   "bold",
+   "bold",
+   "size",
+   "size"
+  ]
+ },
+ {
+  "region_id": 9275,
+  "page": 466,
+  "docling": 1,
+  "rule": 2,
+  "why": [
+   "bold",
+   "bold"
+  ]
+ },
+ {
+  "region_id": 9277,
+  "page": 467,
+  "docling": 1,
+  "rule": 2,
+  "why": [
+   "bold",
+   "bold"
+  ]
+ },
+ {
+  "region_id": 9279,
+  "page": 468,
+  "docling": 1,
+  "rule": 2,
+  "why": [
+   "bold",
+   "bold"
+  ]
+ },
+ {
+  "region_id": 9289,
+  "page": 469,
+  "docling": 1,
+  "rule": 0,
+  "why": []
+ },
+ {
+  "region_id": 9290,
+  "page": 469,
+  "docling": 1,
+  "rule": 0,
+  "why": []
+ }
+]

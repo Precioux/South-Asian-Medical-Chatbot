@@ -1,0 +1,392 @@
+[
+ {
+  "chunk_id": "s04_shock_0005",
+  "stratum": "table",
+  "type": "table",
+  "section": "4. Shock",
+  "pdf_pages": [
+   50
+  ],
+  "printed_pages": [
+   37
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 50,
+    "bbox_pt_topleft": [
+     72.0,
+     297.6,
+     532.6,
+     552.9
+    ]
+   }
+  ],
+  "text_shown": "3. Cardiogenic Shock\n\n|  |  |\n| --- | --- |\n| Cardiomyopathic | • Myocardial infarction • Severe right ventricle infarction • Acute exacerbation of severe heart failure • Stunned myocardium from prolonged ischemia (eg, Cardiac arrest, hypotension) • Advanced septic shock • Myocarditis • Myocardial contusion • Drug-induced (eg, beta blockers) |\n| Arrhythmogenic | • Tachyarrhythmia - Atrial tachycardias (fibrillation, flutter, reentrant tachycardia), ventricular tachycardia and fibrillation • Bradyarrhythmia – Complete heart block, Mobitz type II second degree heart block |\n| Mechanical | • Severe valvular insufficiency, acute valvular rupture, critical valvular stenosis, acute or severe ventricular septal wall defect, ruptured ventricular wall aneurysm, atrial myxoma |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    2
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s04_shock_0004",
+   "|  |  |\n| --- | --- |\n| Neisseria, Moraxella, Rickettsia, Francisella [tularemia]) Fungal (Candida, Aspergillus) Viral (influenza, cytomegalovirus, Ebola, varicella) Parasitic (Plasmodium, Ascaris, Babesia) Mycobacterium (Mycobacterium tuberculosis, Mycobacterium abscesses) | - Anaphylactic shock – IgE-mediated (eg, foods, medications, insect bites or stings), IgE-independent (eg, iron dextran), nonimmunologic (eg, exercise or heat-induced), idiopathic Other – Liver failure, transfusion reactions, vasoplegia (eg, vasodilatory agents, cardiopulmonary bypass), toxic shock syndrome, toxicologic ("
+  ],
+  "next_chunk": [
+   "s04_shock_0006",
+   "▪ Pericardial tamponade (trauma, viral/bacterial infection, autoimmune…)\n▪ Constrictive pericarditis\nIV. PATHOPHYSIOLOGY\nCellular hypoxia causes cell membrane ion pump dysfunction, intracellular edema, leakage of intracellular contents into the extracellular space, and inadequate regulation of intracellular pH. These processes progress to the systemic level, resulting in acidosis, and endothelial dysfunction, as well as further stimulation of inflammatory or anti-inflammatory cascades. Compounding this process is further reduction in tissue perfusion from complex humoral and microcirculatory p"
+  ]
+ },
+ {
+  "chunk_id": "s17_initial_management_head_0016",
+  "stratum": "flowchart",
+  "type": "figure",
+  "section": "17. Initial Management of Head Trauma",
+  "pdf_pages": [
+   194
+  ],
+  "printed_pages": [
+   181
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 194,
+    "bbox_pt_topleft": [
+     108.0,
+     379.5,
+     508.2,
+     715.4
+    ]
+   }
+  ],
+  "text_shown": "Figure in section 17 (Initial Management of Head Trauma), page 181",
+  "image_shown": "out/figures_v1/png/3822.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s17_initial_management_head_0015",
+   "Normal ventilation is currently the goal for severe TBI patients in the absence of cerebral herniation, and Paco2 should be maintained in the normal range of 35 to 45 mm Hg.\nCranial decompression: In patients with impending herniation who do not respond to first- line therapies, cranial decompression may temporarily reverse or arrest the herniation syndrome.\n(*) Risk factors:\n• Severe headache\n• Persistent altered mental status/acting abnormally\n• Abnormal neurology\n• Suspected child abuse\n• Palpable skull fracture\n• Signs of base of skull fracture\n• Non-frontal scalp hematoma (occipital, pari"
+  ],
+  "next_chunk": [
+   "s17_initial_management_head_0017",
+   "(Adapted from: https://www.rch.org.au/clinicalguide/guideline_index/Head_injury/)\nVIII. SPECIAL CASES\nMild Traumatic Brain Injury and Sports- Related Concussion: Athletes with a concussive head injury should be immediately removed from play and not return until they have been evaluated by a health care provider with expertise in concussion management. There should be a gradual stepwise increase in physical activity. Anticoagulated patients: there is a higher incidence of intracranial bleeding in TBI patients on anticoagulants following head trauma, with an incidence of up to 22% in patients. p"
+  ]
+ },
+ {
+  "chunk_id": "s40_mitral_regurgitation_mr_0017",
+  "stratum": "figure",
+  "type": "figure",
+  "section": "40. Mitral Regurgitation (MR)",
+  "pdf_pages": [
+   381
+  ],
+  "printed_pages": [
+   368
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 381,
+    "bbox_pt_topleft": [
+     301.1,
+     126.5,
+     505.4,
+     329.3
+    ]
+   }
+  ],
+  "text_shown": "Figure in section 40 (Mitral Regurgitation (MR)), page 368",
+  "image_shown": "out/figures_v1/png/7708.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s40_mitral_regurgitation_mr_0016",
+   "Figure in section 40 (Mitral Regurgitation (MR)), page 368"
+  ],
+  "next_chunk": [
+   "s40_mitral_regurgitation_mr_0018",
+   "It can show whether the heart is enlarged, which can be a sign of certain types of heart valve disease.\n4, Blood test: CBC, Diabetes screanning (Fasting Glucose, HbA1C), Kidney function (Iono, urea, creat), Uric acide, TC, HDL, LD, TG, liver functions (Transaminases, GGT, Bilirubines, PAL, Albumine), TSH, T4, Cortisol, Calcium, Magnesium,\nVI. DIFFERENTIAL DIAGNOSIS\n• Aortic stenosis (AS)\n• Tricuspid Regurgitation (TR)\n• Obstructive Hypertrophic cardiomyopathy (OHCM)\n• Congestive heart failure\nVII. MANAGEMENT: MR IS LONG TERM TOLERANCE\n• Mild to Moderate: Follow up and prevention of endocarditi"
+  ]
+ },
+ {
+  "chunk_id": "s04_shock_0038",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "4. Shock",
+  "pdf_pages": [
+   62
+  ],
+  "printed_pages": [
+   49
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 62,
+    "bbox_pt_topleft": [
+     90.0,
+     570.4,
+     508.3,
+     610.5
+    ]
+   }
+  ],
+  "text_shown": "3rd ed.\n2018.\n330 Hudson Street, NY, NY 10013.\n188-207\n12. Gaieski, D. F., & Mikkelsen, M. E. (2022). UPTODATE. Definition, classification, etiology, and pathophysiology of shock in adults. UpToDate, Waltham, MA. (Accessed Jun 24, 2023)",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s04_shock_0037",
+   "7. Bhatt S.P, (2018).\nTherapeutic Approach to The Hypotensive Patient.\n8th Edition Tintinalli’s Emergency Medicine Manual.\n60-63\n8. AlBadwawi, M. (2018). Shock. Cevik AA, Quek LS, Noureldin A, Cakal ED (eds) iEmergency Medicine for Medical Students and Interns – 2018. Retrieved Dec 04, 2023. From https://iem-student.org/shock/\n9. Stolz, L. A, Shah, A., Rapid Ultrasound for Shock and Hypotension (RUSH). https://www.acep.org/sonoguide/advanced/rush - 2021. Retrieved Dec 08, 2023\n10. Campbell, R. L., & Kelso, J. M. (2018). Anaphylaxis: emergency treatment. UpToDate, Waltham, MA. (Accessed Jun 24,"
+  ],
+  "next_chunk": [
+   "s05_hemorrhagic_shock_0000",
+   "HEMORRHAGIC SHOCK\nProf. CHHUOY Meng, Prof. CHHOR Nareth, Dr. SOEU Khemry, Dr. IM Sothy, Dr. HUN Vanasola, Dr. LY Chhuong, Dr. RA Vannak, Dr. OEUR Sovanratha, Dr. KROUCH Sophallyda, Dr. TES Sovannara, Dr. THEANG Pheakdey, Dr. IM Virya, Asst. Prof. TAING Sovanna, , Dr. PHY Sopheak, Dr. PEN Phallkun, Dr. NGETH Sopanha\nI. DEFINITION\nHemorrhagic shock refers to a state of hypoperfusion due to significant rapid blood loss. Significant and rapid blood loss results in decreased circulating blood volume and therefore inadequate tissue perfusion. This results in severe, life-threatening systemic hypoxia"
+  ]
+ },
+ {
+  "chunk_id": "s45_infectious_endocarditis_0041",
+  "stratum": "table",
+  "type": "table",
+  "section": "45. Infectious Endocarditis",
+  "pdf_pages": [
+   416
+  ],
+  "printed_pages": [
+   403
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 416,
+    "bbox_pt_topleft": [
+     67.7,
+     187.8,
+     554.8,
+     361.0
+    ]
+   }
+  ],
+  "text_shown": "| Cardiac complications | Metastatic infection |\n| --- | --- |\n| - Heart failure - Perivalvular abscess - Pericarditis (suppurative or nonsuppurative) - Intracardiac fistula (eg, aorta- atrial or aorta-ventricular) | - Forms of metastatic infection include Septic embolization, metastatic abscess, and mycotic aneurysm. - Emboli can occlude or damage virtually any vessel in the systemic or pulmonary arterial circulation: • Stroke • Paralysis (due to embolic infarction of either the brain or spinal cord) • Blindness (due to embolism or due to endophthalmitis as a result of bacteremic seeding) • Ischemia of the extremities • Splenic or renal infarction • Pulmonary embolism • Acute myocardial infarction |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    0
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s45_infectious_endocarditis_0040",
+   "VIII. EVOLUTION AND PROGNOSIS\n• Relapse is a repeat episode of IE caused by the same microorganism and represents a failure of treatment and mandates a search for a persistent focus of infection and an evaluation towards surgical therapy.\n• Reinfection is an infection caused by a different microorganism, usually more than 6 months after the initial episode.\n• Once antibiotic treatment has been completed, blood cultures should be performed.\n• Patients discharged after the first episode of IE should remain under close surveillance for potential long-term complications.\nIX. COMPLICATIONS\nComplica"
+  ],
+  "next_chunk": [
+   "s45_infectious_endocarditis_0042",
+   "More than one complication can occur simultaneously.\nX. PREVENTION AND RECOMMENDATION\nMeasures for prevention of IE include:\n• Maintenance of oral hygiene\n• Antibiotic prophylaxis prior to invasive dental or invasive oral procedures\n• Timely treatment of infections with pathogens likely to cause endocarditis\n• Antibiotic prophylaxis prior to surgery reduces the risk of surgical site infection, as discussed separately, and has been postulated to reduce the risk of subsequent endocarditis.\n• Closure of a patent ductus arteriosus or ventricular septal defect."
+  ]
+ },
+ {
+  "chunk_id": "s28_acute_coronary_syndrome_0016",
+  "stratum": "table",
+  "type": "table",
+  "section": "28. Acute Coronary Syndrome St-elevation Myocardial Infarction (STEMI)",
+  "pdf_pages": [
+   290
+  ],
+  "printed_pages": [
+   277
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 290,
+    "bbox_pt_topleft": [
+     43.2,
+     42.9,
+     554.0,
+     184.2
+    ]
+   }
+  ],
+  "text_shown": "c.4. Results of Thrombolysis :\n\n| Successful Fibrinolysis | Failed Fibrinolysis |\n| --- | --- |\n| - Resolution chest pain - Early return ST elevation > 50% within 60-90min of initiation of fibrinolysis - Early peaking of CK-MB levels - Restoration +/- maintenance of hemodynamic +/- electrical stability | - Contiuing chest pain - Persistent hyper-acute ECG changes (<50% resolution of ST elevation) - Hemodynamic and electrical instability |\n| Pharmaco-invasive therapy- Elective PCI (3-24hours) | Rescue PCI-Very early(1-2hours) |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    1
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s28_acute_coronary_syndrome_0015",
+   "– Gastrointestinal bleeding within the past month\n– Known bleeding disorder (excluding menstrual)\n– Aortic dissection\n– Non-compressible punctures in the past 24h (e.g. liver biopsy, lumbar puncture)\nRelative\n– Transient ischemic attack in the preceding 6 months\n– Oral anticoagulant therapy\n– Pregnancy or within 1-week post-partum\n– Refractory hypertension (systolic blood pressure > 180mmHg and/or diastolic blood pressure >110mmHg)\n– Advanced liver disease\n– Infective endocarditis\n– Active peptic ulcer\n– Prolonged or traumatic resuscitation\nB. STEMI > 12hours:\ni. Hospitalization in Cardiac Car"
+  ],
+  "next_chunk": [
+   "s28_acute_coronary_syndrome_0017",
+   "– Chest x-ray and echocardiography on bedside\n– Aspirin 250mg i.v or PO\n– Anticoagulant:\no Heparin: 400IU/kg/24H (max. 24.000IU) continues i.v, ACT monitoring 4 after with target treatment >250ms or ACT 2 times upper normal value.\no Or LWMH: Enoxaparin: 1mg(100IU)/Kg s.c, 2 times/day\n– Nitroglycerine: if present LV dysfunction signs (stop if SBP < 100mmHg)\n– Betablocker: for all patient if no contraindication\n– ACE-Is: for all patient if no contraindication\n– High dose Statins: for all patient if no contraindication\nii. Reperfusion indication:\n– Delayed PCI indicated:\no Ongoing symptoms sugges"
+  ]
+ },
+ {
+  "chunk_id": "s26_snake_bites_0029",
+  "stratum": "flowchart",
+  "type": "figure",
+  "section": "26. Snake Bites",
+  "pdf_pages": [
+   274
+  ],
+  "printed_pages": [
+   261
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 274,
+    "bbox_pt_topleft": [
+     79.7,
+     305.2,
+     500.7,
+     589.4
+    ]
+   }
+  ],
+  "text_shown": "Figure in section 26 (Snake Bites), page 261",
+  "image_shown": "out/figures_v1/png/5513.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s26_snake_bites_0028",
+   "• Children and pregnant woman must therefore be given exactly the same dose of antivenom as adult\n• No absolute contraindication to antivenom treatment.\n6. Treatment adjustment\nA. Antivenom treatment can be expected to neutralize free circulating venom, prevent progression of envenoming and allow recovery. However, these processes take time and the severely envenomed patient may require life support system such as reduction of pain, treatment of shock, assisted ventilation and renal dialysis until the severely damaged organs and tissue have had time to recover.\nB. Treatment of the bitten part\n"
+  ],
+  "next_chunk": [
+   "s26_snake_bites_0030",
+   "In case antivenom reaction\n• Epinephrine (Adrenaline) is given intramuscularly in an initial dose of 0,5 mg for adult, 0,01 mg/kg body weight for child, can be repeated every 5-10 minutes if the reaction persists or the symptoms become worse\n• Additional treatment: inhaled short acting 2 agonist bronchodilator such as salbutamol or terbutaline, antihistamine anti-H1 blocker such as chlorphenamine maleate (adult 10mg, children 0,2 mg/Kg by intravenous injection), intravenous hydrocortisone (adult 100 mg, children 2mg/kg)\nIX. EVOLUTION AND PROGNOSIS\nObservation of the response to antivenom, in g"
+  ]
+ },
+ {
+  "chunk_id": "s33_pulmonary_embolism_0018",
+  "stratum": "table",
+  "type": "table",
+  "section": "33. Pulmonary Embolism",
+  "pdf_pages": [
+   325
+  ],
+  "printed_pages": [
+   312
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 325,
+    "bbox_pt_topleft": [
+     72.2,
+     312.0,
+     523.2,
+     369.2
+    ]
+   }
+  ],
+  "text_shown": "| Clinical Probability | Score |\n| --- | --- |\n| Low | 0 - 3 |\n| Intermediate | 4 - 10 |\n| High | ≥ 11 |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    2
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s33_pulmonary_embolism_0017",
+   "Annex 2: Revised Geneva Score\n\n| Risk Factors | Points |\n| --- | --- |\n| Age older than 65 y | 1 |\n| Previous DVT or pulmonary embolism | 3 |\n| Surgery (under general anesthesia) or fracture (of the lower limbs) within 1 month | 2 |\n| Active malignant condition (solid or hematologic, currently active or considered cured < 1 y) | 2 |\n| Symptoms |  |\n| Unilateral lower limb pain | 3 |\n| Hemoptysis | 2 |\n| Clinical Signs |  |\n| Heart rate 75-94 beats/min | 3 |\n| Heart rate ≥95 beats/min | 5 |\n| Pain on lower limb deep venous palpation and unilateral edema | 4 |"
+  ],
+  "next_chunk": [
+   "s34_acute_pulmonary_edema_0000",
+   "ACUTE PULMONARY EDEMA\nDr. SAN Samrany, Dr. SOK Monghak, Dr. SOK Sorkhan, Dr. KHMAO Pichmanil, Dr. KIRY Samnang, Dr. KHUON Rithy, Dr. LIM Eaksrong, Dr. SRENG Dina, Dr. SUY Sovannara, Dr. MEN Sengleap, Dr. PHOUY Sonaroth, Dr. THENG Youdaline, Dr. SAING Leang, Dr. LIM Sivutha, Dr. SOK Phang, Ass Prof. CHAN Sokha, Ass Prof. CHHUN Lay,\nProf. SOK Chour\nI. DEFINITION\nAcute pulmonary edema refers to clinical syndrome of new or worsening symptoms and/or signs of heart failure, leading to an unplanned hospital admission or an emergency department visit.\nII. EPIDEMIOLOGY\n- Prevalence of heart failure in "
+  ]
+ },
+ {
+  "chunk_id": "s45_infectious_endocarditis_0035",
+  "stratum": "image",
+  "type": "table",
+  "section": "45. Infectious Endocarditis",
+  "pdf_pages": [
+   414
+  ],
+  "printed_pages": [
+   401
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 414,
+    "bbox_pt_topleft": [
+     68.0,
+     69.0,
+     552.1,
+     606.6
+    ]
+   }
+  ],
+  "text_shown": "HLAR, high-level aminoglycoside resistance; IE, Infective endocarditis; i.m., intramuscular; i.v., intravenous; NVE, native valve endocarditis; PBP, Penicillin-binding protein; PVE, prosthetic valve endocarditis. a Class of recommendation. b Level of evidence. c Maximum doses 240 mg/day. High doses are associated with increased risk of nephrotoxicity. Renal function and serum gentamicin concentrations should be monitored once a week. When given in a single daily dose, pre-dose (trough) concentrations should be\n\n| Recommendations |  | Class^a | Level^b |\n| --- | --- | --- | --- |\n| Vancomycin | 30 mg/kg/day i.v. in 2–3 equally divided doses | I | C |\n| Gentamicin | 3 mg/kg/day i.v. or i.m. in 1 dose | I | C |\n| Vancomycin-resistant Enterococcus spp.^f |  |  |  |\n| In patients with IE due to vancomycin-resistant Enterococcus spp., daptomycin combined with beta-lactams (ampicillin, ertapenem, or ceftaroline) or fosfomycin is recommended using the following doses:^369 |  | I | C |\n| Adult antibiotic dosage and route |  | I | C |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 4,
+   "of": 6,
+   "rows": [
+    16,
+    20
+   ],
+   "header_from": 8280
+  },
+  "previous_chunk": [
+   "s45_infectious_endocarditis_0034",
+   "HLAR, high-level aminoglycoside resistance; IE, Infective endocarditis; i.m., intramuscular; i.v., intravenous; NVE, native valve endocarditis; PBP, Penicillin-binding protein; PVE, prosthetic valve endocarditis. a Class of recommendation. b Level of evidence. c Maximum doses 240 mg/day. High doses are associated with increased risk of nephrotoxicity. Renal function and serum gentamicin concentrations should be monitored once a week. When given in a single daily dose, pre-dose (trough) concentrations should be\n\n| Recommendations |  | Class^a | Level^b |\n| --- | --- | --- | --- |\n| In patients "
+  ],
+  "next_chunk": [
+   "s45_infectious_endocarditis_0036",
+   "HLAR, high-level aminoglycoside resistance; IE, Infective endocarditis; i.m., intramuscular; i.v., intravenous; NVE, native valve endocarditis; PBP, Penicillin-binding protein; PVE, prosthetic valve endocarditis. a Class of recommendation. b Level of evidence. c Maximum doses 240 mg/day. High doses are associated with increased risk of nephrotoxicity. Renal function and serum gentamicin concentrations should be monitored once a week. When given in a single daily dose, pre-dose (trough) concentrations should be\n\n| Recommendations |  | Class^a | Level^b |\n| --- | --- | --- | --- |\n| Daptomycin |"
+  ]
+ },
+ {
+  "chunk_id": "s26_snake_bites_0005",
+  "stratum": "figure",
+  "type": "figure",
+  "section": "26. Snake Bites",
+  "pdf_pages": [
+   268
+  ],
+  "printed_pages": [
+   255
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 268,
+    "bbox_pt_topleft": [
+     71.3,
+     98.7,
+     293.3,
+     260.5
+    ]
+   }
+  ],
+  "text_shown": "White-lipped green pit viper",
+  "image_shown": "out/figures_v1/png/5377.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s26_snake_bites_0004",
+   "Big eyed pit viper"
+  ],
+  "next_chunk": [
+   "s26_snake_bites_0006",
+   "Vogel’s pit viper"
+  ]
+ }
+]

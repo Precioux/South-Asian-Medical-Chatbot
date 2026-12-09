@@ -1,0 +1,379 @@
+[
+ {
+  "chunk_id": "s36_chronic_heart_failure_0007",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "36. Chronic Heart failure",
+  "pdf_pages": [
+   347
+  ],
+  "printed_pages": [
+   334
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 347,
+    "bbox_pt_topleft": [
+     90.0,
+     394.8,
+     507.1,
+     704.3
+    ]
+   }
+  ],
+  "text_shown": "But exertion causes shortness of breath or fatigue.\n- NYHA-III: It's difficult to complete everyday activities.\n- NYHA-IV: Shortness of breath occurs even at rest. This category includes the most severe heart failure.\ne. American College of Cardiology\n- Stage A. risk factors for heart failure but no signs or symptoms.\n- Stage B. There is heart disease but no signs or symptoms of heart failure.\n- Stage C. There is heart disease and signs or symptoms of heart failure.\n- Stage D. Advanced heart failure requires specialized treatments.\nf. Left-sided heart failure symptoms include:\n- Paroxysmal nocturnal shortness of breath.\n- Shortness of breath during exercise or when lying flat.\n- Chronic coughing or wheezing.\n- Difficulty concentrating.\n- Fatigue.\n- Fluid retention causing swelling, or edema, in the ankles, legs and/or feet.\n- Lack of appetite and nausea.\ng. Right sided heart failure symptoms include:\n- General or inferior limbs oedema,\n- Hepatomegalia, hepatalgia\n- Turgescence jugular,\n- Weight gain and increase abdominal girth.",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s36_chronic_heart_failure_0006",
+   "A. Clinical\na. Past medical history of CVDs?\nCVRF?\nb. Symptoms:\n- Breathlessness,\n- Orthopnea,\n- Paroxysmal nocturnal dyspnea,\n- Cough+/-wheezing\n- Reduce exercise tolerance,\n- Fatigue,\n- Tiredness,\n- Increased time to recover after exercise,\n- Leg/Ankle/foot swelling,\nc. Signs\n- Tachycardia or irregular heart pulse,\n- Elevated jugular venous pressure,\n- Hepatojugular reflux,\n- Third heart sound (gallop rhythm)\n- Laterally displaced apical impulse,\n- Cardiac murmur,\n- Abdominal swelling,\n- Rapid weight gain,\nd. York Heart Association (NYHA) classification\nThis system groups heart failure into "
+  ],
+  "next_chunk": [
+   "s36_chronic_heart_failure_0008",
+   "- General or inferior limbs oedema,\n- Hepatomegalia, hepatalgia\n- Turgescence jugular,\n- Weight gain and increase abdominal girth.\nh. Factors triggered acute HF:\nPatients with Chronic HF may occasionally develop acute decompensation. The more important causes that need to be recognised and treated appropriately are:\n- Acute myocardial infarction/myocardial ischaemia.\n- Arrhythmias (e.g. atrial fibrillation).\n- Hypertensive emergencies.\n- Infections (e.g. pneumonia).\n- Non-compliance to medications.\n- Excessive fluid and salt intake.\n- Anaemia.\n- Development of renal impairment.\n- Adverse effec"
+  ]
+ },
+ {
+  "chunk_id": "s14_cardiopulmonary_arrest_basic_0039",
+  "stratum": "figure",
+  "type": "figure",
+  "section": "14. Cardiopulmonary Arrest Basic and Advance Cardiac Life Support",
+  "pdf_pages": [
+   167
+  ],
+  "printed_pages": [
+   154
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 167,
+    "bbox_pt_topleft": [
+     90.0,
+     455.8,
+     523.3,
+     645.4
+    ]
+   }
+  ],
+  "text_shown": "Figure in section 14 (Cardiopulmonary Arrest Basic and Advance Cardiac Life Support), page 154",
+  "image_shown": "out/figures_v1/png/3271.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s14_cardiopulmonary_arrest_basic_0038",
+   "- Be sure that between each compression you completely stop pressing on the chest and allow the chest wall to return to its natural position to make CPR less effective.\n- After 15 compressions, stop compressions and open the airway by tilting the head and lifting the chin or jaw thrust (neck injury is suspect)\n- Give a breath while watching the chest rise. Repeat while giving a second breath. Breaths should be delivered over one second.\n- Resume chest compressions. Switch quickly between compressions and rescue breaths to minimize interruptions in chest compressions.\nDefibrillate\n- Attach the "
+  ],
+  "next_chunk": [
+   "s14_cardiopulmonary_arrest_basic_0040",
+   "Figure in section 14 (Cardiopulmonary Arrest Basic and Advance Cardiac Life Support), page 154"
+  ]
+ },
+ {
+  "chunk_id": "s07_coma_0006",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "7. Coma",
+  "pdf_pages": [
+   91
+  ],
+  "printed_pages": [
+   78
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 91,
+    "bbox_pt_topleft": [
+     72.0,
+     519.8,
+     538.5,
+     695.8
+    ]
+   }
+  ],
+  "text_shown": "A Pseudo coma or psychogenic coma is occasionally encountered.\nGeneral examination may reveal signs of trauma or suggest other diagnostic possibilities for the unresponsiveness. However, asymmetric findings on examination of cranial nerves through pupillary examination, assessment of corneal reflexes, and testing of oculovestibular reflexes may suggest focal CNS lesions. Asymmetric muscle tone or reflexes raise the suspicion of a focal lesion. The goal of the physician is to rapidly determine if the CNS dysfunction is from diffuse impairment of the brain or if signs point to a focal (and perhaps surgically treatable) region of CNS dysfunction.\nLiberal use of CT scanning is encouraged because exceptions to the tentative clinical diagnosis are frequent.\nThe Glasgow Coma Scale (Table-2) is a widely used clinical scoring system for alterations in consciousness. GCS stratify consciousness altered from 15 (alert) to 3 (deep coma). Typically, a score of 8 or below is indicative of coma.",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s07_coma_0005",
+   "The Cushing reflex (Hypertension and bradycardia in a comatose patient): may be observed with increased ICP.\nV. DIAGNOSIS\na. Signs & symptoms\nThe clinical features of a coma vary with both the depth of coma and the cause. Examination, laboratory procedures, and neuroimaging allow differentiation between structural and metabolic causes of coma in almost all patients in the ED\n- Structural Coma\nPatient may have hemiparesis, the eyes may conjugately deviate toward the side of brain lesion.\n- Toxic-metabolic coma\nThe diffuse CNS dysfunction is reflected by the lack of focal physical examination fi"
+  ],
+  "next_chunk": [
+   "s07_coma_0007",
+   "Table 2_ Glasgow com scale; Glasgow Coma Scale (GCS)\n\n|  |  |\n| --- | --- |\n| Eye Opening Response |  |\n| Spontaneous | 4 |\n| To verbal stimuli | 3 |\n| To pain only | 2 |\n| No response | 1 |\n| Verbal Response |  |\n| Oriented | 5 |\n| Confused, but able to answer questions | 4 |\n| Inappropriate words | 3 |\n| Incomprehensible speech | 2 |\n| No response | 1 |\n| Motor Response |  |\n| Obeys commands | 6 |\n| Purposeful movement to noxious stimuli | 5 |\n| Withdrawal to noxious stimuli | 4 |\n| Flexion to noxious stimuli | 3 |\n| Extension to noxious stimuli | 2 |\n| No response | 1 |\n| Total Score | 3-15"
+  ]
+ },
+ {
+  "chunk_id": "s41_mitral_stenosis_ms_0004",
+  "stratum": "figure",
+  "type": "figure",
+  "section": "41. Mitral Stenosis (MS)",
+  "pdf_pages": [
+   385
+  ],
+  "printed_pages": [
+   372
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 385,
+    "bbox_pt_topleft": [
+     329.6,
+     72.5,
+     563.2,
+     274.4
+    ]
+   }
+  ],
+  "text_shown": "Figure 1. A, Normal left ventricular (LV), left atrial, and aortic (Ao) pressure tracings are shown.",
+  "image_shown": "out/figures_v1/png/7798.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s41_mitral_stenosis_ms_0003",
+   "Figure 1. A, Normal left ventricular (LV), left atrial, and aortic (Ao) pressure tracings are shown."
+  ],
+  "next_chunk": [
+   "s41_mitral_stenosis_ms_0005",
+   "Figure in section 41 (Mitral Stenosis (MS)), page 372"
+  ]
+ },
+ {
+  "chunk_id": "s10_paracetamol_poisoning_0018",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "10. Paracetamol Poisoning",
+  "pdf_pages": [
+   128
+  ],
+  "printed_pages": [
+   115
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 128,
+    "bbox_pt_topleft": [
+     58.3,
+     225.5,
+     514.8,
+     371.6
+    ]
+   }
+  ],
+  "text_shown": "Recovery after acute poisoning is complete, and sequelae are rare.\nXI. PREVENTION AND RECOMMENDATION\nIn the situation where plasmatic paracetamol level measurement is not available, consider administer NAC early, in the first 8h, based on history and suspect toxic dose.\n- 10g in adult, as single dose or in 24h, or > 6g per day for 2 consecutive days.\n- For children < 6y, ingestion of ≥ 200 milligrams/kg as a single ingestion or over an 8- hour period, or of 150 milligrams/kg per 24-hour period for the preceding 48 hours)\n- For people with liver disease (cirrhosis) the maximum dose is lower may be 2-3g/24 depend on the severity of liver disease.\nOutpatient management is adequate for nontoxic accidental ingestions.",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s10_paracetamol_poisoning_0017",
+   "Graphic_3_ Guideline for paracetamol ingestion;"
+  ],
+  "next_chunk": [
+   "s10_paracetamol_poisoning_0019",
+   "Outpatient management is adequate for nontoxic accidental ingestions.\nTransaminase elevation usually occurred from day 2, repeat measurement is necessary to follow up. The elevation of liver enzymes seen on the first few hours after paracetamol ingestion may indicate an anterior liver problem than the paracetamol-acquired one but, in patient with history liver disorders, standard dose of paracetamol can be toxic also. Educate parents/caregivers during well-child visits regarding appropriate OTC dosing and medication storage. Provide anticipatory guidance for caregivers, family, and cohabitants"
+  ]
+ },
+ {
+  "chunk_id": "s45_infectious_endocarditis_0002",
+  "stratum": "table",
+  "type": "table",
+  "section": "45. Infectious Endocarditis",
+  "pdf_pages": [
+   407
+  ],
+  "printed_pages": [
+   394
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 407,
+    "bbox_pt_topleft": [
+     85.7,
+     460.8,
+     554.4,
+     522.4
+    ]
+   }
+  ],
+  "text_shown": "| Bacteria | Source of Infection |\n| --- | --- |\n| Staphylococcus aureus | Skin |\n| Oral Streptococcus, HACEK | Oral, dental |\n| Group D Streptococcus | Gastro-intestinal tract (Coloscopy) |\n| Enterococcus | Gastro-intestinal tract (Coloscopy), Urinary tract |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    3
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s45_infectious_endocarditis_0001",
+   "- The incidence of infective endocarditis is estimated between 30 and 80 cases per million inhabitants and per year in the general population in industrialized countries.\n- Incidence increases after the age of 60 and Staphylococcus is now the most frequent responsible microorganism.\n- Infective endocarditis was native (NVE) in 1764 (56.6%) patients, prosthetic (PVIE) in 939 (30.1%), and device-related (CDRIE) in 308 (9.9%). Infective endocarditis was community-acquired in 2046 (65.66%) patients.\nIII. ETIOLOGY AND RISK FACTORS\n- Risk factors for native valve infective endocarditis (IE) include "
+  ],
+  "next_chunk": [
+   "s45_infectious_endocarditis_0003",
+   "| Cardiac risk factors | Non-cardiac risk factors |\n| --- | --- |\n| • Previous infective endocarditis • Valvular heart disease • Prosthetic heart valve • Central venous or arterial catheter • Transvenous cardiac implantable electronic device • Congenital heart disease | • Central venous catheter • People who inject drugs • Immunosuppression • Recent dental or surgical procedures • Recent hospitalization Haemodialysis |"
+  ]
+ },
+ {
+  "chunk_id": "s48_constrictive_pericarditis_0019",
+  "stratum": "flowchart",
+  "type": "figure",
+  "section": "48. Constrictive Pericarditis",
+  "pdf_pages": [
+   439
+  ],
+  "printed_pages": [
+   426
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 439,
+    "bbox_pt_topleft": [
+     74.9,
+     78.1,
+     539.2,
+     583.5
+    ]
+   }
+  ],
+  "text_shown": "Figure in section 48 (Constrictive Pericarditis), page 426",
+  "image_shown": "out/figures_v1/png/8724.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s48_constrictive_pericarditis_0018",
+   "Figure in section 48 (Constrictive Pericarditis), page 425"
+  ],
+  "next_chunk": [
+   "s48_constrictive_pericarditis_0020",
+   "The conditions which are primarily the leading causes of CP should be adequately managed to prevent the occurrence of CP as listing in Etiology Section above.\nXI. COMPLICATIONS\nConstrictive pericarditis if left untreated will lead to heart failure due to myocardial atrophy or fibrosis (diastolic et systolic dysfunction), Abnormal heart rhythm, liver and kidney dysfunction, which result in severe congestion in limbs, ascites, pleural effusion and dyspnea."
+  ]
+ },
+ {
+  "chunk_id": "s04_shock_0001",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "4. Shock",
+  "pdf_pages": [
+   49,
+   50
+  ],
+  "printed_pages": [
+   36,
+   37
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 49,
+    "bbox_pt_topleft": [
+     72.0,
+     264.2,
+     523.2,
+     382.9
+    ]
+   },
+   {
+    "page": 50,
+    "bbox_pt_topleft": [
+     71.9,
+     567.8,
+     508.7,
+     719.8
+    ]
+   }
+  ],
+  "text_shown": "There is circulatory failure manifested as hypotension (= reduced tissue perfusion); however, it is crucial to recognize that a patient in shock can present hypertensive, normotensive, or hypotensive.\nII. EPIDEMIOLOGY\nShock affects about one-third of patients admitted to the intensive care unit (ICU). Distributive shock is the most common type of shock, followed by hypovolemic and cardiogenic shock. Obstructive shock is relatively less common. The most common type of distributive shock is septic shock and has a mortality rate between 40 to 50%.\nIII. TIOLOGY\nFour types of shock are recognized: hypovolemic, distributive, cardiogenic and obstructive.\n4. Obstructive Shock\nObstructive shock is due to extracardiac cause of cardiac pump failure and often associated with poor right ventricular failure. It is divided into 2 categories:\n▪ Pulmonary vascular\n▪ Pulmonary embolus\n▪ Severe pulmonary hypertension\n▪ Acute obstruction of pulmonic or tricuspid valve\n▪ Mechanical\n▪ Tension pneumothorax / hemothorax (trauma, iatrogenic)\n▪ Pericardial tamponade (trauma, viral/bacterial infection, autoimmune…)\n▪ Constrictive pericarditis",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s04_shock_0000",
+   "SHOCK\nDr. HUN Vanasola, Dr. KROUCH Sophallyda, Prof. CHHOR Nareth, Prof. CHHUOY Meng, Asst. Prof. TAING Sovanna, Dr. PEN Phallkun, Dr. PHY Sopheak, Dr. SOEU Khemry, Dr. NGETH Sopanha, Dr. LY Chhuong, Dr. RA Vannak, Dr. OEUR Sovanratha, Dr. TES Sovannara, Dr. IM Sothy, Dr. THEANG Pheakdey, Dr. IM Virya\nI. DEFINITION\nShock is a life-threatening, generalized form of acute circulatory failure associated with inadequate oxygen utilization by the cells. Circulatory shock leads to cellular and tissue hypoxia resulting in cellular death and dysfunction of vital organs. There is circulatory failure man"
+  ],
+  "next_chunk": [
+   "s04_shock_0002",
+   "1. Hypovolemic Shock\n\n| Hemorrhagic | Non-hemorrhagic |\n| --- | --- |\n| - Trauma - Gastrointestinal bleeding (eg, varices, peptic ulcer) - Intraoperative and postoperative bleeding, retroperitoneal bleeding (eg, ruptured aortic aneurysm), - Ruptured ectopic pregnancy - Postpartum hemorrhage - Uterine or vaginal hemorrhage (eg, infection, tumors, lacerations) | - Gastrointestinal losses (eg, diarrhea, vomiting, external drainage) - Skin losses (eg, heat stroke, burns, dermatologic conditions) - Renal losses (eg, excessive drug-induced or osmotic diuresis, salt-wasting nephropathies, hypoaldoste"
+  ]
+ },
+ {
+  "chunk_id": "s31_emergency_tachy_arrhythmia_0005",
+  "stratum": "table",
+  "type": "table",
+  "section": "31. Emergency Tachy-Arrhythmia",
+  "pdf_pages": [
+   307
+  ],
+  "printed_pages": [
+   294
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 307,
+    "bbox_pt_topleft": [
+     65.7,
+     548.3,
+     493.3,
+     685.8
+    ]
+   }
+  ],
+  "text_shown": "2- Investigations [1,2]\n\n| 1^st line investigations | Further investigation (to consider) |\n| --- | --- |\n| 12 leads EKG | 24h holter EKG monitor |\n| Full blood screen | Event recorder/Loop recorder |\n|  | Echocardiogram |\n|  | Exercise testing |\n|  | Electrophysiology testing |\n|  | Coronary angiography |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    5
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s31_emergency_tachy_arrhythmia_0004",
+   "Causes of tachyarrhythmia: [6]\n\n| Cardiac | Extra-cardiac | Drug-induced |\n| --- | --- | --- |\n| Coronary artery disease Acute myocardial ischemia Chronic myocardial ischemia Cardiomyopathy (dilative, hypertrophic-obstructive, restrictive) Inflammatory heart disease Myocarditis Pericarditis Congenital heart disease in adult Aquired valvular disease Cardiac neoplasm Hypertrophy (arterial hypertension) Channelopathies | Electrolyte disturbances Toxic (alcohol) Hemochromatosis Renal diseases Hypo- and hyperthyroidism Autoimmune diseases Neoplasm Inflammatory diseases (sarcoidosis, amyoloidosis) |"
+  ],
+  "next_chunk": [
+   "s31_emergency_tachy_arrhythmia_0006",
+   "- Shortness of breath/dyspnoea\n- Dizziness/syncope/light-headedness\nVI. IFFERENTIAL DIAGNOSIS\nDifferential diagnosis for tachycardia depends on the type of tachycardia, such as wide QRS complex tachycardia or regular, narrow-QRS tachycardias.\n1- Narrow QRS tachycardia [1]\nA. Haemodynamically unstable patients: Synchronized DC cardioversion"
+  ]
+ },
+ {
+  "chunk_id": "s04_shock_0038",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "4. Shock",
+  "pdf_pages": [
+   62
+  ],
+  "printed_pages": [
+   49
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 62,
+    "bbox_pt_topleft": [
+     90.0,
+     570.4,
+     508.3,
+     610.5
+    ]
+   }
+  ],
+  "text_shown": "3rd ed.\n2018.\n330 Hudson Street, NY, NY 10013.\n188-207\n12. Gaieski, D. F., & Mikkelsen, M. E. (2022). UPTODATE. Definition, classification, etiology, and pathophysiology of shock in adults. UpToDate, Waltham, MA. (Accessed Jun 24, 2023)",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s04_shock_0037",
+   "7. Bhatt S.P, (2018).\nTherapeutic Approach to The Hypotensive Patient.\n8th Edition Tintinalli’s Emergency Medicine Manual.\n60-63\n8. AlBadwawi, M. (2018). Shock. Cevik AA, Quek LS, Noureldin A, Cakal ED (eds) iEmergency Medicine for Medical Students and Interns – 2018. Retrieved Dec 04, 2023. From https://iem-student.org/shock/\n9. Stolz, L. A, Shah, A., Rapid Ultrasound for Shock and Hypotension (RUSH). https://www.acep.org/sonoguide/advanced/rush - 2021. Retrieved Dec 08, 2023\n10. Campbell, R. L., & Kelso, J. M. (2018). Anaphylaxis: emergency treatment. UpToDate, Waltham, MA. (Accessed Jun 24,"
+  ],
+  "next_chunk": [
+   "s05_hemorrhagic_shock_0000",
+   "HEMORRHAGIC SHOCK\nProf. CHHUOY Meng, Prof. CHHOR Nareth, Dr. SOEU Khemry, Dr. IM Sothy, Dr. HUN Vanasola, Dr. LY Chhuong, Dr. RA Vannak, Dr. OEUR Sovanratha, Dr. KROUCH Sophallyda, Dr. TES Sovannara, Dr. THEANG Pheakdey, Dr. IM Virya, Asst. Prof. TAING Sovanna, , Dr. PHY Sopheak, Dr. PEN Phallkun, Dr. NGETH Sopanha\nI. DEFINITION\nHemorrhagic shock refers to a state of hypoperfusion due to significant rapid blood loss. Significant and rapid blood loss results in decreased circulating blood volume and therefore inadequate tissue perfusion. This results in severe, life-threatening systemic hypoxia"
+  ]
+ }
+]

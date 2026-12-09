@@ -1,0 +1,4 @@
+{"region_id":8084,"verdict":"fixed","notes":"One ruled frame holds three independent blocks, each with its own title/header row: Wells criteria (Clinical variable/Points), 3-level Wells score, 2-level Wells score; split into three tables. The two empty printed spacer rows lie between the tables and are not kept.","tables":[
+ {"cols":[72.2,400.5,508.6],"rows":[132.1,146.4,174.5,202.6,230.7,258.8,273.1,301.2,315.5,329.8,344.1,358.5],"header_rows":1},
+ {"cols":[72.2,400.5,508.6],"rows":[372.7,387.0,401.4,415.7,429.9],"header_rows":1},
+ {"cols":[72.2,400.5,508.6],"rows":[444.2,458.4,472.8,487.1],"header_rows":1}]}

@@ -1,0 +1,2 @@
+# 2303 second check: OK
+Checked in 4 bands. 16 rows x 4 cols; header row + 13 single rows + Pyridoxine (rows 14-15). Pyridoxine col0 rowspan 2, 'g for g ... otherwise:' spans cols 1-2 in row 14, Isoniazid col3 rowspan 2, sub-row 15 = '70 mg/kg IV (max. 5g)' | '5 g IV': all as in reference. All other 60 cell texts (incl. 'gluconate10%', '0.5 - 0.45', '30 -150', '0.1- 0.4', 'Cyanide, Nitroprusside') match. No disagreements.

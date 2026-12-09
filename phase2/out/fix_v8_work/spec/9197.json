@@ -1,0 +1,3 @@
+{"region_id":9197,"verdict":"fixed","notes":"3 columns, not 2: criteria and management were merged and interleaved. Columns 2 and 3 have no printed header (empty cells).","tables":[
+ {"cols":[66.6,165.1,342.9,520.1],"rows":[221.1,235.3,332.5,443.4,485.3],"header_rows":1}
+]}

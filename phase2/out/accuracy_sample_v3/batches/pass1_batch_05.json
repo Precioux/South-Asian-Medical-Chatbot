@@ -1,0 +1,414 @@
+[
+ {
+  "chunk_id": "s02_oxygen_therapy_respiratory_0021",
+  "stratum": "flowchart",
+  "type": "figure",
+  "section": "2. Oxygen Therapy and Respiratory Supports",
+  "pdf_pages": [
+   37
+  ],
+  "printed_pages": [
+   24
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 37,
+    "bbox_pt_topleft": [
+     90.0,
+     72.0,
+     522.5,
+     720.0
+    ]
+   }
+  ],
+  "text_shown": "Titrate oxygen in children",
+  "image_shown": "out/figures_v1/png/878.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s02_oxygen_therapy_respiratory_0020",
+   "Titrate oxygen in adult"
+  ],
+  "next_chunk": [
+   "s02_oxygen_therapy_respiratory_0022",
+   "Titrate oxygen in neonates"
+  ]
+ },
+ {
+  "chunk_id": "s09_general_management_poisoning_0006",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "9. General Management of Poisoning",
+  "pdf_pages": [
+   109,
+   110,
+   111
+  ],
+  "printed_pages": [
+   96,
+   97,
+   98
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 109,
+    "bbox_pt_topleft": [
+     86.0,
+     498.2,
+     535.4,
+     563.7
+    ]
+   },
+   {
+    "page": 110,
+    "bbox_pt_topleft": [
+     36.0,
+     515.4,
+     503.4,
+     524.0
+    ]
+   },
+   {
+    "page": 111,
+    "bbox_pt_topleft": [
+     69.0,
+     75.1,
+     523.3,
+     216.5
+    ]
+   }
+  ],
+  "text_shown": "Many compounds medicine has multiple active ingredients, (e.g., Codalgin® = paracetamol + codeine) so overdose of main component may be associated with others.\nIn the case of Ethanol, sedative hypnotic or opioids, different scenario may happen, patient may enter ED because, experience side-effects / allergic reaction, or present with toxic effects of overdoses, or withdrawal syndrome. In chronic poisoning, it is a challenge to link a clinical feather to a toxic cause, as it may take several years for the symptoms and signs to be uncovered.\nSSRIs: Selective serotonin receptor inhibitors, MAOIs: monoamine oxidase inhibitors, TAD: tricyclic antidepressant\nVII. MANAGEMENT\n1. Objective of management\n• Stabilize the vital signs (Resuscitation)\n• Identify the substances, the amount, the route, the time of exposure or the present toxidrome.\n• Provide antidote, or antivenom, if available\n• Decontamination, and/or enhance the elimination.\n• Supportive treatment (hypotension, respiratory failure, renal failure)\n• Preventive treatment for recurrence poisoning.",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s09_general_management_poisoning_0005",
+   "- transaminases,\n- serum osmolarity if toxic alcohol is suspected;\n- blood gas for pH\nThe specific toxicology screens in general, are of limited utility and seldom impact care and outcome. False negative and positive results on urine drug screening may be confusing and potentially distract the clinician. It was indicated in some specific cases e.g., in mass poisoning or empoisoning cases or when the exact cause of poisoning was necessary.\nVI. DIFFERENTIAL DIAGNOSIS\nIn emergency, one should consider a poisoning as a possible cause of unexplained coma / seizure or shock. In practice, patient who"
+  ],
+  "next_chunk": [
+   "s09_general_management_poisoning_0007",
+   "Table-1_ Common toxidrome\n\n| Toxidrome physical exam | Cholinergic | Anti- cholinergic | Sympatho- mimetic | opioid | Sedative- hypnotic | Serotonin | Withdraw al opioid | Withdrawal Sedative- hypnotic |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Mental status | Awake | Obtunded or delirious | Awake | Depressed | Depressed | Altered mental status, Hypertonia hyperreflexia | Awake | Agitated, awake, delirious |\n| Pupils | Pinpoint Reactive | Dilated Unreactive | Dilated Reactive | Pinpoint reactive | Normal | Dilated | Dilated Reactive | Dilated reactive |\n| Mucous membranes | We"
+  ]
+ },
+ {
+  "chunk_id": "s03_early_warning_score_0000",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "3. Early Warning Score in Hospital",
+  "pdf_pages": [
+   42
+  ],
+  "printed_pages": [
+   29
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 42,
+    "bbox_pt_topleft": [
+     72.0,
+     73.1,
+     532.9,
+     292.3
+    ]
+   }
+  ],
+  "text_shown": "EARLY WARNING SCORE IN HOSPITAL\nProf. CHHUOY Meng, Dr. KROUCH Sophallyda, Dr. HUN Vanasola, Prof. CHHOR Nareth,\nDr. SOEU Khemry, Dr. IM Sothy, Dr. LY Chhuong, Dr. RA Vannak, Dr. OEUR Sovanratha, Dr. TES Sovannara, Dr. THEANG Pheakdey, Dr. IM Virya, Asst. Prof. TAING Sovanna, Dr. PHY Sopheak, Dr. PEN Phallkun, Dr. NGETH Sopanha\nI- INTRODUCTION\nPatients seldom deteriorate abruptly, even though clinicians may recognize the deterioration suddenly.\nIn early stages, some signs may be subtle, and clinicians may not fully appreciate the severity of the clinical picture.\nThe physiologic deterioration precedes many cardiopulmonary arrests by hours, suggesting that early intervention could prevent the need for resuscitation, admission to the ICU, and other sentinel events.",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s02_oxygen_therapy_respiratory_0033",
+   "• In general, patients at greatest risk of oxygen toxicity are those who are receiving mechanical ventilation for respiratory failure with a fraction of inspired oxygen (FiO2) greater than 0.6 for prolonged durations (e.g., >24 hours).\n• Efficient oxygen usage should be:\no Target Saturation Range: Oxygen should be prescribed according to a target saturation range. For most acutely ill patients, the goal is to achieve normal or near-normal oxygen saturation.\no Monitoring: Continuous monitoring of oxygen saturation using pulse oximetry is essential. This helps ensure that the patient remains wit"
+  ],
+  "next_chunk": [
+   "s03_early_warning_score_0001",
+   "The physiologic deterioration precedes many cardiopulmonary arrests by hours, suggesting that early intervention could prevent the need for resuscitation, admission to the ICU, and other sentinel events.\nII- EARLY RECOGNITION OF PATIENT WHO DETERIORATES IN HOSPITAL\nThe NEWS-2 score\nAssessment of vital signs correctly frequently plus observation of patient general condition may ensure good patient care. Based on the degree of change from normal range of the vital signs, the score NEWS (National Early Warning Score) categorizes the patient group who need more frequent assessment and escalation o"
+  ]
+ },
+ {
+  "chunk_id": "s09_general_management_poisoning_0008",
+  "stratum": "table",
+  "type": "table",
+  "section": "9. General Management of Poisoning",
+  "pdf_pages": [
+   110
+  ],
+  "printed_pages": [
+   97
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 110,
+    "bbox_pt_topleft": [
+     35.3,
+     38.9,
+     756.7,
+     483.2
+    ]
+   }
+  ],
+  "text_shown": "Table-1_ Common toxidrome\n\n| Toxidrome physical exam | Cholinergic | Anti- cholinergic | Sympatho- mimetic | opioid | Sedative- hypnotic | Serotonin | Withdraw al opioid | Withdrawal Sedative- hypnotic |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Bowel sounds | Increase (↑) | Decrease (↓) | Normal | Decrease (↓) | Normal | Increase (↑) | Increase (↑) | Normal |\n| Bladder | Not palpable | Palpable | Normal | May be palpable | Normal |  | Normal | Normal |\n| Skin temp | Lower (↓) | Increase (↑) | Increase (↑) | Normal | Normal | Increase (↑) | Normal | Increase (↑) |\n| Skin color | Normal | Flushed | Flushed | Normal or cyanotic | Normal | Flushed | Normal | Normal |\n| Perspiration | Present | Absent | Presence |  |  | present |  | presence |\n| Antidote | Atropine Pralidoxime | Physostigmine | Benzo- diazepines | Naloxone | Flumazenil | Cyproheptadine |  | Benzodiazepines |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 2,
+   "of": 3,
+   "rows": [
+    5,
+    10
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s09_general_management_poisoning_0007",
+   "Table-1_ Common toxidrome\n\n| Toxidrome physical exam | Cholinergic | Anti- cholinergic | Sympatho- mimetic | opioid | Sedative- hypnotic | Serotonin | Withdraw al opioid | Withdrawal Sedative- hypnotic |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Mental status | Awake | Obtunded or delirious | Awake | Depressed | Depressed | Altered mental status, Hypertonia hyperreflexia | Awake | Agitated, awake, delirious |\n| Pupils | Pinpoint Reactive | Dilated Unreactive | Dilated Reactive | Pinpoint reactive | Normal | Dilated | Dilated Reactive | Dilated reactive |\n| Mucous membranes | We"
+  ],
+  "next_chunk": [
+   "s09_general_management_poisoning_0009",
+   "Table-1_ Common toxidrome\n\n| Toxidrome physical exam | Cholinergic | Anti- cholinergic | Sympatho- mimetic | opioid | Sedative- hypnotic | Serotonin | Withdraw al opioid | Withdrawal Sedative- hypnotic |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Example of substances | organophosphate , carbamates- insecticides, chemical warfare agents (Sarin, VX) | atropine, antihistamines, antipsychotics | Amphetamines, cocaine, Cathinone | codeine, Heroin, morphine | Benzo- diazepines, Barbiturates | SSRIs, MAOIs, TAD, amphetamines, Fentanyl, Bupropion |  |  |"
+  ]
+ },
+ {
+  "chunk_id": "s14_cardiopulmonary_arrest_basic_0039",
+  "stratum": "figure",
+  "type": "figure",
+  "section": "14. Cardiopulmonary Arrest Basic and Advance Cardiac Life Support",
+  "pdf_pages": [
+   167
+  ],
+  "printed_pages": [
+   154
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 167,
+    "bbox_pt_topleft": [
+     90.0,
+     455.8,
+     523.3,
+     645.4
+    ]
+   }
+  ],
+  "text_shown": "Figure in section 14 (Cardiopulmonary Arrest Basic and Advance Cardiac Life Support), page 154",
+  "image_shown": "out/figures_v1/png/3271.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s14_cardiopulmonary_arrest_basic_0038",
+   "- Be sure that between each compression you completely stop pressing on the chest and allow the chest wall to return to its natural position to make CPR less effective.\n- After 15 compressions, stop compressions and open the airway by tilting the head and lifting the chin or jaw thrust (neck injury is suspect)\n- Give a breath while watching the chest rise. Repeat while giving a second breath. Breaths should be delivered over one second.\n- Resume chest compressions. Switch quickly between compressions and rescue breaths to minimize interruptions in chest compressions.\nDefibrillate\n- Attach the "
+  ],
+  "next_chunk": [
+   "s14_cardiopulmonary_arrest_basic_0040",
+   "Figure in section 14 (Cardiopulmonary Arrest Basic and Advance Cardiac Life Support), page 154"
+  ]
+ },
+ {
+  "chunk_id": "s44_prevention_deep_venous_0010",
+  "stratum": "table",
+  "type": "table",
+  "section": "44. Prevention Of Deep Venous Thrombosis",
+  "pdf_pages": [
+   406
+  ],
+  "printed_pages": [
+   393
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 406,
+    "bbox_pt_topleft": [
+     119.7,
+     217.1,
+     518.2,
+     308.6
+    ]
+   }
+  ],
+  "text_shown": "2. Surgical patients\n\n| Clinical situation | Prophylactic agents | Timing of initiation |\n| --- | --- | --- |\n| General Surgery | LMWH: Enoxaparin 40 mg OD | 12 – 24 h post-op |\n| Orthopedics Hip/Knee replacement Hip Fracture | LMWH: Enoxaparin 40 mg OD | 12 – 24 h post-op |\n| Orthopedics Hip/Knee replacement Hip Fracture | Rivaroxaban 10 mg OD | 6 – 10 h post-op |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    2
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s44_prevention_deep_venous_0009",
+   "• Indication: prophylaxis is indicated for hospitalized medical patients with a Padua Prediction Score ≥ 4\n• Timing:\n▪ Initiate on admission and continue throughout hospitalization\n▪ Avoid prophylaxis in patients with active bleeding or high bleeding risk\n• Option: LMWH is preferred (Enoxaparin)\nVll. DURATION OF PROPHYLAXIS\n1. Medical patients\n• Duration: Until the patient is fully ambulatory or discharged from hospital\n• Extended prophylaxis: not routinely recommended after hospital discharge unless they are at very high risk of venous thrombo- embolism and low risk of bleeding"
+  ],
+  "next_chunk": [
+   "s44_prevention_deep_venous_0011",
+   "2. Surgical patients\n\n| Indication | Duration |\n| --- | --- |\n| Major General Surgery | Until hospital discharge (7 – 10 days) |\n| Orthopedic Surgery Hip/Knee Replacement Hip Fracture repair | Minimum duration: 10 – 14 days Extended duration: up to 35 days post-operatively is recommended |"
+  ]
+ },
+ {
+  "chunk_id": "s18_initial_management_chest_0009",
+  "stratum": "figure",
+  "type": "figure",
+  "section": "18. Initial Management of chest Trauma",
+  "pdf_pages": [
+   200
+  ],
+  "printed_pages": [
+   187
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 200,
+    "bbox_pt_topleft": [
+     162.0,
+     433.1,
+     453.8,
+     559.4
+    ]
+   }
+  ],
+  "text_shown": "Hemothorax",
+  "image_shown": "out/figures_v1/png/3959.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s18_initial_management_chest_0008",
+   "• O2 – Nasal cannula, Face Mask\n• Monitor: Place the patient on a cardiac monitor.\nSpecific management\n• Hemothorax: is an accumulation of fluid in the pleural space after blunt or penetrating traumatic chest injury. Most commonly finding on clinical examination is the diminution or absent breath sound of affected side.\no Pleural tapping: removal of pleural fluid\no Chest tube insertion: to drain excess fluid\no Oxygen support\no Maintaining of tissue perfusion\n• Flail Chest: Loss of stability of chest wall as the result of multiple rib fractures, or combined rib and sternum fractures. It is call"
+  ],
+  "next_chunk": [
+   "s18_initial_management_chest_0010",
+   "Figure in section 18 (Initial Management of chest Trauma), page 187"
+  ]
+ },
+ {
+  "chunk_id": "s45_infectious_endocarditis_0002",
+  "stratum": "table",
+  "type": "table",
+  "section": "45. Infectious Endocarditis",
+  "pdf_pages": [
+   407
+  ],
+  "printed_pages": [
+   394
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 407,
+    "bbox_pt_topleft": [
+     85.7,
+     460.8,
+     554.4,
+     522.4
+    ]
+   }
+  ],
+  "text_shown": "| Bacteria | Source of Infection |\n| --- | --- |\n| Staphylococcus aureus | Skin |\n| Oral Streptococcus, HACEK | Oral, dental |\n| Group D Streptococcus | Gastro-intestinal tract (Coloscopy) |\n| Enterococcus | Gastro-intestinal tract (Coloscopy), Urinary tract |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    3
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s45_infectious_endocarditis_0001",
+   "- The incidence of infective endocarditis is estimated between 30 and 80 cases per million inhabitants and per year in the general population in industrialized countries.\n- Incidence increases after the age of 60 and Staphylococcus is now the most frequent responsible microorganism.\n- Infective endocarditis was native (NVE) in 1764 (56.6%) patients, prosthetic (PVIE) in 939 (30.1%), and device-related (CDRIE) in 308 (9.9%). Infective endocarditis was community-acquired in 2046 (65.66%) patients.\nIII. ETIOLOGY AND RISK FACTORS\n- Risk factors for native valve infective endocarditis (IE) include "
+  ],
+  "next_chunk": [
+   "s45_infectious_endocarditis_0003",
+   "| Cardiac risk factors | Non-cardiac risk factors |\n| --- | --- |\n| • Previous infective endocarditis • Valvular heart disease • Prosthetic heart valve • Central venous or arterial catheter • Transvenous cardiac implantable electronic device • Congenital heart disease | • Central venous catheter • People who inject drugs • Immunosuppression • Recent dental or surgical procedures • Recent hospitalization Haemodialysis |"
+  ]
+ },
+ {
+  "chunk_id": "s03_early_warning_score_0006",
+  "stratum": "image",
+  "type": "table",
+  "section": "3. Early Warning Score in Hospital",
+  "pdf_pages": [
+   43
+  ],
+  "printed_pages": [
+   30
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 43,
+    "bbox_pt_topleft": [
+     75.8,
+     546.1,
+     535.0,
+     705.1
+    ]
+   }
+  ],
+  "text_shown": "The grade of risk of deterioration following NEWS-2 Score and type of response:\n\n| New Score | Clinical Risk | Response |\n| --- | --- | --- |\n| Aggregate score 0 – 4 | Low | Ward-based response |\n| Red score, Score of 3 in any individual parameter | Low-medium | Urgent ward-based response |\n| Aggregate score 5 - 6 | Medium | Key threshold for urgent response. With team of competent, consider escalation of care to ICU |\n| Aggregate score 7 or more | High | Urgent or emergency response, include critical Care skill |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    3
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s03_early_warning_score_0005",
+   "• Sepsis should be considered in any patient with a known infection, signs or symptoms of infection, or in patients at high risk of infection, and a NEW score of 5 or more.\n• In identifying patients with sepsis (sepsis-3) outside of ICU, qSOFA_ (three criteria: altered mental status, systolic blood pressure ≤100 mmHg, and respiratory rate ≥22 breaths per minute. When any 2 were positive) have been proposed. Compared with NEWS-2, qSOFA is more specific but it is less sensitive than NEWS-2. So, when both are positive, it is more certain that patient has sepsis.\n• Clinical response to the NEWS sh"
+  ],
+  "next_chunk": [
+   "s03_early_warning_score_0007",
+   "The increase of NEWS score range, implied the scaleup of patient assessment frequency and additional measure\n\n| New score | Frequency of monitoring | Clinical response |\n| --- | --- | --- |\n| 0 | Minimum 12 hourly | • Continue routine NEWS monitoring |\n| Total 1-4 | Minimum 4-6 hourly | • Inform registered nurse (RN), who must assess the patient • RN decides whether increase frequency of monitoring and /or escalation of care is required |\n| 3 in single parameter | Minimum 1 hourly | • RN to inform medical team caring for the patient, who will review and decide whether escalation of care in nec"
+  ]
+ },
+ {
+  "chunk_id": "s46_infectious_endocarditis_0031",
+  "stratum": "image",
+  "type": "table",
+  "section": "46. Infectious Endocarditis",
+  "pdf_pages": [
+   424
+  ],
+  "printed_pages": [
+   411
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 424,
+    "bbox_pt_topleft": [
+     72.0,
+     72.0,
+     543.2,
+     551.1
+    ]
+   }
+  ],
+  "text_shown": "HLAR, high-level aminoglycoside resistance; IE, Infective endocarditis; i.m., intramuscular; i.v., intravenous; NVE, native valve endocarditis; PBP, Penicillin-binding protein; PVE, prosthetic valve endocarditis. a Class of recommendation. b Level of evidence. c Maximum doses 240 mg/day. High doses are associated with increased risk of nephrotoxicity. Renal function and serum gentamicin concentrations should be monitored once a week. When given in a single daily dose, pre-dose (trough) concentrations should be\n\n| Recommendations |  | Class^a | Level^b |\n| --- | --- | --- | --- |\n| High-level aminoglycoside resistance^d |  |  |  |\n| In patients with NVE or PVE due to HLAR Enterococcus spp., the combination of ampicillin or amoxicillin and ceftriaxone for 6 weeks is recommended using the following doses:^355,360,361 |  | I | B |\n| Adult antibiotic dosage and route |  | I | B |\n| Ampicillin | 12 g/day i.v. in 4–6 doses | I | B |\n| Amoxicillin | 200 mg/kg/day i.v. in 4–6 doses | I | B |\n| Ceftriaxone | 4 g/day i.v. or i.m. in 2 doses | I | B |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 6,
+   "rows": [
+    0,
+    5
+   ],
+   "header_from": 8432
+  },
+  "previous_chunk": [
+   "s46_infectious_endocarditis_0030",
+   "- Recommendations for antibiotic treatment of infective endocarditis due to Enterococcus spp\n\n| Recommendations |  | Class^a | Level^b |\n| --- | --- | --- | --- |\n| Amoxicillin | 100–200 mg/kg/day i.v. in 4–6 doses | I | B |\n| Ceftriaxone | 100 mg/kg/day i.v. in 2 doses | I | B |\n| Gentamicin^c | 3 mg/kg/day i.v. or i.m. in 3 equally divided doses | I | B |"
+  ],
+  "next_chunk": [
+   "s46_infectious_endocarditis_0032",
+   "HLAR, high-level aminoglycoside resistance; IE, Infective endocarditis; i.m., intramuscular; i.v., intravenous; NVE, native valve endocarditis; PBP, Penicillin-binding protein; PVE, prosthetic valve endocarditis. a Class of recommendation. b Level of evidence. c Maximum doses 240 mg/day. High doses are associated with increased risk of nephrotoxicity. Renal function and serum gentamicin concentrations should be monitored once a week. When given in a single daily dose, pre-dose (trough) concentrations should be\n\n| Recommendations |  | Class^a | Level^b |\n| --- | --- | --- | --- |\n| Paediatric a"
+  ]
+ }
+]

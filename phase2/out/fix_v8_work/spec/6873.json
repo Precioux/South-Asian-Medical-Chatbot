@@ -1,0 +1,1 @@
+{"region_id": 6873, "verdict": "correct", "notes": "Continuation of 6871 without a header row (header_rows 0). Line-wrap splits \"Immed iate\", \"contraindi cation\" are as printed. mg/min and mg/kg/min are really printed."}

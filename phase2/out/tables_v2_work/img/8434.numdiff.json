@@ -1,0 +1,56 @@
+{
+ "rid": 8434,
+ "page": 424,
+ "only_claude": {},
+ "only_mineru": {},
+ "cells": [
+  {
+   "rid": 8434,
+   "page": 424,
+   "cell": [
+    1,
+    2
+   ],
+   "claude": "I",
+   "mineru": "In patients with NVE or PVE due to HLAR Enterococcus spp., the combination of ampicillin or amoxicillin and ceftriaxone for 6 weeks is recommended using the following doses:^355,360,361",
+   "claude_numbers": [],
+   "mineru_numbers": [
+    "355,360",
+    "361",
+    "6"
+   ]
+  },
+  {
+   "rid": 8434,
+   "page": 424,
+   "cell": [
+    11,
+    2
+   ],
+   "claude": "I",
+   "mineru": "In patients with NVE or PVE due to HLAR Enterococcus spp., the combination of ampicillin or amoxicillin and ceftriaxone for 6 weeks is recommended using the following doses:^355,360,361",
+   "claude_numbers": [],
+   "mineru_numbers": [
+    "355,360",
+    "361",
+    "6"
+   ]
+  },
+  {
+   "rid": 8434,
+   "page": 424,
+   "cell": [
+    19,
+    2
+   ],
+   "claude": "I",
+   "mineru": "In patients with NVE or PVE due to HLAR Enterococcus spp., the combination of ampicillin or amoxicillin and ceftriaxone for 6 weeks is recommended using the following doses:^355,360,361",
+   "claude_numbers": [],
+   "mineru_numbers": [
+    "355,360",
+    "361",
+    "6"
+   ]
+  }
+ ]
+}

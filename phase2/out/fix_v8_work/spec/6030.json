@@ -1,0 +1,4 @@
+{"region_id":6030,"verdict":"fixed","notes":"Two independent side-by-side tables (separate frames and titles) were merged into one grid. Split.","tables":[
+{"cols":[28.7,228.5,311.6],"rows":[64.6,93.5,107.8,122.1,136.4,150.7,165.0,179.3,193.6],"header_rows":2,"merges":[[0,0,1,2]]},
+{"cols":[316.5,384.7,457.0,566.3],"rows":[65.8,80.0,108.2,122.2,135.9,149.7,163.5,177.3,191.5],"header_rows":2,"merges":[[0,0,1,3]]}
+]}

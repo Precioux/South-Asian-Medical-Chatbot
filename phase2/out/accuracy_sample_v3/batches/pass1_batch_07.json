@@ -1,0 +1,387 @@
+[
+ {
+  "chunk_id": "s48_constrictive_pericarditis_0009",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "48. Constrictive Pericarditis",
+  "pdf_pages": [
+   434
+  ],
+  "printed_pages": [
+   421
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 434,
+    "bbox_pt_topleft": [
+     72.0,
+     485.7,
+     540.2,
+     702.8
+    ]
+   }
+  ],
+  "text_shown": "- The definitive cure for CP is primarily surgical in the form of complete pericardiectomy, where feasible.\n2. Critical signs:\nEnd-stage disease can include cachexia, markedly reduced resting cardiac output (cardiac index ≤1.2 L/m2 per min), hypoalbuminemia due to protein-losing enteropathy, and/or congestive hepatopathy including cardiac cirrhosis.\n3. Outpatient management\nOutpatient care may be appropriate during the early stages of the disease, particularly when the diagnosis is still uncertain and symptoms are relatively stable. It is important to emphasize and encourage a low salt and fluid-restricted diet as these are probably beneficial in order to avoid congestion and exacerbations of heart failure symptoms. Although no specific restrictions are needed, activity can often be severely limited by symptoms. However, decreased daily activities may be recommended in some patients.\n4. Pharmacologic therapy:\nMedical treatment may be considered as a trial of two to three months as conservative treatment if it is transient CP. The following specific treatment modalities should be considered for each of the special situations highlighted.\n- Subacute CP may respond to steroids if treated before pericardial fibrosis develops.",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s48_constrictive_pericarditis_0008",
+   "- Chest CT and MRI allow for precise measurement of pericardial thickness, with MRI in particular demonstrating excellent accuracy (93%) in detection of pericardial thickening >4 mm.\nVl. DIFFERENTIAL DIAGNOSIS\nThe differential diagnosis of constrictive pericarditis (CP) includes conditions with similar symptoms such as restrictive cardiomyopathy, cardiac tamponade, systolic or diastolic congestive heart failure (CHF), Right-sided valvular abnormalities, Right-sided atrial tumors, and Superior vena cava syndrome and nephrotic syndrome. Theses can present with dyspnea, edema, ascites, pleural ef"
+  ],
+  "next_chunk": [
+   "s48_constrictive_pericarditis_0010",
+   "- Subacute CP may respond to steroids if treated before pericardial fibrosis develops.\n- Diuretics, particularly loop diuretics, are the mainstay to relieve congestion and to optimise clinical volume status; however, they may decrease preload to the point of reducing cardiac output and thus require closer monitoring.\n- Any other medications used to treat patients with CP should be specifically directed to the underlying aetiology of the pericardial disease.\n- Any therapy directed towards the causative disease, e.g., antituberculosis therapy, is appropriate.\n- CP-related complications require t"
+  ]
+ },
+ {
+  "chunk_id": "s00_introduction_0001",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "Introduction",
+  "pdf_pages": [
+   14
+  ],
+  "printed_pages": [
+   1
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 14,
+    "bbox_pt_topleft": [
+     76.0,
+     364.6,
+     535.1,
+     501.9
+    ]
+   }
+  ],
+  "text_shown": "By adhering to CPGs, healthcare providers can offer consistent, high-quality care that meets national and international standards.\nThe 1st Clinical Practice Guidelines (CPGs) for Medicine and Pediatrics were published in 2013. They are the only existing CPGs in Cambodia. Since then, many new developments have taken place, especially in the area of laboratory tests, medical imaging, diagnosis tools and treatment options. Regularly reviewing and updating the CPGs offer up-to-date and more evidence-based recommendations for health services and interventions tailored to Cambodia's current and future needs. Updating the clinical practice guidelines aims to enhance both quality and coverage by providing a solid evidence-based foundation for changes in services. This includes the diagnosing, treatments, and support necessary to deliver these services as defined in the essential packages of care under the CPA guidelines.",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s00_introduction_0000",
+   "INTRODUCTION\nI. BACKPROUND\nThe Ministry of Health of Kingdom of Cambodia is committed to improving the health and well-being of all Cambodian population through the provision of quality, safe, acceptable, equitable and affordable healthcare services. Implementing evidence-based, appropriate, and cost-effective health interventions within care packages at various levels of the health system, guided by contextually relevant best practices in clinical practice guidelines (CPGs), can significantly enhance population health.\nClinical Practice Guidelines (CPGs) are essential diagnostic and care tool"
+  ],
+  "next_chunk": [
+   "s00_introduction_0002",
+   "This includes the diagnosing, treatments, and support necessary to deliver these services as defined in the essential packages of care under the CPA guidelines.\nII. DEVELOPMENT PROCESS\nThis Clinical Practice Guidelines was formulated by “Technical Working Group of Clinical Practice Guidelines for General Medicine “of the Ministry of Health through face-to- face and online meeting of the working group and small group meeting and discussions with guidance and endorsements from the Steering Committee for National Medical Care and Therapy of the Ministry of Health mainly through its meeting .The d"
+  ]
+ },
+ {
+  "chunk_id": "s16_traumatism_adult_0013",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "16. Traumatism In Adult",
+  "pdf_pages": [
+   184,
+   185
+  ],
+  "printed_pages": [
+   171,
+   172
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 184,
+    "bbox_pt_topleft": [
+     162.0,
+     681.4,
+     429.7,
+     707.0
+    ]
+   },
+   {
+    "page": 185,
+    "bbox_pt_topleft": [
+     72.0,
+     75.4,
+     530.7,
+     295.6
+    ]
+   }
+  ],
+  "text_shown": "▪ Consider giving tranexamic acid (TXA) to all patients with hemorrhagic shock, as part of a massive transfusion protocol.\n▪ Pericardial tamponade:\n• Stable: Emergent pericardiocentesis window\n• Unstable; thoracotomy\n▪ Penetrating chest trauma and witnessed arrest: Consider thoracotomy (if an available surgeon); see “algorithm” below.\no Disability:\n▪ If Glasgow Coma Scale score of ≤ 8 + head injury: Treat elevated intracranial pressure with mannitol or hypertonic saline, controlled ventilation (ideal PCO2 30–35 mm Hg), and elevating head to 30 degrees (while maintaining spine immobilization)\n▪ Intracranial bleeding or spinal cord injury: Obtain neurosurgical consultation; high-dose steroids are generally not recommended.\nb. Emergency department Treatment/Procedures\nEmergency department Treatment/Procedures\n• Definitive treatment may require emergent surgery or interventional radiology.\n• Prompt stabilization, early recognition of the need for operative intervention, and appropriate surgical consultation are paramount.\n• Re-evaluation is key to identify occult/delayed injuries.",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s16_traumatism_adult_0012",
+   "▪ Open chest wounds: Cover with a 3-sided adherent dressing and consider tube thoracostomy.\n▪ Flail segment, pulmonary contusion, burns: Treat respiratory distress with mechanical ventilation (use low tidal volume + PEEP for lung protection)\no Circulation:\n▪ Place on a cardiac monitor.\n▪ Obtain IV access (ideally 2 large-bore peripheral IVs; alternatives include intraosseous lines, central lines, or venous cut down)\n▪ Control external bleeding with direct pressure or tourniquets temporarily.\n▪ Crystalloid fluid bolus (10–20 cc/kg) is controversial (e.g., allow permissive hypotension)\n▪ Replace"
+  ],
+  "next_chunk": [
+   "s16_traumatism_adult_0014",
+   "• Re-evaluation is key to identify occult/delayed injuries.\nMedication\n• Dictated by need for specific interventions.\n• TXA (Tranexamic acid) must be given before transfer/arrival to a trauma center in order to meet the time requirement of early administration. The dose is 1 gram of tranexamic acid IV bolus over 10 minutes, followed by 1 gram IV over 8 hours.\n• Consider short-acting, hemodynamically neutral medications.\n• Consider prophylactic antibiotics in penetrating trauma.\n• Ensure an updated tetanus status.\nc. Disposition\nAdmission Criteria\n• Many major trauma patients are routinely admi"
+  ]
+ },
+ {
+  "chunk_id": "s28_acute_coronary_syndrome_0012",
+  "stratum": "flowchart",
+  "type": "figure",
+  "section": "28. Acute Coronary Syndrome St-elevation Myocardial Infarction (STEMI)",
+  "pdf_pages": [
+   288
+  ],
+  "printed_pages": [
+   275
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 288,
+    "bbox_pt_topleft": [
+     120.2,
+     516.2,
+     466.9,
+     784.7
+    ]
+   }
+  ],
+  "text_shown": "Fig. 3 Timing of choosing reperfusion treatment",
+  "image_shown": "out/figures_v1/png/5867.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s28_acute_coronary_syndrome_0011",
+   "o Or Ticagrelor 90mg: 2 cp then 1cp twice daily after PCI\no Or Prasugrel 10mg: 6 cp then 1 cp daily after PCI\n– Anticoagulant:\no Heparin: 60IU/kg (max. 4000 IU) i.v bolus then continues infusion: 400IU/kg/24H (max. 24.000IU). ACT monitoring 4 after with target treatment >250ms or ACT 2 times upper normal value.\no Or LWMH: Enoxaparin: 1mg(100IU)/Kg s.c, 2 times/day\n– Nitroglycerine: if present LV dysfunction signs (stop if SBP < 100mmHg)\n– Betablocker: for all patient if no contraindication\n– ACE-Is/ARBs: for all patient if no contraindication\n– High dose Statins: for all patient if no contrain"
+  ],
+  "next_chunk": [
+   "s28_acute_coronary_syndrome_0013",
+   "– STEMI post-thrombolysis\n– STEMI with shock state or post cardiac arrest and return of spontaneous circulation\n– STEMI with contraindication thrombolysis\nc. Indication Thrombolysis:\nc.1. Indication:\n• STEMI < 12hours with\no Door to Balloon time > 120min if transferred from non-PCI center\no Door to Balloon time > 90min in PCI center\no No contraindications to thrombolysis\nc.2. Choice of Fibrinolysis Agents:\n• Streptokinase: 1,5M IU in 90min\n• rt-PA: Actilyse: 15mg i.v bolus then 0.75mg/kg in 30min then 0.5mg/kg in 60min\nc.3. Contrindication to Thrombolysis:\nAbsolute\n– Previous intracranial hemo"
+  ]
+ },
+ {
+  "chunk_id": "s13_methanol_ethylene_glycol_0004",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "13. Methanol And Ethylene Glycol Intoxication",
+  "pdf_pages": [
+   146
+  ],
+  "printed_pages": [
+   133
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 146,
+    "bbox_pt_topleft": [
+     56.9,
+     199.5,
+     546.0,
+     474.7
+    ]
+   }
+  ],
+  "text_shown": "Decrease in ATP produces effects similar to hypoxia, although tissue oxygenation may be increased with reduced cellular oxygen uptake.\n• Formate is toxic to:\no central nervous system\no basal ganglia and subcortical white matter in untreated patients.\no retinal and optic nerves.\n▪ Retinal dysfunction occurs at lower formic acid concentrations than optical neuropathy\n▪ Acidosis enhances toxicity by increasing diffusion of undissociated formic acid into cells, especially optic disc and retrolaminar section of optic nerve.\n• Estimated formate elimination half-life is 1-3 hours for low concentrations and 24 hours for high concentrations.\n• small amounts of methanol are excreted in urine and eliminated by lungs (due to high vapor pressure)\nV. DIAGNOSIS\nA. Clinic\n• Clinical presentation is characterized by early, latent, and delayed stages.\no Early stage of methanol intoxication usually presents with similar symptoms as ethanol inebriation, including mild euphoria, drowsiness, gastric symptoms, sedation and central nervous system (CNS) depression, and faint alcoholic odor on breath.",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s13_methanol_ethylene_glycol_0003",
+   "Toxicodynamic\n• Methanol has low toxicity on its own, but is metabolized into toxic products (formic acid)\n• First metabolized in liver by alcohol dehydrogenase to produce formaldehyde (slowly) which is then oxidized by aldehyde dehydrogenase to produce formic acid (1- to 2-minute half-life) and does not accumulate most formic acid dissociates into hydrogen cation and formate anion hydrogen cation reduces pH of body fluids, resulting in acidemia.\n• Formate accumulates and inhibits cellular functions by disrupting oxidative phosphorylation in mitochondria and decreasing production of adenosine "
+  ],
+  "next_chunk": [
+   "s13_methanol_ethylene_glycol_0005",
+   "o Latent period occurs after inebriation subsides and methanol is slowly metabolized to formic acid, lasting from 6-30 hours. Patients may be asymptomatic or have blurred vision during this period.\no Delayed period begins after significant amounts of methanol have been metabolized, formate accumulates, and acidosis worsens. Serious effects of methanol poisoning begin to present. Visual disturbances and central nervous system symptoms (such as seizures) predominate.\n• Gastrointestinal symptoms may include hemorrhagic gastritis or pancreatitis.\n• Hyperpnea (Kussmaul respirations) may be present "
+  ]
+ },
+ {
+  "chunk_id": "s34_acute_pulmonary_edema_0003",
+  "stratum": "figure",
+  "type": "figure",
+  "section": "34. Acute Pulmonary Edema",
+  "pdf_pages": [
+   327
+  ],
+  "printed_pages": [
+   314
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 327,
+    "bbox_pt_topleft": [
+     111.3,
+     42.0,
+     519.7,
+     275.2
+    ]
+   }
+  ],
+  "text_shown": "Fig. 1 Pathophysiology of acute heart failure.",
+  "image_shown": "out/figures_v1/png/6523.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s34_acute_pulmonary_edema_0002",
+   "Table. 1 Etiology of acute heart failure\n\n| Cardiovascular | Non-Cardiovascular | Patient-related or iatrogenic |\n| --- | --- | --- |\n| - Acute coronary syndromes - Tachycardia (i.e., Afib) - Bradycardia (i.e. 3^rd degree AVB) - Uncontrolled hypertension or hypertensive crisis - Myocarditis - Acute pulmonary embolism - Acute valvular regurgitation (i.e. endocarditis, MI) - Aortic dissection - Cardiac tamponade | - Infections and febrile states - COPD exacerbation or asthma - Renal dysfunction - Anemia - Hyperthyroidism - Hypothyroidism - Strenuous exercise - Emotional stress - Pregnancy (perip"
+  ],
+  "next_chunk": [
+   "s34_acute_pulmonary_edema_0004",
+   "RASS, renin angiotensin aldosterone system; AKI, acute kidney injury; CO, cardiac output; CVP, central venous pressure; RAP, right atrial pressure\nV. DIAGNOSIS\n1.Clinical\n- Symptom:\no Dyspnea: paroxysmal nocturnal dyspnea, reduced exercise tolerance, orthopnea ! Evaluation dyspnea severity classification.\no Congestion: lower extremity swelling, ankle swelling, abdominal fullness, hepatic congestion\n- Physical finding:\no Vital sings: BP, HR, SpO2, Temperature, RR\no Heart sounds: Third heart sound (LV dysfunction), Murmur, Jugular venous distension\no Lung: rales (heart failure)\n2. Investigation:"
+  ]
+ },
+ {
+  "chunk_id": "s45_infectious_endocarditis_0012",
+  "stratum": "image",
+  "type": "table",
+  "section": "45. Infectious Endocarditis",
+  "pdf_pages": [
+   410
+  ],
+  "printed_pages": [
+   397
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 410,
+    "bbox_pt_topleft": [
+     68.0,
+     311.3,
+     551.3,
+     638.2
+    ]
+   }
+  ],
+  "text_shown": "- Penicillin-susceptible oral streptococci and Streptococcus gallolyticus group and Oral streptococci and Streptococcus gallolyticus group susceptible, increased exposure or resistant to penicillin\n\n| Recommendations |  | Class^a | Level^b |\n| --- | --- | --- | --- |\n| Penicillin G | 200 000 U/kg/day i.v. in 4–6 divided doses | I | B |\n| Amoxicillin | 100–200^c mg/kg/day i.v. in 4–6 doses | I | B |\n| Ceftriaxone | 100 mg/kg/day i.v. in 1 dose | I | B |\n| Standard treatment: 2-week duration (not applicable to PVE) |  |  |  |\n| 2-week treatment with penicillin G, amoxicillin, ceftriaxone combined with gentamicin is recommended only for the treatment of non-complicated NVE due to oral streptococci and S. gallolyticus in patients with normal renal function using the following doses:^277,278 |  | I | B |\n| Adult antibiotic dosage and route |  | I | B |\n| Penicillin G | 12–18 million^c U/day i.v. either in 4–6 doses or continuously | I | B |\n| Amoxicillin | 100–200 mg/kg/day i.v. in 4–6 doses | I | B |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 2,
+   "of": 3,
+   "rows": [
+    8,
+    15
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s45_infectious_endocarditis_0011",
+   "- Penicillin-susceptible oral streptococci and Streptococcus gallolyticus group and Oral streptococci and Streptococcus gallolyticus group susceptible, increased exposure or resistant to penicillin\n\n| Recommendations |  | Class^a | Level^b |\n| --- | --- | --- | --- |\n| Penicillin-susceptible oral streptococci and Streptococcus gallolyticus group |  |  |  |\n| Standard treatment: 4-week duration in NVE or 6-week duration in PVE |  |  |  |\n| In patients with IE due to oral streptococci and S. gallolyticus group, penicillin G, amoxicillin, or ceftriaxone are recommended for 4 (in NVE) or 6 weeks ("
+  ],
+  "next_chunk": [
+   "s45_infectious_endocarditis_0013",
+   "- Penicillin-susceptible oral streptococci and Streptococcus gallolyticus group and Oral streptococci and Streptococcus gallolyticus group susceptible, increased exposure or resistant to penicillin\n\n| Recommendations |  | Class^a | Level^b |\n| --- | --- | --- | --- |\n| Ceftriaxone | 2 g/day i.v. in 1 dose | I | B |\n| Gentamicin^d | 3 mg/kg/day i.v. or i.m. in 1 dose^d | I | B |"
+  ]
+ },
+ {
+  "chunk_id": "s29_acute_coronary_syndrome_0024",
+  "stratum": "table",
+  "type": "table",
+  "section": "29. Acute Coronary Syndrome (ACS)NON-ST Elevation Myocardial Infarction (NSTEMI)",
+  "pdf_pages": [
+   297
+  ],
+  "printed_pages": [
+   284
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 297,
+    "bbox_pt_topleft": [
+     27.6,
+     571.9,
+     567.2,
+     616.2
+    ]
+   }
+  ],
+  "text_shown": "| Low-risk criteria | Noninvasive test if appropriate |\n| --- | --- |\n| • Non all criteria above |  |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    0
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s29_acute_coronary_syndrome_0023",
+   "| Intermediate-risk criteria | Invasive (<72H) |\n| --- | --- |\n| • Diabetes mellitus |  |\n| • Renal insufficiency (eGFR <60ml/mn/1.73m2) |  |\n| • LVEF < 40% or congestive heart failure |  |\n| • Early post-infarction angina |  |\n| • Prior percutaneous coronary intervention |  |\n| • Prior coronary artery bypass surgery |  |\n| • Grace score >109 and < 140 |  |"
+  ],
+  "next_chunk": [
+   "s29_acute_coronary_syndrome_0025",
+   "See the table image."
+  ]
+ },
+ {
+  "chunk_id": "s49_management_cardiovascular_diseases_0040",
+  "stratum": "flowchart",
+  "type": "figure",
+  "section": "49. Management of Cardiovascular Diseases During Pregnancy",
+  "pdf_pages": [
+   456
+  ],
+  "printed_pages": [
+   443
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 456,
+    "bbox_pt_topleft": [
+     71.6,
+     566.1,
+     530.6,
+     758.9
+    ]
+   }
+  ],
+  "text_shown": "Figure 5. Rapid interdisciplinary workup and treatment of mother and foetus",
+  "image_shown": "out/figures_v1/png/9104.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s49_management_cardiovascular_diseases_0039",
+   "Breastfeeding is not recommended in mother who take antiplatelet agents other than low dose aspirin due to lack of data.\nVI. ARDIOMYOPATHIES AND HEART FAILURE\nIt is recommended to treat women with HF during pregnancy according to current guideline for non-pregnant patients, respecting contraindications for some drugs in pregnancy\nIn patients with PPCM and DCM, subsequent pregnancy is not recommended if LVEF does not normalize, counselling for recurrent risk during subsequent pregnancy is recommended in all cases, even after recovery of LV function.\nIn this case bromocriptine treatment may be c"
+  ],
+  "next_chunk": [
+   "s49_management_cardiovascular_diseases_0041",
+   "Cardioversion should be considered for persistent atrial fibrillation.\nTherapeutic anticoagulation with LMWH or VKA according to stage of pregnancy is recommended for patients with atrial fibrillation or with intracardiac thrombus detected by imaging or with evidence of systemic embolism.\nVII. RRTHMIAS\n1. SVT and AF\n▪ Acute management\n- Stable hemodynamic => vagal maneuvers followed by adenosine if these fail (other drugs: beta -1- selective blockers should be considered if adenosine fail or not available)\n- Instable hemodynamic => immediate electrical cardioversion\n▪ Long term management\n- SV"
+  ]
+ },
+ {
+  "chunk_id": "s25_severe_acute_respiratory_0001",
+  "stratum": "table",
+  "type": "table",
+  "section": "25. Severe Acute Respiratory infection (SARI) And Influenza",
+  "pdf_pages": [
+   257
+  ],
+  "printed_pages": [
+   244
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 257,
+    "bbox_pt_topleft": [
+     71.5,
+     248.2,
+     540.3,
+     358.8
+    ]
+   }
+  ],
+  "text_shown": "| Clinical syndrome | Definition |\n| --- | --- |\n| Influenza-like infection (ILI) | Acute onset within the last 10 days following respiratory symptoms, measured fever of ≥ 38 °C and cough. |\n| Acute respiratory infection (ARI) | Sudden onset of respiratory infection symptoms (cough, sore throat, shortness of breath, or coryza). |\n| Severe acute respiratory infection (SARI) | Acute respiratory infection with a history of fever or measured fever of ≥ 38 °C and cough with onset within the last 10 days and requires overnight hospitalization. |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    2
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s25_severe_acute_respiratory_0000",
+   "SEVERE ACUTE RESPIRATORY INFECTION (SARI) AND INFLUENZA\nProf. CHHUOY Meng, Prof. CHHOR Nareth, Dr. SOEU Khemry, Dr. KROUCH Sophallyda,\nProf. Ass TAING Sovanna, Dr. PEN Phallkun, Dr. HUN Vanasola, Dr. PHY Sopheak, Dr. NGETH Sopanha, Dr. LY Chhuong, Dr. RA Vannak, Dr. OEUR Sovanratha, Dr. TES Sovannara, Dr. IM Sothy, Dr. THEANG Pheakdey, Dr. IM Virya\nI. CASE DEFINITION\nPatients with acute respiratory infection who have history of fever (or measured fever of = 38 °C), cough and onset within the last 10 days (symptoms within 10 days) and require hospitalization."
+  ],
+  "next_chunk": [
+   "s25_severe_acute_respiratory_0002",
+   "Patients with acute respiratory infection who have history of fever (or measured fever of = 38 °C), cough and onset within the last 10 days (symptoms within 10 days) and require hospitalization.\nII. EPIDEMIOLOGY\nThe pathogens that may cause SARI include a wide spectrum of community-acquired pathogens, including respiratory viruses, bacteria and other less common micro-organisms. In addition to the common viral and bacterial pathogens, an emerging respiratory virus may result in SARI and lead to a public health emergency of international concern.\nWorldwide, the annual epidemics of SARI are esti"
+  ]
+ }
+]

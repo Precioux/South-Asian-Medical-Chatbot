@@ -1,0 +1,9 @@
+{
+ "region_id": 1730,
+ "agree": true,
+ "problems": [],
+ "minor": [
+  "Title 'Intracerebral hemorrhage (ICH) score' (above the frame) and the line '30d mortality: Score 0 = 0% ... 5-6 = 100%' (below the frame) are not in the grid; they must stay attached to the table.",
+  "Outside the grid check: info.txt shows continues_from=1716 (p80). The p81 table has its own title and is a different score; the link looks false (project notes record WFNS vs ICH; p80 not re-viewed here)."
+ ]
+}

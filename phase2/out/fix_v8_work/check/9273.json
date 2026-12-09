@@ -1,0 +1,10 @@
+{
+ "region_id": 9273,
+ "agree": true,
+ "problems": [],
+ "minor": [
+  "Row 7 is not data: it is the top half of a header row split by the page break (the rest, 'Pregnancy Category', '(First trimester)' ..., is on p466). Printed as recorded; should not be read as a drug row.",
+  "header_rows=2 counts the 'Antihypertensives' category bar as a header row.",
+  "info.txt gives continues_to=None although the table goes on to p466 ('Antihypertensives (continued)', table 9275)."
+ ]
+}

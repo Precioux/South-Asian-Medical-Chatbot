@@ -1,0 +1,9 @@
+{
+ "region_id": 3577,
+ "agree": true,
+ "problems": [],
+ "minor": [
+  "cell 3,4: print itself shows \"40\" with no \">\" (likely source-document error; text kept as printed)",
+  "footnote \"* Assumes a 70kg patient...\" and caption \"Table 1\" are outside the grid"
+ ]
+}

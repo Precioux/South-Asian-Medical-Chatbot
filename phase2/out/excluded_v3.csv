@@ -1,0 +1,989 @@
+page,region_id,type,reason,text
+1,0,section_header,cover and front pages,ព្រះរាជាណាចព្ររម្ពុជា ជាតិ សាសនា ព្រះម្ហារសព្ត
+1,1,text,cover and front pages,
+1,2,text,cover and front pages,3
+1,3,picture,cover and front pages,
+1,4,picture,cover and front pages,
+1,5,section_header,cover and front pages,ម្គគុសទេសរ៍រាបាលគលីនិរ CLINICAL PRACTICE GUIDELINES
+1,6,text,cover and front pages,
+1,7,text,cover and front pages,
+1,8,picture,cover and front pages,
+1,9,text,cover and front pages,FOR
+1,10,picture,cover and front pages,
+1,11,section_header,cover and front pages,សេជ្ជសាស្រសតទូសៅ MEDICINE
+1,12,text,cover and front pages,ភាគ ១ នាយរដ្ឋានសសវាសុខភារ
+1,13,text,cover and front pages,ធ្នូ ២០២៥
+1,14,text,cover and front pages,
+2,15,section_header,cover and front pages,Kingdom of Cambodia Nation Religion King
+2,16,text,cover and front pages,3
+2,17,picture,cover and front pages,
+2,18,section_header,cover and front pages,CLINICAL PRACTICE GUIDELINES
+2,19,text,cover and front pages,FOR
+2,20,picture,cover and front pages,
+2,21,section_header,cover and front pages,MEDICINE
+2,22,text,cover and front pages,Part 1 Department of Health Services December 2025
+3,23,picture,cover and front pages,
+3,24,caption,cover and front pages,Ministry of Health
+3,25,picture,cover and front pages,
+3,26,text,cover and front pages,CLINICAL PRACTICEGUIDELINES FOR
+3,27,text,cover and front pages,MEDICINE
+3,28,picture,cover and front pages,
+3,29,text,cover and front pages,Part
+3,30,text,cover and front pages,1
+3,31,text,cover and front pages,December 2025
+4,32,picture,cover and front pages,
+4,33,picture,cover and front pages,
+4,34,picture,cover and front pages,
+5,35,picture,cover and front pages,
+5,36,picture,cover and front pages,
+5,37,picture,cover and front pages,
+6,38,picture,cover and front pages,
+6,39,picture,cover and front pages,
+7,40,picture,cover and front pages,
+7,41,picture,cover and front pages,
+8,42,picture,cover and front pages,
+8,43,picture,cover and front pages,
+8,44,picture,cover and front pages,
+9,45,section_header,table of contents,LABLE OF CONTENTS
+9,46,document_index,table of contents,Decision Letter i ....................................................................................................................................
+9,47,page_footer,page header or footer,v
+10,48,document_index,table of contents,26. Snake Bites ............................................................................................................253 27. Massive blood Tran
+10,49,page_footer,page header or footer,vi
+11,144,page_footer,page header or footer,vii
+12,238,page_footer,page header or footer,viii
+13,327,page_footer,page header or footer,ix
+14,335,page_footer,page header or footer,1
+15,340,page_footer,page header or footer,2
+16,341,page_background,chapter contents page,
+16,342,page_background,chapter contents page,
+16,343,page_background,chapter contents page,
+16,344,section_header,chapter contents page,CHAPTER I EMERGENCY
+16,345,list_item,chapter contents page,Assessment the patients in emergency room 1.
+16,346,list_item,chapter contents page,Oxygen therapy and respiratory supports 2.
+16,347,list_item,chapter contents page,Early warning score in hospital 3.
+16,348,list_item,chapter contents page,Shock 4.
+16,349,list_item,chapter contents page,Hemorrhagic shock 5.
+16,350,list_item,chapter contents page,Stroke syndrome in emergency 6.
+16,351,list_item,chapter contents page,Coma 7.
+16,352,list_item,chapter contents page,Allergic reaction 8.
+16,353,list_item,chapter contents page,General management of poisoning 9.
+16,354,list_item,chapter contents page,Paracetamol poisoning 10.
+16,355,list_item,chapter contents page,Methamphetamine poisoning 11.
+16,356,list_item,chapter contents page,Organophosphate and Carbamate insecticides poisoning 12.
+16,357,list_item,chapter contents page,Methanol and Ethylene glycol intoxication 13.
+16,358,list_item,chapter contents page,Cardiopulmonary arrest; basic and advance cardiac life support 14.
+16,359,list_item,chapter contents page,"Acute metabolic complication of diabetes mellitus, Diabetes ketoacidosis 15."
+16,360,list_item,chapter contents page,"Acute metabolic complication of diabetes mellitus, Hyperosmolar hyperglycemia state 16."
+16,361,list_item,chapter contents page,Traumatism in adult 17.
+16,362,list_item,chapter contents page,Initial management of head trauma 18.
+16,363,list_item,chapter contents page,Initial management of chest trauma 19.
+16,364,list_item,chapter contents page,Acute abdominal syndrome 20.
+16,365,list_item,chapter contents page,Hyperkalemia 21.
+16,366,list_item,chapter contents page,Hypokalemia 22.
+16,367,list_item,chapter contents page,Hypernatremia 23.
+16,368,list_item,chapter contents page,Hyponatremia 24.
+16,369,list_item,chapter contents page,"Sepsis and septic shock, Empirical antibiotherapy 25."
+16,370,list_item,chapter contents page,Severe acute respiratory infection (SARI) and influenza 26.
+16,371,list_item,chapter contents page,Snake bites 27.
+16,372,list_item,chapter contents page,Massive blood transfusion 28.
+16,373,text,chapter contents page,3
+17,396,page_footer,page header or footer,4
+18,441,page_footer,page header or footer,5
+19,468,page_footer,page header or footer,6
+20,497,page_footer,page header or footer,7
+21,516,page_footer,page header or footer,8
+22,546,page_footer,page header or footer,9
+23,588,page_footer,page header or footer,10
+24,637,page_footer,page header or footer,11
+25,681,page_footer,page header or footer,12
+26,711,page_footer,page header or footer,13
+27,719,page_footer,page header or footer,14
+28,743,page_footer,page header or footer,15
+29,754,section_header,reference list,V. REFERENCES
+29,755,list_item,reference list,1. Emergency care. (n.d.). Retrieved from
+29,756,list_item,reference list,https://books.google.com/books/about/EmergencyCare.html?id=LMWgBwAAQBAJ
+29,757,list_item,reference list,2. Emergency primary assessment. (n.d.). Retrieved from https://elsevier.health/en- US/preview/emergency-primary-assessment
+29,758,list_item,reference list,3. Emergency secondary assessment. (n.d.). Retrieved from https://elsevier.health/en- US/preview/emergency-secondary-assessment
+29,759,list_item,reference list,"4. Romanelli, D., & Farrell, M. W. (2023, April 3). AVPU scale. Retrieved from https://www.ncbi.nlm.nih.gov/books/NBK538431/"
+29,760,list_item,reference list,"5. Wyatt, J. P., Illingworth, R. N., Graham, C. A., Hogg, K., Clancy, M. J., & Robertson, C. E. (2012b). General approach. In Oxford Handbook of Emerg"
+29,761,page_footer,page header or footer,16
+30,791,page_footer,page header or footer,17
+31,809,page_footer,page header or footer,18
+32,845,page_footer,page header or footer,19
+33,864,page_footer,page header or footer,20
+34,873,page_footer,page header or footer,21
+35,875,page_footer,page header or footer,22
+36,877,page_footer,page header or footer,23
+37,879,page_footer,page header or footer,24
+38,885,page_footer,page header or footer,25
+39,917,page_footer,page header or footer,26
+40,937,page_footer,page header or footer,27
+41,939,section_header,reference list,X- REFERENCES
+41,940,list_item,reference list,"1. Clinical care for severe acute respiratory infection: toolkit, update 2022. COVID-19 adaptation. WHO/2019-nCoV/SARI_toolkit/2022.1"
+41,941,list_item,reference list,"2. Atul Malhotra, MD Richard M Schwartzstein, MD “Adverse effects of supplemental oxygen.” UpToDate, Update Feb 6, 2024, Accessed on August 5, 2024. U"
+41,942,list_item,reference list,"3. Dellazizzo L, Demers SP, Charbonney E, Williams V, Serri K, Albert M, Giguère JF, Laroche M, Williamson D, Bernard F. Minimal PaO2 threshold after "
+41,943,page_footer,page header or footer,28
+42,964,page_footer,page header or footer,29
+43,972,page_footer,page header or footer,30
+44,983,page_footer,page header or footer,31
+45,1005,page_footer,page header or footer,32
+46,1030,page_footer,page header or footer,33
+47,1051,page_footer,page header or footer,34
+48,1058,page_footer,page header or footer,35
+49,1071,page_footer,page header or footer,36
+50,1087,page_footer,page header or footer,37
+51,1107,page_footer,page header or footer,38
+52,1130,page_footer,page header or footer,39
+53,1146,page_footer,page header or footer,40
+54,1175,page_footer,page header or footer,41
+55,1211,page_footer,page header or footer,42
+56,1221,page_footer,page header or footer,43
+57,1232,page_footer,page header or footer,44
+58,1238,page_footer,page header or footer,45
+59,1242,page_footer,page header or footer,46
+60,1245,page_footer,page header or footer,47
+61,1272,page_footer,page header or footer,48
+62,1294,page_footer,page header or footer,49
+63,1316,page_footer,page header or footer,50
+64,1348,page_footer,page header or footer,51
+65,1391,page_footer,page header or footer,52
+66,1437,page_footer,page header or footer,53
+67,1465,page_footer,page header or footer,54
+68,1494,page_footer,page header or footer,55
+69,1522,page_footer,page header or footer,56
+70,1540,page_footer,page header or footer,57
+71,1543,page_footer,page header or footer,58
+72,1566,page_footer,page header or footer,59
+73,1593,page_footer,page header or footer,60
+74,1616,page_footer,page header or footer,61
+75,1621,section_header,reference list,XII. REFERENCES
+75,1622,list_item,reference list,"1. Lilly, Craig M.; Irwin, Richard S.; Boyle, Walter A.; Kelly, William F.. Irwin and Rippe's Intensive Care Medicine (p. 1650). Wolters Kluwer Health"
+75,1623,list_item,reference list,"2. Rossaint R, Bouillon B, Cerny V, et al. The European guideline on management of major bleeding and coagulopathy following trauma: fourth edition. C"
+75,1624,list_item,reference list,"3. DynaMed. Hemorrhagic Shock. EBSCO Information Services. Accessed December 22, 2024. https://www.dynamed.com/condition/hemorrhagic-shock"
+75,1625,list_item,reference list,"4. UpTodate. Initial management of moderate to severe hemorrhage in the adult trauma patient, Wolters Kluwer. Accessed December 20, 2024"
+75,1626,list_item,reference list,5. https://www.uptodate.com/contents/initial-management-of-moderate-to-severe- hemorrhage-in-the-adult-trauma-patient
+75,1627,list_item,reference list,"6. Hemorrhagic Shock [Internet]. In: Schaider JJJ, Barkin RMR, Hayden SRS, Wolfe RER, Barkin AZA, Shayne PP, Rosen PP, editors. 5-Minute Emergency Con"
+75,1628,list_item,reference list,"7. DynaMed. Postpartum Hemorrhage. EBSCO Information Services. Accessed December 28, 2024. https://www.dynamed.com/condition/postpartum-hemorrhage"
+75,1629,page_footer,page header or footer,62
+76,1644,page_footer,page header or footer,63
+77,1667,page_footer,page header or footer,64
+78,1681,page_footer,page header or footer,65
+79,1709,page_footer,page header or footer,66
+80,1728,page_footer,page header or footer,67
+81,1745,page_footer,page header or footer,68
+82,1771,page_footer,page header or footer,69
+83,1799,page_footer,page header or footer,70
+84,1815,page_footer,page header or footer,71
+85,1823,page_footer,page header or footer,72
+86,1836,page_footer,page header or footer,73
+87,1860,page_footer,page header or footer,74
+88,1868,section_header,reference list,XII. REFERENCES
+88,1869,list_item,reference list,1. NINDS. (2018). NIH Stroke Scale. National Institute of Neurological Disorders and Stroke.
+88,1870,list_item,reference list,https://www.ninds.nih.gov/sites/default/files/documents/NIH_Stroke_Scale_508C_2.pdf
+88,1871,list_item,reference list,"Steven Go. (2020), Stroke Syndromes. In: Judith E. Tintinalli, Emergency Medicine. A 2. comprehensive Study Guide, 9th edition, Mc Graw Hill; p. 1119-"
+88,1872,list_item,reference list,"Vinit Suri, Kunal Suri, (2020), Acute Ischemic Stroke. In: Rajesh Chawla, Subhash Todi 3. Editors: ICU Protocols, A step-wise Approach, vol 1. 2nd Edi"
+88,1873,list_item,reference list,"Richard P, Goddeau Jr, Majaz Moonis, (2023), Cerebrovascular Diseases. In : Craig M, 4. Irwin, Richard S, Boyle, Walter A, Kelly, William F. Irwin and"
+88,1874,page_footer,page header or footer,75
+89,1889,page_footer,page header or footer,76
+90,1925,page_footer,page header or footer,77
+91,1946,page_footer,page header or footer,78
+92,1957,page_footer,page header or footer,79
+93,1967,page_footer,page header or footer,80
+94,1987,page_footer,page header or footer,81
+95,1990,page_footer,page header or footer,82
+96,2000,page_footer,page header or footer,83
+97,2005,page_footer,page header or footer,84
+98,2010,section_header,reference list,XII. REFERENCE
+98,2011,list_item,reference list,"1. M. Kathryn Mutter, J. Stephen Huff, (2020). Altered Mental Status and Coma. In: Judith E. Tintinalli, Editor-in-Chief Emergency Medicine. A compreh"
+98,2012,list_item,reference list,"2. Melissa B. Pergakis, Wan-Tsu W. Chang, (2023), Coma. In : Jean-Louis Vincent, Textbook of Critical Care, 8^th Edition; Elsevier, p.264-76"
+98,2013,list_item,reference list,"3. Keun Tae Kim, Jae Cheon Jeon, 2022, Etiologies of altered consciousness in the emergency room, Sci Rep. 12: 4972. Published online 2022 Mar 23. Doi"
+98,2014,page_footer,page header or footer,85
+99,2040,page_footer,page header or footer,86
+100,2066,page_footer,page header or footer,87
+101,2085,page_footer,page header or footer,88
+102,2103,page_footer,page header or footer,89
+103,2132,page_footer,page header or footer,90
+104,2154,page_footer,page header or footer,91
+105,2157,page_footer,page header or footer,92
+106,2184,page_footer,page header or footer,93
+107,2207,section_header,reference list,XII. REFERENCES
+107,2208,list_item,reference list,"1. Cardona V, Ansotegui IJ, Ebisawa M, et al. World allergy organization anaphylaxis guidance 2020. World Allergy Organ J 2020; 13:100472."
+107,2209,list_item,reference list,"2. Anne K.Ellis, editor. Anaphylaxis A Practical Guide. Springer Nature Switzerland AG, c2020."
+107,2210,list_item,reference list,"3. Rudders SA, Arias SA, Camargo CA Jr. Trends in hospitalizations for food-induced anaphylaxis in US children, 2000–2009. J Allergy Clin Immunol. 201"
+107,2211,list_item,reference list,"4. Suresh S.David, Clinical Pathways in Emergency Medecine. Rosie F, editors. Anaphylaxis. Volume 1. India Springer; c2016. P. 19-30."
+107,2212,list_item,reference list,"5. Rosen’s, Emergency Medecine Concepts and Clinical Practice. Aaron N, Barksdale, Weston R, editor. Allergy, Anaphylaxis, and Angioedema. 10^th ed, v"
+107,2213,list_item,reference list,"6. Tintinalli’s, Emergency Medicine. Brian H, Brian G, editor. Allergy and Anaphylaxis. 9^th ed. United States: Mc Graw Hill, c2020. P68-73."
+107,2214,page_footer,page header or footer,94
+108,2225,page_footer,page header or footer,95
+109,2242,page_footer,page header or footer,96
+110,2246,page_footer,page header or footer,97
+111,2268,page_footer,page header or footer,98
+112,2284,page_footer,page header or footer,99
+113,2295,page_footer,page header or footer,100
+114,2300,page_footer,page header or footer,101
+115,2304,page_footer,page header or footer,102
+116,2315,page_footer,page header or footer,103
+117,2320,page_footer,page header or footer,104
+118,2334,page_footer,page header or footer,105
+119,2343,section_header,reference list,XII. REFERENCE
+119,2344,list_item,reference list,"1. Shaun Green. (2020), General management of Poisoned Patients in: Judith E. Tintinalli. Emergency medicine. A comprehensive study guide 9^th edition"
+119,2345,list_item,reference list,"2. Brenna Farmer, (2023). Poisoning: Overview of approaches for evaluation and treatment in: Jean-Louis Vincent, Frederick A. Moore Rinaldo Bellomo, j"
+119,2346,list_item,reference list,"3. “Annual epidemiological surveillance report 2011,” Bureau of Epidemiology, Department of Disease Control, Ministry of Public Health, 2011, http://w"
+119,2347,list_item,reference list,"4. Zhenghong Liu 1, Desmond Ren-Hao Mao,2022, Nationwide Alcohol-related visits In Singapore's Emergency departments (NAISE): A retrospective populati"
+119,2348,page_footer,page header or footer,106
+120,2368,page_footer,page header or footer,107
+121,2382,page_footer,page header or footer,108
+122,2407,page_footer,page header or footer,109
+123,2426,page_footer,page header or footer,110
+124,2430,page_footer,page header or footer,111
+125,2449,page_footer,page header or footer,112
+126,2466,page_footer,page header or footer,113
+127,2470,page_footer,page header or footer,114
+128,2482,section_header,reference list,XII. REFERENCES
+128,2483,list_item,reference list,"1. Rachel S. Wightman, Lewis S. Nelson, 2020. Acetaminophen. in: Judith E. Tintinalli, Editor-in-Chief Emergency Medicine. A comprehensive Study Guide"
+128,2484,list_item,reference list,"2. Mark B. Stephens, Grant M. Reed, (2023), Acetaminophen poisoning. In: Frank J. Domino, The 5-minute Clinical Consult; 32nd edition, Walters Kluwer "
+128,2485,list_item,reference list,3. J Clin Transl Hepatol. 2019 Jun 28; 7(2): 132–139. Published online 2019 Jun 14. doi: 10.14218/JCTH.2018.00066
+128,2486,page_footer,page header or footer,115
+129,2500,page_footer,page header or footer,116
+130,2522,page_footer,page header or footer,117
+131,2548,page_footer,page header or footer,118
+132,2560,page_footer,page header or footer,119
+133,2571,page_footer,page header or footer,120
+134,2599,page_footer,page header or footer,121
+135,2602,section_header,reference list,XII. REFERENCES
+135,2603,list_item,reference list,"1. Edward W Boyer, Christina Hernon, Methamphetamine: acute intoxication. In: UpToDate, Wolters Kluwer"
+135,2604,list_item,reference list,"2. Rachel S. Wightman, Jeanmarie Perrone (2020). Cocaïne and amphetamines in: Judith E. Tintinalli. Emergency medicine. A comprehensive study guide 9^"
+135,2605,list_item,reference list,"3. English.news.cn Source: Xinhua, 2023-7-02 11:37:33 Editor: huaxia. Asia&Pacific, Access: Monday, September 4, 2023"
+135,2606,page_footer,page header or footer,122
+136,2622,page_footer,page header or footer,123
+137,2672,page_footer,page header or footer,124
+138,2709,page_footer,page header or footer,125
+139,2750,page_footer,page header or footer,126
+140,2781,page_footer,page header or footer,127
+141,2814,page_footer,page header or footer,128
+142,2818,page_footer,page header or footer,129
+143,2849,page_footer,page header or footer,130
+144,2852,section_header,reference list,XII. REFERENCES
+144,2853,list_item,reference list,"1. Vinodinee L. Dissanayake, Organophosphate poisoning, in “5 minute Emergency Consult”, U-Central, Unbound Medicine platform, Wolters Kluwer Health L"
+144,2854,list_item,reference list,"2. Kenneth D Katz, MD, Sage W weiener, MD; “organophosphate Toxicity” in Medscape, emedicine.medscape.com; Access Nov 2024"
+144,2855,list_item,reference list,"3. Anita K, Mudan MD, Jacob A, Lebin MD; Cholinergic Toxicity-Emergency management in DynaMed platform, EBSCO; Access Nov, 2024"
+144,2856,page_footer,page header or footer,131
+145,2883,page_footer,page header or footer,132
+146,2908,page_footer,page header or footer,133
+147,2937,page_footer,page header or footer,134
+148,2976,page_footer,page header or footer,135
+149,3021,page_footer,page header or footer,136
+150,3056,page_footer,page header or footer,137
+151,3060,page_footer,page header or footer,138
+152,3064,page_footer,page header or footer,139
+153,3084,section_header,reference list,XII. REFERENCES
+153,3085,list_item,reference list,"1. Kirk L. Cumpston. Methanol poisoning in 5 minutes Emergency Consult, Unbound Medicine platform, 2024, Wolters Kluwer Health Lippincott Williams & W"
+153,3086,list_item,reference list,"2. DynaMed. Methanol Poisoning. EBSCO Information Services. Accessed November 16, 2024. https://www.dynamed.com/condition/methanol-poisoning"
+153,3087,list_item,reference list,3. UpToDate. Methanol and Ethylene glycol poisoning. Walters Kluwer. Accessed Nov 2024 https://www.uptodate.com/contents/methanol-and-ethylene-glycol-
+153,3088,page_footer,page header or footer,140
+154,3121,page_footer,page header or footer,141
+155,3136,page_footer,page header or footer,142
+156,3156,page_footer,page header or footer,143
+157,3163,page_footer,page header or footer,144
+158,3187,page_footer,page header or footer,145
+159,3190,page_footer,page header or footer,146
+160,3207,page_footer,page header or footer,147
+161,3228,page_footer,page header or footer,148
+162,3239,page_footer,page header or footer,149
+163,3243,page_footer,page header or footer,150
+164,3246,page_footer,page header or footer,151
+165,3249,page_footer,page header or footer,152
+166,3255,page_footer,page header or footer,153
+167,3275,page_footer,page header or footer,154
+168,3291,page_footer,page header or footer,155
+169,3298,page_footer,page header or footer,156
+170,3316,page_footer,page header or footer,157
+171,3326,section_header,reference list,XII. REFERENCES
+171,3327,list_item,reference list,1- https://www.sfcardio.fr/sites/default/files/2019-11/2015-
+171,3328,list_item,reference list,2e_Ref_Cardio_ch25_arret_cardio_circulatoire.pdf
+171,3329,list_item,reference list,2- http://www.ce-mir.fr/UserFiles/File/national/livre-referentiel/livre-referentiel-cemir- 2021/22-ch13-159-176-9782294769580.pdf
+171,3330,list_item,reference list,3- https://www.urgences-sante.qc.ca/wp-content/uploads/2014/03/Module-5- Arr%C3%AAt-cardiorespiratoire-r%C3%A9animation.pdf
+171,3331,list_item,reference list,4- https://www.sfmu.org/upload/consensus/ce_acr.pdf
+171,3332,list_item,reference list,5- https://www.editions-ellipses.fr/PDF/9782340028906_extrait.pdf
+171,3333,list_item,reference list,6- http://abilitatipracticecluj.ro/pdf/franc/MU_fr_01.pdf
+171,3334,list_item,reference list,"7- https://www.ncbi.nlm.nih.gov/books/NBK563231/#:~:text=Cardiopulmonary%20arre st%20(CPA)%20is%20the,by%20a%20primary%20cardiac%20event."
+171,3335,list_item,reference list,8- https://www.moh.gov.my/moh/resources/Arkib/Basic%20Life%20Support%20Traini ng%20Manualnew.pdf
+171,3336,list_item,reference list,9- https://www.msdmanuals.com/professional/critical-care-medicine/cardiac-arrest-and- cpr/cardiac-arrest
+171,3337,list_item,reference list,10- https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6482460/
+171,3338,list_item,reference list,"11- https://www.sciencedirect.com/science/article/pii/S0735675723006605#:~:text=Cardi ac%20arrest%20(CA)%20is%20a,%2C%20and%20hypothermia%20%5B2%5D."
+171,3339,list_item,reference list,12- https://nhcps.com/wp-content/uploads/2020/01/2021_ACLS_Handbook.pdf
+171,3340,list_item,reference list,13- www.TintinalliEM.com
+171,3341,page_footer,page header or footer,158
+172,3372,page_footer,page header or footer,159
+173,3402,page_footer,page header or footer,160
+174,3441,page_footer,page header or footer,161
+175,3458,page_footer,page header or footer,162
+176,3494,page_footer,page header or footer,163
+177,3524,page_footer,page header or footer,164
+178,3526,page_footer,page header or footer,165
+179,3543,section_header,reference list,XII. REFERENCES
+179,3544,list_item,reference list,"1. Matthew T. Robinson, Catherine D. Parker Hyperosmolar syndrome, in 5mn Emergency Consult Unbound Medicine 2000-2024 online platform, Wolters Kluwer"
+179,3545,list_item,reference list,"2. Lilly, Craig M.; Irwin, Richard S.; Boyle, Walter A.; Kelly, William F.. Irwin and Rippe's Intensive Care Medicine (p. 6376). Wolters Kluwer Health"
+179,3546,list_item,reference list,"3. Jan Gunst, Greet Van den Berghe, Diabetic ketoacidosis and hyperosmolar hyperglycemic state, in Jean-Louis Vincent, MD, PhD Textbook of Critical Ca"
+179,3547,page_footer,page header or footer,166
+180,3573,page_footer,page header or footer,167
+181,3603,page_footer,page header or footer,168
+182,3634,page_footer,page header or footer,169
+183,3665,page_footer,page header or footer,170
+184,3695,page_footer,page header or footer,171
+185,3724,page_footer,page header or footer,172
+186,3729,page_footer,page header or footer,173
+187,3735,page_footer,page header or footer,174
+188,3754,page_footer,page header or footer,175
+189,3767,section_header,reference list,XII. REFERENCES
+189,3768,list_item,reference list,"1. Jorge Fernandez, Sam L. Frenkel, Peter L. Steinwald. Trauma multiple, In 5min Emergency consult, (2024) Unbound Medicine electronic platform, Edito"
+189,3769,list_item,reference list,"2. Mock C, Lormand JD, Goosen J, Joshipura M, Peden M.Guidelines for essential trauma care. Geneva, World Health Organization, 2004"
+189,3770,list_item,reference list,"3. Peter A. Cameron Barry J. Knapp William Teeter. Trauma in adult. In: Judith E. Tintinalli, Editor-in-Chief Emergency Medicine. A comprehensive Stud"
+189,3771,list_item,reference list,"4. Global Status on Road Safety 2015, World Health Organization, http://www.who.int/violence_injury_prevention/road_safety_status/2015/ (Accessed on A"
+189,3772,list_item,reference list,"5. World Health Organization. Global burden of disease. www.who.int/healthinfo/global_burden_disease/en/ (Accessed on May 01, 2010)"
+189,3773,page_footer,page header or footer,176
+190,3787,page_footer,page header or footer,177
+191,3798,page_footer,page header or footer,178
+192,3806,page_footer,page header or footer,179
+193,3816,page_footer,page header or footer,180
+194,3823,page_footer,page header or footer,181
+195,3847,page_footer,page header or footer,182
+196,3852,section_header,reference list,XII. REFERENCES
+196,3853,list_item,reference list,"1. Taylor CA, Bell JM, Breiding MJ, Xu L. Traumatic brain injury- related emergency department visits, hospitalizations, and deaths - United States, 2"
+196,3854,list_item,reference list,"2. Greer N, Sayer N, Koeller E, Velasquez T, Wilt TJ. Outcomes associated with blast versus nonblast- related traumatic brain injury in US military se"
+196,3855,list_item,reference list,"3. Miller SC, Whitehead CR, Otte CN, et al. Risk for broad- spectrum neuropsychiatric disorders after mild traumatic brain injury in a cohort of US Ai"
+196,3856,list_item,reference list,"4. Reginelli A, Pinto A, Russo A, et al. Sharp penetrating wounds: spectrum of imaging findings and legal aspects in the emergency setting. Radiol Med"
+196,3857,list_item,reference list,"5. Galvagno Jr SM, Nahmias JT, Young DA. Advanced trauma life support((R)) update 2019: management and applications for adults and special populations"
+196,3858,list_item,reference list,"6. Joseph B, Pandit V, Aziz H, et al. Mild traumatic brain injury defined by Glasgow Coma Scale: is it really mild? Brain Inj. 2015;29:11–16."
+196,3859,list_item,reference list,"7. Stippler M, Liu J, Motiei- Langroudi R, Voronovich Z, Yonas H, Davis RB. Complicated mild traumatic brain injury and the need for imaging surveilla"
+196,3860,list_item,reference list,"8. O’Keeffe E, Kelly E, Liu Y, et al. Dynamic blood- brain barrier regulation in mild traumatic brain injury. J Neurotrauma. 2019."
+196,3861,list_item,reference list,"9. Yoo RE, Choi SH, Oh BM, et al. Quantitative dynamic contrast- enhanced MR imaging shows widespread blood- brain barrier disruption in mild traumati"
+196,3862,list_item,reference list,"10. Carney N, Totten AM, O’Reilly C, et al. Guidelines for the management of severe traumatic brain injury, fourth edition. Neurosurgery. 2017;80:6– 1"
+196,3863,page_footer,page header or footer,183
+197,3878,page_footer,page header or footer,184
+198,3908,page_footer,page header or footer,185
+199,3941,page_footer,page header or footer,186
+200,3969,page_footer,page header or footer,187
+201,3991,page_footer,page header or footer,188
+202,4008,page_footer,page header or footer,189
+203,4012,page_footer,page header or footer,190
+204,4037,page_footer,page header or footer,191
+205,4045,section_header,reference list,XII. REFERENCE
+205,4046,list_item,reference list,1. 10^th Edition ROSEN’S Emergency Medicine Concepts and Clinical Practice
+205,4047,list_item,reference list,"2. Harrisons Manual of Medicine, 20^th Edison"
+205,4048,list_item,reference list,"3. Simon B, Ebert J, Bokhari F, et al. Management of pulmonary contusion and flail chest: an Eastern Association for the Surgery of Trauma practice ma"
+205,4049,list_item,reference list,"4. Liang Y- S, Yu K- C, Wong C- S, Kao Y, Tiong T- Y, Tam K- W. Does surgery reduce the risk of complications among patients with multiple rib fractur"
+205,4050,list_item,reference list,Clin Orthop Relat Res. 2019;477(1):193–205. https://doi.org/10.1097/CORR.0000000000000495.
+205,4051,list_item,reference list,5. https://doi.org/10.1016/j.injury.2018.01.033.
+205,4052,list_item,reference list,6. https://www.uptodate.com/contents/initial-evaluation-and-management-of- adults?search=blunt%20chest%20trauma&source=search result&selectedTit
+205,4053,list_item,reference list,7. https://www.saem.org/about-saem/academies-interest-groups-affiliates2/cdem/for- students/online-education/m4-curriculum/group-m4-trauma/chest-trama
+205,4054,list_item,reference list,8. Centers for Disease Control and Prevention. Accidents/unintentional injuries. Available at http://www.cdc.gov/nchs/FASTATS/acc-inj.htm.
+205,4055,list_item,reference list,"9. Fox N, Schwartz D, Salazar JH, et al. Evaluation and management of blunt traumatic aortic injury: A practice management guideline from the Eastern "
+205,4056,list_item,reference list,"10. Karmy-Jones R, Jurkovich GJ. Blunt chest trauma. Curr Probl Surg. 2004;41(3):211–380."
+205,4057,list_item,reference list,"11. Lotfipour S, Kaku SK, Vaca FE, et al. Factors associated with complications in older adults with isolated blunt chest trauma. West J Emerg Med. 20"
+205,4058,page_footer,page header or footer,192
+206,4070,page_footer,page header or footer,193
+207,4080,page_footer,page header or footer,194
+208,4107,page_footer,page header or footer,195
+209,4128,page_footer,page header or footer,196
+210,4154,page_footer,page header or footer,197
+211,4176,page_footer,page header or footer,198
+212,4185,page_footer,page header or footer,199
+213,4209,page_footer,page header or footer,200
+214,4222,page_footer,page header or footer,201
+215,4256,page_footer,page header or footer,202
+216,4299,page_footer,page header or footer,203
+217,4313,page_footer,page header or footer,204
+218,4352,page_footer,page header or footer,205
+219,4374,page_footer,page header or footer,206
+220,4376,page_footer,page header or footer,207
+221,4398,page_footer,page header or footer,208
+222,4405,section_header,reference list,XII. REFERENCES
+222,4406,list_item,reference list,"1. Weiner, I. D., & Wingo, C. S. (1998). Hyperkalemia: A common clinical problem. Journal of the American Society of Nephrology, 9(8), 1535-1543."
+222,4407,list_item,reference list,"Mount, D. B. (2015). Hyperkalemia: Causes, symptoms, and treatments. New 2. England Journal of Medicine, 373(2), 178-179."
+222,4408,list_item,reference list,"Einhorn, L. M., Zhan, M., Hsu, V. D., Walker, L. D., Moen, M. F., Seliger, S. L., & 3. Weir, M. R. (2009). The frequency of hyperkalemia and its signi"
+222,4409,list_item,reference list,"Kovesdy, C. P. (2014). Management of hyperkalemia in chronic kidney disease: An 4. update. Journal of Nephrology, 27(5), 489-500."
+222,4410,list_item,reference list,"Palmer, B. F. (2004). Managing hyperkalemia caused by inhibitors of the renin- 5. angiotensin-aldosterone system. New England Journal of Medicine, 351"
+222,4411,list_item,reference list,"Sterns, R. H., & Perazella, M. A. (2020). Hyperkalemia in the hospitalized patient. 6. Kidney International, 97(1), 1-12."
+222,4412,list_item,reference list,"Mount, D. B. (2015). Fluid and electrolyte disturbances. Harrison's Principles of 7. Internal Medicine, 19th Edition. McGraw-Hill."
+222,4413,list_item,reference list,"Palmer, B. F., & Clegg, D. J. (2017). Diagnosis and treatment of hyperkalemia. 8. Cleveland Clinic Journal of Medicine, 84(12), 934-942."
+222,4414,list_item,reference list,"Lehnhardt, A., & Kemper, M. J. (2011). Pathogenesis, diagnosis, and management of 9. hyperkalemia. Pediatric Nephrology, 26(3), 377-384."
+222,4415,list_item,reference list,"Montford, J. R., & Linas, S. (2017). How dangerous is hyperkalemia? Journal of the 10. American Society of Nephrology, 28(11), 3155-3165."
+222,4416,list_item,reference list,"Pooja Gandhi, DO, Tyler D. Sharpe, MD; Hyperkalemia, in 5minutes Clinical 11. Consult, U-Central Unbound Medicine platform, 2024, Wolters Kluwer Healt"
+222,4417,page_footer,page header or footer,209
+223,4430,page_footer,page header or footer,210
+224,4433,page_footer,page header or footer,211
+225,4456,page_footer,page header or footer,212
+226,4489,page_footer,page header or footer,213
+227,4525,page_footer,page header or footer,214
+228,4551,page_footer,page header or footer,215
+229,4554,page_footer,page header or footer,216
+230,4568,page_footer,page header or footer,217
+231,4576,section_header,reference list,VIII. REFERENCES
+231,4577,list_item,reference list,"1. Hollander-Rodriguez JC, Calvert JF. Hyperkalemia and Hypokalemia. American Family Physician. 2006. This article provides a review of the clinical p"
+231,4578,list_item,reference list,2. Palmer BF. A Physiologic-Based Approach to the Evaluation of a Patient with Hypokalemia. American Journal of Kidney Diseases. 2010.
+231,4579,list_item,reference list,"3. Kamel KS, Halperin ML. ""The complex nature of metabolic alkalosis in patients with hypokalemia."" American Journal of Kidney Diseases. 2010;55(4):74"
+231,4580,list_item,reference list,"4. Sica DA. ""Hypokalemia: A Comprehensive Review."" American Journal of Medicine. 2006;119(12):1041-1046. doi:10.1016/j.amjmed.2006.07.009."
+231,4581,list_item,reference list,"5. Skogestad J, Aronsen JM. Hypokalemia-Induced Arrhythmias and Heart Failure: New Insights and Implications for Therapy. Front Physiol. 2018;9:1500."
+231,4582,list_item,reference list,"6. Rossignon P, Soupart A. Intestinal Pseudo-Obstruction with Life-Threatening Hypokalaemia in a Patient with Adult-Onset Still's Disease. Eur J Case "
+231,4583,list_item,reference list,"7. Kitabchi AE, Umpierrez GE, Miles JM, Fisher JN. Hyperglycemic Crises in Adult Patients with Diabetes. Diabetes Care. 2009."
+231,4584,list_item,reference list,"8. Funder JW, Carey RM, Mantero F, et al. The Management of Primary Aldosteronism: Case Detection, Diagnosis, and Treatment. The Journal of Clinical E"
+231,4585,list_item,reference list,"9. Mehanna HM, Moledina J, Travis J. Refeeding syndrome: what it is, and how to prevent and treat it. BMJ. 2008."
+231,4586,list_item,reference list,"10. Batlle D, Haque SK. Genetic Causes and Mechanisms of Distal Renal Tubular Acidosis. Nephrology Dialysis Transplantation. 2012."
+231,4587,list_item,reference list,"11. Nieman LK, Biller BM, Findling JW, et al. The Diagnosis of Cushing's Syndrome: An Endocrine Society Clinical Practice Guideline. The Journal of Cl"
+231,4588,list_item,reference list,"12. Bian X, Jiang L, Ma W, Zhang M. Association of Serum Potassium Levels with In-Hospital Mortality in Critically Ill Patients. Journal of Clinical M"
+231,4589,page_footer,page header or footer,218
+232,4620,page_footer,page header or footer,219
+233,4652,page_footer,page header or footer,220
+234,4686,page_footer,page header or footer,221
+235,4721,page_footer,page header or footer,222
+236,4728,page_footer,page header or footer,223
+237,4732,page_footer,page header or footer,224
+238,4761,page_footer,page header or footer,225
+239,4762,section_header,reference list,XII. REFERENCES
+239,4763,list_item,reference list,"1. Adrogué HJ, Madias NE. ""Hypernatremia."" N Engl J Med. 2000 May 18;342(20):1493- 9."
+239,4764,list_item,reference list,"2. Adrogué HJ, Madias NE. ""Hyponatremia."" N Engl J Med. 2000;342(21):1581-1589."
+239,4765,list_item,reference list,"3. Lindner G, Funk GC. ""Hypernatremia in critically ill patients."" J Crit Care. 2013 Dec;28(6): 216.e11-20."
+239,4766,list_item,reference list,"4. Palevsky PM, Bhagrath R, Greenberg A. ""Hypernatremia in hospitalized patients."" Ann Intern Med. 1996 Feb 1;124(2):197-203."
+239,4767,list_item,reference list,"5. Sterns RH. ""Disorders of plasma sodium — causes, consequences, and correction."" N Engl J Med. 2015 May 14;372(1):55-65."
+239,4768,list_item,reference list,"6. Sterns RH, Hix JK, Silver S. ""Management of hypernatremia in the intensive care unit."" Crit Care Clin. 2015 Oct;31(4):499-507."
+239,4769,list_item,reference list,"7. Sterns RH. ""Diagnosis of hypernatremia."" UpToDate. Accessed October 2023."
+239,4770,list_item,reference list,"8. Verbalis JG, Goldsmith SR, Greenberg A, et al. ""Hyponatremia and hypernatremia: a practical guide to disorders of water balance."" Am J Med. 2013 Se"
+239,4771,list_item,reference list,"9. Verbalis JG, Gullans SR. ""Rapid correction of chronic hyponatremia produces reversible brain edema in rats."" Brain Res. 1991;568(1-2):337-340."
+239,4772,list_item,reference list,"10. Seay NW, Lehrich RW, Greenberg A. ""Diagnosis and management of hypernatremia: A clinical review."" BMJ. 2014 Nov 11;349"
+239,4773,list_item,reference list,"11. Maghnie M, Villa A, Aricò M, et al. ""Central diabetes insipidus in children and young adults."" N Engl J Med. 2000; 343: 998-1007."
+239,4774,list_item,reference list,"12. Fleseriu M, Petersenn S, Lagrou S, et al. ""Craniopharyngioma: A review of long-term outcomes."" Eur J Endocrinol. 2021 Mar;184(3)"
+239,4775,list_item,reference list,"13. Gleeson H, Amin R, Maghnie M. ""Diagnosis of craniopharyngioma: DI and other endocrine abnormalities."" Endocrine. 2015; 50(2): 532-542."
+239,4776,list_item,reference list,"14. Rittenhouse KJ, To T, Rogers AI. ""Hypernatremia in the elderly."" Am J Gastroenterol. 2006; 101(10): 2270-2273."
+239,4777,list_item,reference list,"15. Holland-Bill L, Christiansen CF, Heide-Jørgensen U, Ulrichsen SP, Ring T, Jørgensen JO, Sørensen HT. ""Hyponatremia and hypernatremia in acute inte"
+239,4778,list_item,reference list,"16. Moritz ML, Ayus JC. ""The pathophysiology and treatment of hypernatremic dehydration in children."" Pediatrics. 2010; 126(5)"
+239,4779,list_item,reference list,"17. Jain S, Cheng J, Alper SL. ""Hypernatremia in breastfed infants due to inadequate lactation."" Arch Dis Child Fetal Neonatal Ed. 2008; 93(3)"
+239,4780,list_item,reference list,"18. Al-Dahhan J, Haycock GB, Nichol B, Chantler C. ""Plasma sodium, osmolality, and vasopressin in term and preterm infants. Variations during the firs"
+239,4781,list_item,reference list,"19. Spitzer A, et al. ""Hypernatremia in infants: a review of management."" Clin Pediatr (Phila). 2012; 51(2): 121-127."
+239,4782,list_item,reference list,"20. Bell RM, et al. ""The prognosis of hypernatremia in elderly patients."" J Am Geriatr Soc. 2005; 53(11): 2026-2030."
+239,4783,page_footer,page header or footer,226
+240,4784,list_item,reference list,"21. Siew ED, et al. ""Acute kidney injury and the risk of subsequent hypernatremia in hospitalized patients."" Nephrology Dialysis Transplantation. 2010"
+240,4785,list_item,reference list,"22. Cummings E, et al. ""Long-term outcomes in children with hypernatremia due to breastfeeding dificulties."" Pediatrics. 2016; 137(1)"
+240,4786,list_item,reference list,"23. Thomas P, et al. ""Management of hypernatremia in hospitalized patients."" Am J Kidney Dis. 2009; 54(5): 834-847."
+240,4787,page_footer,page header or footer,227
+241,4806,page_footer,page header or footer,228
+242,4836,page_footer,page header or footer,229
+243,4883,page_footer,page header or footer,230
+244,4911,page_footer,page header or footer,231
+245,4920,page_footer,page header or footer,232
+246,4922,page_footer,page header or footer,233
+247,4945,section_header,reference list,XI. REFERENCES
+247,4946,list_item,reference list,"1. Spasovski. Hyponatremia – Treatment Standard 2024. Nephro Dial Transplant 2024, Vol 39, No 10, Octomber 2024, 1583 – 1592"
+247,4947,list_item,reference list,"2. Verbalis, J. G., et al. (2013). Hyponatremia treatment guidelines. European Journal of Endocrinology, 170(3), G1-G47"
+247,4948,list_item,reference list,"3. Verbalis, J. G., et al. (2013). Pathophysiology of hyponatremia in clinical disorders. Nature Reviews Endocrinology, 9(3), 173-184."
+247,4949,page_footer,page header or footer,234
+248,4950,list_item,reference list,"4. Sterns, R. H. (2018). ""The treatment of hyponatremia."" Clinical Journal of the American Society of Nephrology, 13(4), 641-649."
+248,4951,list_item,reference list,"5. Ellison, D. H., & Berl, T. (2007). The syndrome of inappropriate antidiuresis. New England Journal of Medicine, 356(20), 2064-2072."
+248,4952,list_item,reference list,"6. MICHAEL M. BRAUN, DO, Madigan Army et al. Diagnosis and Management of Sodium Disorders: Hyponatremia and Hypernatremia. Am Fam Physician 2015; 91(5"
+248,4953,list_item,reference list,"7. Sterns, R. H., et al. (2020). Treatment of hyponatremia. New England Journal of Medicine, 342(21), 1581-1589."
+248,4954,list_item,reference list,"8. Schrier RW, Sharma S. Hyponatremia: Pathophysiology, classification, and approach to therapy. Clin J Am Soc Nephrol. 2013;8(8):1340-1349. doi:10.22"
+248,4955,list_item,reference list,"9. Hew-Butler, T., et al. (2015). ""Statement of the Third International Exercise- Associated Hyponatremia Consensus Development Conference."" Clinical "
+248,4956,list_item,reference list,"10. Gheorghiade, M., et al. (2013). Hyponatremia in heart failure. European Heart Journal, 34(12), 845-852."
+248,4957,list_item,reference list,"11. Harrigan, M. R. (1996). Cerebral salt wasting syndrome. Neurosurgery Clinics of North America, 7(4), 731-740."
+248,4958,list_item,reference list,"12. Decaux G, Soupart A, Vassart G. Nonosmotic release of vasopressin in hyponatremia. Horm Res. 1996;45(5):163-168. doi:10.1159/000184777"
+248,4959,list_item,reference list,"13. Adrogué, H. J., & Madias, N. E. (2000). ""Hyponatremia."" New England Journal of Medicine, 342(21), 1581-1589."
+248,4960,list_item,reference list,"14. Berl, T. (2013). ""Impact of solute intake on urine flow and water excretion."" Journal of the American Society of Nephrology, 24(6), 861-869."
+248,4961,list_item,reference list,"15. Verbalis, J. G., et al. (2013). ""The syndrome of inappropriate antidiuretic hormone secretion (SIADH)."" New England Journal of Medicine, 356(20), "
+248,4962,list_item,reference list,"16. Ghali, J. K., et al. (1992). ""Hyponatremia in patients with heart failure: a marker of increased mortality."" American Journal of Cardiology, 69(16"
+248,4963,list_item,reference list,"17. Liamis, G., Milionis, H. J., & Elisaf, M. (2013). ""A review of drug-induced hyponatremia."" American Journal of Kidney Diseases, 62(1), 67-78."
+248,4964,list_item,reference list,"18. Anderson, R. J., et al. (2003). ""Postoperative hyponatremia: A consequence of intravenous fluid administration."" Archives of Internal Medicine, 16"
+248,4965,list_item,reference list,"19. Renneboog, B., et al. (2006). ""Mild chronic hyponatremia is associated with falls, unsteadiness, and attention deficits."" American Journal of Medi"
+248,4966,list_item,reference list,"20. on outcomes in hospitalized patients."" Kidney International, 77(8), 744-752."
+248,4967,list_item,reference list,"21. Summer Chavez, DO, MPH, MPM. Hyponatremia in 5min Clinical consult, U-central platform, 2024, Wolters Kluwer Health Lippincott Williams & Wilkins."
+248,4968,page_footer,page header or footer,235
+249,4992,page_footer,page header or footer,236
+250,5020,page_footer,page header or footer,237
+251,5038,page_footer,page header or footer,238
+252,5055,page_footer,page header or footer,239
+253,5089,page_footer,page header or footer,240
+254,5121,page_footer,page header or footer,241
+255,5135,page_footer,page header or footer,242
+256,5159,section_header,reference list,XII. REFERENCES
+256,5160,list_item,reference list,"1. Benjamin M. Enciso, DO, Patricia Martinez Quinones, MD, Sepsis in 5-Minute Clinical Consult U-Central, Unbound Medicine platform, access date: Octo"
+256,5161,list_item,reference list,"2. Remi Neviere, MD, Michelle Ng Gong, MD, MS, Geraldine Finlay, MD; Sepsis syndromes in adults: Epidemiology, definitions, clinical presentation, dia"
+256,5162,list_item,reference list,"3. Jean-Louis Vincent, Septic shock, in Textbook of Critical Care, 8^th Edition, 2024, Elsevier p. 901-07"
+256,5163,page_footer,page header or footer,243
+257,5184,page_footer,page header or footer,244
+258,5224,page_footer,page header or footer,245
+259,5244,page_footer,page header or footer,246
+260,5277,page_footer,page header or footer,247
+261,5300,page_footer,page header or footer,248
+262,5311,page_footer,page header or footer,249
+263,5316,page_footer,page header or footer,250
+264,5347,page_footer,page header or footer,251
+265,5354,section_header,reference list,XII. REFERENCES
+265,5355,list_item,reference list,"1. Clinical care for severe acute respiratory infection: toolkit, update 2022. COVID-19 adaptation. WHO/2019-nCoV/SARI_toolkit/2022.1"
+265,5356,list_item,reference list,"2. Sylvain A. Lother, Anand Kumar, Steven M. Opal; influenza and acute viral syndromes in Textbook of Critical Care, Jean-Louis Vincent, MD, PhD, 8TH "
+265,5357,page_footer,page header or footer,252
+266,5364,page_footer,page header or footer,253
+267,5374,page_footer,page header or footer,254
+268,5389,page_footer,page header or footer,255
+269,5405,page_footer,page header or footer,256
+270,5432,page_footer,page header or footer,257
+271,5455,page_footer,page header or footer,258
+272,5491,page_footer,page header or footer,259
+273,5505,page_footer,page header or footer,260
+274,5542,page_footer,page header or footer,261
+275,5559,section_header,reference list,XII. REFERENCES
+275,5560,list_item,reference list,"1. Clinical practice guideline for medicine, Cambodia, 2013, snakebite, p.60-67"
+275,5561,list_item,reference list,"2. Guideline for management of snakebite, 2^nd edition, 2016, WHO regional office South-Est Asia"
+275,5562,list_item,reference list,"3. David J Williams, Simon D Jensen, Mark O’Shea, editors. Snakebite management in Cambodia 2009."
+275,5563,list_item,reference list,"4. Guideline for the management of snakebite South-East Asia region, WHO 2005, p.61"
+275,5564,list_item,reference list,5. https://emedicine.medscape.com/article/168828-differential
+275,5565,list_item,reference list,"6. Malaysian guideline, management of snakebite"
+275,5566,page_footer,page header or footer,262
+276,5596,page_footer,page header or footer,263
+277,5599,page_footer,page header or footer,264
+278,5621,page_footer,page header or footer,265
+279,5651,page_footer,page header or footer,266
+280,5679,page_footer,page header or footer,267
+281,5704,page_footer,page header or footer,268
+282,5728,page_footer,page header or footer,269
+283,5757,section_header,reference list,X. REFERENCES
+283,5758,list_item,reference list,"1. DynaMed. Massive Transfusion. EBSCO Information Services. Accessed December 27, 2024. https://www.dynamed.com/procedure/massive-transfusion"
+283,5759,list_item,reference list,"2. UpTodate. Massive Blood transfusion. Wolters Kluwer online platform. Accessed December 27, 2024. https://www.uptodate.com/contents/massive-blood-tr"
+283,5760,page_footer,page header or footer,270
+284,5761,section_header,chapter contents page,CHAPTER II CARDIOLOGY
+284,5762,list_item,chapter contents page,"Acute coronary syndrome, ST-elevation myocardial infarction 1."
+284,5763,list_item,chapter contents page,"Acute coronary syndrome, non-ST-elevation myocardial infarction 2."
+284,5764,list_item,chapter contents page,Chronic coronary syndrome 3.
+284,5765,list_item,chapter contents page,Emergency tachycardia 4.
+284,5766,list_item,chapter contents page,Emergency bradycardia 5.
+284,5767,list_item,chapter contents page,Pulmonary embolism 6.
+284,5768,list_item,chapter contents page,Acute pulmonary edema 7.
+284,5769,list_item,chapter contents page,Hypertension 8.
+284,5770,list_item,chapter contents page,Chronic heart failure 9.
+284,5771,list_item,chapter contents page,Aortic regurgitation 10.
+284,5772,list_item,chapter contents page,Aortic stenosis 11.
+284,5773,list_item,chapter contents page,12. Management of aortic aneurysms
+284,5774,list_item,chapter contents page,Mitral regurgitation 13.
+284,5775,list_item,chapter contents page,Mitral stenosis 14.
+284,5776,list_item,chapter contents page,15. Management and surveillance of prosthetic valves
+284,5777,list_item,chapter contents page,Deep venous thrombosis 16.
+284,5778,list_item,chapter contents page,Prevention of deep venous thrombosis 17.
+284,5779,list_item,chapter contents page,Infectious endocarditis 18.
+284,5780,list_item,chapter contents page,Pericarditis 19.
+284,5781,list_item,chapter contents page,Constrictive pericarditis 20.
+284,5782,list_item,chapter contents page,Pregnancy and heart diseases 21.
+284,5783,list_item,chapter contents page,Cardiovascular drugs and pregnancy 22.
+284,5784,list_item,chapter contents page,Cardiac evaluation before non-cardiac surgery 23.
+284,5785,text,chapter contents page,288
+285,5805,page_footer,page header or footer,272
+286,5823,page_footer,page header or footer,273
+287,5838,page_footer,page header or footer,274
+288,5869,page_footer,page header or footer,275
+289,5906,page_footer,page header or footer,276
+290,5935,page_footer,page header or footer,277
+291,5947,page_footer,page header or footer,278
+292,5968,page_footer,page header or footer,279
+293,5984,page_footer,page header or footer,280
+294,6011,page_footer,page header or footer,281
+295,6028,page_footer,page header or footer,282
+296,6042,page_footer,page header or footer,283
+297,6050,page_footer,page header or footer,284
+298,6064,page_footer,page header or footer,285
+299,6121,page_footer,page header or footer,286
+300,6145,page_footer,page header or footer,287
+301,6146,section_header,reference list,XII. REFERENCES
+301,6147,list_item,reference list,"1. 2023 ESC Guidelines for the management of acute coronary syndromes European Heart Journal (2023) 44, 3720–3826 https://doi.org/10.1093/eurheartj/eh"
+301,6148,list_item,reference list,"2. Non-ST segment acute coronary syndrome, Cardiol Clin 36 (2018) 37–52"
+301,6149,text,reference list,https://doi.org/10.1016/j.ccl.2017.08.003
+301,6150,list_item,reference list,"3. Médecine cardiovasculaire par le Collège national des enseignants de cardiologie. © 2019, Elsevier Masson SAS"
+301,6151,page_footer,page header or footer,288
+302,6171,page_footer,page header or footer,289
+303,6191,page_footer,page header or footer,290
+304,6209,page_footer,page header or footer,291
+305,6222,section_header,reference list,XII. REFERENCE
+305,6223,list_item,reference list,1. https://www.uptodate.com/contents/chronic-coronary-syndrome-overview-of-care
+305,6224,list_item,reference list,"2. Ford TJ, Corcoran D, Berry C. Stable coronary syndromes: pathophysiology, diagnostic advances and therapeutic need. Heart 2018; 104:284."
+305,6225,list_item,reference list,3. https://www.uptodate.com/contents/chronic-coronary-syndrome-indications-for- revascularization
+305,6226,list_item,reference list,4. 2019 ESC Guidelines for the diagnosis and management of chronic coronary syndromes: The Task Force for the diagnosis and management of chronic coro
+305,6227,list_item,reference list,5. JACC 2023 Chronic Coronary Disease Guideline
+305,6228,list_item,reference list,6. https://www.uptodate.com/contents/new-therapies-for-angina- pectoris?topicRef=1483&source=see_link
+305,6229,list_item,reference list,"7. Maron DJ, Hochman JS, Reynolds HR, et al. Initial Invasive or Conservative Strategy for Stable Coronary Disease. N Engl J Med 2020; 382:1395."
+305,6230,list_item,reference list,"8. Spertus JA, Jones PG, Maron DJ, et al. Health-Status Outcomes with Invasive or Conservative Care in Coronary Disease. N Engl J Med 2020; 382:1408."
+305,6231,page_footer,page header or footer,292
+306,6244,page_footer,page header or footer,293
+307,6261,page_footer,page header or footer,294
+308,6281,page_footer,page header or footer,295
+309,6306,page_footer,page header or footer,296
+310,6309,page_footer,page header or footer,297
+311,6314,page_footer,page header or footer,298
+312,6320,page_footer,page header or footer,299
+313,6326,page_footer,page header or footer,300
+314,6329,section_header,reference list,X. REFERENCES
+314,6330,list_item,reference list,"1. Brugada, J., Katritsis, D. G., Arbelo, E., Arribas, F., Bax, J. J., Blomström-Lundqvist, C. Diller, G.-P. (2019). 2019 ESC Guidelines for the manag"
+314,6331,list_item,reference list,"2. Katja Zeppenfeld, et al, ESC Scientific Document Group , 2022 ESC Guidelines for the management of patients with ventricular arrhythmias and the pr"
+314,6332,list_item,reference list,"3. Al-Khatib, S. M., Stevenson, W. G., Ackerman, M. J., Bryant, W. J., Callans, D. J., Curtis, A. B., Page, R. L. (2018). 2017 AHA/ACC/HRS Guideline f"
+314,6333,list_item,reference list,"4. Mark E. Josephson MD, Josephson's Clinical Cardiac Electrophysiology Fifth Edition. https://litfl.com/right-ventricular-outflow-tract-rvot-tachycar"
+314,6334,list_item,reference list,"5. Trappe, H.-J. (2010). Concept of the five ′A′s for treating emergency arrhythmias. Journal of Emergencies, Trauma, and Shock, 3(2), 129. doi:10.410"
+314,6335,page_footer,page header or footer,301
+315,6351,page_footer,page header or footer,302
+316,6379,page_footer,page header or footer,303
+317,6388,page_footer,page header or footer,304
+318,6402,page_footer,page header or footer,305
+319,6425,page_footer,page header or footer,306
+320,6435,page_footer,page header or footer,307
+321,6449,page_footer,page header or footer,308
+322,6458,page_footer,page header or footer,309
+323,6479,page_footer,page header or footer,310
+324,6489,section_header,reference list,Xll. REFERENCES
+324,6490,list_item,reference list,"1. Phouy Sonaroth, MD, Sok Chour, MD, Nhem Sophoeun, MD. (2013). Clinical Practice Guideline for Medicine. Ministry of Health. Part 1 : Page ; 123-131"
+324,6491,list_item,reference list,2. 2019 ESC Guidelines for the diagnosis and management of Acute Pulmonary Embolism developed in collaboration with the European Respiratory Society (
+324,6492,list_item,reference list,3. Antithrombotic therapy for VTE Disease: Compendium and Review of CHEST Guidelines 2012 – 2021
+324,6493,list_item,reference list,"4. Mayo Clinic (2022). Pulmonary Embolism – Patient information on symptoms, causes, diagnosis and treatment options. Available from: https://www.mayo"
+324,6494,list_item,reference list,5. Medscape (2024). Pulmonary embolism clinical scoring systems. Available from: https://emedicine.medscape.com/article/1918940-overview
+324,6497,page_footer,page header or footer,311
+325,6500,page_footer,page header or footer,312
+326,6522,page_footer,page header or footer,313
+327,6545,page_footer,page header or footer,314
+328,6567,page_footer,page header or footer,315
+329,6608,page_footer,page header or footer,316
+330,6611,page_footer,page header or footer,317
+331,6615,page_footer,page header or footer,318
+332,6644,page_footer,page header or footer,319
+333,6663,page_footer,page header or footer,320
+334,6692,page_footer,page header or footer,321
+335,6711,page_footer,page header or footer,322
+336,6786,page_footer,page header or footer,323
+337,6789,page_footer,page header or footer,324
+338,6795,page_footer,page header or footer,325
+339,6813,page_footer,page header or footer,326
+340,6869,page_footer,page header or footer,327
+341,6872,page_footer,page header or footer,328
+342,6874,page_footer,page header or footer,329
+343,6895,section_header,reference list,XII. REFERENCE
+343,6896,list_item,reference list,1. J Clin Hypertens. 2021; 23:422–434
+343,6897,list_item,reference list,2. 2020 ISG Global HTN Practice Guidelines
+343,6898,list_item,reference list,3. 2010 Royal College of Physicians of London
+343,6899,list_item,reference list,"4. Training of Trainer Curriculum for HTN and Diabetes Management in PHC- 2022, MoH, Cambodia"
+343,6900,list_item,reference list,5. Canadian Journal of Cardiology 36 (2020) 596-624
+343,6901,list_item,reference list,6. Lancet. 2012; 380 (9859): 2224-60
+343,6902,list_item,reference list,"7. Robert Lowes, September 5, 2012, theheart.org"
+343,6903,list_item,reference list,8. https://www.ncbi.nlm.nih.gov/books/NBK539859/#:~:text=Differential%20Di agnosis&text=
+343,6904,text,reference list,"Hyperaldosteronism%2%20coarctation%20of%20the%20aorta,be%20kept%2 0in%20the%20differential"
+343,6905,list_item,reference list,9. https://academic.oup.com/esc/book/35489/chapter/312429354
+343,6910,page_footer,page header or footer,330
+344,6920,page_footer,page header or footer,331
+345,6954,page_footer,page header or footer,332
+346,6984,page_footer,page header or footer,333
+347,7027,page_footer,page header or footer,334
+348,7038,page_footer,page header or footer,335
+349,7060,page_footer,page header or footer,336
+350,7065,page_footer,page header or footer,337
+351,7098,page_footer,page header or footer,338
+352,7100,page_footer,page header or footer,339
+353,7128,page_footer,page header or footer,340
+354,7131,page_footer,page header or footer,341
+355,7167,page_footer,page header or footer,342
+356,7201,page_footer,page header or footer,343
+357,7216,section_header,reference list,XII. REFERENCES
+357,7217,list_item,reference list,1. ESC Heart Failure Guideline 2021
+357,7218,list_item,reference list,2. ACC Heart Failure Guidelin 2022
+357,7219,list_item,reference list,"3. Adlbrecht C, Huelsmann M, Berger R, Moertl D, Strunk G, Oesterle A et al. Cost analysis and cost-effectiveness of NT-proBNP-guided heart failure sp"
+357,7220,list_item,reference list,"4. Agostoni P, Magini A, Andreini D, Contini M, Apostolo A, Bussotti M et al. Spironolactone improves lung diffusion in chronic heart failure. Europea"
+357,7221,list_item,reference list,"5. Agvall B, Alehagen U, Dahlstrom U. The benefits of using a heart failure management programme in Swedish primary healthcare. European Journal of He"
+357,7222,page_footer,page header or footer,344
+358,7223,list_item,reference list,"6. Ambrosy AP, Fonarow GC, Butler J, Chioncel O, Greene SJ, Vaduganathan M et al. The global health and economic burden of hospitalizations for heart "
+358,7224,list_item,reference list,"7. Anand IS, Bishu K, Rector TS, Ishani A, Kuskowski MA, Cohn JN. Proteinuria, chronic kidney disease, and the effect of an angiotensin receptor block"
+358,7225,list_item,reference list,"8. Anderson L, Sharp GA, Norton RJ, Dalal H, Dean SG, Jolly K et al. Home-based versus centre-based cardiac rehabilitation. Cochrane Database of Syste"
+358,7226,list_item,reference list,"9. Angermann CE, Stork S, Gelbrich G, Faller H, Jahns R, Frantz S et al. Mode of action and effects of standardized collaborative disease management o"
+358,7227,list_item,reference list,"10. Anguita M, Esteban F, Castillo JC, Mazuelos F, Lopez-Granados A, Arizon JM et al. [Usefulness of brain natriuretic peptide levels, as compared wit"
+358,7228,list_item,reference list,"11. Anker SD, Colet JC, Filippatos G, Willenheimer R, Dickstein K, Drexler H et al. Rationale and design of Ferinject assessment in patients with IRon"
+358,7229,list_item,reference list,"12. Anker SD, Comin Colet J, Filippatos G, Willenheimer R, Dickstein K, Drexler H et al. Ferric carboxymaltose in patients with heart failure and iron"
+358,7230,list_item,reference list,"13. Antonicelli R, Testarmata P, Spazzafumo L, Gagliardi C, Bilo G, Valentini M et al. Impact of telemonitoring at home on the management of elderly p"
+358,7231,list_item,reference list,"14. Askoxylakis V, Thieke C, Pleger ST, Most P, Tanner J, Lindel K et al. Long-term survival of cancer patients compared to heart failure and stroke: "
+358,7232,list_item,reference list,"15. Athanasakis K, Bilitou A, Lee D, Karampli E, Karavidas A, Parissis J et al. Cost- effectiveness of eplerenone in NYHA class II chronic heart failu"
+358,7233,list_item,reference list,"16. Atienza F, Anguita M, Martinez-Alzamora N, Osca J, Ojeda S, Almenar L et al. Multicenter randomized trial of a comprehensive hospital discharge an"
+358,7234,page_footer,page header or footer,345
+359,7257,page_footer,page header or footer,346
+360,7261,page_footer,page header or footer,347
+361,7284,page_footer,page header or footer,348
+362,7293,page_footer,page header or footer,349
+363,7311,page_footer,page header or footer,350
+364,7331,page_footer,page header or footer,351
+365,7342,section_header,reference list,XII. REFERENCES
+365,7343,list_item,reference list,"1. Enriquez-Sarano M, Tajik AJ. Clinical practice. Aortic regurgitation. N Engl J Med. 2004 Oct 07;351(15):1539-46."
+365,7344,list_item,reference list,"2. Singh JP, Evans JC, Levy D, Larson MG, Freed LA, Fuller DL, Lehman B, Benjamin EJ. Prevalence and clinical determinants of mitral, tricuspid, and a"
+365,7345,list_item,reference list,"3. Flint N, Wunderlich NC, Shmueli H, Ben-Zekry S, Siegel RJ, Beigel R. Aortic Regurgitation. Curr Cardiol Rep. 2019 Jun 03;21(7):65."
+365,7346,list_item,reference list,"4. Hamirani YS, Dietl CA, Voyles W, Peralta M, Begay D, Raizada V. Acute aortic regurgitation. Circulation. 2012 Aug 28;126(9):1121-6."
+365,7347,list_item,reference list,"5. Dong N, Jiang W, Yin P, Hu X, Wang Y. Predictors of Long-Term Outcome of Isolated Surgical Aortic Valve Replacement in Aortic Regurgitation With Re"
+365,7348,list_item,reference list,6. Bonow RO. Chronic mitral regurgitation and aortic regurgitation: have indications for surgery changed? J Am Coll Cardiol. 2013 Feb 19;61(7):693-701
+365,7349,list_item,reference list,"7. Yang LT, Michelena HI, Maleszewski JJ, Schaff HV, Pellikka PA. Contemporary Etiologies, Mechanisms, and Surgical Approaches in Pure Native Aortic R"
+365,7350,list_item,reference list,8. Bisleri G. Aortic valve repair. Curr Opin Cardiol. 2016 Nov;31(6):581-584.
+365,7351,list_item,reference list,"9. Wong CHM, Chan JSK, Sanli D, Rahimli R, Harky A. Aortic valve repair or replacement in patients with aortic regurgitation: A systematic review and "
+365,7352,list_item,reference list,"10. Mentias A, Feng K, Alashi A, Rodriguez LL, Gillinov AM, Johnston DR, Sabik JF, Svensson LG, Grimm RA, Griffin BP, Desai MY. Long-Term Outcomes in "
+365,7353,page_footer,page header or footer,352
+366,7370,page_footer,page header or footer,353
+367,7389,page_footer,page header or footer,354
+368,7398,page_footer,page header or footer,355
+369,7417,page_footer,page header or footer,356
+370,7432,page_footer,page header or footer,357
+371,7443,section_header,reference list,XII. REFERENCES
+371,7444,list_item,reference list,"1. Nkomo VT, Gardin JM, Skelton TN, Gottdiener JS, Scott CG, Enriquez-Sarano M. Burden of valvular heart diseases: a population-based study. Lancet. 2"
+371,7445,list_item,reference list,"2. Généreux P, Stone GW, O'Gara PT, Marquis-Gravel G, Redfors B, Giustino G, Pibarot P, Bax JJ, Bonow RO, Leon MB. Natural History, Diagnostic Approac"
+371,7446,list_item,reference list,"3. Nishimura RA, Otto CM, Bonow RO, Carabello BA, Erwin JP, Fleisher LA, et al. (2017). AHA/ACC Focused Update of the 2014 AHA/ACC Guideline for the M"
+371,7447,list_item,reference list,"4. Lafitte S, Perlant M, Reant P, Serri K, Douard H, DeMaria A, Roudaut R. Impact of impaired myocardial deformations on exercise tolerance and progno"
+371,7448,list_item,reference list,"5. Dahl JS, Videbæk L, Poulsen MK, Rudbæk TR, Pellikka PA, Møller JE. Global strain in severe aortic valve stenosis: relation to clinical outcome afte"
+371,7449,list_item,reference list,"6. Lancellotti P, Donal E, Magne J, Moonen M, O'Connor K, Daubert JC, Pierard LA. Risk stratification in asymptomatic moderate to severe aortic stenos"
+371,7450,list_item,reference list,"7. Magne J, Lancellotti P, Piérard LA. Exercise testing in asymptomatic severe aortic stenosis. JACC Cardiovasc Imaging. 2014 Feb;7(2):188-99."
+371,7451,list_item,reference list,"8. Otto CM, Prendergast B. Aortic-valve stenosis--from patients at risk to severe valve obstruction. N Engl J Med. 2014 Aug 21;371(8):744-56."
+371,7452,list_item,reference list,"9. Nishimura RA, Otto CM, Bonow RO, Carabello BA, Erwin JP, Guyton RA, et al. ACC/AHA Task Force Members. 2014 AHA/ACC Guideline for the Management of"
+371,7453,page_footer,page header or footer,358
+372,7479,page_footer,page header or footer,359
+373,7509,page_footer,page header or footer,360
+374,7551,page_footer,page header or footer,361
+375,7587,page_footer,page header or footer,362
+376,7607,page_footer,page header or footer,363
+377,7637,page_footer,page header or footer,364
+378,7666,page_footer,page header or footer,365
+379,7690,page_footer,page header or footer,366
+380,7704,page_footer,page header or footer,367
+381,7731,page_footer,page header or footer,368
+382,7755,page_footer,page header or footer,369
+383,7763,section_header,reference list,XII. REFERENCES
+383,7764,list_item,reference list,"1. ESC 2021 guideline on the management of valvular heart disease,"
+383,7765,list_item,reference list,"2. Baumgartner H, Falk V, Bax JJ, De Bonis M, Hamm C, Holm PJ, et al. ESC Scientific Document Group. 2017 ESC/EACTS Guidelines for the management of v"
+383,7766,list_item,reference list,"3. Freed LA, Levy D, Levine RA, Larson MG, Evans JC, Fuller DL, Lehman B, Benjamin EJ. Prevalence and clinical outcome of mitral-valve prolapse. N Eng"
+383,7767,list_item,reference list,"4. Guilherme L, Fae K, Oshiro SE, Tanaka AC, Pomerantzeff PM, Kalil J. Molecular pathogenesis of rheumatic fever and rheumatic heart disease. Expert R"
+383,7768,list_item,reference list,"5. Carapetis JR, McDonald M, Wilson NJ. Acute rheumatic fever. Lancet. 2005;366:155-68."
+383,7769,list_item,reference list,"6. Thompson CR, Buller CE, Sleeper LA, Antonelli TA, Webb JG, Jaber WA, et al. Cardiogenic shock due to acute severe mitral regurgitation complicating"
+383,7770,list_item,reference list,"7. Seguela PE, Houyel L, Acar P. Congenital malformations of the mitral valve. Arch Cardiovasc Dis. 2011;104:465-79."
+383,7771,list_item,reference list,"8. Kaski JP, Wolfenden J, Josen M, Daubeney PE, Shinebourne EA. Can atrioventricular septal defects exist with intact septal structures? Heart. 2006;9"
+383,7772,list_item,reference list,"9. Piper C, Hetzer R, Korfer R, Bergemann R, Horstkotte D. The importance of secondary mitral valve involvement in primary aortic valve endocarditis; "
+383,7773,list_item,reference list,"10. Habib G, Lancellotti P, Antunes MJ, Bongiorni MG, Casalta JP, Del Zotti F, et al. ESC Scientific Document Group. 2015 ESC Guidelines for the manag"
+383,7774,page_footer,page header or footer,370
+384,7796,page_footer,page header or footer,371
+385,7801,page_footer,page header or footer,372
+386,7826,page_footer,page header or footer,373
+387,7850,page_footer,page header or footer,374
+388,7856,page_footer,page header or footer,375
+389,7886,page_footer,page header or footer,376
+390,7902,page_footer,page header or footer,377
+391,7910,section_header,reference list,XII. REFERENCES
+391,7911,list_item,reference list,1. ESC 2021 guideline in the management of valvular heart disease.
+391,7912,list_item,reference list,"2. Nkomo VT, Gardin JM, Skelton TN, Gottdiener JS, Scott CG, Enriquez-Sarano M. Burden of valvular heart diseases: a population-based study. Lancet. 2"
+391,7913,list_item,reference list,"3. Généreux P, Stone GW, O'Gara PT, Marquis-Gravel G, Redfors B, Giustino G, Pibarot P, Bax JJ, Bonow RO, Leon MB. Natural History, Diagnostic Approac"
+391,7914,list_item,reference list,"4. Nishimura RA, Otto CM, Bonow RO, Carabello BA, Erwin JP, Fleisher LA, et al. (2017). AHA/ACC Focused Update of the 2014 AHA/ACC Guideline for the M"
+391,7915,list_item,reference list,"5. Lafitte S, Perlant M, Reant P, Serri K, Douard H, DeMaria A, Roudaut R. Impact of impaired myocardial deformations on exercise tolerance and progno"
+391,7916,list_item,reference list,"6. Dahl JS, Videbæk L, Poulsen MK, Rudbæk TR, Pellikka PA, Møller JE. Global strain in severe aortic valve stenosis: relation to clinical outcome afte"
+391,7917,list_item,reference list,"7. Lancellotti P, Donal E, Magne J, Moonen M, O'Connor K, Daubert JC, Pierard LA. Risk stratification in asymptomatic moderate to severe aortic stenos"
+391,7918,list_item,reference list,"8. Magne J, Lancellotti P, Piérard LA. Exercise testing in asymptomatic severe aortic stenosis. JACC Cardiovasc Imaging. 2014 Feb;7(2):188-99."
+391,7919,list_item,reference list,"9. Otto CM, Prendergast B. Aortic-valve stenosis--from patients at risk to severe valve obstruction. N Engl J Med. 2014 Aug 21;371(8):744-56."
+391,7920,list_item,reference list,"10. Nishimura RA, Otto CM, Bonow RO, Carabello BA, Erwin JP, Guyton RA, et al. /AHA Task Force Members. 2014 AHA/ACC Guideline for the Management of P"
+391,7921,page_footer,page header or footer,378
+392,7934,page_footer,page header or footer,379
+393,7949,page_footer,page header or footer,380
+394,7954,page_footer,page header or footer,381
+395,7964,page_footer,page header or footer,382
+396,7984,section_header,reference list,VIII. REFERENCES
+396,7985,list_item,reference list,"1. Dr. Roland R. Brandt, FESC, & Prof. Philippe Pibarot , FESC. (2021, June 2). Prosthetic heart valves: Part 2 - Antithrombotic Management. ESC Europ"
+396,7986,list_item,reference list,"2. Porter, A. L., Margolis, A. R., Staresinic, C. E., Nagy, M. W., Schoen, R. R., (2018). Feasibility and safety of a 12-week INR follow-up protocol o"
+396,7987,list_item,reference list,3. Overview of the management of patients with prosthetic heart valves - UpToDate. (n.d.). UpToDate. https://www.uptodate.com/contents/overview-of-the
+396,7988,page_footer,page header or footer,383
+397,8011,page_footer,page header or footer,384
+398,8035,page_footer,page header or footer,385
+399,8048,page_footer,page header or footer,386
+400,8057,page_footer,page header or footer,387
+401,8076,section_header,reference list,Xll. REFERENCES
+401,8077,list_item,reference list,"1. Theng Youdaline, MD, Sok Chour, MD. (2013). Clinical Practice Guideline for Medicine. Ministry of Health. Part 1: Page; 161-167"
+401,8078,list_item,reference list,2. Diagnosis and Management of acute deep vein thrombosis: a joint consensus document from European Society of Cardiology working groups of aorta and 
+401,8079,list_item,reference list,3. Second consensus document on diagnosis and management of acute deep venous thrombosis: updated document elaborated by the ESC working Group on aort
+401,8080,list_item,reference list,"4. Kahn, S. R., Lim, W., Dunn, A., et al. (2021). ""Antithrombotic Therapy for VTE Disease: A Guide for Patients and Their Caregivers."" Chest, 159(3), "
+401,8081,page_footer,page header or footer,388
+402,8082,list_item,reference list,"5. Venous thrombo-embolic disease: diagnosis, management and thrombophilia testing. NICE Guideline [NG 158], 2020. Available: https://www.nice.org.uk/"
+402,8085,page_footer,page header or footer,389
+403,8105,page_footer,page header or footer,390
+404,8113,page_footer,page header or footer,391
+405,8135,page_footer,page header or footer,392
+406,8151,section_header,reference list,Vlll. REFERENCES
+406,8152,list_item,reference list,"1. Kearon C, Akl EA, Ornelas J, et al. ""Antithrombotic Therapy for VTE Disease: CHEST Guideline and Expert Panel Report."" Chest. 2016;149(2):315-352"
+406,8153,list_item,reference list,"2. Schünemann HJ, Cushman M, Burnett AE, et al. ""American Society of Hematology 2018 Guidelines for Management of Venous Thromboembolism: Prophylaxis "
+406,8154,list_item,reference list,"3. NICE Guideline NG89: ""Venous Thromboembolism in Over 16s: Reducing the Risk of Hospital-Acquired Deep Vein Thrombosis or Pulmonary Embolism."""
+406,8155,page_footer,page header or footer,393
+407,8169,page_footer,page header or footer,394
+408,8215,page_footer,page header or footer,395
+409,8259,page_footer,page header or footer,396
+410,8268,page_footer,page header or footer,397
+411,8272,page_footer,page header or footer,398
+412,8275,page_footer,page header or footer,399
+413,8281,page_footer,page header or footer,400
+414,8286,page_footer,page header or footer,401
+415,8293,page_footer,page header or footer,402
+416,8305,section_header,reference list,XI. REFERENCES
+416,8306,list_item,reference list,"1. Habib G, Erba PA, Iung B, Donal E, Cosyns B, Laroche C, et al. EURO-ENDO Investigators. Clinical presentation, aetiology and outcome of infective e"
+416,8307,list_item,reference list,"2. Cahill TJ, Prendergast BD. Infective endocarditis. Lancet. 2016 Feb 27;387(10021):882- 93. doi: 10.1016/S0140-6736(15)00067-7. Epub 2015 Sep 1. PMI"
+416,8308,list_item,reference list,"3. Delgado V, Ajmone Marsan N, de Waha S, Bonaros N, Brida M, Burri H, et al. ESC Scientific Document Group. 2023 ESC Guidelines for the management of"
+416,8309,list_item,reference list,"4. Fowler VG, Durack DT, Selton-Suty C, et al. The 2023 Duke-International Society for Cardiovascular Infectious Diseases Criteria for Infective Endoc"
+416,8310,page_footer,page header or footer,403
+417,8324,page_footer,page header or footer,404
+418,8369,page_footer,page header or footer,405
+419,8413,page_footer,page header or footer,406
+420,8422,page_footer,page header or footer,407
+421,8425,page_footer,page header or footer,408
+422,8428,page_footer,page header or footer,409
+423,8433,page_footer,page header or footer,410
+424,8436,page_footer,page header or footer,411
+425,8441,page_footer,page header or footer,412
+426,8457,page_footer,page header or footer,413
+427,8458,section_header,reference list,XI. REFERENCES
+427,8459,list_item,reference list,"1. Habib G, Erba PA, Iung B, Donal E, Cosyns B, Laroche C, et al. EURO- ENDO Investigators. Clinical presentation, aetiology and outcome of infective "
+427,8460,list_item,reference list,"2. Cahill TJ, Prendergast BD. Infective endocarditis. Lancet. 2016 Feb 27;387(10021):882-93. doi: 10.1016/S0140-6736(15)00067-7. Epub 2015 Sep 1.PMID:"
+427,8461,list_item,reference list,"3. Delgado V, Ajmone Marsan N, de Waha S, Bonaros N, Brida M, Burri H, et al. ESC Scientific Document Group. 2023 ESC Guidelines for the management of"
+427,8462,list_item,reference list,"4. Fowler VG, Durack DT, Selton-Suty C, et al. The 2023 Duke-International Society for Cardiovascular Infectious Diseases Criteria for Infective Endoc"
+427,8463,page_footer,page header or footer,414
+428,8486,page_footer,page header or footer,415
+429,8510,page_footer,page header or footer,416
+430,8534,page_footer,page header or footer,417
+431,8537,section_header,reference list,XII. REFERENCE
+431,8538,list_item,reference list,1. https://my.clevelandclinic.org/health/diseases/17353-pericarditis
+431,8539,list_item,reference list,"2. JACC Vol.75, No.1,2020 January 7/14, 2020: 76–92"
+431,8540,list_item,reference list,3. NEJM 2023; 369:1522-1528
+431,8541,list_item,reference list,"4. Clinical Medicine 2020 Vol20, No.1:48-51"
+431,8542,list_item,reference list,5. Current Cardiology Reports (2022) 24:905–913
+431,8543,list_item,reference list,"6. American Family Physician, vol89, num7, April 1-2014"
+431,8544,list_item,reference list,7. Rev Assoc Med Bras 2015; 61(2):184-190
+431,8545,list_item,reference list,"8. Dababneh E, Siddique MS. Pericarditis. [Updated 2023 Aug 8]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-. Ava"
+431,8546,list_item,reference list,"9. https://www.heart.org/en/health-topics/pericarditis/prevention-and-treatment- ofpericarditis#:~:text=Can%20pericarditis%20be%20prevented%3F,ongoing"
+431,8558,page_footer,page header or footer,418
+432,8580,page_footer,page header or footer,419
+433,8602,page_footer,page header or footer,420
+434,8624,page_footer,page header or footer,421
+435,8631,page_footer,page header or footer,422
+436,8647,page_footer,page header or footer,423
+437,8687,page_footer,page header or footer,424
+438,8722,page_footer,page header or footer,425
+439,8762,page_footer,page header or footer,426
+440,8765,section_header,reference list,XII. REFERENCES
+440,8766,list_item,reference list,"1. Adler, Y., Charron, P., Imazio, M., Badano, L., Barón-Esquivias, G., Bogaert, J., Brucato, A., Gueret, P., Klingel, K., Lionis, C., Maisch, B., May"
+440,8767,list_item,reference list,"2. Matshela, M. R. (n.d.). Constrictive pericarditis: prevention and treatment. https://www.escardio.org/Journals/E-Journal-of-Cardiology-Practice/Vol"
+440,8768,list_item,reference list,"3. Geske, J. B., & Reddy, Y. N. V. (2017, March 13). Pathophysiology and diagnosis of constrictive pericarditis. American College of Cardiology. https"
+440,8769,list_item,reference list,"4. William M Edwards, J. (2021, March 23). Constrictive pericarditis differential diagnoses. Diseases & Conditions - Medscape Reference. https://emedi"
+440,8770,list_item,reference list,_match_fpf
+440,8771,list_item,reference list,"5. Hoit, B. D. (2024, June 3). Constrictive pericarditis: Management and prognosis. UpToDate. https://www.uptodate.com/contents/constrictive-pericardi"
+440,8772,list_item,reference list,"6. Imazio, M., Brucato, A., Maestroni, S., Cumetti, D., Belli, R., Trinchero, R., & Adler, Y. (2011). Risk of constrictive pericarditis after acute pe"
+440,8773,list_item,reference list,"7. Edwards, W. M., Jr MD. (n.d.). Constrictive Pericarditis: Background, Pathophysiology, Etiology. https://emedicine.medscape.com/article/157096-over"
+440,8774,page_footer,page header or footer,427
+441,8791,page_footer,page header or footer,428
+442,8807,page_footer,page header or footer,429
+443,8815,page_footer,page header or footer,430
+444,8828,page_footer,page header or footer,431
+445,8855,page_footer,page header or footer,432
+446,8882,page_footer,page header or footer,433
+447,8906,page_footer,page header or footer,434
+448,8931,page_footer,page header or footer,435
+449,8957,page_footer,page header or footer,436
+450,8980,page_footer,page header or footer,437
+451,9007,page_footer,page header or footer,438
+452,9023,page_footer,page header or footer,439
+453,9050,page_footer,page header or footer,440
+454,9079,page_footer,page header or footer,441
+455,9087,page_footer,page header or footer,442
+456,9106,page_footer,page header or footer,443
+457,9128,page_footer,page header or footer,444
+458,9142,page_footer,page header or footer,445
+459,9172,page_footer,page header or footer,446
+460,9194,page_footer,page header or footer,447
+461,9210,page_footer,page header or footer,448
+462,9236,page_footer,page header or footer,449
+463,9251,page_footer,page header or footer,450
+464,9262,page_footer,page header or footer,451
+465,9274,page_footer,page header or footer,452
+466,9276,page_footer,page header or footer,453
+467,9278,page_footer,page header or footer,454
+468,9285,page_footer,page header or footer,455
+469,9295,page_footer,page header or footer,456
+471,9318,page_footer,page header or footer,458
+472,9338,page_footer,page header or footer,459
+473,9356,page_footer,page header or footer,460
+474,9368,section_header,reference list,IX. REFERENCES:
+474,9369,list_item,reference list,1. Journal of the American College of Cardiology. (2024). Retrieved
+474,9370,list_item,reference list,"AHA/ACC/ACS/ASNC/HRS/SCA/SCCT/SCMR/SVM Guideline for Perioperative Cardiovascular Management for Noncardiac Surgery; January 19, 2025, from"
+474,9371,list_item,reference list,https://www.jacc.org/doi/10.1016/j.jacc.2024.06.013#sectitle0435
+474,9372,list_item,reference list,"2. Smilowitz N.R., Berger J.S. Perioperative Cardiovascular Risk Assessment and Management for Noncardiac Surgery. JAMA. 2020;324:279. doi: 10.1001/ja"
+474,9373,list_item,reference list,"3. Zipes D.P., Libby P. Braunwald’s Heart Disease: A Textbook of Cardiovascular Medicine, 2-Volume Set. 11th ed. Elsevier; Philadelphia, PA, USA: 2019"
+474,9374,list_item,reference list,4. Perioperative management of antiplatelet therapy in patients with coronary stents undergoing cardiac and non-cardiac surgery: A consensus document 
+474,9375,list_item,reference list,5. https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/ESC- Guidelines-on-non-cardiac-surgery-cardiovascular-assessment-and-management
+474,9376,page_footer,page header or footer,461
+48,1054,section_header,reference list,IV- EFERENCES
+48,1055,list_item,reference list,"1. Royal College of Physicians. National Early Warning Score (NEWS) 2: Standardizing the assessment of acute-illness severity in the NHS. Updated report of a working party. London: RCP, 2017."
+48,1056,list_item,reference list,"2. Schell, C.O., Gerdin Wärnberg, M., Hvarfner, A. et al. The global need for essential emergency and critical care. Crit Care 22, 284 (2018). https://doi.org/10.1186/s13054-018-2219-2"
+48,1057,list_item,reference list,"3. Schell CO, Khalid K, Wharton- Smith A, et al. Essential Emergency and Critical Care: a consensus among global clinical experts. BMJ Global Health 2021;6:e006585. doi:10.1136/ bmjgh-2021-006585"
+62,1281,section_header,reference list,XII. EFERENCES
+62,1282,list_item,reference list,"1. Vincent, J. L., & De Backer, D. (2013). Circulatory shock. New England Journal of Medicine, 369(18), 1726-1734."
+62,1283,list_item,reference list,"2. TAN, S. Etats de choc. Clinical practice guideline for MEDECINE. April 2013. Ministry of Health. p35-47"
+62,1284,list_item,reference list,"3. Peter, J. V., & Pulicken, M. (2016). Hypotension and Shock. Clinical Pathways in Emergency Medicine: Volume I, 179-190."
+62,1285,list_item,reference list,"4. Haseer Koya H, Paul M. Shock. [Updated 2023 Jul 24]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2023 Jan-. Available from: https://www.ncbi.nlm.nih.gov/books/NBK531492/"
+62,1286,list_item,reference list,"5. Nick, B. A, Gaillard J. P (2020). Approach to Nontraumatic Shock. 9th Edition Tintinalli’s Emergency Medicine: A Comprehensive Study Guide, 57-63."
+62,1287,list_item,reference list,"6. Somand, D.M, Ward K. R (2020). Approach to Traumatic Shock. 9th Edition Tintinalli’s Emergency Medicine: A Comprehensive Study Guide, 63-68."
+62,1288,list_item,reference list,"7. Bhatt S.P, (2018). Therapeutic Approach to The Hypotensive Patient. 8th Edition Tintinalli’s Emergency Medicine Manual. 60-63"
+62,1289,list_item,reference list,"8. AlBadwawi, M. (2018). Shock. Cevik AA, Quek LS, Noureldin A, Cakal ED (eds) iEmergency Medicine for Medical Students and Interns – 2018. Retrieved Dec 04, 2023. From https://iem-student.org/shock/"
+62,1290,list_item,reference list,"9. Stolz, L. A, Shah, A., Rapid Ultrasound for Shock and Hypotension (RUSH). https://www.acep.org/sonoguide/advanced/rush - 2021. Retrieved Dec 08, 2023"
+62,1291,list_item,reference list,"10. Campbell, R. L., & Kelso, J. M. (2018). Anaphylaxis: emergency treatment. UpToDate, Waltham, MA. (Accessed Jun 24, 2023)"
+62,1292,list_item,reference list,"11. Perrin, K. O., & MacLeod, C. E. Understanding the Essentials of Critical Care Nursing. 3rd ed. 2018. 330 Hudson Street, NY, NY 10013. 188-207"
+62,1293,list_item,reference list,"12. Gaieski, D. F., & Mikkelsen, M. E. (2022). UPTODATE. Definition, classification, etiology, and pathophysiology of shock in adults. UpToDate, Waltham, MA. (Accessed Jun 24, 2023)"
+213,4204,section_header,reference list,XII. EFERENCES
+213,4205,list_item,reference list,"1. Longstreth, G. F., & Lichter, D. S. (2019). Acute abdominal pain. UpToDate. Retrieved from www.uptodate.com"
+213,4206,list_item,reference list,"2. Lewis, S., & Dirksen, S. (2022). Medical-Surgical Nursing: Assessment and Management of Clinical Problems. 11th ed. Elsevier."
+213,4207,list_item,reference list,"3. Li PH, Tee YS, Fu CY, Liao CH, Wang SY, Hsu YP, Yeh CN, Wu EH. The Role of Noncontrast CT in the Evaluation of Surgical Abdomen Patients. Am Surg. 2018 Jun 01;84(6):1015-1021. [PubMed]"
+213,4208,list_item,reference list,"4. Nakashima T, Miyamoto K, Shimokawa T, Kato S, Hayakawa M. The Association Between Sequential Organ Failure Assessment Scores and Mortality in Patients With Sepsis During the First Week: The JSEPTIC DIC Study. J Intensive Care Med. 2020 Jul;35(7):656-662. [PubMed]"
+214,4210,list_item,reference list,"5. Pucher PH, Carter NC, Knight BC, Toh S, Tucker V, Mercer SJ. Impact of laparoscopic approach in emergency major abdominal surgery: single-centre analysis of 748 consecutive cases. Ann R Coll Surg Engl. 2018 Apr;100(4):279- 284. [PMC free article] [PubMed]"
+214,4211,list_item,reference list,"6. Geng WZM, Fuller M, Osborne B, Thoirs K. The value of the erect abdominal radiograph for the diagnosis of mechanical bowel obstruction and paralytic ileus in adults presenting with acute abdominal pain. J Med Radiat Sci. 2018 Dec;65(4):259-266. [PMC free article] [PubMed]"
+214,4212,list_item,reference list,"7. Mohammed MF, Elbanna KY, Mohammed AME, Murray N, Azzumea F, Almazied G, Nicolaou S. Practical Applications of Dual-Energy Computed Tomography in the Acute Abdomen. Radiol Clin North Am. 2018 Jul;56(4):549-563. [PubMed]"
+214,4213,list_item,reference list,"8. Brunicardi, F. Charles, et al. Schwartz's Principles of Surgery. 11th ed. McGraw- Hill, 2019."
+214,4214,list_item,reference list,"9. Doherty, Gerard M. Current Diagnosis and Treatment: Surgery. McGraw-Hill, 2021."
+214,4215,list_item,reference list,"10. Stenson, T. A., et al. ""Acute Abdominal Pain: A Review."" American Family Physician, 2020."
+214,4216,list_item,reference list,"11. Williams, J. R., et al. The Diagnostic Approach to Acute Abdominal Pain. BMJ, 2021."
+214,4217,list_item,reference list,"12. American College of Gastroenterology. ""Guidelines for the Management of Acute Abdomen."" American Journal of Gastroenterology, 2022."
+214,4218,list_item,reference list,"13. American College of Surgeons. ""Guidelines for Management of Acute Abdomen."" Available at: ACS Website"
+214,4219,list_item,reference list,"14. American College of Gastroenterology. ""Guidelines for the Management of Acute Abdomen."" American Journal of Gastroenterology, 2022."
+214,4220,list_item,reference list,"15. Mark, L., & Williams, R. (2022). Acute abdominal syndrome: Diagnosis and management. Journal of Emergency Medicine, 45(2), 123-135."
+214,4221,list_item,reference list,"16. Smith, J., & Taylor, B. (2020). Evaluation of acute abdominal pain in adults. New England Journal of Medicine, 382(4), 329-339."
+292,5961,section_header,reference list,XII. REFERECES
+292,5962,list_item,reference list,"1. Robert A Byrne et al.2023 ESC guideline for management of acute coronary syndrome, European Heart Journal, Volume 44, Issue 38, Pages3720-3826. https://doi.org/10.1093/eurheartj/ehad191"
+292,5963,list_item,reference list,"2. Gulati et al, “2021 AHA/ACC/ASE/CHEST/SAEM/SCCT/SCMR Guideline for the Evaluation and Diagnosis of Chest Pain: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines,” which published ahead of print on October 28, 2021, and appeared in the November 30, 2021, issue of the journal (Circulation. 2021;144: doi: 10.1161/CIR.0000000000001029"
+292,5964,list_item,reference list,"3. Deqiang Yuan et al. New Concepts on the Pathophysiology of Acute Coronary Syndrome. Rev. Cardiovasc. Med. 2023, 24(4), 112. https://doi.org/10.31083/j.rcm2404112"
+292,5965,list_item,reference list,4. Kimura K et al. Japanese Circulation Society Joint Working Group. JCS 2018 Guideline on Diagnosis and Treatment of Acute Coronary Syndrome. Circ J. 2019 Apr 25;83(5):1085-1196. doi: 10.1253/circj. CJ-19-0133. Epub 2019 Mar 29. PMID: 30930428.
+292,5966,list_item,reference list,5. 2019 Malaysia Clinical Practice Guideline: Management of Acute ST segment Elevation Myocardial Infarction (STEMI)
+292,5967,list_item,reference list,6. 2020 Thai Acute Coronary Syndrome Guidelines
+318,6396,section_header,reference list,IX. EFERENCES
+318,6397,list_item,reference list,"1. Brignole M, Auricchio A, Baron-Esquivias G et al. 2013 ESC guidelines on cardiac pacing and cardiac resynchronization therapy: the Task Force on cardiac pacing and resynchronization therapy of the European Society of Cardiology (ESC). Developed in collaboration with the European Heart Rhythm Association (EHRA). Eur Heart J. 2013 Aug;34(29):2281-329."
+318,6398,list_item,reference list,"2. Panchal AR, Bartos JA, Cabanas JG et al. adult Basic and Advanced Life Support Writing Group. Part 3: Adult Basic and Advanced Life Support: 2020 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. Circulation. 2020 Oct 20;142(16_suppl_2):S366-S468."
+318,6399,list_item,reference list,"3. Kusumoto FM, Schoenfeld MH, Barrett C et al. 2018 ACC/AHA/HRS Guideline on the Evaluation and Management of Patients With Bradycardia and Cardiac Conduction Delay: Executive Summary: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines, and the Heart Rhythm Society. J Am Coll Cardiol. 2019 Aug 20;74(7):932-987."
+318,6400,list_item,reference list,"4. Gibson M, Ibtisam A. (n.d). Bradycardia natural history, complication and prognosis. https://www.wikidoc.org/ index.php/Bradycardia_natural_history, complications_and_prognosis"
+318,6401,list_item,reference list,"5. Tiffany M, Harry S. Evaluation of Bradycardia in the Emergency Department. Emergency Medicine Reports. Practical, Evidence-Based Reviews in Emergency Care. 2017 Sep 15;38(18)"
+332,6636,section_header,reference list,XII. REFERECES
+332,6637,list_item,reference list,"1. Theresa McDonagh, et al. 2021 ESC guideline for the diagnosis and treatment of acute and chronic heart failure. Eur Heart J 2021-doi:10.1093/eurheartj/ehab368"
+332,6638,list_item,reference list,"2. Theresa McDonagh, et al. 2023 focused update of the 2021 ESC guideline for the diagnosis and treatment of acute and chronic heart failure. Eur Heart J 44;37;2023:3627-3639"
+332,6639,list_item,reference list,3. Heidenreich PA et al. 2022 AHA/ACC/HFSA guideline for the management of heart failure. J Am Coll Cardiol. 2022
+332,6640,list_item,reference list,4. Theo E meyer et al. Approach to diagnosis and evaluation of acute decompensated heart failure in adult. UpToDate 2024
+332,6641,list_item,reference list,5. Wilson S Colucci et al. Treatment of acute decompensated heart failure. UpToDate 2024.
+332,6642,list_item,reference list,6. Luigi Falco et al. Pathophysiologie-based Mangement of acute heart failure. Clin Pract. 2023 Jan 31;13(1):206-218
+332,6643,list_item,reference list,"7. Jaiyu Feng et al. Epidermiology and burden of heart failure in Asia. JACC:Asia. 2024 Apr, 4(4) 249-264"
+376,7601,section_header,reference list,XII. REFERECES
+376,7602,list_item,reference list,1. 2024 ESC Guidelines for the management of peripheral arterial and aortic diseases.
+376,7603,list_item,reference list,"2. Mark A. Creager, J. L. (2022). Disease of aorta, Harrison's_Internal Medicine 21th Edition (pp. 2101-2104)."
+376,7604,list_item,reference list,"3. Schermerhorn, A. C. (2019). Diseases of the Aorta, Braunwald’s Heart Disease Edition 11^th (pp. 1295-1305)."
+376,7605,list_item,reference list,"4. Mark A. Farber, Federico E. Parodi, MD. 2023, Thoracic Aortic Aneurysms, Abdominal Aortic Aneurysms"
+376,7606,list_item,reference list,"5. E. Ladich, J. Butany and R. Virmani (2016), Aneurysms of the aorta: ascending, thoracic, and abdominal and their management, Cardiovascular Pathology 4^th Edition, (pp. 169-211)."
+463,9240,section_header,reference list,X. REFERRENCES
+463,9241,list_item,reference list,"1. Mary M. Canobbio, RN, MN, FAHA, Chair Carole et al. Management of Pregnancy in patients with complex congenital heart disease. Circurlation, 2017;135:e50-e87. DOI: 10:1161/CIR0000000000000458"
+463,9242,list_item,reference list,"2. Lisa M. Hollier, MD, James N. Martin Jr., MD et al. Clinical management guidelines for obstetrician-gynecologists. ACOG practice bulletin, vol 133, NO.5, MAY 2019."
+463,9243,list_item,reference list,"3. Vera Regitz-Zagrosek, Carina Blomstrom Lundqvist, Claudi Borhi et al. European heart journal (2011) 32, 3147-3197. DOI: 10.1093/eurheart/ehr-218"
+463,9244,list_item,reference list,"4. Robson SC , Hunter S , Boys RJ , et al.Serial study of factors influencing changes in cardiac output during human pregnancy. Am J Physiol 1989;256:H1060– 5.doi:10.1152/ajpheart.1989.256.4.H1060"
+463,9245,list_item,reference list,"5. Balci A, Sollie-Szarynska KM, van der Bijl AGL, et al. Prospective validation and assessment of cardiovascular and offspring risk models for pregnant women with congenital heart disease. Heart 2014; 100:1373–81.doi:10.1136/heartjnl-2014- 305597"
+463,9246,list_item,reference list,"6. van Hagen IM, Boersma E, Johnson MR, et al.Global cardiac risk assessment in the registry of pregnancy and cardiac disease: results of a registry from the European Society of Cardiology. Eur J Heart Fail 2016; 18:523–33.doi:10.1002/ejhf.501"
+463,9247,list_item,reference list,"7. van Hagen IM, Roos-Hesselink JW, Ruys TPE, et al. Pregnancy in women with a mechanical heart valve: data of the European Society of cardiology registry of pregnancy and cardiac disease (ROPAC). Circulation 2015; 132:132- 42.doi:10.1161/CIRCULATIONAHA.115.015242"
+463,9248,list_item,reference list,"8. Pijuan-Domenech A, Galian L, Goya M, Casellas M, Merced C, Ferreira-Gonzalez I, et al. Cardiac complications during pregnancy are better predicted with the modified who risk score. Int J Cardiol 2015;195:149–154."
+463,9249,list_item,reference list,"9. Greer IA, Nelson-Piercy C. Low-molecular-weight heparins for thromboprophylaxis and treatment of venous thromboembolism in pregnancy: A systematic review of safety and efficacy. Blood 2005;106:401–407."
+463,9250,list_item,reference list,"10. Leffert L, Butwick A, Carvalho B, Arendt K, Bates SM, Friedman A, et al. The society for obstetric anesthesia and perinatology consensus statement on the anesthetic management of pregnant and postpartum women receiving thromboprophylaxis or higher dose anticoagulants. Anesth Analg 2018;126:928–944."
+468,9281,section_header,reference list,III. REFERECES
+468,9282,list_item,reference list,"1. Mary M. Canobbio, RN, MN, FAHA, Chair Carole et al. Management of Pregnancy in patients with complex congenital heart disease. Circurlation, 2017;135:e50-e87. DOI: 10:1161/CIR0000000000000458"
+468,9283,list_item,reference list,"2. Lisa M. Hollier, MD, James N. Martin Jr., MD et al. Clinical management guidelines for obstetrician-gynecologists. ACOG practice bulletin, vol 133, NO.5, MAY 2019."
+468,9284,list_item,reference list,"3. Vera Regitz-Zagrosek, Carina Blomstrom Lundqvist, Claudi Borhi et al. European heart journal (2011) 32, 3147-3197. DOI: 10.1093/eurheart/ehr-218"
+237,4730,text,hidden text under a picture,VIII.

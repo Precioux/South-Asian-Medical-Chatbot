@@ -1,0 +1,922 @@
+{
+ "comparison": [
+  {
+   "rid": 2303,
+   "table_id": 2303,
+   "page": 115,
+   "image": false,
+   "built": true,
+   "cells_right": 61,
+   "cells": 61,
+   "exact": false,
+   "header_ref": 1,
+   "header_built": 1,
+   "shape_ref": [
+    16,
+    4
+   ],
+   "shape_built": [
+    16,
+    4
+   ]
+  },
+  {
+   "rid": 2305,
+   "table_id": 2305,
+   "page": 116,
+   "image": false,
+   "built": true,
+   "cells_right": 7,
+   "cells": 7,
+   "exact": true,
+   "header_ref": 0,
+   "header_built": 0,
+   "shape_ref": [
+    2,
+    4
+   ],
+   "shape_built": [
+    2,
+    4
+   ]
+  },
+  {
+   "rid": 2309,
+   "table_id": 2309,
+   "page": 116,
+   "image": false,
+   "built": true,
+   "cells_right": 32,
+   "cells": 32,
+   "exact": true,
+   "header_ref": 1,
+   "header_built": 1,
+   "shape_ref": [
+    8,
+    4
+   ],
+   "shape_built": [
+    8,
+    4
+   ]
+  },
+  {
+   "rid": 5717,
+   "table_id": 5717,
+   "page": 282,
+   "image": false,
+   "built": true,
+   "cells_right": 24,
+   "cells": 24,
+   "exact": true,
+   "header_ref": 1,
+   "header_built": 1,
+   "shape_ref": [
+    6,
+    4
+   ],
+   "shape_built": [
+    6,
+    4
+   ]
+  },
+  {
+   "rid": 6815,
+   "table_id": 9377,
+   "page": 340,
+   "image": false,
+   "built": true,
+   "cells_right": 30,
+   "cells": 30,
+   "exact": true,
+   "header_ref": 1,
+   "header_built": 0,
+   "shape_ref": [
+    10,
+    3
+   ],
+   "shape_built": [
+    10,
+    3
+   ]
+  },
+  {
+   "rid": 6871,
+   "table_id": 6871,
+   "page": 341,
+   "image": false,
+   "built": true,
+   "cells_right": 39,
+   "cells": 42,
+   "exact": false,
+   "header_ref": 1,
+   "header_built": 0,
+   "shape_ref": [
+    6,
+    7
+   ],
+   "shape_built": [
+    6,
+    7
+   ]
+  },
+  {
+   "rid": 8117,
+   "table_id": 8117,
+   "page": 405,
+   "image": false,
+   "built": true,
+   "cells_right": 24,
+   "cells": 24,
+   "exact": true,
+   "header_ref": 1,
+   "header_built": 0,
+   "shape_ref": [
+    12,
+    2
+   ],
+   "shape_built": [
+    12,
+    2
+   ]
+  },
+  {
+   "rid": 8423,
+   "table_id": 8423,
+   "page": 421,
+   "image": true,
+   "built": true,
+   "cells_right": 0,
+   "cells": 69,
+   "exact": false,
+   "header_ref": 0,
+   "header_built": 0,
+   "shape_ref": [
+    37,
+    4
+   ],
+   "shape_built": [
+    2,
+    1
+   ]
+  },
+  {
+   "rid": 3297,
+   "table_id": 9379,
+   "page": 169,
+   "image": true,
+   "built": false,
+   "cells_right": 0,
+   "cells": 3,
+   "exact": false,
+   "header_ref": 1,
+   "header_built": null,
+   "shape_ref": [
+    2,
+    2
+   ],
+   "shape_built": null
+  },
+  {
+   "rid": 6462,
+   "table_id": 6462,
+   "page": 323,
+   "image": false,
+   "built": true,
+   "cells_right": 7,
+   "cells": 7,
+   "exact": true,
+   "header_ref": 1,
+   "header_built": 1,
+   "shape_ref": [
+    4,
+    2
+   ],
+   "shape_built": [
+    4,
+    2
+   ]
+  },
+  {
+   "rid": 5886,
+   "table_id": 5886,
+   "page": 289,
+   "image": false,
+   "built": true,
+   "cells_right": 19,
+   "cells": 19,
+   "exact": true,
+   "header_ref": 1,
+   "header_built": 1,
+   "shape_ref": [
+    7,
+    3
+   ],
+   "shape_built": [
+    7,
+    3
+   ]
+  },
+  {
+   "rid": 8034,
+   "table_id": 8034,
+   "page": 398,
+   "image": false,
+   "built": true,
+   "cells_right": 9,
+   "cells": 9,
+   "exact": true,
+   "header_ref": 1,
+   "header_built": 1,
+   "shape_ref": [
+    5,
+    2
+   ],
+   "shape_built": [
+    5,
+    2
+   ]
+  },
+  {
+   "rid": 1959,
+   "table_id": 1959,
+   "page": 93,
+   "image": false,
+   "built": true,
+   "cells_right": 4,
+   "cells": 7,
+   "exact": false,
+   "header_ref": 0,
+   "header_built": 0,
+   "shape_ref": [
+    3,
+    4
+   ],
+   "shape_built": [
+    3,
+    4
+   ]
+  },
+  {
+   "rid": 1716,
+   "table_id": 1716,
+   "page": 80,
+   "image": false,
+   "built": true,
+   "cells_right": 15,
+   "cells": 15,
+   "exact": true,
+   "header_ref": 0,
+   "header_built": 0,
+   "shape_ref": [
+    5,
+    3
+   ],
+   "shape_built": [
+    5,
+    3
+   ]
+  },
+  {
+   "rid": 9136,
+   "table_id": 9136,
+   "page": 458,
+   "image": false,
+   "built": true,
+   "cells_right": 6,
+   "cells": 6,
+   "exact": true,
+   "header_ref": 0,
+   "header_built": 0,
+   "shape_ref": [
+    3,
+    2
+   ],
+   "shape_built": [
+    3,
+    2
+   ]
+  },
+  {
+   "rid": 1989,
+   "table_id": 1989,
+   "page": 95,
+   "image": false,
+   "built": true,
+   "cells_right": 24,
+   "cells": 25,
+   "exact": false,
+   "header_ref": 1,
+   "header_built": 1,
+   "shape_ref": [
+    13,
+    2
+   ],
+   "shape_built": [
+    13,
+    2
+   ]
+  },
+  {
+   "rid": 3797,
+   "table_id": 3797,
+   "page": 191,
+   "image": false,
+   "built": true,
+   "cells_right": 33,
+   "cells": 33,
+   "exact": false,
+   "header_ref": 2,
+   "header_built": 1,
+   "shape_ref": [
+    13,
+    3
+   ],
+   "shape_built": [
+    13,
+    3
+   ]
+  },
+  {
+   "rid": 6041,
+   "table_id": 6041,
+   "page": 296,
+   "image": false,
+   "built": true,
+   "cells_right": 0,
+   "cells": 10,
+   "exact": false,
+   "header_ref": 0,
+   "header_built": 0,
+   "shape_ref": [
+    5,
+    2
+   ],
+   "shape_built": [
+    5,
+    3
+   ]
+  },
+  {
+   "rid": 1882,
+   "table_id": 1882,
+   "page": 89,
+   "image": false,
+   "built": true,
+   "cells_right": 22,
+   "cells": 22,
+   "exact": true,
+   "header_ref": 1,
+   "header_built": 1,
+   "shape_ref": [
+    11,
+    2
+   ],
+   "shape_built": [
+    11,
+    2
+   ]
+  },
+  {
+   "rid": 1961,
+   "table_id": 1961,
+   "page": 93,
+   "image": false,
+   "built": true,
+   "cells_right": 15,
+   "cells": 15,
+   "exact": true,
+   "header_ref": 1,
+   "header_built": 1,
+   "shape_ref": [
+    5,
+    3
+   ],
+   "shape_built": [
+    5,
+    3
+   ]
+  },
+  {
+   "rid": 7101,
+   "table_id": 9378,
+   "page": 353,
+   "image": false,
+   "built": true,
+   "cells_right": 5,
+   "cells": 18,
+   "exact": false,
+   "header_ref": 1,
+   "header_built": 1,
+   "shape_ref": [
+    6,
+    3
+   ],
+   "shape_built": [
+    21,
+    3
+   ]
+  },
+  {
+   "rid": 6155,
+   "table_id": 6155,
+   "page": 302,
+   "image": false,
+   "built": true,
+   "cells_right": 16,
+   "cells": 16,
+   "exact": true,
+   "header_ref": 2,
+   "header_built": 2,
+   "shape_ref": [
+    9,
+    2
+   ],
+   "shape_built": [
+    9,
+    2
+   ]
+  },
+  {
+   "rid": 7127,
+   "table_id": 7127,
+   "page": 353,
+   "image": true,
+   "built": true,
+   "cells_right": 36,
+   "cells": 36,
+   "exact": true,
+   "header_ref": 1,
+   "header_built": 1,
+   "shape_ref": [
+    14,
+    3
+   ],
+   "shape_built": [
+    14,
+    3
+   ]
+  },
+  {
+   "rid": 866,
+   "table_id": 866,
+   "page": 34,
+   "image": true,
+   "built": true,
+   "cells_right": 18,
+   "cells": 18,
+   "exact": true,
+   "header_ref": 0,
+   "header_built": 0,
+   "shape_ref": [
+    3,
+    6
+   ],
+   "shape_built": [
+    3,
+    6
+   ]
+  },
+  {
+   "rid": 1031,
+   "table_id": 1031,
+   "page": 47,
+   "image": true,
+   "built": true,
+   "cells_right": 51,
+   "cells": 55,
+   "exact": false,
+   "header_ref": 1,
+   "header_built": 1,
+   "shape_ref": [
+    8,
+    8
+   ],
+   "shape_built": [
+    8,
+    8
+   ]
+  }
+ ],
+ "continuations": [
+  {
+   "first": 1716,
+   "next": 1730,
+   "pages": [
+    80,
+    81
+   ],
+   "how": "same column x positions (<=5 pt)"
+  },
+  {
+   "first": 1989,
+   "next": 1991,
+   "pages": [
+    95,
+    96
+   ],
+   "how": "same column x positions (<=5 pt)"
+  },
+  {
+   "first": 2303,
+   "next": 2305,
+   "pages": [
+    115,
+    116
+   ],
+   "how": "same column x positions (<=5 pt)"
+  },
+  {
+   "first": 3155,
+   "next": 3157,
+   "pages": [
+    156,
+    157
+   ],
+   "how": "same column x positions (<=5 pt)"
+  },
+  {
+   "first": 3157,
+   "next": 3164,
+   "pages": [
+    157,
+    158
+   ],
+   "how": "same column x positions (<=5 pt)"
+  },
+  {
+   "first": 3797,
+   "next": 3799,
+   "pages": [
+    191,
+    192
+   ],
+   "how": "same column x positions (<=5 pt)"
+  },
+  {
+   "first": 4069,
+   "next": 4071,
+   "pages": [
+    206,
+    207
+   ],
+   "how": "same column x positions (<=5 pt)"
+  },
+  {
+   "first": 5598,
+   "next": 5600,
+   "pages": [
+    277,
+    278
+   ],
+   "how": "same column x positions (<=5 pt)"
+  },
+  {
+   "first": 7127,
+   "next": 7129,
+   "pages": [
+    353,
+    354
+   ],
+   "how": "seen on the image, same number of columns"
+  },
+  {
+   "first": 8274,
+   "next": 8276,
+   "pages": [
+    412,
+    413
+   ],
+   "how": "seen on the image, same number of columns"
+  },
+  {
+   "first": 8427,
+   "next": 8429,
+   "pages": [
+    422,
+    423
+   ],
+   "how": "seen on the image, same number of columns"
+  },
+  {
+   "first": 9193,
+   "next": 9195,
+   "pages": [
+    460,
+    461
+   ],
+   "how": "same column x positions (<=5 pt)"
+  },
+  {
+   "first": 6871,
+   "next": 6873,
+   "pages": [
+    341,
+    342
+   ],
+   "how": "added by hand after looking at both pages"
+  },
+  {
+   "first": 8420,
+   "next": 8423,
+   "pages": [
+    420,
+    421
+   ],
+   "how": "added by hand after looking at both pages"
+  }
+ ],
+ "continuation_candidates_not_linked": [
+  {
+   "region_id": 1072,
+   "page": 50,
+   "previous": 1070,
+   "cols": [
+    2,
+    2
+   ]
+  },
+  {
+   "region_id": 1147,
+   "page": 54,
+   "previous": 1145,
+   "cols": [
+    6,
+    2
+   ]
+  },
+  {
+   "region_id": 1222,
+   "page": 57,
+   "previous": 1220,
+   "cols": [
+    2,
+    2
+   ]
+  },
+  {
+   "region_id": 6043,
+   "page": 297,
+   "previous": 6041,
+   "cols": [
+    2,
+    3
+   ]
+  },
+  {
+   "region_id": 8269,
+   "page": 411,
+   "previous": 8262,
+   "cols": [
+    2,
+    4
+   ]
+  }
+ ],
+ "captions_added": [
+  {
+   "caption_region": 794,
+   "caption_of": 795,
+   "page": 31,
+   "text": "a. In adult"
+  },
+  {
+   "caption_region": 1067,
+   "caption_of": 1068,
+   "page": 49,
+   "text": "1. Hypovolemic Shock"
+  },
+  {
+   "caption_region": 1069,
+   "caption_of": 1070,
+   "page": 49,
+   "text": "2. Distributive Shock"
+  },
+  {
+   "caption_region": 1073,
+   "caption_of": 1074,
+   "page": 50,
+   "text": "3. Cardiogenic Shock"
+  },
+  {
+   "caption_region": 1144,
+   "caption_of": 1145,
+   "page": 53,
+   "text": "Patients who have sepsis have organ dysfunction that can be identified by using the Sequential Organ Failure Assessment (SOFA):"
+  },
+  {
+   "caption_region": 1214,
+   "caption_of": 1215,
+   "page": 56,
+   "text": "A. Hypovolemic Shock"
+  },
+  {
+   "caption_region": 1219,
+   "caption_of": 1220,
+   "page": 56,
+   "text": "i. Septic shock"
+  },
+  {
+   "caption_region": 1230,
+   "caption_of": 1231,
+   "page": 57,
+   "text": "C. Cardiogenic Shock"
+  },
+  {
+   "caption_region": 1988,
+   "caption_of": 1989,
+   "page": 95,
+   "text": "6. Treatment adjustment"
+  },
+  {
+   "caption_region": 2089,
+   "caption_of": 2090,
+   "page": 102,
+   "text": "VI. DIFFERENTIAL DIAGNOSIS"
+  },
+  {
+   "caption_region": 3444,
+   "caption_of": 3445,
+   "page": 175,
+   "text": "• Differentiate HHS from DKA"
+  },
+  {
+   "caption_region": 4068,
+   "caption_of": 4069,
+   "page": 206,
+   "text": "1. Surgical causes:"
+  },
+  {
+   "caption_region": 4072,
+   "caption_of": 4073,
+   "page": 207,
+   "text": "2. Gynecological causes:"
+  },
+  {
+   "caption_region": 5597,
+   "caption_of": 5598,
+   "page": 277,
+   "text": "III. BLOOD PRODUCTS IN CLINICAL USE"
+  },
+  {
+   "caption_region": 5834,
+   "caption_of": 5835,
+   "page": 287,
+   "text": "– Killip classification: Using physical examination and the development of heart failure to predict and stratify risk of mortality"
+  },
+  {
+   "caption_region": 5885,
+   "caption_of": 5886,
+   "page": 289,
+   "text": "• Tenectaplase: Metalyse: i.v bolus unique in 10s"
+  },
+  {
+   "caption_region": 6012,
+   "caption_of": 6013,
+   "page": 295,
+   "text": "VI. IFFERENTIAL DIAGNOSIS"
+  },
+  {
+   "caption_region": 6025,
+   "caption_of": 6026,
+   "page": 295,
+   "text": "Heart Score (Predict MACE in 6 weeks) o"
+  },
+  {
+   "caption_region": 6029,
+   "caption_of": 6030,
+   "page": 296,
+   "text": "TIMI Score (Predict cardiac event in 14 days) o"
+  },
+  {
+   "caption_region": 6033,
+   "caption_of": 6034,
+   "page": 296,
+   "text": "4. Outpatient Management"
+  },
+  {
+   "caption_region": 6154,
+   "caption_of": 6155,
+   "page": 302,
+   "text": "I. DEFINITION ET CLASSIFICATION:"
+  },
+  {
+   "caption_region": 6247,
+   "caption_of": 6248,
+   "page": 307,
+   "text": "Causes of tachyarrhythmia: [6]"
+  },
+  {
+   "caption_region": 6259,
+   "caption_of": 6260,
+   "page": 307,
+   "text": "2- Investigations [1,2]"
+  },
+  {
+   "caption_region": 6451,
+   "caption_of": 6452,
+   "page": 322,
+   "text": "▪ Low molecular weight heparin (LMWH): For stable patients"
+  },
+  {
+   "caption_region": 6453,
+   "caption_of": 6454,
+   "page": 322,
+   "text": "▪ Direct Oral Anticoagulant (DOACs): consider for outpatient management once PE is confirmed, based on guidelines"
+  },
+  {
+   "caption_region": 6461,
+   "caption_of": 6462,
+   "page": 323,
+   "text": "• Indication: for patients with massive PE or those who are hemodynamically unstable (e.g hypotension)"
+  },
+  {
+   "caption_region": 7958,
+   "caption_of": 7959,
+   "page": 395,
+   "text": "- Management of vitamin K antagonist (VKA) overdose and bleeding (Table 3)"
+  },
+  {
+   "caption_region": 8103,
+   "caption_of": 8104,
+   "page": 403,
+   "text": "1. PADUA prediction score (PPS)"
+  },
+  {
+   "caption_region": 8109,
+   "caption_of": 8110,
+   "page": 404,
+   "text": "1. CAPRINI Risk Score"
+  },
+  {
+   "caption_region": 8111,
+   "caption_of": 8112,
+   "page": 404,
+   "text": "2. Risk stratification and prophylactic recommendation of surgical patients"
+  },
+  {
+   "caption_region": 8143,
+   "caption_of": 8144,
+   "page": 406,
+   "text": "2. Surgical patients"
+  },
+  {
+   "caption_region": 8149,
+   "caption_of": 8150,
+   "page": 406,
+   "text": "2. Surgical patients"
+  },
+  {
+   "caption_region": 8511,
+   "caption_of": 8512,
+   "page": 430,
+   "text": "VI. DIFFERENTIAL DIAGNOSES"
+  },
+  {
+   "caption_region": 9288,
+   "caption_of": 9289,
+   "page": 469,
+   "text": "I. DEFINITIONS OF SRUGICAL TIMING AND RISK"
+  },
+  {
+   "caption_region": 3299,
+   "caption_of": 3300,
+   "page": 170,
+   "text": "e. Medication in pregnancy"
+  },
+  {
+   "caption_region": 8278,
+   "caption_of": 8280,
+   "page": 413,
+   "text": "- Recommendations for antibiotic treatment of infective endocarditis due to Enterococcus spp"
+  },
+  {
+   "caption_region": 8431,
+   "caption_of": 8432,
+   "page": 423,
+   "text": "- Recommendations for antibiotic treatment of infective endocarditis due to Enterococcus spp"
+  },
+  {
+   "caption_region": 3296,
+   "caption_of": 9379,
+   "page": 169,
+   "text": "d. Pregnancy related cause of maternal cardiopulmonary arrest"
+  }
+ ],
+ "checks_failed": {
+  "words_exactly_once": [
+   [
+    297,
+    6049
+   ]
+  ],
+  "same_columns_per_row": [
+   [
+    335,
+    6710
+   ]
+  ]
+ },
+ "addressing_changed": [],
+ "bad_links": []
+}

@@ -1,0 +1,45 @@
+{
+ "rid": 498,
+ "page": 21,
+ "only_claude": {
+  "12": 1,
+  "0,5": 1
+ },
+ "only_mineru": {
+  "0.5": 1
+ },
+ "cells": [
+  {
+   "rid": 498,
+   "page": 21,
+   "cell": [
+    3,
+    4
+   ],
+   "claude": "• Heart Rate • Blood Pressure • ECG Monitor • Urine Output (0,5 ml/k-g/h)",
+   "mineru": "·Heart Rate ·Blood Pressure ·ECG Monitor ·Urine Output (0.5 ml/k- g/h)",
+   "claude_numbers": [
+    "0,5"
+   ],
+   "mineru_numbers": [
+    "0.5"
+   ]
+  },
+  {
+   "rid": 498,
+   "page": 21,
+   "cell": [
+    3,
+    5
+   ],
+   "claude": "• IV/IO access • 12 Lead ECG • Trendelenburg Position • Urinary Catheter • FAST/FATE Exam",
+   "mineru": "·Heart Rate ·Blood Pressure ·ECG Monitor ·Urine Output (0.5 ml/k- g/h)",
+   "claude_numbers": [
+    "12"
+   ],
+   "mineru_numbers": [
+    "0.5"
+   ]
+  }
+ ]
+}

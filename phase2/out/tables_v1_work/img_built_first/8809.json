@@ -1,0 +1,534 @@
+{
+ "rid": 8809,
+ "is_table": true,
+ "header_rows": 2,
+ "continuation": false,
+ "cells": [
+  {
+   "r": 0,
+   "c": 0,
+   "rs": 2,
+   "cs": 1,
+   "text": ""
+  },
+  {
+   "r": 0,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "ROUTINE CARE"
+  },
+  {
+   "r": 0,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "CAUTION*^†"
+  },
+  {
+   "r": 0,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "STOP^†‡"
+  },
+  {
+   "r": 1,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Reassurance"
+  },
+  {
+   "r": 1,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "Nonemergent Evaluation"
+  },
+  {
+   "r": 1,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "Prompt Evaluation Pregnancy Heart Team"
+  },
+  {
+   "r": 2,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "History of CVD"
+  },
+  {
+   "r": 2,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "None"
+  },
+  {
+   "r": 2,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "None"
+  },
+  {
+   "r": 2,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "Yes"
+  },
+  {
+   "r": 3,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Self-reported symptoms"
+  },
+  {
+   "r": 3,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "None or mild"
+  },
+  {
+   "r": 3,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "Yes"
+  },
+  {
+   "r": 3,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "Yes"
+  },
+  {
+   "r": 4,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Shortness of breath"
+  },
+  {
+   "r": 4,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "No interference with activities of daily living; with heavy exertion only"
+  },
+  {
+   "r": 4,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "With moderate exertion, new-onset asthma, persistent cough, or moderate or severe OSA^§"
+  },
+  {
+   "r": 4,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "At rest; paroxysmal nocturnal dyspnea or orthopnea; bilateral chest infiltrates on CXR or refractory pneumonia"
+  },
+  {
+   "r": 5,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Chest pain"
+  },
+  {
+   "r": 5,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Reflux related that resolves with treatment"
+  },
+  {
+   "r": 5,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "Atypical"
+  },
+  {
+   "r": 5,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "At rest or with minimal exertion"
+  },
+  {
+   "r": 6,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Palpitations"
+  },
+  {
+   "r": 6,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Few seconds, self-limited"
+  },
+  {
+   "r": 6,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "Brief, self-limited episodes; no lightheadedness or syncope"
+  },
+  {
+   "r": 6,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "Associated with near syncope"
+  },
+  {
+   "r": 7,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Syncope"
+  },
+  {
+   "r": 7,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Dizziness only with prolonged standing or dehydration"
+  },
+  {
+   "r": 7,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "Vasovagal"
+  },
+  {
+   "r": 7,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "Exertional or unprovoked"
+  },
+  {
+   "r": 8,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Fatigue"
+  },
+  {
+   "r": 8,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Mild"
+  },
+  {
+   "r": 8,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "Mild or moderate"
+  },
+  {
+   "r": 8,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "Extreme"
+  },
+  {
+   "r": 9,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Vital signs"
+  },
+  {
+   "r": 9,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Normal"
+  },
+  {
+   "r": 9,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": ""
+  },
+  {
+   "r": 9,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": ""
+  },
+  {
+   "r": 10,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "HR (beats per minute)"
+  },
+  {
+   "r": 10,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "<90"
+  },
+  {
+   "r": 10,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "90–119"
+  },
+  {
+   "r": 10,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "≥120"
+  },
+  {
+   "r": 11,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Systolic BP (mm Hg)"
+  },
+  {
+   "r": 11,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "120–139"
+  },
+  {
+   "r": 11,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "140–159"
+  },
+  {
+   "r": 11,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "≥160 (or symptomatic low BP)"
+  },
+  {
+   "r": 12,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "RR (per minute)"
+  },
+  {
+   "r": 12,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "12–15"
+  },
+  {
+   "r": 12,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "16–25"
+  },
+  {
+   "r": 12,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "≥25"
+  },
+  {
+   "r": 13,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Oxygen saturation"
+  },
+  {
+   "r": 13,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": ">97%"
+  },
+  {
+   "r": 13,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "95–97%"
+  },
+  {
+   "r": 13,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "<95% (unless chronic)"
+  },
+  {
+   "r": 14,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Physical examination"
+  },
+  {
+   "r": 14,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Normal"
+  },
+  {
+   "r": 14,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": ""
+  },
+  {
+   "r": 14,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": ""
+  },
+  {
+   "r": 15,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "JVP"
+  },
+  {
+   "r": 15,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Not visible"
+  },
+  {
+   "r": 15,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "Not visible"
+  },
+  {
+   "r": 15,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "Visible >2 cm above clavicle"
+  },
+  {
+   "r": 16,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Heart"
+  },
+  {
+   "r": 16,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "S3, barely audible soft systolic murmur"
+  },
+  {
+   "r": 16,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "S3, systolic murmur"
+  },
+  {
+   "r": 16,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "Loud systolic murmur, diastolic murmur, S4"
+  },
+  {
+   "r": 17,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Lungs"
+  },
+  {
+   "r": 17,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Clear"
+  },
+  {
+   "r": 17,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "Clear"
+  },
+  {
+   "r": 17,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "Wheezing, crackles, effusion"
+  },
+  {
+   "r": 18,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Edema"
+  },
+  {
+   "r": 18,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Mild"
+  },
+  {
+   "r": 18,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "Moderate"
+  },
+  {
+   "r": 18,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "Marked"
+  }
+ ],
+ "notes": "Indented rows are sub-items of the bold group rows (indent not encoded). RR printed 16–25 (caution) and ≥25 (stop): the ranges overlap in print."
+}

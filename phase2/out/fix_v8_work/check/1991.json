@@ -1,0 +1,9 @@
+{
+ "region_id": 1991,
+ "agree": true,
+ "problems": [],
+ "minor": [
+  "SpO2 / PaCO2 subscript 2 stored as a plain digit.",
+  "The dash list in cell 1,1 is one run of text (one ruled cell, as intended)."
+ ]
+}

@@ -1,0 +1,1055 @@
+{
+ "cell_boxes": [
+  {
+   "table": 389,
+   "page": 17,
+   "cells": 15,
+   "new": 12,
+   "ocr": 12,
+   "ruled": 0,
+   "row_col": 0,
+   "still_none": 3,
+   "empty_none": 0
+  },
+  {
+   "table": 451,
+   "page": 19,
+   "cells": 10,
+   "new": 10,
+   "ocr": 0,
+   "ruled": 10,
+   "row_col": 0,
+   "still_none": 0,
+   "empty_none": 0
+  },
+  {
+   "table": 9380,
+   "page": 21,
+   "cells": 36,
+   "new": 23,
+   "ocr": 20,
+   "ruled": 0,
+   "row_col": 3,
+   "still_none": 13,
+   "empty_none": 0
+  },
+  {
+   "table": 866,
+   "page": 34,
+   "cells": 18,
+   "new": 10,
+   "ocr": 10,
+   "ruled": 0,
+   "row_col": 0,
+   "still_none": 8,
+   "empty_none": 0
+  },
+  {
+   "table": 867,
+   "page": 34,
+   "cells": 48,
+   "new": 44,
+   "ocr": 43,
+   "ruled": 0,
+   "row_col": 1,
+   "still_none": 4,
+   "empty_none": 0
+  },
+  {
+   "table": 965,
+   "page": 43,
+   "cells": 73,
+   "new": 36,
+   "ocr": 20,
+   "ruled": 0,
+   "row_col": 16,
+   "still_none": 37,
+   "empty_none": 4
+  },
+  {
+   "table": 971,
+   "page": 43,
+   "cells": 15,
+   "new": 15,
+   "ocr": 0,
+   "ruled": 15,
+   "row_col": 0,
+   "still_none": 0,
+   "empty_none": 0
+  },
+  {
+   "table": 974,
+   "page": 44,
+   "cells": 18,
+   "new": 18,
+   "ocr": 0,
+   "ruled": 18,
+   "row_col": 0,
+   "still_none": 0,
+   "empty_none": 0
+  },
+  {
+   "table": 1031,
+   "page": 47,
+   "cells": 55,
+   "new": 16,
+   "ocr": 13,
+   "ruled": 0,
+   "row_col": 3,
+   "still_none": 39,
+   "empty_none": 8
+  },
+  {
+   "table": 3189,
+   "page": 159,
+   "cells": 50,
+   "new": 41,
+   "ocr": 41,
+   "ruled": 0,
+   "row_col": 0,
+   "still_none": 9,
+   "empty_none": 0
+  },
+  {
+   "table": 9379,
+   "page": 169,
+   "cells": 3,
+   "new": 2,
+   "ocr": 2,
+   "ruled": 0,
+   "row_col": 0,
+   "still_none": 1,
+   "empty_none": 0
+  },
+  {
+   "table": 3300,
+   "page": 170,
+   "cells": 46,
+   "new": 44,
+   "ocr": 43,
+   "ruled": 0,
+   "row_col": 1,
+   "still_none": 2,
+   "empty_none": 0
+  },
+  {
+   "table": 5039,
+   "page": 252,
+   "cells": 73,
+   "new": 73,
+   "ocr": 0,
+   "ruled": 73,
+   "row_col": 0,
+   "still_none": 0,
+   "empty_none": 0
+  },
+  {
+   "table": 6051,
+   "page": 298,
+   "cells": 13,
+   "new": 12,
+   "ocr": 12,
+   "ruled": 0,
+   "row_col": 0,
+   "still_none": 1,
+   "empty_none": 0
+  },
+  {
+   "table": 6052,
+   "page": 298,
+   "cells": 11,
+   "new": 9,
+   "ocr": 9,
+   "ruled": 0,
+   "row_col": 0,
+   "still_none": 2,
+   "empty_none": 0
+  },
+  {
+   "table": 9381,
+   "page": 304,
+   "cells": 30,
+   "new": 17,
+   "ocr": 14,
+   "ruled": 0,
+   "row_col": 3,
+   "still_none": 13,
+   "empty_none": 2
+  },
+  {
+   "table": 7127,
+   "page": 353,
+   "cells": 36,
+   "new": 36,
+   "ocr": 35,
+   "ruled": 0,
+   "row_col": 1,
+   "still_none": 0,
+   "empty_none": 0
+  },
+  {
+   "table": 7129,
+   "page": 354,
+   "cells": 36,
+   "new": 30,
+   "ocr": 30,
+   "ruled": 0,
+   "row_col": 0,
+   "still_none": 6,
+   "empty_none": 0
+  },
+  {
+   "table": 7668,
+   "page": 379,
+   "cells": 18,
+   "new": 16,
+   "ocr": 16,
+   "ruled": 0,
+   "row_col": 0,
+   "still_none": 2,
+   "empty_none": 0
+  },
+  {
+   "table": 7803,
+   "page": 386,
+   "cells": 16,
+   "new": 16,
+   "ocr": 16,
+   "ruled": 0,
+   "row_col": 0,
+   "still_none": 0,
+   "empty_none": 0
+  },
+  {
+   "table": 9382,
+   "page": 410,
+   "cells": 35,
+   "new": 27,
+   "ocr": 27,
+   "ruled": 0,
+   "row_col": 0,
+   "still_none": 8,
+   "empty_none": 0
+  },
+  {
+   "table": 8269,
+   "page": 411,
+   "cells": 69,
+   "new": 57,
+   "ocr": 57,
+   "ruled": 0,
+   "row_col": 0,
+   "still_none": 12,
+   "empty_none": 2
+  },
+  {
+   "table": 8274,
+   "page": 412,
+   "cells": 85,
+   "new": 71,
+   "ocr": 71,
+   "ruled": 0,
+   "row_col": 0,
+   "still_none": 14,
+   "empty_none": 0
+  },
+  {
+   "table": 8276,
+   "page": 413,
+   "cells": 35,
+   "new": 28,
+   "ocr": 28,
+   "ruled": 0,
+   "row_col": 0,
+   "still_none": 7,
+   "empty_none": 0
+  },
+  {
+   "table": 8280,
+   "page": 413,
+   "cells": 44,
+   "new": 42,
+   "ocr": 42,
+   "ruled": 0,
+   "row_col": 0,
+   "still_none": 2,
+   "empty_none": 0
+  },
+  {
+   "table": 9383,
+   "page": 414,
+   "cells": 58,
+   "new": 50,
+   "ocr": 50,
+   "ruled": 0,
+   "row_col": 0,
+   "still_none": 8,
+   "empty_none": 0
+  },
+  {
+   "table": 8420,
+   "page": 420,
+   "cells": 35,
+   "new": 28,
+   "ocr": 28,
+   "ruled": 0,
+   "row_col": 0,
+   "still_none": 7,
+   "empty_none": 0
+  },
+  {
+   "table": 8423,
+   "page": 421,
+   "cells": 69,
+   "new": 57,
+   "ocr": 57,
+   "ruled": 0,
+   "row_col": 0,
+   "still_none": 12,
+   "empty_none": 2
+  },
+  {
+   "table": 8427,
+   "page": 422,
+   "cells": 85,
+   "new": 71,
+   "ocr": 71,
+   "ruled": 0,
+   "row_col": 0,
+   "still_none": 14,
+   "empty_none": 0
+  },
+  {
+   "table": 8429,
+   "page": 423,
+   "cells": 35,
+   "new": 27,
+   "ocr": 27,
+   "ruled": 0,
+   "row_col": 0,
+   "still_none": 8,
+   "empty_none": 0
+  },
+  {
+   "table": 8432,
+   "page": 423,
+   "cells": 44,
+   "new": 40,
+   "ocr": 40,
+   "ruled": 0,
+   "row_col": 0,
+   "still_none": 4,
+   "empty_none": 0
+  },
+  {
+   "table": 9384,
+   "page": 424,
+   "cells": 58,
+   "new": 53,
+   "ocr": 53,
+   "ruled": 0,
+   "row_col": 0,
+   "still_none": 5,
+   "empty_none": 0
+  },
+  {
+   "table": 8809,
+   "page": 443,
+   "cells": 75,
+   "new": 73,
+   "ocr": 68,
+   "ruled": 0,
+   "row_col": 5,
+   "still_none": 2,
+   "empty_none": 0
+  },
+  {
+   "table": 9022,
+   "page": 452,
+   "cells": 30,
+   "new": 30,
+   "ocr": 0,
+   "ruled": 30,
+   "row_col": 0,
+   "still_none": 0,
+   "empty_none": 0
+  }
+ ],
+ "note": [
+  2307
+ ],
+ "excluded_added": [
+  [
+   4730,
+   237,
+   "hidden text under a picture"
+  ]
+ ],
+ "recrop": [
+  [
+   715,
+   27,
+   6,
+   0,
+   [
+    "Figure",
+    "5:",
+    "Head-Tilt",
+    "(Left)",
+    "and",
+    "Chin-Life"
+   ]
+  ],
+  [
+   717,
+   27,
+   6,
+   0,
+   [
+    "Figure",
+    "7:",
+    "Nasopharyngeal",
+    "Airway",
+    "and",
+    "Oropharyngeal"
+   ]
+  ],
+  [
+   730,
+   28,
+   6,
+   0,
+   [
+    "Figure",
+    "8:",
+    "One-Hand",
+    "bag",
+    "mask",
+    "ventilation"
+   ]
+  ],
+  [
+   874,
+   35,
+   6,
+   0,
+   [
+    "22"
+   ]
+  ],
+  [
+   1240,
+   59,
+   6,
+   0,
+   [
+    "7.",
+    "Algorithm"
+   ]
+  ],
+  [
+   1243,
+   60,
+   6,
+   0,
+   [
+    "Algorithm",
+    "2:",
+    "Management",
+    "of",
+    "anaphylaxis"
+   ]
+  ],
+  [
+   1821,
+   85,
+   6,
+   0,
+   [
+    "7.",
+    "Decision",
+    "tree,",
+    "(algorithm)"
+   ]
+  ],
+  [
+   3059,
+   151,
+   6,
+   0,
+   [
+    "as",
+    "well",
+    "as",
+    "measurement",
+    "of",
+    "blood"
+   ]
+  ],
+  [
+   3061,
+   152,
+   6,
+   0,
+   [
+    "VIII.",
+    "SPECIAL",
+    "CASES"
+   ]
+  ],
+  [
+   3128,
+   155,
+   6,
+   0,
+   [
+    "carotid",
+    "or",
+    "femoral",
+    "artery.",
+    "moment",
+    "of"
+   ]
+  ],
+  [
+   3152,
+   156,
+   6,
+   0,
+   [
+    "Adult",
+    "chain",
+    "of",
+    "survival",
+    "Basic",
+    "life"
+   ]
+  ],
+  [
+   3196,
+   160,
+   6,
+   3,
+   [
+    "surroundings)."
+   ]
+  ],
+  [
+   3253,
+   166,
+   6,
+   3,
+   [
+    "Algorithm",
+    "for",
+    "PEA",
+    "management"
+   ]
+  ],
+  [
+   3271,
+   167,
+   6,
+   0,
+   [
+    "Child/infant",
+    "mouth-to-mask",
+    "ventilation"
+   ]
+  ],
+  [
+   3272,
+   167,
+   6,
+   0,
+   [
+    "child/infant",
+    "bag-valve-mask",
+    "ventilation"
+   ]
+  ],
+  [
+   3295,
+   169,
+   6,
+   0,
+   [
+    "recommended",
+    "adult",
+    "dose."
+   ]
+  ],
+  [
+   3730,
+   187,
+   6,
+   3,
+   [
+    "Adapted",
+    "from",
+    "Truhlar",
+    "AJ,",
+    "Deakin,",
+    "CD,"
+   ]
+  ],
+  [
+   3977,
+   201,
+   6,
+   0,
+   [
+    "Bedside",
+    "pulmonary",
+    "function",
+    "test"
+   ]
+  ],
+  [
+   4010,
+   203,
+   6,
+   0,
+   [
+    "Transesophageal",
+    "echocardiography,",
+    "TTE:",
+    "Transthoracic",
+    "echocardiogram"
+   ]
+  ],
+  [
+   5129,
+   255,
+   6,
+   0,
+   [
+    "The",
+    "three",
+    "aspects",
+    "of",
+    "Septic",
+    "shock"
+   ]
+  ],
+  [
+   5314,
+   263,
+   6,
+   0,
+   [
+    "(adapted",
+    "from:",
+    "Textbook",
+    "of",
+    "Critical",
+    "Care,"
+   ]
+  ],
+  [
+   5376,
+   268,
+   6,
+   0,
+   [
+    "Big",
+    "eyed",
+    "pit",
+    "viper"
+   ]
+  ],
+  [
+   5377,
+   268,
+   6,
+   0,
+   [
+    "White-lipped",
+    "green",
+    "pit",
+    "viper"
+   ]
+  ],
+  [
+   5380,
+   268,
+   6,
+   0,
+   [
+    "White-lipped",
+    "green",
+    "pit",
+    "viper",
+    "Vogel’s",
+    "pit"
+   ]
+  ],
+  [
+   5382,
+   268,
+   6,
+   0,
+   [
+    "Vogel’s",
+    "pit",
+    "viper",
+    "Russell’s",
+    "viper"
+   ]
+  ],
+  [
+   5383,
+   268,
+   6,
+   0,
+   [
+    "Malayan",
+    "vit",
+    "viper"
+   ]
+  ],
+  [
+   5792,
+   285,
+   6,
+   3,
+   [
+    "Classification",
+    "of",
+    "acute",
+    "coronary",
+    "syndrome"
+   ]
+  ],
+  [
+   5806,
+   286,
+   6,
+   0,
+   [
+    "Fig.",
+    "2",
+    "Mechanism",
+    "physiopathology",
+    "of",
+    "acute"
+   ]
+  ],
+  [
+   5867,
+   288,
+   6,
+   0,
+   [
+    "Timing",
+    "to",
+    "determine",
+    "choice",
+    "of",
+    "reperfusion:"
+   ]
+  ],
+  [
+   5937,
+   291,
+   6,
+   0,
+   [
+    "7.Algorithm"
+   ]
+  ],
+  [
+   6001,
+   294,
+   6,
+   0,
+   [
+    "Alternatively,",
+    "the",
+    "ECG",
+    "may",
+    "be",
+    "normal"
+   ]
+  ],
+  [
+   6264,
+   308,
+   6,
+   3,
+   [
+    "complex",
+    "tachycardia",
+    "or",
+    "regular,",
+    "narrow-QRS",
+    "tachycardias."
+   ]
+  ],
+  [
+   6386,
+   317,
+   6,
+   3,
+   [
+    "atrioventricular",
+    "block.",
+    "(2).",
+    "Restoration",
+    "of",
+    "normal"
+   ]
+  ],
+  [
+   6610,
+   330,
+   6,
+   0,
+   [
+    "7.Algorithm"
+   ]
+  ],
+  [
+   6613,
+   331,
+   6,
+   3,
+   [
+    "Fig.",
+    "3",
+    "Acute",
+    "Pulmonary",
+    "Edema",
+    "Management"
+   ]
+  ],
+  [
+   6713,
+   336,
+   6,
+   0,
+   [
+    "Pharmacological",
+    "treatment"
+   ]
+  ],
+  [
+   7951,
+   394,
+   6,
+   0,
+   [
+    "Figure",
+    "1",
+    "Antithrombotic",
+    "therapy",
+    "for",
+    "valve"
+   ]
+  ],
+  [
+   8171,
+   408,
+   6,
+   0,
+   [
+    "V.",
+    "DIAGNOSIS"
+   ]
+  ],
+  [
+   8326,
+   418,
+   6,
+   3,
+   [
+    "IV.",
+    "PATHOPHYSIOLOGY"
+   ]
+  ],
+  [
+   8792,
+   442,
+   6,
+   3,
+   [
+    "Figure",
+    "1.",
+    "Hemodynamic",
+    "changes",
+    "in",
+    "pregnancy"
+   ]
+  ],
+  [
+   8817,
+   444,
+   6,
+   3,
+   [
+    "Figure",
+    "2.",
+    "Cardiovascular",
+    "disease",
+    "assessment",
+    "in"
+   ]
+  ]
+ ],
+ "cut_by_box": [
+  [
+   874,
+   35,
+   [
+    "22"
+   ]
+  ],
+  [
+   1821,
+   85,
+   [
+    "7.",
+    "Decision",
+    "tree,",
+    "(algorithm)"
+   ]
+  ],
+  [
+   3059,
+   151,
+   [
+    "as",
+    "well",
+    "as",
+    "measurement",
+    "of"
+   ]
+  ],
+  [
+   3128,
+   155,
+   [
+    "moment",
+    "of",
+    "high-quality",
+    "cardiopulmonary",
+    "resuscitation"
+   ]
+  ],
+  [
+   3977,
+   201,
+   [
+    "Bedside",
+    "pulmonary",
+    "function",
+    "test"
+   ]
+  ],
+  [
+   5129,
+   255,
+   [
+    "The",
+    "three",
+    "aspects",
+    "of",
+    "Septic"
+   ]
+  ],
+  [
+   5314,
+   263,
+   [
+    "(adapted",
+    "from:",
+    "Textbook",
+    "of",
+    "Critical"
+   ]
+  ],
+  [
+   5380,
+   268,
+   [
+    "White-lipped",
+    "green",
+    "pit",
+    "viper"
+   ]
+  ],
+  [
+   5382,
+   268,
+   [
+    "Vogel’s",
+    "pit",
+    "viper",
+    "Russell’s",
+    "viper"
+   ]
+  ],
+  [
+   5867,
+   288,
+   [
+    "Timing",
+    "to",
+    "determine",
+    "choice",
+    "of"
+   ]
+  ],
+  [
+   5937,
+   291,
+   [
+    "7.Algorithm"
+   ]
+  ],
+  [
+   6610,
+   330,
+   [
+    "7.Algorithm"
+   ]
+  ]
+ ],
+ "caption_marker": [
+  [
+   3445,
+   "• Differentiate HHS from DKA",
+   "Differentiate HHS from DKA"
+  ],
+  [
+   5886,
+   "• Tenectaplase: Metalyse: i.v bolus unique in 10s",
+   "Tenectaplase: Metalyse: i.v bolus unique in 10s"
+  ],
+  [
+   6026,
+   "Heart Score (Predict MACE in 6 weeks) o",
+   "Heart Score (Predict MACE in 6 weeks)"
+  ],
+  [
+   6030,
+   "TIMI Score (Predict cardiac event in 14 days) o",
+   "TIMI Score (Predict cardiac event in 14 days)"
+  ],
+  [
+   6452,
+   "▪ Low molecular weight heparin (LMWH): For stable patients",
+   "Low molecular weight heparin (LMWH): For stable patients"
+  ],
+  [
+   6454,
+   "▪ Direct Oral Anticoagulant (DOACs): consider for outpatient management once PE is confirmed, based on guidelines",
+   "Direct Oral Anticoagulant (DOACs): consider for outpatient management once PE is confirmed, based on guidelines"
+  ],
+  [
+   6462,
+   "• Indication: for patients with massive PE or those who are hemodynamically unstable (e.g hypotension)",
+   "Indication: for patients with massive PE or those who are hemodynamically unstable (e.g hypotension)"
+  ]
+ ]
+}

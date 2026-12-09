@@ -1,0 +1,1 @@
+{"region_id": 3164, "verdict": "correct", "notes": "4x2, no header. continues_from 3157 is false: p157 is the C-D-A-B basic life support table, this is the ACLS A-B-C-D table with its own heading printed at the bottom of p157."}

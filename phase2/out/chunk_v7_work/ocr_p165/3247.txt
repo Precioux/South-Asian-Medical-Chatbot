@@ -1,0 +1,47 @@
+H: HYPOVOLEMIA OR HEMORRHAGE
+
+History of fluid or blood loss may be available. Rectal examination can
+identify massive lower GI bleeding; nasogastric intubation can identify
+massive upper GI bleeding; and bedside FAST can diagnose massive
+intraperitoneal bleeding. Treat with fluids and blood products.
+
+H: HYPOXIA
+
+Hypoxia occurs with lack of oxygen and alveolar ventilation. Make
+sure that the airway adjunct is placed correctly. Check breath sounds at
+intervals to ensure that the endotracheal tube has not slipped out of the
+trachea or to identify pneumothorax. Verify the source of oxygen—an
+oxygen cylinder or the piped oxygen supply.
+
+H: HYPOTHERMIA
+
+Treat hypothermia with gradual rewarming with blankets and warm
+IV fluids. If there is no recovery of consciousness in the hypothermic
+patient following ROSC, maintain a body core temperature of 33°C until
+further assessment and decisions can be made.
+
+H: HYDROGEN ION (ACIDOSIS)
+
+The acidosis of cardiac arrest is a combination of respiratory and meta-
+bolic acidosis. Respiratory acidosis is addressed by early endotracheal
+intubation and alveolar ventilation. Metabolic acidosis can be somewhat
+addressed by good-quality CPR. Sodium bicarbonate can be admin-
+istered for severe metabolic acidosis from prolonged or poor initial
+resuscitation, at a dose of 1 to 1.5 mEq/kg. Half the initial dose can be
+readministered after 10 to 15 minutes, depending on pH. However, data
+currently do not support routine administration of sodium bicarbon-
+ate for acidosis, with no controlled studies demonstrating improved
+hemodynamics with sodium bicarbonate.” If administered, ventilatory
+rate should be increased to counteract the increased CO, produced
+by sodium bicarbonate. Continuous venovenous hemodialysis may be
+required for severe acidosis.
+
+H: HYPER- OR HYPOKALEMIA, OTHER METABOLIC DISORDERS
+
+Suspect hyperkalemia in patients on hemodialysis or peritoneal dialysis
+(look for presence of arteriovenous fistula or dialysis catheter). Other
+metabolic disorders are extremely difficult to confidently identify in car-
+diac arrest. If hyperkalemia is suspected, administer calcium chloride,
+sodium bicarbonate, insulin, and glucose. Treat hyperkalemia from sus-
+pected digitalis toxicity with IV magnesium sulfate or digoxin-specific
+Fab fragments (Digibind®).

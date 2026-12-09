@@ -1,0 +1,136 @@
+{
+  "n_regions": 9377,
+  "n_regions_filled": 9011,
+  "n_pages_text_layer": 469,
+  "background_pages": [
+    16
+  ],
+  "sym_counts": {
+    "•": 497,
+    "Ε": 29,
+    " ": 29,
+    "↑": 13,
+    "↓": 6,
+    "β": 4,
+    "≤": 4,
+    "μ": 4,
+    "≥": 2,
+    "÷": 1,
+    "×": 1,
+    "∼": 1,
+    "≈": 1
+  },
+  "sym_total": 592,
+  "sym_examples": [
+    {
+      "page": 32,
+      "before": "",
+      "after": "÷"
+    },
+    {
+      "page": 33,
+      "before": "",
+      "after": "×"
+    },
+    {
+      "page": 50,
+      "before": "",
+      "after": "•"
+    },
+    {
+      "page": 50,
+      "before": "",
+      "after": "•"
+    },
+    {
+      "page": 50,
+      "before": "",
+      "after": "•"
+    },
+    {
+      "page": 50,
+      "before": "",
+      "after": "•"
+    },
+    {
+      "page": 50,
+      "before": "",
+      "after": "•"
+    },
+    {
+      "page": 50,
+      "before": "",
+      "after": "•"
+    },
+    {
+      "page": 50,
+      "before": "",
+      "after": "•"
+    },
+    {
+      "page": 50,
+      "before": "",
+      "after": "•"
+    }
+  ],
+  "superscripts_total": 176,
+  "words_by_type": {
+    "list_item": 59704,
+    "text": 37225,
+    "section_header": 4049,
+    "checkbox_unselected": 2915,
+    "caption": 1033,
+    "page_footer": 463,
+    "document_index": 309,
+    "footnote": 300,
+    "page_header": 8,
+    "formula": 2
+  },
+  "empty_by_type": {
+    "text": 7
+  },
+  "check": {
+    "total_missing": 0,
+    "total_dup": 0,
+    "n_pages_fail": 0,
+    "fail_pages": []
+  },
+  "visual_check_pages": [
+    13,
+    53,
+    58,
+    72,
+    86,
+    97,
+    115,
+    116,
+    119,
+    130,
+    145,
+    169,
+    333,
+    360,
+    384,
+    386
+  ],
+  "required_pages": [
+    86,
+    97,
+    115,
+    116,
+    169,
+    360
+  ],
+  "random_pages": [
+    13,
+    53,
+    58,
+    72,
+    119,
+    130,
+    145,
+    333,
+    384,
+    386
+  ]
+}

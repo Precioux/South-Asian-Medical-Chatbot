@@ -1,0 +1,9 @@
+{
+ "region_id": 6496,
+ "agree": true,
+ "problems": [],
+ "minor": [
+  "Source: '2 - 6' (Intermediate) and '>= 6' (High) overlap at 6; kept as printed",
+  "Second table has its own header row; the Annex 1 title applies to both"
+ ]
+}

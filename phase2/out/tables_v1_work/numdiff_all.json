@@ -1,0 +1,637 @@
+[
+ {
+  "rid": 389,
+  "page": 17,
+  "only_claude": {},
+  "only_mineru": {},
+  "cells": []
+ },
+ {
+  "rid": 451,
+  "page": 19,
+  "only_claude": {},
+  "only_mineru": {},
+  "cells": []
+ },
+ {
+  "rid": 866,
+  "page": 34,
+  "only_claude": {},
+  "only_mineru": {
+   "1.80": 1
+  },
+  "cells": []
+ },
+ {
+  "rid": 867,
+  "page": 34,
+  "only_claude": {},
+  "only_mineru": {},
+  "cells": []
+ },
+ {
+  "rid": 965,
+  "page": 43,
+  "only_claude": {},
+  "only_mineru": {},
+  "cells": []
+ },
+ {
+  "rid": 971,
+  "page": 43,
+  "only_claude": {},
+  "only_mineru": {},
+  "cells": []
+ },
+ {
+  "rid": 974,
+  "page": 44,
+  "only_claude": {},
+  "only_mineru": {},
+  "cells": []
+ },
+ {
+  "rid": 1031,
+  "page": 47,
+  "only_claude": {},
+  "only_mineru": {},
+  "cells": []
+ },
+ {
+  "rid": 3189,
+  "page": 159,
+  "only_claude": {},
+  "only_mineru": {},
+  "cells": []
+ },
+ {
+  "rid": 3300,
+  "page": 170,
+  "only_claude": {},
+  "only_mineru": {},
+  "cells": []
+ },
+ {
+  "rid": 5039,
+  "page": 252,
+  "only_claude": {},
+  "only_mineru": {},
+  "cells": []
+ },
+ {
+  "rid": 6051,
+  "page": 298,
+  "only_claude": {},
+  "only_mineru": {},
+  "cells": []
+ },
+ {
+  "rid": 6052,
+  "page": 298,
+  "only_claude": {},
+  "only_mineru": {},
+  "cells": []
+ },
+ {
+  "rid": 7127,
+  "page": 353,
+  "only_claude": {},
+  "only_mineru": {},
+  "cells": []
+ },
+ {
+  "rid": 7129,
+  "page": 354,
+  "only_claude": {},
+  "only_mineru": {},
+  "cells": []
+ },
+ {
+  "rid": 7668,
+  "page": 379,
+  "only_claude": {},
+  "only_mineru": {},
+  "cells": []
+ },
+ {
+  "rid": 7803,
+  "page": 386,
+  "only_claude": {},
+  "only_mineru": {},
+  "cells": []
+ },
+ {
+  "rid": 8269,
+  "page": 411,
+  "only_claude": {},
+  "only_mineru": {},
+  "cells": [
+   {
+    "rid": 8269,
+    "page": 411,
+    "cell": [
+     6,
+     2
+    ],
+    "claude": "I",
+    "mineru": "In patients with NVE due to oral streptococci and S. galolyticus and who are allergic to beta-lactams, vancomycin for 4 weeks is recommended using the following doses:",
+    "claude_numbers": [],
+    "mineru_numbers": [
+     "4"
+    ]
+   },
+   {
+    "rid": 8269,
+    "page": 411,
+    "cell": [
+     12,
+     2
+    ],
+    "claude": "I",
+    "mineru": "In patients with NVE due to oral streptococci and S. galolyticus and who are allergic to beta-lactams, vancomycin for 4 weeks is recommended using the following doses:",
+    "claude_numbers": [],
+    "mineru_numbers": [
+     "4"
+    ]
+   },
+   {
+    "rid": 8269,
+    "page": 411,
+    "cell": [
+     12,
+     3
+    ],
+    "claude": "B",
+    "mineru": "In patients with NVE due to oral streptococci and S. galolyticus, penicillin G, amoxicillin, or ceftriaxone for 4 weeks in combination with gentamicin for 2 weeks is recommended using the following doses:285-290",
+    "claude_numbers": [],
+    "mineru_numbers": [
+     "2",
+     "285",
+     "290",
+     "4"
+    ]
+   },
+   {
+    "rid": 8269,
+    "page": 411,
+    "cell": [
+     18,
+     2
+    ],
+    "claude": "I",
+    "mineru": "In patients with NVE due to oral streptococci and S. galolyticus and who are allergic to beta-lactams, vancomycin for 4 weeks is recommended using the following doses:",
+    "claude_numbers": [],
+    "mineru_numbers": [
+     "4"
+    ]
+   },
+   {
+    "rid": 8269,
+    "page": 411,
+    "cell": [
+     18,
+     3
+    ],
+    "claude": "B",
+    "mineru": "3 mg/kg/day i.v. or i.m. in 1 dose",
+    "claude_numbers": [],
+    "mineru_numbers": [
+     "1",
+     "3"
+    ]
+   },
+   {
+    "rid": 8269,
+    "page": 411,
+    "cell": [
+     25,
+     2
+    ],
+    "claude": "I",
+    "mineru": "In patients with NVE due to oral streptococci and S. galolyticus and who are allergic to beta-lactams, vancomycin for 4 weeks is recommended using the following doses:",
+    "claude_numbers": [],
+    "mineru_numbers": [
+     "4"
+    ]
+   },
+   {
+    "rid": 8269,
+    "page": 411,
+    "cell": [
+     30,
+     2
+    ],
+    "claude": "I",
+    "mineru": "In patients with NVE due to oral streptococci and S. galolyticus and who are allergic to beta-lactams, vancomycin for 4 weeks is recommended using the following doses:",
+    "claude_numbers": [],
+    "mineru_numbers": [
+     "4"
+    ]
+   }
+  ]
+ },
+ {
+  "rid": 8274,
+  "page": 412,
+  "only_claude": {},
+  "only_mineru": {},
+  "cells": [
+   {
+    "rid": 8274,
+    "page": 412,
+    "cell": [
+     38,
+     1
+    ],
+    "claude": "1800 mg/day i.v. in 3 doses OR 8–12 g/day i.v. in 4 doses",
+    "mineru": "1800 mg/day i.v. in 3 doses",
+    "claude_numbers": [
+     "12",
+     "4",
+     "8"
+    ],
+    "mineru_numbers": []
+   },
+   {
+    "rid": 8274,
+    "page": 412,
+    "cell": [
+     42,
+     1
+    ],
+    "claude": "1800 mg/day i.v. in 3 doses OR 8–12 g/day i.v. in 4 doses",
+    "mineru": "1800 mg/day i.v. in 3 doses",
+    "claude_numbers": [
+     "12",
+     "4",
+     "8"
+    ],
+    "mineru_numbers": []
+   }
+  ]
+ },
+ {
+  "rid": 8276,
+  "page": 413,
+  "only_claude": {},
+  "only_mineru": {},
+  "cells": [
+   {
+    "rid": 8276,
+    "page": 413,
+    "cell": [
+     18,
+     1
+    ],
+    "claude": "12 g/day i.v. in 6 doses OR 1800 mg/day i.v. in 3 doses OR 8–12 g/day i.v. in 4 doses",
+    "mineru": "1800 mg/day i.v. in 3 doses",
+    "claude_numbers": [
+     "12",
+     "12",
+     "4",
+     "6",
+     "8"
+    ],
+    "mineru_numbers": []
+   }
+  ]
+ },
+ {
+  "rid": 8280,
+  "page": 413,
+  "only_claude": {},
+  "only_mineru": {},
+  "cells": []
+ },
+ {
+  "rid": 8420,
+  "page": 420,
+  "only_claude": {},
+  "only_mineru": {},
+  "cells": []
+ },
+ {
+  "rid": 8427,
+  "page": 422,
+  "only_claude": {},
+  "only_mineru": {},
+  "cells": [
+   {
+    "rid": 8427,
+    "page": 422,
+    "cell": [
+     38,
+     1
+    ],
+    "claude": "1800 mg/day i.v. in 3 doses OR 8–12 g/day i.v. in 4 doses",
+    "mineru": "1800 mg/day i.v. in 3 doses",
+    "claude_numbers": [
+     "12",
+     "4",
+     "8"
+    ],
+    "mineru_numbers": []
+   },
+   {
+    "rid": 8427,
+    "page": 422,
+    "cell": [
+     42,
+     1
+    ],
+    "claude": "1800 mg/day i.v. in 3 doses OR 8–12 g/day i.v. in 4 doses",
+    "mineru": "1800 mg/day i.v. in 3 doses",
+    "claude_numbers": [
+     "12",
+     "4",
+     "8"
+    ],
+    "mineru_numbers": []
+   }
+  ]
+ },
+ {
+  "rid": 8429,
+  "page": 423,
+  "only_claude": {},
+  "only_mineru": {},
+  "cells": [
+   {
+    "rid": 8429,
+    "page": 423,
+    "cell": [
+     18,
+     1
+    ],
+    "claude": "12 g/day i.v. in 6 doses OR 1800 mg/day i.v. in 3 doses OR 8–12 g/day i.v. in 4 doses",
+    "mineru": "1800 mg/day i.v. in 3 doses",
+    "claude_numbers": [
+     "12",
+     "12",
+     "4",
+     "6",
+     "8"
+    ],
+    "mineru_numbers": []
+   }
+  ]
+ },
+ {
+  "rid": 8432,
+  "page": 423,
+  "only_claude": {
+   "300": 1
+  },
+  "only_mineru": {
+   "30": 1
+  },
+  "cells": [
+   {
+    "rid": 8432,
+    "page": 423,
+    "cell": [
+     4,
+     0
+    ],
+    "claude": "Amoxicillin",
+    "mineru": "Amoxicillin 200 mg/kg/day i.v. in 4-6 does",
+    "claude_numbers": [],
+    "mineru_numbers": [
+     "200",
+     "4",
+     "6"
+    ]
+   },
+   {
+    "rid": 8432,
+    "page": 423,
+    "cell": [
+     5,
+     0
+    ],
+    "claude": "Ampicillin",
+    "mineru": "Ampicillin 12 g/day i.v. in 4-6 doses",
+    "claude_numbers": [],
+    "mineru_numbers": [
+     "12",
+     "4",
+     "6"
+    ]
+   },
+   {
+    "rid": 8432,
+    "page": 423,
+    "cell": [
+     6,
+     0
+    ],
+    "claude": "Ceftriaxone",
+    "mineru": "Ceftriaxone 4 g/day i.v. in 2 doses",
+    "claude_numbers": [],
+    "mineru_numbers": [
+     "2",
+     "4"
+    ]
+   },
+   {
+    "rid": 8432,
+    "page": 423,
+    "cell": [
+     7,
+     0
+    ],
+    "claude": "Gentamicin^c",
+    "mineru": "Gentamicin ^c 3 mg/kg/day i.v. or i.m. in 1 dose",
+    "claude_numbers": [],
+    "mineru_numbers": [
+     "1",
+     "3"
+    ]
+   },
+   {
+    "rid": 8432,
+    "page": 423,
+    "cell": [
+     9,
+     0
+    ],
+    "claude": "Ampicillin",
+    "mineru": "Ampicillin 12 g/day i.v. in 4-6 doses",
+    "claude_numbers": [],
+    "mineru_numbers": [
+     "12",
+     "4",
+     "6"
+    ]
+   },
+   {
+    "rid": 8432,
+    "page": 423,
+    "cell": [
+     10,
+     0
+    ],
+    "claude": "Ceftriaxone",
+    "mineru": "Ceftriaxone 4 g/day i.v. in 2 doses",
+    "claude_numbers": [],
+    "mineru_numbers": [
+     "2",
+     "4"
+    ]
+   },
+   {
+    "rid": 8432,
+    "page": 423,
+    "cell": [
+     11,
+     0
+    ],
+    "claude": "Gentamicin^c",
+    "mineru": "Gentamicin ^c 3 mg/kg/day i.v. or i.m. in 1 dose",
+    "claude_numbers": [],
+    "mineru_numbers": [
+     "1",
+     "3"
+    ]
+   },
+   {
+    "rid": 8432,
+    "page": 423,
+    "cell": [
+     14,
+     0
+    ],
+    "claude": "Amoxicillin",
+    "mineru": "Amoxicillin 200 mg/kg/day i.v. in 4-6 does",
+    "claude_numbers": [],
+    "mineru_numbers": [
+     "200",
+     "4",
+     "6"
+    ]
+   },
+   {
+    "rid": 8432,
+    "page": 423,
+    "cell": [
+     15,
+     0
+    ],
+    "claude": "Ampicillin",
+    "mineru": "Ampicillin 12 g/day i.v. in 4-6 doses",
+    "claude_numbers": [],
+    "mineru_numbers": [
+     "12",
+     "4",
+     "6"
+    ]
+   },
+   {
+    "rid": 8432,
+    "page": 423,
+    "cell": [
+     16,
+     0
+    ],
+    "claude": "Ceftriaxone",
+    "mineru": "Ceftriaxone 4 g/day i.v. in 2 doses",
+    "claude_numbers": [],
+    "mineru_numbers": [
+     "2",
+     "4"
+    ]
+   },
+   {
+    "rid": 8432,
+    "page": 423,
+    "cell": [
+     17,
+     0
+    ],
+    "claude": "Gentamicin^c",
+    "mineru": "Gentamicin ^c 3 mg/kg/day i.v. or i.m. in 1 dose",
+    "claude_numbers": [],
+    "mineru_numbers": [
+     "1",
+     "3"
+    ]
+   },
+   {
+    "rid": 8432,
+    "page": 423,
+    "cell": [
+     19,
+     0
+    ],
+    "claude": "Ampicillin",
+    "mineru": "Ampicillin 12 g/day i.v. in 4-6 doses",
+    "claude_numbers": [],
+    "mineru_numbers": [
+     "12",
+     "4",
+     "6"
+    ]
+   },
+   {
+    "rid": 8432,
+    "page": 423,
+    "cell": [
+     20,
+     0
+    ],
+    "claude": "Amoxicillin",
+    "mineru": "Amoxicillin 200 mg/kg/day i.v. in 4-6 does",
+    "claude_numbers": [],
+    "mineru_numbers": [
+     "200",
+     "4",
+     "6"
+    ]
+   },
+   {
+    "rid": 8432,
+    "page": 423,
+    "cell": [
+     21,
+     0
+    ],
+    "claude": "Ceftriaxone",
+    "mineru": "Ceftriaxone 4 g/day i.v. in 2 doses",
+    "claude_numbers": [],
+    "mineru_numbers": [
+     "2",
+     "4"
+    ]
+   },
+   {
+    "rid": 8432,
+    "page": 423,
+    "cell": [
+     22,
+     0
+    ],
+    "claude": "Gentamicin^c",
+    "mineru": "Gentamicin ^c 3 mg/kg/day i.v. or i.m. in 1 dose",
+    "claude_numbers": [],
+    "mineru_numbers": [
+     "1",
+     "3"
+    ]
+   }
+  ]
+ },
+ {
+  "rid": 8809,
+  "page": 443,
+  "only_claude": {},
+  "only_mineru": {},
+  "cells": []
+ },
+ {
+  "rid": 9022,
+  "page": 452,
+  "only_claude": {},
+  "only_mineru": {},
+  "cells": []
+ }
+]

@@ -1,0 +1,27 @@
+{
+ "3797": {
+  "page": 191,
+  "what": "[wrong pairing] Glasgow Coma Scale, Verbal block (Response/Score/Significance). Significance of score 4 wraps to 2 lines ('Well- articulated, organized, but' / 'disoriented'); the 2nd line sits on the score 3 row, so every later significance is one score off: score 3 'Inappropriate words' shows 'Random exclamatory words' (belongs to 2), score 2 'Incomprehensible' shows 'Moaning, no recognizable words' (belongs to 1), and score 1 'No verbal response' has no significance on this page (its text 'No response or intubated' is on p192). Checked with general GCS knowledge (Moaning = incomprehensible sounds = 2; Random exclamatory words = inappropriate words = 3).",
+  "source": "scan (sub-agent looked at the print of every table)"
+ },
+ "3799": {
+  "page": 192,
+  "what": "[wrong pairing] Continuation of the p191 slip. First row has empty Response and Score cells and only 'No response or intubated' in Significance; it belongs to Verbal score 1 'No verbal response' (last row of p191). Motor block below is aligned correctly (6..1 each match, the wrap under score 5 is a normal line wrap).",
+  "source": "scan (sub-agent looked at the print of every table)"
+ },
+ "6043": {
+  "page": 297,
+  "what": "[ambiguous] Items 8 and 9 share one block: '8. Betablocker' with '9.' on the next line with no drug name, and one description ('Should be considered when no signs of acute HF, a SBP >120 mmHg...'). It is unclear whether the text belongs to 8, to 9 or both; item 9's name is missing in print.",
+  "source": "scan (sub-agent looked at the print of every table)"
+ },
+ "6051": {
+  "page": 298,
+  "what": "[ambiguous] Table 3 antiplatelet, last row: left column lists 'GP IIb/IIIa inhibitors / Abciximab / Tirofiban / Eptifibatide' on 4 lines, right column has 2 statements (class statement 'Patients treated with early invasive strategy...' and 'Eptifibatide and tirofiban preferred due to short offset...'). Lines look paired but are not: a line-by-line grid would pair Abciximab with the 'Eptifibatide and tirofiban preferred' line. Statement 2 applies to the drug names, not to the line beside it.",
+  "source": "scan (sub-agent looked at the print of every table)"
+ },
+ "9275": {
+  "page": 453,
+  "what": "[ambiguous] Vasodilators row: six drugs are listed (hydralazine, epoprostenol, nitroprusside, nitroglycerin, isosorbide dinitrate, sildenafil) but the FDA category column has only three values placed on lines 1, 2 and 6 ('C', 'B', blank lines, 'B'). It is not clear which drug each letter belongs to; a reader would pair them with the first three drugs.",
+  "source": "scan (sub-agent looked at the print of every table)"
+ }
+}

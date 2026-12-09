@@ -1,0 +1,389 @@
+[
+ {
+  "chunk_id": "s49_management_cardiovascular_diseases_0019",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "49. Management of Cardiovascular Diseases During Pregnancy",
+  "pdf_pages": [
+   448
+  ],
+  "printed_pages": [
+   435
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 448,
+    "bbox_pt_topleft": [
+     90.0,
+     397.0,
+     523.4,
+     730.1
+    ]
+   }
+  ],
+  "text_shown": "- If pregnancy occurs, termination should be offered (to be noted, termination also carries a risk)\n- If patients choose to continue pregnancy despite the risk, care should be based in a specialist unit.\n- Bed rest may be beneficial.\n- Anticoagulant: prevention for thrombo-embolism should be considered after hematology review and investigations for blood hemostasis (anticoagulation should be use with caution, as patients with Eisenmenger syndrome are also prone to hemoptysis and thrombocytopenia).\n- Diuretic should be used in patients with heart failure at the lowest effective dose (to avoid hemoconcentration and intravascular volume depletion)\n- Supplement oral or IV iron: use in case of microcytosis and iron deficiency.\n☛ Delivery:\n- An early caesarean delivery should be planned if the maternal or fetal condition deteriorates.\n- Incremental regional anesthesia may improve maternal outcome.\n1.3. Cyanotic heart disease without pulmonary hypertension\n☛ Management:\n- Women with an oxygen saturation below 85% at rest should be advised against pregnancy.\n- Restriction of physical activity and supplemental oxygen (monitoring oxygen are recommended)",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s49_management_cardiovascular_diseases_0018",
+   "- Goal is to maintain circulating volume, avoid systemic hypotension, hypoxia and acidosis which may precipitate refractory heart failure.\n- Supplemental oxygen therapy, IV prostacyclin or aerosolized iloprost are occasionally used antenatally and peripartum to improve hemodynamic during delivery.\n- In patients who are already taking drug therapy for PAH before becoming pregnant, continuation of this therapy should be considered, but patients should be informed about the teratogenic effects of some therapies, such as bosentan.\n- In the patients where the indication of anticoagulation outsides "
+  ],
+  "next_chunk": [
+   "s49_management_cardiovascular_diseases_0020",
+   "- Women with an oxygen saturation below 85% at rest should be advised against pregnancy.\n- Restriction of physical activity and supplemental oxygen (monitoring oxygen are recommended)\n- Use of compression stocking and avoiding the supine position to prevent venous stasis.\n- Prophylactic heparin administration should be considered (after hematology review and investigations for blood hemostasis.\n- Diuretic and iron therapy are indicated and manage in the same way as in patients with Eisenmenger syndrome.\n☛ Delivery:\n- Vaginal delivery is advised in most cases.\n- If the maternal or fetal conditi"
+  ]
+ },
+ {
+  "chunk_id": "s06_stroke_syndrome_emergency_0028",
+  "stratum": "flowchart",
+  "type": "figure",
+  "section": "6. Stroke Syndrome in Emergency",
+  "pdf_pages": [
+   85
+  ],
+  "printed_pages": [
+   72
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 85,
+    "bbox_pt_topleft": [
+     71.6,
+     220.9,
+     542.4,
+     655.7
+    ]
+   }
+  ],
+  "text_shown": "MANAGEMENT OF PATIENT WITH STROKE SYNDROME",
+  "image_shown": "out/figures_v1/png/1821.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s06_stroke_syndrome_emergency_0027",
+   "• Raise Head of Bed (reduce veinous volume)\n• Hyperosmolar (NS 3%, mannitol) [Reduce (remove) some water from brain tissue]\n• Hyperventilate (Vasoconstriction, reduce cerebral blood flow)\n• Sedation (reduce sympathetic nervous system tone)\n• Control fever / seizure (Reduce cerebral oxygen demand, reduce the cerebral blood flow)\n• Ventriculostomy [Remove (reduce) volume of CSF]\n6. Treatment adjustment\nIn case of patient arrived hospital late, or the criteria for re-perfusion therapy was not fulfilled, the treatment is directed to active-supportive treatment and prevent the factors of secondary "
+  ],
+  "next_chunk": [
+   "s06_stroke_syndrome_emergency_0029",
+   "CTA: CT angiography, CTP: CT perfusion\nPriority on arrival is making sure that airway (A), breathing (B), and circulation (C) are OK. Maintain SpO2>94%, if need, administer oxygen by mask. Make sure that patient was not hypovolemic, put a good IV line and RL to keep line open. Patient with GCS≤ 8 need intubation and supported ventilation. Hypotension is the worst factors of exacerbation; moderate hypertension is desirable. Inform-consent form should be completed as soon as stroke is clinically diagnosed to catch the time when patient is eligible for the procedures, and if they refuse the inter"
+  ]
+ },
+ {
+  "chunk_id": "s36_chronic_heart_failure_0018",
+  "stratum": "table",
+  "type": "table",
+  "section": "36. Chronic Heart failure",
+  "pdf_pages": [
+   353
+  ],
+  "printed_pages": [
+   340
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 353,
+    "bbox_pt_topleft": [
+     2.7,
+     70.5,
+     591.5,
+     390.2
+    ]
+   }
+  ],
+  "text_shown": "| Recommendations | Class | Level |\n| --- | --- | --- |\nSacubitril/valsartan is recommended as a replacement for an ACE-I in patients\nwith HFrEF to reduce the risk of HF hospitalization and death.\nI\nB\nACE-I = angiotensin-converting enzyme inhibitor; HF = heart failure; HFrEF = heart failure with reduced ejection fraction; LVEF = left ventricular ejection fraction;\nMRA = mineralocorticoid receptor antagonist; NYHA= New York Heart Association.\n©ESC\nwww.escardio.org/guidelines\n2021 ESC Guidelines for the diagnosis and treatment of acute and chronic heart failure\n(European Heart Journal 2021 – doi:10.1093/eurheartj/ehab368)",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 2,
+   "of": 2,
+   "rows": null,
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s36_chronic_heart_failure_0017",
+   "| Recommendations | Class | Level |\n| --- | --- | --- |\n| An ACE-I is recommended for patients with HFrEF to reduce the risk of HF hospitalization and death. | I | A |\n| A beta-blocker is recommended for patients with stable HFrEF to reduce the risk of HF hospitalization and death. | I | A |\n| An MRA is recommended for patients with HFrEF to reduce the risk of HF hospitalization and death. | I | A |\n| Dapagliflozin or empagliflozin are recommended for patients with HFrEF to reduce the risk of HF hospitalization and death. | I | A |\n| Sacubitril/valsartan is recommended as a replacement for an "
+  ],
+  "next_chunk": [
+   "s36_chronic_heart_failure_0019",
+   "|  | Starting dose | Target dose |\n| --- | --- | --- |\n| ACE-I |  |  |\n| Captopril^a | 6.25 mg t.i.d. | 50 mg t.i.d. |\n| Enalapril | 2.5 mg b.i.d. | 10–20 mg b.i.d. |\n| Lisinopril^b | 2.5–5 mg o.d. | 20–35 mg o.d. |\n| Ramipril | 2.5 mg b.i.d. | 5 mg b.i.d. |\n| Trandolapril^a | 0.5 mg o.d. | 4 mg o.d. |\n| ARNI |  |  |\n| Sacubitril/valsartan | 49/51 mg b.i.d.^c | 97/103 mg b.i.d. |\n| Beta-blockers |  |  |\n| Bisoprolol | 1.25 mg o.d. | 10 mg o.d. |\n| Carvedilol | 3.125 mg b.i.d. | 25 mg b.i.d.^e |\n| Metoprolol succinate (CR/XL) | 12.5–25 mg o.d. | 200 mg o.d. |\n| Nebivolol^d | 1.25 mg o.d. | 10 m"
+  ]
+ },
+ {
+  "chunk_id": "s04_shock_0033",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "4. Shock",
+  "pdf_pages": [
+   61
+  ],
+  "printed_pages": [
+   48
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 61,
+    "bbox_pt_topleft": [
+     71.9,
+     266.3,
+     520.2,
+     468.9
+    ]
+   }
+  ],
+  "text_shown": "▪ Patients with trauma to the spinal cord can have distributive shock from injury-related autonomic dysfunction and cardiogenic shock from myocardial depression.\n▪ Patients with a ruptured left ventricular free wall aneurysm can have cardiogenic shock from primary pump failure, obstructive shock from cardiac tamponade when blood loss is contained by the pericardial sac, and hemorrhagic shock when blood loss is not contained by the pericardial sac.\n▪ Patients with septic shock may transition from a distributive (low systemic vascular resistance) shock state to multifactorial shock state after massive volume resuscitation that results in abdominal compartment syndrome and/or acute right heart syndrome.\nIX. EVOLUTION AND PROGNOSIS\nEffects of shock are reversible in the early stages and a delay in diagnosis and/or timely initiation of treatment can lead to irreversible changes including multiorgan failure (MOF) and death. Even with treatment, mortality from cardiogenic shock after MI (60 to 65%) and septic shock (30 to 40%) is high. Prognosis depends on the cause, preexisting or complicating illness, time between onset and diagnosis, and promptness and adequacy of therapy.",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s04_shock_0032",
+   "Algorithm 2: Management of anaphylaxis"
+  ],
+  "next_chunk": [
+   "s04_shock_0034",
+   "Prognosis depends on the cause, preexisting or complicating illness, time between onset and diagnosis, and promptness and adequacy of therapy.\nX. COMPLICATIONS\nAs global tissue hypoxia progresses, shock ensues, followed by the multiorgan dysfunction syndrome (MODS), which is manifested by:\n▪ Acute renal failure (ARF)\n▪ Respiratory failure: Acute respiratory distress syndrome (ARDS)\n▪ Myocardial depression\n▪ Liver failure\n▪ Disseminated intravascular coagulation (DIC)\n▪ Anoxic encephalopathy.\nOnce MODS progresses, in some cases, death is inevitable despite proper eradication of the inciting cau"
+  ]
+ },
+ {
+  "chunk_id": "s01_assessment_patients_emergency_0003",
+  "stratum": "image",
+  "type": "table",
+  "section": "1. Assessment the Patients in Emergency Room",
+  "pdf_pages": [
+   17
+  ],
+  "printed_pages": [
+   4
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 17,
+    "bbox_pt_topleft": [
+     84.8,
+     495.1,
+     510.4,
+     682.8
+    ]
+   }
+  ],
+  "text_shown": "Figure 1: Emergency Department Triage and Acuity Scale colour scheme\n\n|  |  |  |\n| --- | --- | --- |\n| Level I | Resuscitation | see patient immediately |\n| Level II | Emergency | within 15 minutes |\n| Level III | Urgency | within 30 minutes |\n| Level IV | Less Urgency | within 60 minutes |\n| Level V | Non Urgency | within 120 minutes |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    4
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s01_assessment_patients_emergency_0002",
+   "▪ Standardized triage categories are usually developed within each ER.\n▪ Most common triage systems consist of five levels of acuity:\n▪ Triage Level I - Resuscitation\n▪ Triage Level II - Emergent.\n▪ Triage Level III - Urgent.\n▪ Triage Level IV - Less Urgent.\n▪ Triage Level V - Non-urgent.\nTriage Level I - Resuscitation:\n▪ Conditions requiring IMMEDIATE nursing and physician assessment.\n▪ Any delay in treatment is potentially life - or limb - threatening.\n▪ Includes conditions such as:\n▪ Airway compromise.\n▪ Cardiac arrest.\n▪ Severe shock.\n▪ Cervical spine injury.\n▪ Multisystem trauma.\n▪ Altere"
+  ],
+  "next_chunk": [
+   "s01_assessment_patients_emergency_0004",
+   "▪ Conditions requiring nursing assessment and physician assessment within 15 MINUTES of arrival.\n▪ Conditions include:\n▪ Head injuries\n▪ Severe trauma\n▪ Severe asthma\n▪ Lethargy or agitation\n▪ Severe allergic reaction\n▪ Chest pain\n▪ Back pain\n▪ GI bleed with unstable vital signs\n▪ Stroke with deficit\n▪ Abdominal pain in patients older than 50\n▪ Severe headache\n▪ Vomiting and diarrhea with dehydration\n▪ Any pain greater than 7 on a scale of 10\nTriage Level III - Urgency:\n▪ Conditions requiring nursing and physician assessment within 30 MINUTES of arrival.\n▪ Conditions include:\n▪ Alert head inju"
+  ]
+ },
+ {
+  "chunk_id": "s49_management_cardiovascular_diseases_0037",
+  "stratum": "table",
+  "type": "table",
+  "section": "49. Management of Cardiovascular Diseases During Pregnancy",
+  "pdf_pages": [
+   456
+  ],
+  "printed_pages": [
+   443
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 456,
+    "bbox_pt_topleft": [
+     114.8,
+     74.0,
+     518.0,
+     166.0
+    ]
+   }
+  ],
+  "text_shown": "Table 4. INR target for mechanical valve prothesis\n\n| Prothesis Thrombogenicity | Risk factors |  |\n| --- | --- | --- |\n| **Prothesis Thrombogenicity** | **None** | **≥ 1** |\n| Low | 2.5 | 3.0 |\n| Medium | 3.0 | 3.5 |\n| High | 3.5 | 4.0 |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    2
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s49_management_cardiovascular_diseases_0036",
+   "Figure 4. Management of anticoagulation in mechanical valve and low dose VKA"
+  ],
+  "next_chunk": [
+   "s49_management_cardiovascular_diseases_0038",
+   "- A planned cesarean section may be considered in patient with high risk of valve thrombosis (aim to keep the time without OACs as short as possible).\n- Caesarean delivery should be performed if labor onset occurs while the patient is still on OACs.\nV. CORONARY ARTERY DISEASE AND ACUTE CORONARY SYNDROME\nECG and measurements of troponin level are recommended when a pregnant woman has a chest pain.\nPrimary coronary angioplasty is recommended as the preferred reperfusion therapy for STEMI during pregnancy. The safety of DES in pregnant woman is still unknow and they should be avoided because it r"
+  ]
+ },
+ {
+  "chunk_id": "s37_aortic_regurgitation_ar_0009",
+  "stratum": "figure",
+  "type": "figure",
+  "section": "37. Aortic regurgitation (AR)",
+  "pdf_pages": [
+   362
+  ],
+  "printed_pages": [
+   349
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 362,
+    "bbox_pt_topleft": [
+     107.0,
+     167.1,
+     595.3,
+     559.7
+    ]
+   }
+  ],
+  "text_shown": "Figure in section 37 (Aortic regurgitation (AR)), page 349",
+  "image_shown": "out/figures_v1/png/7290.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s37_aortic_regurgitation_ar_0008",
+   "Figure in section 37 (Aortic regurgitation (AR)), page 348"
+  ],
+  "next_chunk": [
+   "s37_aortic_regurgitation_ar_0010",
+   ". M-mode to mesure LVED and other mesure\n. Color doppler to mesure Vena Contracta diameter, PISA,\n- Selection patient for surgery indications\n3. Chest X-ray:\n. A chest X-ray is a picture of the heart and lungs. It can show whether the heart is enlarged, which can be a sign of certain types of heart valve disease.\n4. Blood test: CBC, Diabetes screanning (Fasting Glucose, HbA1C), Kidney function (Iono, urea, creat), Uric acide, lipid (TC, HDL, LD, TG), liver functions (Transaminases, GGT, Bilirubines, PAL, Albumine), Thyroid function (TSH, T4), Cortisol, Calcium, Magnesium,\nVI. DIFFERENTIAL DIAG"
+  ]
+ },
+ {
+  "chunk_id": "s07_coma_0006",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "7. Coma",
+  "pdf_pages": [
+   91
+  ],
+  "printed_pages": [
+   78
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 91,
+    "bbox_pt_topleft": [
+     72.0,
+     519.8,
+     538.5,
+     695.8
+    ]
+   }
+  ],
+  "text_shown": "A Pseudo coma or psychogenic coma is occasionally encountered.\nGeneral examination may reveal signs of trauma or suggest other diagnostic possibilities for the unresponsiveness. However, asymmetric findings on examination of cranial nerves through pupillary examination, assessment of corneal reflexes, and testing of oculovestibular reflexes may suggest focal CNS lesions. Asymmetric muscle tone or reflexes raise the suspicion of a focal lesion. The goal of the physician is to rapidly determine if the CNS dysfunction is from diffuse impairment of the brain or if signs point to a focal (and perhaps surgically treatable) region of CNS dysfunction.\nLiberal use of CT scanning is encouraged because exceptions to the tentative clinical diagnosis are frequent.\nThe Glasgow Coma Scale (Table-2) is a widely used clinical scoring system for alterations in consciousness. GCS stratify consciousness altered from 15 (alert) to 3 (deep coma). Typically, a score of 8 or below is indicative of coma.",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s07_coma_0005",
+   "The Cushing reflex (Hypertension and bradycardia in a comatose patient): may be observed with increased ICP.\nV. DIAGNOSIS\na. Signs & symptoms\nThe clinical features of a coma vary with both the depth of coma and the cause. Examination, laboratory procedures, and neuroimaging allow differentiation between structural and metabolic causes of coma in almost all patients in the ED\n- Structural Coma\nPatient may have hemiparesis, the eyes may conjugately deviate toward the side of brain lesion.\n- Toxic-metabolic coma\nThe diffuse CNS dysfunction is reflected by the lack of focal physical examination fi"
+  ],
+  "next_chunk": [
+   "s07_coma_0007",
+   "Table 2_ Glasgow com scale; Glasgow Coma Scale (GCS)\n\n|  |  |\n| --- | --- |\n| Eye Opening Response |  |\n| Spontaneous | 4 |\n| To verbal stimuli | 3 |\n| To pain only | 2 |\n| No response | 1 |\n| Verbal Response |  |\n| Oriented | 5 |\n| Confused, but able to answer questions | 4 |\n| Inappropriate words | 3 |\n| Incomprehensible speech | 2 |\n| No response | 1 |\n| Motor Response |  |\n| Obeys commands | 6 |\n| Purposeful movement to noxious stimuli | 5 |\n| Withdrawal to noxious stimuli | 4 |\n| Flexion to noxious stimuli | 3 |\n| Extension to noxious stimuli | 2 |\n| No response | 1 |\n| Total Score | 3-15"
+  ]
+ },
+ {
+  "chunk_id": "s49_management_cardiovascular_diseases_0045",
+  "stratum": "table",
+  "type": "table",
+  "section": "49. Management of Cardiovascular Diseases During Pregnancy",
+  "pdf_pages": [
+   458
+  ],
+  "printed_pages": [
+   445
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 458,
+    "bbox_pt_topleft": [
+     65.5,
+     409.4,
+     535.3,
+     684.0
+    ]
+   }
+  ],
+  "text_shown": "Table 6. Surveillance levels at time of delivery in women with arrythmia\n\n| Descriptions of action to be planned | Surveillance level |  |  |\n| --- | --- | --- | --- |\n| **Descriptions of action to be planned** | **Low** | **Medium** | **High** |\n| Consult cardiologist | ☑ |  |  |\n| Consultation with multidisciplinary team including arrythmologists at specialized center |  | ☑ | ☑ |\n| Mode and location of delivery as advised by obstetricians. | ☑ | ☑ |  |\n| Cesarean delivery recommended |  |  | ☑ |\n| Monitor cardiac rhythm (telemetry, external rhythm monitor) |  | ☑ | ☑ |\n| Intravenous line |  | ☑ | ☑ |\n| Arterial line |  |  | ☑ |\n| Prepare for intravenous administration of adenosine |  | ☑ |  |\n| Prepare for intravenous administration of betablocker |  | ☑ | ☑ |\n| Prepare for intravenous administration of selected antiarrhythmic drugs |  |  | ☑ |\n| External cardioverter defibrillator at site |  | ☑ | ☑ |\n| Delivery at thoracic operating theatre |  |  | ☑ |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 2,
+   "rows": [
+    0,
+    11
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s49_management_cardiovascular_diseases_0044",
+   "Table 5. Risk of arrythmia with hemodynamic compromise at delivery\n\n|  |  |\n| --- | --- |\n| Low risk | PSVT, AF, idiopathic VT, low-risk LQTS, WPW syndrome |\n| Medium risk | Unstable SVT, VT, ICD carriers, VT and structural heart disease, Brugada syndrome; moderate risk: LQTS, catecholaminergic polymorphic VT |\n| High risk for life threatening arrythmia | Unstable VT in structural heart disease/ congenital heart disease, unstable VT/TdP in high risk LQTS patients, short QT syndrome, high risk catecholaminergic polymorphic VT |"
+  ],
+  "next_chunk": [
+   "s49_management_cardiovascular_diseases_0046",
+   "Table 6. Surveillance levels at time of delivery in women with arrythmia\n\n| Descriptions of action to be planned | Surveillance level |  |  |\n| --- | --- | --- | --- |\n| **Descriptions of action to be planned** | **Low** | **Medium** | **High** |\n| Prepare for transfer to cardiac intensive care unit post-partum if needed |  |  | ☑ |"
+  ]
+ },
+ {
+  "chunk_id": "s42_management_surveillance_prosthetic_0002",
+  "stratum": "table",
+  "type": "table",
+  "section": "42. Management And Surveillance of Prosthetic Valves",
+  "pdf_pages": [
+   392
+  ],
+  "printed_pages": [
+   379
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 392,
+    "bbox_pt_topleft": [
+     94.6,
+     431.1,
+     500.6,
+     607.7
+    ]
+   }
+  ],
+  "text_shown": "Table 1. Factors to be considered for the choice of prosthetic heart valve\n\n| In favor of a bioprosthesis | In favor of a mechanical valve |\n| --- | --- |\n| For AVR: age >65 years | For AVR: age <60/50 years |\n| For MVR: age >70/65 years | For MVR: age <65 years |\n| Anticoagulation contraindicated, not desired, or cannot be monitored | Other indication for anticoagulation (e.g., atrial fibrillation) |\n| Desired pregnancy Limited life expectancy | Small aortic root size (preclusion of future transcatheter valve-in-valve [VIV] implantation for failed aortic bioprosthesis) |\n| Patient preference (avoidance of risk or inconvenience of anticoagulation) | Patient preference (avoidance of risk of reintervention) |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    4
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s42_management_surveillance_prosthetic_0001",
+   "Prosthetic heart valves are designed to replicate the function of native valves by maintaining unidirectional blood flow and can be separated into two broad categories, mechanical and bioprosthetic (also called tissue) valves, each with different advantages and disadvantages.\nMechanical heart valves (MHV) are made entirely from non-biological (artificial) materials including metals (titanium, cobalt), pyrolytic carbon, and polymers in order to provide mechanical stability and durability.\nBioprosthetic valves (BPV) are, at least in part, made from animal (e.g., porcine, bovine or equine) (heter"
+  ],
+  "next_chunk": [
+   "s42_management_surveillance_prosthetic_0003",
+   "The choice between a mechanical and a bioprosthetic valve is a complex decision based on prosthetic valve characteristics, patient-related factors (e.g., comorbidities) and patient preferences such as wishes and expectations.\nIII. BASELINE ASSESSMENT AND FOLLOW-UP\nAll patients with prosthetic valves require lifelong follow-up to detect early deterioration in prosthetic function or ventricular function, or progressive disease of another heart valve. Clinical assessment should be performed yearly or as soon as possible if new cardiac symptoms occur. TTE should be performed if any new symptoms oc"
+  ]
+ }
+]

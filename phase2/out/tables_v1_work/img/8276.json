@@ -1,0 +1,254 @@
+{
+ "rid": 8276,
+ "is_table": true,
+ "header_rows": 0,
+ "continuation": true,
+ "cells": [
+  {
+   "r": 0,
+   "c": 0,
+   "rs": 1,
+   "cs": 4,
+   "text": "IE caused by methicillin-resistant staphylococci"
+  },
+  {
+   "r": 1,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "In patients with NVE due to methicillin-resistant staphylococci, vancomycin is recommended for 4–6 weeks using the following doses:^345"
+  },
+  {
+   "r": 2,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "Adult antibiotic dosage and route"
+  },
+  {
+   "r": 3,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Vancomycin^h"
+  },
+  {
+   "r": 3,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "30–60 mg/kg/day i.v. in 2–3 doses"
+  },
+  {
+   "r": 4,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "Paediatric antibiotic dosage and route"
+  },
+  {
+   "r": 5,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Vancomycin^h"
+  },
+  {
+   "r": 5,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "30 mg/kg/day i.v. in 2–3 equally divided doses"
+  },
+  {
+   "r": 1,
+   "c": 2,
+   "rs": 5,
+   "cs": 1,
+   "text": "I"
+  },
+  {
+   "r": 1,
+   "c": 3,
+   "rs": 5,
+   "cs": 1,
+   "text": "B"
+  },
+  {
+   "r": 6,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "In patients with PVE due to methicillin-resistant staphylococci, vancomycin with rifampin for at least 6 weeks and gentamicin for 2 weeks is recommended using the following doses:"
+  },
+  {
+   "r": 7,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "Adult antibiotic dosage and route"
+  },
+  {
+   "r": 8,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Vancomycin^h"
+  },
+  {
+   "r": 8,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "30–60 mg/kg/day i.v. in 2–3 doses"
+  },
+  {
+   "r": 9,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Rifampin"
+  },
+  {
+   "r": 9,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "900–1200 mg/day i.v. or orally in 2 or 3 divided doses"
+  },
+  {
+   "r": 10,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Gentamicin^d"
+  },
+  {
+   "r": 10,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "3 mg/kg/day i.v. or i.m. in 1 (preferred) or 2 doses"
+  },
+  {
+   "r": 11,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "Paediatric antibiotic dosage and route"
+  },
+  {
+   "r": 12,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Vancomycin^h"
+  },
+  {
+   "r": 12,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "30 mg/kg/day i.v. in 2–3 equally divided doses"
+  },
+  {
+   "r": 13,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Rifampin"
+  },
+  {
+   "r": 13,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "20 mg/kg/day i.v. or orally in 2 or 3 divided doses"
+  },
+  {
+   "r": 14,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Gentamicin^d"
+  },
+  {
+   "r": 14,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "3 mg/kg/day i.v. or i.m. in 1 (preferred) or 2 doses"
+  },
+  {
+   "r": 6,
+   "c": 2,
+   "rs": 9,
+   "cs": 1,
+   "text": "I"
+  },
+  {
+   "r": 6,
+   "c": 3,
+   "rs": 9,
+   "cs": 1,
+   "text": "B"
+  },
+  {
+   "r": 15,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "In patients with NVE due to methicillin-resistant staphylococci, daptomycin combined with cloxacillin, ceftaroline or fosfomycin may be considered using the following doses:^335,345–349"
+  },
+  {
+   "r": 16,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "Adult antibiotic dosage and route"
+  },
+  {
+   "r": 17,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Daptomycin"
+  },
+  {
+   "r": 17,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "10 mg/kg/day i.v. in 1 dose"
+  },
+  {
+   "r": 18,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Cloxacillin^c OR Ceftaroline^f OR Fosfomycin^g"
+  },
+  {
+   "r": 18,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "12 g/day i.v. in 6 doses OR 1800 mg/day i.v. in 3 doses OR 8–12 g/day i.v. in 4 doses"
+  },
+  {
+   "r": 15,
+   "c": 2,
+   "rs": 4,
+   "cs": 1,
+   "text": "IIb"
+  },
+  {
+   "r": 15,
+   "c": 3,
+   "rs": 4,
+   "cs": 1,
+   "text": "C"
+  }
+ ],
+ "notes": "No column header row (columns: recommendation/drug, dose, class, level). Cloxacillin/OR/Ceftaroline/OR/Fosfomycin have no rules between them: one cell per column. Italic footnote text cut off below the crop is not part of the table."
+}

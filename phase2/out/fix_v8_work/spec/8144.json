@@ -1,0 +1,1 @@
+{"region_id": 8144, "verdict": "fixed", "notes": "Clinical situation cell 'Orthopedics / Hip/Knee replacement / Hip Fracture' is one cell spanning both prophylaxis rows; header row 0 -> 1.", "tables": [{"cols": [120.6, 241.9, 408.4, 517.4], "rows": [237.2, 251.5, 265.8, 285.8, 308.4], "header_rows": 1, "merges": [[2, 0, 2, 1]]}]}

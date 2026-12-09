@@ -1,0 +1,397 @@
+[
+ {
+  "chunk_id": "s06_stroke_syndrome_emergency_0028",
+  "stratum": "flowchart",
+  "type": "figure",
+  "section": "6. Stroke Syndrome in Emergency",
+  "pdf_pages": [
+   85
+  ],
+  "printed_pages": [
+   72
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 85,
+    "bbox_pt_topleft": [
+     71.6,
+     220.9,
+     542.4,
+     655.7
+    ]
+   }
+  ],
+  "text_shown": "MANAGEMENT OF PATIENT WITH STROKE SYNDROME",
+  "image_shown": "out/figures_v1/png/1821.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s06_stroke_syndrome_emergency_0027",
+   "• Raise Head of Bed (reduce veinous volume)\n• Hyperosmolar (NS 3%, mannitol) [Reduce (remove) some water from brain tissue]\n• Hyperventilate (Vasoconstriction, reduce cerebral blood flow)\n• Sedation (reduce sympathetic nervous system tone)\n• Control fever / seizure (Reduce cerebral oxygen demand, reduce the cerebral blood flow)\n• Ventriculostomy [Remove (reduce) volume of CSF]\n6. Treatment adjustment\nIn case of patient arrived hospital late, or the criteria for re-perfusion therapy was not fulfilled, the treatment is directed to active-supportive treatment and prevent the factors of secondary "
+  ],
+  "next_chunk": [
+   "s06_stroke_syndrome_emergency_0029",
+   "CTA: CT angiography, CTP: CT perfusion\nPriority on arrival is making sure that airway (A), breathing (B), and circulation (C) are OK. Maintain SpO2>94%, if need, administer oxygen by mask. Make sure that patient was not hypovolemic, put a good IV line and RL to keep line open. Patient with GCS≤ 8 need intubation and supported ventilation. Hypotension is the worst factors of exacerbation; moderate hypertension is desirable. Inform-consent form should be completed as soon as stroke is clinically diagnosed to catch the time when patient is eligible for the procedures, and if they refuse the inter"
+  ]
+ },
+ {
+  "chunk_id": "s17_initial_management_head_0009",
+  "stratum": "image",
+  "type": "table",
+  "section": "17. Initial Management of Head Trauma",
+  "pdf_pages": [
+   192
+  ],
+  "printed_pages": [
+   179
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 192,
+    "bbox_pt_topleft": [
+     107.4,
+     71.3,
+     540.6,
+     246.1
+    ]
+   }
+  ],
+  "text_shown": "Mild TBI: GCS of 13-15, Moderate TBI: GCS of 9-12 and Severe TBI: GCS of 3-8\nSee the table image.",
+  "image_shown": "out/tables_v5_images/3799.png",
+  "show_image_only": true,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": null,
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s17_initial_management_head_0008",
+   "Table 1: Glasgow Coma Scale\nSee the table image."
+  ],
+  "next_chunk": [
+   "s17_initial_management_head_0010",
+   "Coagulation studies are indicated in patients with coagulopathies (e.g., hemophilia, Von Willebrand disease), suspected liver disease, and those on anticoagulants.\nNeuroimaging\nSkull radiography: skull radiography after head trauma has long been replaced by cranial CT, which is the cornerstone of imaging for acute head trauma. Skull radiographs for adults with either mild or severe TBI are not recommended.\nComputed tomography: Noncontrast CT of the head is the diagnostic standard for identifying intracranial injury in the ED. This scan delineates acute intra- axial and extra- axial bleeding, c"
+  ]
+ },
+ {
+  "chunk_id": "s45_infectious_endocarditis_0035",
+  "stratum": "image",
+  "type": "table",
+  "section": "45. Infectious Endocarditis",
+  "pdf_pages": [
+   414
+  ],
+  "printed_pages": [
+   401
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 414,
+    "bbox_pt_topleft": [
+     68.0,
+     69.0,
+     552.1,
+     606.6
+    ]
+   }
+  ],
+  "text_shown": "HLAR, high-level aminoglycoside resistance; IE, Infective endocarditis; i.m., intramuscular; i.v., intravenous; NVE, native valve endocarditis; PBP, Penicillin-binding protein; PVE, prosthetic valve endocarditis. a Class of recommendation. b Level of evidence. c Maximum doses 240 mg/day. High doses are associated with increased risk of nephrotoxicity. Renal function and serum gentamicin concentrations should be monitored once a week. When given in a single daily dose, pre-dose (trough) concentrations should be\n\n| Recommendations |  | Class^a | Level^b |\n| --- | --- | --- | --- |\n| Vancomycin | 30 mg/kg/day i.v. in 2–3 equally divided doses | I | C |\n| Gentamicin | 3 mg/kg/day i.v. or i.m. in 1 dose | I | C |\n| Vancomycin-resistant Enterococcus spp.^f |  |  |  |\n| In patients with IE due to vancomycin-resistant Enterococcus spp., daptomycin combined with beta-lactams (ampicillin, ertapenem, or ceftaroline) or fosfomycin is recommended using the following doses:^369 |  | I | C |\n| Adult antibiotic dosage and route |  | I | C |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 4,
+   "of": 6,
+   "rows": [
+    16,
+    20
+   ],
+   "header_from": 8280
+  },
+  "previous_chunk": [
+   "s45_infectious_endocarditis_0034",
+   "HLAR, high-level aminoglycoside resistance; IE, Infective endocarditis; i.m., intramuscular; i.v., intravenous; NVE, native valve endocarditis; PBP, Penicillin-binding protein; PVE, prosthetic valve endocarditis. a Class of recommendation. b Level of evidence. c Maximum doses 240 mg/day. High doses are associated with increased risk of nephrotoxicity. Renal function and serum gentamicin concentrations should be monitored once a week. When given in a single daily dose, pre-dose (trough) concentrations should be\n\n| Recommendations |  | Class^a | Level^b |\n| --- | --- | --- | --- |\n| In patients "
+  ],
+  "next_chunk": [
+   "s45_infectious_endocarditis_0036",
+   "HLAR, high-level aminoglycoside resistance; IE, Infective endocarditis; i.m., intramuscular; i.v., intravenous; NVE, native valve endocarditis; PBP, Penicillin-binding protein; PVE, prosthetic valve endocarditis. a Class of recommendation. b Level of evidence. c Maximum doses 240 mg/day. High doses are associated with increased risk of nephrotoxicity. Renal function and serum gentamicin concentrations should be monitored once a week. When given in a single daily dose, pre-dose (trough) concentrations should be\n\n| Recommendations |  | Class^a | Level^b |\n| --- | --- | --- | --- |\n| Daptomycin |"
+  ]
+ },
+ {
+  "chunk_id": "s40_mitral_regurgitation_mr_0005",
+  "stratum": "figure",
+  "type": "figure",
+  "section": "40. Mitral Regurgitation (MR)",
+  "pdf_pages": [
+   378
+  ],
+  "printed_pages": [
+   365
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 378,
+    "bbox_pt_topleft": [
+     116.8,
+     388.1,
+     297.9,
+     566.0
+    ]
+   }
+  ],
+  "text_shown": "Figure in section 40 (Mitral Regurgitation (MR)), page 365",
+  "image_shown": "out/figures_v1/png/7650.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s40_mitral_regurgitation_mr_0004",
+   "Over time, there is a positive feedback loop by which volume overload from MR causes ventricular dilatation, widening of the mitral annulus, and diminished coaptation of leaflets, leading to further worsening of MR.\n- Eventually, volume overload becomes so severe that excitation-contraction coupling becomes impaired and wall stress-related afterload on the left ventricle leading to dilatation and decreased contractility, resulting in a reduction of EF.\nB. Anatomy pathology: Any disease affection these anatomies can cause MR, - Mitral leaflets (anterior and posterior)\n- Mitral valve annulus,\n- "
+  ],
+  "next_chunk": [
+   "s40_mitral_regurgitation_mr_0006",
+   "Figure in section 40 (Mitral Regurgitation (MR)), page 365"
+  ]
+ },
+ {
+  "chunk_id": "s25_severe_acute_respiratory_0001",
+  "stratum": "table",
+  "type": "table",
+  "section": "25. Severe Acute Respiratory infection (SARI) And Influenza",
+  "pdf_pages": [
+   257
+  ],
+  "printed_pages": [
+   244
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 257,
+    "bbox_pt_topleft": [
+     71.5,
+     248.2,
+     540.3,
+     358.8
+    ]
+   }
+  ],
+  "text_shown": "| Clinical syndrome | Definition |\n| --- | --- |\n| Influenza-like infection (ILI) | Acute onset within the last 10 days following respiratory symptoms, measured fever of ≥ 38 °C and cough. |\n| Acute respiratory infection (ARI) | Sudden onset of respiratory infection symptoms (cough, sore throat, shortness of breath, or coryza). |\n| Severe acute respiratory infection (SARI) | Acute respiratory infection with a history of fever or measured fever of ≥ 38 °C and cough with onset within the last 10 days and requires overnight hospitalization. |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    2
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s25_severe_acute_respiratory_0000",
+   "SEVERE ACUTE RESPIRATORY INFECTION (SARI) AND INFLUENZA\nProf. CHHUOY Meng, Prof. CHHOR Nareth, Dr. SOEU Khemry, Dr. KROUCH Sophallyda,\nProf. Ass TAING Sovanna, Dr. PEN Phallkun, Dr. HUN Vanasola, Dr. PHY Sopheak, Dr. NGETH Sopanha, Dr. LY Chhuong, Dr. RA Vannak, Dr. OEUR Sovanratha, Dr. TES Sovannara, Dr. IM Sothy, Dr. THEANG Pheakdey, Dr. IM Virya\nI. CASE DEFINITION\nPatients with acute respiratory infection who have history of fever (or measured fever of = 38 °C), cough and onset within the last 10 days (symptoms within 10 days) and require hospitalization."
+  ],
+  "next_chunk": [
+   "s25_severe_acute_respiratory_0002",
+   "Patients with acute respiratory infection who have history of fever (or measured fever of = 38 °C), cough and onset within the last 10 days (symptoms within 10 days) and require hospitalization.\nII. EPIDEMIOLOGY\nThe pathogens that may cause SARI include a wide spectrum of community-acquired pathogens, including respiratory viruses, bacteria and other less common micro-organisms. In addition to the common viral and bacterial pathogens, an emerging respiratory virus may result in SARI and lead to a public health emergency of international concern.\nWorldwide, the annual epidemics of SARI are esti"
+  ]
+ },
+ {
+  "chunk_id": "s46_infectious_endocarditis_0036",
+  "stratum": "image",
+  "type": "table",
+  "section": "46. Infectious Endocarditis",
+  "pdf_pages": [
+   424
+  ],
+  "printed_pages": [
+   411
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 424,
+    "bbox_pt_topleft": [
+     72.0,
+     72.0,
+     543.2,
+     551.1
+    ]
+   }
+  ],
+  "text_shown": "HLAR, high-level aminoglycoside resistance; IE, Infective endocarditis; i.m., intramuscular; i.v., intravenous; NVE, native valve endocarditis; PBP, Penicillin-binding protein; PVE, prosthetic valve endocarditis. a Class of recommendation. b Level of evidence. c Maximum doses 240 mg/day. High doses are associated with increased risk of nephrotoxicity. Renal function and serum gentamicin concentrations should be monitored once a week. When given in a single daily dose, pre-dose (trough) concentrations should be\n\n| Recommendations |  | Class^a | Level^b |\n| --- | --- | --- | --- |\n| Daptomycin | 10–12 mg/kg/day i.v. in 1 dose (age-adjusted) | I | C |\n| Ampicillin | 300 mg/kg/day i.v. in 4–6 equally divided doses | I | C |\n| Fosfomycin | 2–3 g/day i.v. in 1 dose | I | C |\n| Ceftaroline | 24–36 mg/kg/day in 3 doses | I | C |\n| Ertapenem^g | 1 g/day i.v. or i.m. in 1 dose [if younger than 12 years, 15 mg/kg/dose (to a maximum of 500 mg) twice daily] | I | C |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 6,
+   "of": 6,
+   "rows": [
+    27,
+    31
+   ],
+   "header_from": 8432
+  },
+  "previous_chunk": [
+   "s46_infectious_endocarditis_0035",
+   "HLAR, high-level aminoglycoside resistance; IE, Infective endocarditis; i.m., intramuscular; i.v., intravenous; NVE, native valve endocarditis; PBP, Penicillin-binding protein; PVE, prosthetic valve endocarditis. a Class of recommendation. b Level of evidence. c Maximum doses 240 mg/day. High doses are associated with increased risk of nephrotoxicity. Renal function and serum gentamicin concentrations should be monitored once a week. When given in a single daily dose, pre-dose (trough) concentrations should be\n\n| Recommendations |  | Class^a | Level^b |\n| --- | --- | --- | --- |\n| Daptomycin |"
+  ],
+  "next_chunk": [
+   "s46_infectious_endocarditis_0037",
+   "Proposed surgical timing for infective endocarditis. HACEK, Haemophilus, Aggregatibacter, Cardiobacterium, Eikenella, and Kingella; PVE, prosthet ic valve endocarditis. Surgery timing: emergency, within 24 h. Urgent, within 3–5 days. Non-urgent, within same hospital admission. a Despite appropriate antibiotic therapy for >1 week and control of septic embolic foci. b E.g. patients with significant valvular dysfunction that is, or is not, a direct result of endo carditis process. c S. aureus (methicillin resistant and non-methicillin resistant), vancomycin-resistant enterococci, non-HACEK Gram-n"
+  ]
+ },
+ {
+  "chunk_id": "s33_pulmonary_embolism_0017",
+  "stratum": "table",
+  "type": "table",
+  "section": "33. Pulmonary Embolism",
+  "pdf_pages": [
+   325
+  ],
+  "printed_pages": [
+   312
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 325,
+    "bbox_pt_topleft": [
+     71.4,
+     74.0,
+     523.6,
+     369.7
+    ]
+   }
+  ],
+  "text_shown": "Annex 2: Revised Geneva Score\n\n| Risk Factors | Points |\n| --- | --- |\n| Age older than 65 y | 1 |\n| Previous DVT or pulmonary embolism | 3 |\n| Surgery (under general anesthesia) or fracture (of the lower limbs) within 1 month | 2 |\n| Active malignant condition (solid or hematologic, currently active or considered cured < 1 y) | 2 |\n| Symptoms |  |\n| Unilateral lower limb pain | 3 |\n| Hemoptysis | 2 |\n| Clinical Signs |  |\n| Heart rate 75-94 beats/min | 3 |\n| Heart rate ≥95 beats/min | 5 |\n| Pain on lower limb deep venous palpation and unilateral edema | 4 |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    10
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s33_pulmonary_embolism_0016",
+   "| Clinical Probability of Pulmonary Embolism | Score |\n| --- | --- |\n| Low | 0 - 1 |\n| Intermediate | 2 - 6 |\n| High | ≥ 6 |"
+  ],
+  "next_chunk": [
+   "s33_pulmonary_embolism_0018",
+   "| Clinical Probability | Score |\n| --- | --- |\n| Low | 0 - 3 |\n| Intermediate | 4 - 10 |\n| High | ≥ 11 |"
+  ]
+ },
+ {
+  "chunk_id": "s01_assessment_patients_emergency_0025",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "1. Assessment the Patients in Emergency Room",
+  "pdf_pages": [
+   26
+  ],
+  "printed_pages": [
+   13
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 26,
+    "bbox_pt_topleft": [
+     71.9,
+     256.1,
+     514.9,
+     487.0
+    ]
+   }
+  ],
+  "text_shown": "▪ Coordination (finger to nose, heel to shin, rapid alternating finger movements, hand supination →pronation)\n▪ Gait, Romberg\nIV. ANAGEMENT\n1. A = Airway management\nIf the patient is unconscious and not breathing normally and:\n▪ NO TRAUMA: open the airway using the head-tilt and chin-lift maneuver.\n▪ Place one hand on the patient’s forehead and the other under the chin.\n▪ Tilt the forehead back whilst lifting the chin forward to extend the neck.\n▪ CONCERN FOR TRAUMA: maintain cervical spine immobilization and open the airway using the jaw thrust maneuver.\n▪ Identify the angle of the mandible\n▪ Place two fingers under the angle of the mandible (on both sides) and anchor your thumbs on the patient’s cheeks\n▪ Lift the mandible forwards\n▪ Place an oropharyngeal or nasopharyngeal airway to maintain the airway.\n▪ If a foreign body is suspected: – If the object is visible, remove it– be careful not to push the object any deeper.\n▪ If the patient is able to cough or make noises, keep the patient calm and encourage coughing.",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s01_assessment_patients_emergency_0024",
+   "▪ CN 3, 4, & 6 – extra-ocular movements\n▪ CN 5 sensory & motor face; corneal reflex\n▪ (sensory 5, motor 7) – (Describe only)\n▪ CN7 – facial expression; smile, puff cheeks, close eyes against resistance\n▪ CN8 – hearing assessment\n▪ CN 9 & 10 – gag, palate rise\n▪ CN 11 – neck turn/shoulder shrug\n▪ CN12 – tongue movement\n▪ Motor testing (patient seated):\n▪ Muscle bulk of major groups (see below)\n▪ Tone of major groups (see below)\n▪ Strength of major groups – shoulders, elbows, wrists, hand, hips, knees, ankle\n▪ Sensory testing - in distal lower extremities:\n▪ Pain\n▪ Light touch\n▪ Proprioception\n▪"
+  ],
+  "next_chunk": [
+   "s01_assessment_patients_emergency_0026",
+   "▪ If the patient is able to cough or make noises, keep the patient calm and encourage coughing.\n▪ If the patient is choking (unable to cough, not making sounds) use age-appropriate chest thrusts/ abdominal thrusts/back blows.\n▪ If the patient becomes unconscious while choking, follow relevant CPR protocols.\n▪ If secretions or vomit are present, suction when available, or wipe clean. Consider placing patient in the recovery position if the rest of the ABCDE is normal and no trauma is suspected.\n▪ If the patient has swelling, hives or stridor, consider severe allergic reaction (anaphylaxis), and"
+  ]
+ },
+ {
+  "chunk_id": "s28_acute_coronary_syndrome_0003",
+  "stratum": "flowchart",
+  "type": "figure",
+  "section": "28. Acute Coronary Syndrome St-elevation Myocardial Infarction (STEMI)",
+  "pdf_pages": [
+   286
+  ],
+  "printed_pages": [
+   273
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 286,
+    "bbox_pt_topleft": [
+     79.7,
+     41.2,
+     422.4,
+     199.8
+    ]
+   }
+  ],
+  "text_shown": "Fig. 2 Mechanism physiopathology of acute coronary syndrome",
+  "image_shown": "out/figures_v1/png/5806.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s28_acute_coronary_syndrome_0002",
+   "STEMI is ACS with persistent ST-segment elevation or new left bundle-branch block.\nII. EPIDEMIOLOGY\n- Most recent data from WHO in 2019, ischemic heart disease (IHD) was the principal cause of death (62,22 per 100 000 population) in Cambodia.\n- In Cambodia:\no Mean age: 59,71 years\no Female: 26,3%\no In-hospital mortality: 11,14% (PCI: 4,7% vs non-PCI: 15,73%)\no Primary PCI rate: 78%\nIII. ETIOLOGY\nAcute coronary syndrome (ACS) cause by the rupture or erosion of atherosclerotic plaques in the coronary arteries, leading to the formation of blood clots that block blood flow partially or completely."
+  ],
+  "next_chunk": [
+   "s28_acute_coronary_syndrome_0004",
+   "STEMI reflects transmural necrosis caused by acute thrombotic occlusion and longer duration of a coronary artery.\nV. DIAGNOSIS\n1. Clinical\n- Symptom:\no Chest pain Ischemic-type (Angina): retro-sternal, intense, at rest, longer (>30min), irradiate to jaw and neck, trinitro-resistant.\n- Physical finding:\no Vital sings: BP, HR, SpO2\no Heart sounds: Third heart sound (LV dysfunction), Systolic murmur (mechanical complication)\no Lung: rales (heart failure)\n2. Investigation\n- ECG: ST segment elevation > 2mm in 2 contiguous leads or a new onset LBBB in the resting ECG\n- Cardiac Biomarkers- should not"
+  ]
+ },
+ {
+  "chunk_id": "s46_infectious_endocarditis_0031",
+  "stratum": "image",
+  "type": "table",
+  "section": "46. Infectious Endocarditis",
+  "pdf_pages": [
+   424
+  ],
+  "printed_pages": [
+   411
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 424,
+    "bbox_pt_topleft": [
+     72.0,
+     72.0,
+     543.2,
+     551.1
+    ]
+   }
+  ],
+  "text_shown": "HLAR, high-level aminoglycoside resistance; IE, Infective endocarditis; i.m., intramuscular; i.v., intravenous; NVE, native valve endocarditis; PBP, Penicillin-binding protein; PVE, prosthetic valve endocarditis. a Class of recommendation. b Level of evidence. c Maximum doses 240 mg/day. High doses are associated with increased risk of nephrotoxicity. Renal function and serum gentamicin concentrations should be monitored once a week. When given in a single daily dose, pre-dose (trough) concentrations should be\n\n| Recommendations |  | Class^a | Level^b |\n| --- | --- | --- | --- |\n| High-level aminoglycoside resistance^d |  |  |  |\n| In patients with NVE or PVE due to HLAR Enterococcus spp., the combination of ampicillin or amoxicillin and ceftriaxone for 6 weeks is recommended using the following doses:^355,360,361 |  | I | B |\n| Adult antibiotic dosage and route |  | I | B |\n| Ampicillin | 12 g/day i.v. in 4–6 doses | I | B |\n| Amoxicillin | 200 mg/kg/day i.v. in 4–6 doses | I | B |\n| Ceftriaxone | 4 g/day i.v. or i.m. in 2 doses | I | B |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 6,
+   "rows": [
+    0,
+    5
+   ],
+   "header_from": 8432
+  },
+  "previous_chunk": [
+   "s46_infectious_endocarditis_0030",
+   "- Recommendations for antibiotic treatment of infective endocarditis due to Enterococcus spp\n\n| Recommendations |  | Class^a | Level^b |\n| --- | --- | --- | --- |\n| Amoxicillin | 100–200 mg/kg/day i.v. in 4–6 doses | I | B |\n| Ceftriaxone | 100 mg/kg/day i.v. in 2 doses | I | B |\n| Gentamicin^c | 3 mg/kg/day i.v. or i.m. in 3 equally divided doses | I | B |"
+  ],
+  "next_chunk": [
+   "s46_infectious_endocarditis_0032",
+   "HLAR, high-level aminoglycoside resistance; IE, Infective endocarditis; i.m., intramuscular; i.v., intravenous; NVE, native valve endocarditis; PBP, Penicillin-binding protein; PVE, prosthetic valve endocarditis. a Class of recommendation. b Level of evidence. c Maximum doses 240 mg/day. High doses are associated with increased risk of nephrotoxicity. Renal function and serum gentamicin concentrations should be monitored once a week. When given in a single daily dose, pre-dose (trough) concentrations should be\n\n| Recommendations |  | Class^a | Level^b |\n| --- | --- | --- | --- |\n| Paediatric a"
+  ]
+ }
+]

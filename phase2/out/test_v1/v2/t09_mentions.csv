@@ -1,0 +1,30 @@
+page,region_id,mention,label,number,tester_status,tester_targets,section,map_refs_status,map_refs_targets,text
+57,1229,Algorithm 2,algorithm,2,resolved (same label),[1243],4,resolved,[1243],iii. aphylactic shock (See Algorithm 2)
+90,1890,Table 1,table,1,unresolved,[],7,no refs entry,,Table 1_ Etiology of consciousness altered / coma
+91,1945,Table-2,table,2,resolved (same label),[1949],7,no refs entry,,The Glasgow Coma Scale (Table-2) is a widely used clinical scoring system for alterations in consciousness. GCS stratify consciousness altered from 15
+96,1992,Fig_3,figure,3,resolved (same label),[2002],7,resolved,[2002],7. Algorithm Initial management of patient with Coma (See Fig_3)
+109,2230,table_ 1,table,1,resolved (same label),[2244],9,no refs entry,,The common toxidrome with signs and symptoms are shown in table_ 1
+113,2294,Table 2,table,2,resolved (same label),[2258],9,no refs entry,,"Not all substances have their antidote. Table 2 shows Common antidotes used in Clinical practice. Outside the poison center, only a few are available."
+116,2307,Table 6,table,6,unresolved,[],9,no refs entry,,"According to its molecular properties, some substances can be removed from the body by different modalities of extra corporeal epuration. (Table 6)"
+117,2316,graphic-1,graphic,1,resolved (same label),[2319],9,resolved,[2319],7. Decisional tree (graphic-1)
+122,2403,Graphic-2,graphic,2,resolved (same label),[2427],10,resolved,[2427],"Plasma acetaminophen level is an essential laboratory test that help decide to use antidote early, before the liver injury occurred. Draw plasma aceta"
+126,2458,Graphic 3,graphic,3,resolved (same label),[2467],10,resolved,[2467],6. Algorithm (see Graphic 3)
+296,6041,Table 3,table,3,unresolved,[],29,no refs entry,,Table 3 antiplatelet in NSTEM-ACS
+296,6041,Table 4,table,4,unresolved,[],29,no refs entry,,Table 4 anticoagulant in NSTEM-ACS
+298,6051,Table 3,table,3,unresolved,[],29,no refs entry,,Table 3 Antiplatelet agents in non–ST-elevation myocardial infarction
+298,6052,Table 4,table,4,unresolved,[],29,no refs entry,,Table 4 Anticoagulants for non–ST-elevation myocardial infarction
+309,6303,Algorithm 3,algorithm,3,resolved only under another label,[6307],31,no refs entry,,Algorithm 3-
+315,6343,Table 1,table,1,caption text printed in section but not linked to a float,[6345],32,no refs entry,,The causes of bradycardia can be separated into primary or secondary (Table 1). The primary or intrinsic etiologies are relatively rare in the acute s
+315,6345,Table 1,table,1,unresolved,[],32,no refs entry,,Table 1: The above causes can involve the sinus node and atrio-ventricular node (AV node) or distal His bundle-Purkinje system results in sick sinus s
+317,6383,Fig. 1,figure,1,resolved (same label),[6384],32,resolved,[6384],Case #1: A 74-year-old female with history of hypertension presented multiple episodes of syncope and was admitted at a referral hospital. Her blood p
+317,6383,Fig. 2,figure,2,resolved (same label),[6386],32,resolved,[6386],Case #1: A 74-year-old female with history of hypertension presented multiple episodes of syncope and was admitted at a referral hospital. Her blood p
+318,6389,Fig. 3,figure,3,resolved (same label),[6390],32,resolved,[6390],"Case #2: A 53-year-old female with history of diabetes, hypertension and chronic kidney disease presented fatigue, dizziness and vomiting. Blood press"
+318,6389,Fig. 4,figure,4,resolved (same label),[6392],32,resolved,[6392],"Case #2: A 53-year-old female with history of diabetes, hypertension and chronic kidney disease presented fatigue, dizziness and vomiting. Blood press"
+395,7958,Table 3,table,3,unresolved,[],42,no refs entry,,- Management of vitamin K antagonist (VKA) overdose and bleeding (Table 3)
+436,8636,table 2,table,2,unresolved,[],48,no refs entry,,- Symptoms are moderate to severe (New York Heart Association [NYHA] functional class III or IV (table 2).
+455,9082,Figure 3,figure,3,resolved (same label),[9083],49,resolved,[9083],"For the management of anticoagulant in mechanical valve during pregnancy, please see following schema (Figure 3, Figure 4 and Table 4)."
+455,9082,Figure 4,figure,4,resolved (same label),[9085],49,resolved,[9085],"For the management of anticoagulant in mechanical valve during pregnancy, please see following schema (Figure 3, Figure 4 and Table 4)."
+455,9082,Table 4,table,4,resolved (same label),[9089],49,no refs entry,,"For the management of anticoagulant in mechanical valve during pregnancy, please see following schema (Figure 3, Figure 4 and Table 4)."
+460,9191,Table 7,table,7,resolved (same label),[9193],49,no refs entry,,Please see Table 7 and Table 8 to stratify venous thrombo-embolism and indication for anticoagulant prophylaxis.
+460,9191,Table 8,table,8,resolved (same label),[9197],49,no refs entry,,Please see Table 7 and Table 8 to stratify venous thrombo-embolism and indication for anticoagulant prophylaxis.
+464,9256,Table 2,table,2,resolved (same label),[9273],50,no refs entry,,"Before pharmacological treatment in pregnancy is started, it is recommended to check table below (Table 2) for clinical safety data."

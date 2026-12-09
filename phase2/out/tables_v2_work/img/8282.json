@@ -1,0 +1,415 @@
+{
+ "rid": 8282,
+ "is_table": true,
+ "header_rows": 0,
+ "continuation": true,
+ "cells": [
+  {
+   "r": 0,
+   "c": 0,
+   "rs": 1,
+   "cs": 4,
+   "text": "High-level aminoglycoside resistance^d"
+  },
+  {
+   "r": 1,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "In patients with NVE or PVE due to HLAR Enterococcus spp., the combination of ampicillin or amoxicillin and ceftriaxone for 6 weeks is recommended using the following doses:^355,360,361"
+  },
+  {
+   "r": 1,
+   "c": 2,
+   "rs": 9,
+   "cs": 1,
+   "text": "I"
+  },
+  {
+   "r": 1,
+   "c": 3,
+   "rs": 9,
+   "cs": 1,
+   "text": "B"
+  },
+  {
+   "r": 2,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "Adult antibiotic dosage and route"
+  },
+  {
+   "r": 3,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Ampicillin"
+  },
+  {
+   "r": 3,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "12 g/day i.v. in 4–6 doses"
+  },
+  {
+   "r": 4,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Amoxicillin"
+  },
+  {
+   "r": 4,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "200 mg/kg/day i.v. in 4–6 doses"
+  },
+  {
+   "r": 5,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Ceftriaxone"
+  },
+  {
+   "r": 5,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "4 g/day i.v. or i.m. in 2 doses"
+  },
+  {
+   "r": 6,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "Paediatric antibiotic dosage and route"
+  },
+  {
+   "r": 7,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Ampicillin"
+  },
+  {
+   "r": 7,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "300 mg/kg/day i.v. in 4–6 equally divided doses"
+  },
+  {
+   "r": 8,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Amoxicillin"
+  },
+  {
+   "r": 8,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "100–200 mg/kg/day i.v. in 4–6 doses"
+  },
+  {
+   "r": 9,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Ceftriaxone"
+  },
+  {
+   "r": 9,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "100 mg/kg i.v. or i.m. in 2 doses"
+  },
+  {
+   "r": 10,
+   "c": 0,
+   "rs": 1,
+   "cs": 4,
+   "text": "Beta-lactam resistant Enterococcus spp. (E. faecium)^e"
+  },
+  {
+   "r": 11,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "In patients with IE due to beta-lactam resistant Enterococcus spp. (E. faecium), vancomycin for 6 weeks combined with gentamicin for 2 weeks is recommended using the following doses:^358,359,369"
+  },
+  {
+   "r": 11,
+   "c": 2,
+   "rs": 7,
+   "cs": 1,
+   "text": "I"
+  },
+  {
+   "r": 11,
+   "c": 3,
+   "rs": 7,
+   "cs": 1,
+   "text": "C"
+  },
+  {
+   "r": 12,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "Adult antibiotic dosage and route"
+  },
+  {
+   "r": 13,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Vancomycin"
+  },
+  {
+   "r": 13,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "30 mg/kg/day i.v. in 2 doses"
+  },
+  {
+   "r": 14,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Gentamicin"
+  },
+  {
+   "r": 14,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "3 mg/kg/day i.v. or i.m. in 1 dose"
+  },
+  {
+   "r": 15,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "Paediatric antibiotic dosage and route"
+  },
+  {
+   "r": 16,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Vancomycin"
+  },
+  {
+   "r": 16,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "30 mg/kg/day i.v. in 2–3 equally divided doses"
+  },
+  {
+   "r": 17,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Gentamicin"
+  },
+  {
+   "r": 17,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "3 mg/kg/day i.v. or i.m. in 1 dose"
+  },
+  {
+   "r": 18,
+   "c": 0,
+   "rs": 1,
+   "cs": 4,
+   "text": "Vancomycin-resistant Enterococcus spp.^f"
+  },
+  {
+   "r": 19,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "In patients with IE due to vancomycin-resistant Enterococcus spp., daptomycin combined with beta-lactams (ampicillin, ertapenem, or ceftaroline) or fosfomycin is recommended using the following doses:^369"
+  },
+  {
+   "r": 19,
+   "c": 2,
+   "rs": 13,
+   "cs": 1,
+   "text": "I"
+  },
+  {
+   "r": 19,
+   "c": 3,
+   "rs": 13,
+   "cs": 1,
+   "text": "C"
+  },
+  {
+   "r": 20,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "Adult antibiotic dosage and route"
+  },
+  {
+   "r": 21,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Daptomycin"
+  },
+  {
+   "r": 21,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "10–12 mg/kg/day i.v. in 1 dose"
+  },
+  {
+   "r": 22,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Ampicillin"
+  },
+  {
+   "r": 22,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "300 mg/kg/day i.v. in 4–6 equally divided doses"
+  },
+  {
+   "r": 23,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Fosfomycin"
+  },
+  {
+   "r": 23,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "12 g/day i.v. in 4 doses"
+  },
+  {
+   "r": 24,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Ceftaroline"
+  },
+  {
+   "r": 24,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "1800 mg/day i.v. in 3 doses"
+  },
+  {
+   "r": 25,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Ertapenem^g"
+  },
+  {
+   "r": 25,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "2 g/day i.v. or i.m. in 1 dose"
+  },
+  {
+   "r": 26,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "Paediatric antibiotic dosage and route"
+  },
+  {
+   "r": 27,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Daptomycin"
+  },
+  {
+   "r": 27,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "10–12 mg/kg/day i.v. in 1 dose (age-adjusted)"
+  },
+  {
+   "r": 28,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Ampicillin"
+  },
+  {
+   "r": 28,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "300 mg/kg/day i.v. in 4–6 equally divided doses"
+  },
+  {
+   "r": 29,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Fosfomycin"
+  },
+  {
+   "r": 29,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "2–3 g/day i.v. in 1 dose"
+  },
+  {
+   "r": 30,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Ceftaroline"
+  },
+  {
+   "r": 30,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "24–36 mg/kg/day in 3 doses"
+  },
+  {
+   "r": 31,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Ertapenem^g"
+  },
+  {
+   "r": 31,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "1 g/day i.v. or i.m. in 1 dose [if younger than 12 years, 15 mg/kg/dose (to a maximum of 500 mg) twice daily]"
+  }
+ ],
+ "notes": "Continuation of the Enterococcus table on the previous page (p413); no header row. Printed as is, not repaired: paediatric Ceftriaxone '100 mg/kg i.v. or i.m. in 2 doses' (no /day); paediatric Fosfomycin '2–3 g/day i.v. in 1 dose'; paediatric Ceftaroline '24–36 mg/kg/day in 3 doses' (no i.v.)."
+}

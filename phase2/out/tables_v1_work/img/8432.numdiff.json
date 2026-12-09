@@ -1,0 +1,244 @@
+{
+ "rid": 8432,
+ "page": 423,
+ "only_claude": {
+  "300": 1
+ },
+ "only_mineru": {
+  "30": 1
+ },
+ "cells": [
+  {
+   "rid": 8432,
+   "page": 423,
+   "cell": [
+    4,
+    0
+   ],
+   "claude": "Amoxicillin",
+   "mineru": "Amoxicillin 200 mg/kg/day i.v. in 4-6 does",
+   "claude_numbers": [],
+   "mineru_numbers": [
+    "200",
+    "4",
+    "6"
+   ]
+  },
+  {
+   "rid": 8432,
+   "page": 423,
+   "cell": [
+    5,
+    0
+   ],
+   "claude": "Ampicillin",
+   "mineru": "Ampicillin 12 g/day i.v. in 4-6 doses",
+   "claude_numbers": [],
+   "mineru_numbers": [
+    "12",
+    "4",
+    "6"
+   ]
+  },
+  {
+   "rid": 8432,
+   "page": 423,
+   "cell": [
+    6,
+    0
+   ],
+   "claude": "Ceftriaxone",
+   "mineru": "Ceftriaxone 4 g/day i.v. in 2 doses",
+   "claude_numbers": [],
+   "mineru_numbers": [
+    "2",
+    "4"
+   ]
+  },
+  {
+   "rid": 8432,
+   "page": 423,
+   "cell": [
+    7,
+    0
+   ],
+   "claude": "Gentamicin^c",
+   "mineru": "Gentamicin ^c 3 mg/kg/day i.v. or i.m. in 1 dose",
+   "claude_numbers": [],
+   "mineru_numbers": [
+    "1",
+    "3"
+   ]
+  },
+  {
+   "rid": 8432,
+   "page": 423,
+   "cell": [
+    9,
+    0
+   ],
+   "claude": "Ampicillin",
+   "mineru": "Ampicillin 12 g/day i.v. in 4-6 doses",
+   "claude_numbers": [],
+   "mineru_numbers": [
+    "12",
+    "4",
+    "6"
+   ]
+  },
+  {
+   "rid": 8432,
+   "page": 423,
+   "cell": [
+    10,
+    0
+   ],
+   "claude": "Ceftriaxone",
+   "mineru": "Ceftriaxone 4 g/day i.v. in 2 doses",
+   "claude_numbers": [],
+   "mineru_numbers": [
+    "2",
+    "4"
+   ]
+  },
+  {
+   "rid": 8432,
+   "page": 423,
+   "cell": [
+    11,
+    0
+   ],
+   "claude": "Gentamicin^c",
+   "mineru": "Gentamicin ^c 3 mg/kg/day i.v. or i.m. in 1 dose",
+   "claude_numbers": [],
+   "mineru_numbers": [
+    "1",
+    "3"
+   ]
+  },
+  {
+   "rid": 8432,
+   "page": 423,
+   "cell": [
+    14,
+    0
+   ],
+   "claude": "Amoxicillin",
+   "mineru": "Amoxicillin 200 mg/kg/day i.v. in 4-6 does",
+   "claude_numbers": [],
+   "mineru_numbers": [
+    "200",
+    "4",
+    "6"
+   ]
+  },
+  {
+   "rid": 8432,
+   "page": 423,
+   "cell": [
+    15,
+    0
+   ],
+   "claude": "Ampicillin",
+   "mineru": "Ampicillin 12 g/day i.v. in 4-6 doses",
+   "claude_numbers": [],
+   "mineru_numbers": [
+    "12",
+    "4",
+    "6"
+   ]
+  },
+  {
+   "rid": 8432,
+   "page": 423,
+   "cell": [
+    16,
+    0
+   ],
+   "claude": "Ceftriaxone",
+   "mineru": "Ceftriaxone 4 g/day i.v. in 2 doses",
+   "claude_numbers": [],
+   "mineru_numbers": [
+    "2",
+    "4"
+   ]
+  },
+  {
+   "rid": 8432,
+   "page": 423,
+   "cell": [
+    17,
+    0
+   ],
+   "claude": "Gentamicin^c",
+   "mineru": "Gentamicin ^c 3 mg/kg/day i.v. or i.m. in 1 dose",
+   "claude_numbers": [],
+   "mineru_numbers": [
+    "1",
+    "3"
+   ]
+  },
+  {
+   "rid": 8432,
+   "page": 423,
+   "cell": [
+    19,
+    0
+   ],
+   "claude": "Ampicillin",
+   "mineru": "Ampicillin 12 g/day i.v. in 4-6 doses",
+   "claude_numbers": [],
+   "mineru_numbers": [
+    "12",
+    "4",
+    "6"
+   ]
+  },
+  {
+   "rid": 8432,
+   "page": 423,
+   "cell": [
+    20,
+    0
+   ],
+   "claude": "Amoxicillin",
+   "mineru": "Amoxicillin 200 mg/kg/day i.v. in 4-6 does",
+   "claude_numbers": [],
+   "mineru_numbers": [
+    "200",
+    "4",
+    "6"
+   ]
+  },
+  {
+   "rid": 8432,
+   "page": 423,
+   "cell": [
+    21,
+    0
+   ],
+   "claude": "Ceftriaxone",
+   "mineru": "Ceftriaxone 4 g/day i.v. in 2 doses",
+   "claude_numbers": [],
+   "mineru_numbers": [
+    "2",
+    "4"
+   ]
+  },
+  {
+   "rid": 8432,
+   "page": 423,
+   "cell": [
+    22,
+    0
+   ],
+   "claude": "Gentamicin^c",
+   "mineru": "Gentamicin ^c 3 mg/kg/day i.v. or i.m. in 1 dose",
+   "claude_numbers": [],
+   "mineru_numbers": [
+    "1",
+    "3"
+   ]
+  }
+ ]
+}

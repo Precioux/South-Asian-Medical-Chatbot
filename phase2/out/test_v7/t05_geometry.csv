@@ -1,0 +1,24 @@
+page,region_id,problem,what,detail,info
+4,32,outside page,region,"[0.0, 0.0, 841.9, 595.2]","(595, 842)"
+5,35,outside page,region,"[0.0, 0.0, 841.9, 595.2]","(595, 842)"
+6,38,outside page,region,"[0.0, 0.0, 841.9, 595.2]","(595, 842)"
+7,40,outside page,region,"[0.0, 0.0, 841.9, 595.2]","(595, 842)"
+8,42,outside page,region,"[0.0, 0.0, 841.9, 595.2]","(595, 842)"
+34,866,cells overlap,r0c3 x r0c4,3.1x7.2pt frac 0.60,reference
+43,965,cells overlap,r4c6 x r5c6,36.9x3.2pt frac 0.16,image_table
+43,965,cells overlap,r4c7 x r5c7,30.1x3.2pt frac 0.16,image_table
+43,965,cells overlap,r5c2 x r5c5,28.8x3.2pt frac 0.50,image_table
+43,965,cells overlap,r9c1 x r9c2,24.8x6.7pt frac 1.00,image_table
+47,1031,cells overlap,r0c6 x r0c7,28.3x9.0pt frac 1.00,reference
+47,1031,cells overlap,r5c5 x r6c5,21.2x7.2pt frac 1.00,reference
+56,1215,cell outside l/t/r/b,r2c0,52.4,docling
+266,5363,cell outside l/t/r/b,r12c2,3.7,docling
+296,6041,cell outside l/t/r/b,r0c0,21.1,reference
+296,6041,cell outside l/t/r/b,r0c1,21.1,reference
+304,9381,cells overlap,r4c2 x r4c3,39.2x18.0pt frac 1.00,image_table
+414,9383,cells overlap,r7c0 x r8c0,27.4x1.1pt frac 0.12,image_table
+414,9383,cells overlap,r8c0 x r9c0,31.0x2.2pt frac 0.16,image_table
+414,9383,cells overlap,r13c0 x r14c0,32.0x1.1pt frac 0.10,image_table
+414,9383,cells overlap,r22c0 x r29c0,27.0x1.1pt frac 0.11,image_table
+414,9383,cells overlap,r23c0 x r24c0,31.3x1.1pt frac 0.11,image_table
+414,9383,cells overlap,r29c0 x r30c0,31.3x1.8pt frac 0.14,image_table

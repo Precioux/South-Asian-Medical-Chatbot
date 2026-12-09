@@ -1,0 +1,1 @@
+{"rid": 5363, "wrong": true, "kind": ["text"], "why": "Khmer names in column 3 differ from print in data rows 2-7 and 9-12 (broken text-layer encoding, e.g. row 4 print ក្រាយក្បាលក្រហម vs ប្ាយកាលប្កហម); row 1 differs only by a space, row 8 matches. Grid, spans, header and Latin/English text correct."}

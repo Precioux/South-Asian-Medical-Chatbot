@@ -1,0 +1,8 @@
+from_page,to_page,link,problem
+85,86,1822 -> 1824,false link
+190,191,3785 -> 3788,false link (heading to body)
+456,457,9103 -> 9107,false link
+80,81,table 1716 -> 1730,"false link (WFNS scale to ICH score), columns differ"
+157,158,table 3157 -> 3164,false link (a new ACLS table)
+296,297,table 6041 -> 6043,column count 2 vs 3
+460,461,"table, 3 vs 2 columns",column count differs; the print has an empty third column

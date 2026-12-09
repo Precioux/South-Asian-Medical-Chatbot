@@ -1,0 +1,14 @@
+line,page,region_id,problem
+33,4,32,bad type text=None
+34,4,33,bad type text=None
+35,4,34,bad type text=None
+36,5,35,bad type text=None
+37,5,36,bad type text=None
+38,5,37,bad type text=None
+39,6,38,bad type text=None
+40,6,39,bad type text=None
+41,7,40,bad type text=None
+42,7,41,bad type text=None
+43,8,42,bad type text=None
+44,8,43,bad type text=None
+45,8,44,bad type text=None

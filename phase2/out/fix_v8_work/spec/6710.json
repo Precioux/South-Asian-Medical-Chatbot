@@ -1,0 +1,1 @@
+{"region_id": 6710, "verdict": "fixed", "notes": "\"Other risk factors, HMOD, or disease\" was split over two overlapping cells; header_rows 0 -> 2.", "tables": [{"cols": [90.3, 173.2, 256.5, 328.5, 400.4, 472.5, 549.1], "rows": [397.5, 420, 458.5, 485.5, 511.3, 549.7, 613.5, 689.9], "header_rows": 2, "merges": [[0, 0, 2, 1], [0, 1, 2, 1], [0, 2, 1, 4], [2, 0, 3, 1]]}]}

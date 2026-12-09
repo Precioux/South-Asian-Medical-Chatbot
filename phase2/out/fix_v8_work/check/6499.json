@@ -1,0 +1,8 @@
+{
+ "region_id": 6499,
+ "agree": true,
+ "problems": [],
+ "minor": [
+  "Split into two tables is consistent with the two printed header rows; table 1 (Clinical Probability / Score) must keep the 'Annex 2: Revised Geneva Score' title, otherwise it does not say which score it belongs to."
+ ]
+}

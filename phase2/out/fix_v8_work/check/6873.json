@@ -1,0 +1,10 @@
+{
+ "region_id": 6873,
+ "agree": true,
+ "problems": [],
+ "minor": [
+  "header_rows 0 is right for this page; column names are on p341 (6871), same 7 columns",
+  "source oddity, printed text kept: '5-200 mg/min, 5 mg/min' (glyceryl trinitrate) and '0.3-10 mg/kg/min ... 0.5 mg/kg/min' (sodium nitroprusside) read like mcg errors; needs clinical review",
+  "'Immed iate', 'contraindi cation', 'angio- oedema' are line wraps"
+ ]
+}

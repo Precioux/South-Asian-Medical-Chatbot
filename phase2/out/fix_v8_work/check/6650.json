@@ -1,0 +1,8 @@
+{
+ "region_id": 6650,
+ "agree": true,
+ "problems": [],
+ "minor": [
+  "Daytime / Nighttime / 24h average are separate rows under 'ABPM (ambulatory BP measurements)' (cell 3,1 empty); the print's indentation showing they belong to ABPM is not kept, so a row read alone loses the 'ABPM' qualifier (Home also has 135/85)."
+ ]
+}

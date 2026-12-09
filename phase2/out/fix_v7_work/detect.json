@@ -1,0 +1,2197 @@
+{
+ "cases": [
+  {
+   "page": 333,
+   "sign": ">",
+   "raw": ">",
+   "new": "≥",
+   "glyph": [
+    327.22,
+    445.95,
+    333.99,
+    459.23
+   ],
+   "baseline": 456.64,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    327.22,
+    457.96,
+    334.0,
+    458.56
+   ],
+   "line_kind": "rect",
+   "ratio": 1.0
+  },
+  {
+   "page": 333,
+   "sign": ">",
+   "raw": ">",
+   "new": "≥",
+   "glyph": [
+    466.06,
+    445.95,
+    472.83,
+    459.23
+   ],
+   "baseline": 456.64,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    466.06,
+    457.96,
+    472.84,
+    458.56
+   ],
+   "line_kind": "rect",
+   "ratio": 1.0
+  },
+  {
+   "page": 333,
+   "sign": ">",
+   "raw": ">",
+   "new": "≥",
+   "glyph": [
+    327.22,
+    463.29,
+    333.99,
+    476.57
+   ],
+   "baseline": 473.98,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    327.22,
+    475.3,
+    334.0,
+    475.9
+   ],
+   "line_kind": "rect",
+   "ratio": 1.0
+  },
+  {
+   "page": 335,
+   "sign": ">",
+   "raw": ">",
+   "new": "≥",
+   "glyph": [
+    215.36,
+    639.22,
+    221.55,
+    651.37
+   ],
+   "baseline": 649.0,
+   "size": 11.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    215.36,
+    650.2,
+    221.48,
+    650.74
+   ],
+   "line_kind": "rect",
+   "ratio": 0.99
+  }
+ ],
+ "longer_lines": [
+  {
+   "page": 80,
+   "sign": "+",
+   "raw": "+",
+   "new": "±",
+   "glyph": [
+    352.06,
+    239.96,
+    358.25,
+    252.11
+   ],
+   "baseline": 249.74,
+   "size": 11.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    135.32,
+    252.2,
+    539.58,
+    252.8
+   ],
+   "line_kind": "rect",
+   "ratio": 65.28
+  },
+  {
+   "page": 81,
+   "sign": "+",
+   "raw": "+",
+   "new": "±",
+   "glyph": [
+    106.93,
+    88.91,
+    113.7,
+    102.19
+   ],
+   "baseline": 99.6,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    66.54,
+    104.28,
+    263.84,
+    104.88
+   ],
+   "line_kind": "rect",
+   "ratio": 29.15
+  },
+  {
+   "page": 81,
+   "sign": "=",
+   "raw": "=",
+   "new": "≡",
+   "glyph": [
+    345.64,
+    88.91,
+    352.41,
+    102.19
+   ],
+   "baseline": 99.6,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    264.44,
+    104.28,
+    545.58,
+    104.88
+   ],
+   "line_kind": "rect",
+   "ratio": 41.54
+  },
+  {
+   "page": 81,
+   "sign": "=",
+   "raw": "=",
+   "new": "≡",
+   "glyph": [
+    385.12,
+    88.91,
+    391.89,
+    102.19
+   ],
+   "baseline": 99.6,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    264.44,
+    104.28,
+    545.58,
+    104.88
+   ],
+   "line_kind": "rect",
+   "ratio": 41.54
+  },
+  {
+   "page": 81,
+   "sign": "=",
+   "raw": "=",
+   "new": "≡",
+   "glyph": [
+    351.02,
+    106.37,
+    357.78,
+    119.65
+   ],
+   "baseline": 117.06,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    264.44,
+    121.68,
+    545.58,
+    122.28
+   ],
+   "line_kind": "rect",
+   "ratio": 41.54
+  },
+  {
+   "page": 81,
+   "sign": "=",
+   "raw": "=",
+   "new": "≡",
+   "glyph": [
+    405.98,
+    106.37,
+    412.74,
+    119.65
+   ],
+   "baseline": 117.06,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    264.44,
+    121.68,
+    545.58,
+    122.28
+   ],
+   "line_kind": "rect",
+   "ratio": 41.54
+  },
+  {
+   "page": 81,
+   "sign": "=",
+   "raw": "=",
+   "new": "≡",
+   "glyph": [
+    464.0,
+    106.37,
+    470.76,
+    119.65
+   ],
+   "baseline": 117.06,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    264.44,
+    121.68,
+    545.58,
+    122.28
+   ],
+   "line_kind": "rect",
+   "ratio": 41.54
+  },
+  {
+   "page": 81,
+   "sign": "+",
+   "raw": "+",
+   "new": "±",
+   "glyph": [
+    146.48,
+    123.79,
+    153.25,
+    137.07
+   ],
+   "baseline": 134.48,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    66.54,
+    139.1,
+    263.84,
+    139.7
+   ],
+   "line_kind": "rect",
+   "ratio": 29.15
+  },
+  {
+   "page": 81,
+   "sign": "=",
+   "raw": "=",
+   "new": "≡",
+   "glyph": [
+    345.64,
+    123.79,
+    352.41,
+    137.07
+   ],
+   "baseline": 134.48,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    264.44,
+    139.1,
+    545.58,
+    139.7
+   ],
+   "line_kind": "rect",
+   "ratio": 41.54
+  },
+  {
+   "page": 81,
+   "sign": "=",
+   "raw": "=",
+   "new": "≡",
+   "glyph": [
+    385.12,
+    123.79,
+    391.89,
+    137.07
+   ],
+   "baseline": 134.48,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    264.44,
+    139.1,
+    545.58,
+    139.7
+   ],
+   "line_kind": "rect",
+   "ratio": 41.54
+  },
+  {
+   "page": 81,
+   "sign": "=",
+   "raw": "=",
+   "new": "≡",
+   "glyph": [
+    345.64,
+    141.19,
+    352.41,
+    154.47
+   ],
+   "baseline": 151.88,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    264.44,
+    156.5,
+    545.58,
+    157.1
+   ],
+   "line_kind": "rect",
+   "ratio": 41.54
+  },
+  {
+   "page": 81,
+   "sign": "=",
+   "raw": "=",
+   "new": "≡",
+   "glyph": [
+    385.12,
+    141.19,
+    391.89,
+    154.47
+   ],
+   "baseline": 151.88,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    264.44,
+    156.5,
+    545.58,
+    157.1
+   ],
+   "line_kind": "rect",
+   "ratio": 41.54
+  },
+  {
+   "page": 81,
+   "sign": "=",
+   "raw": "=",
+   "new": "≡",
+   "glyph": [
+    345.64,
+    158.53,
+    352.41,
+    171.81
+   ],
+   "baseline": 169.22,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    264.44,
+    173.84,
+    545.58,
+    174.44
+   ],
+   "line_kind": "rect",
+   "ratio": 41.54
+  },
+  {
+   "page": 81,
+   "sign": "=",
+   "raw": "=",
+   "new": "≡",
+   "glyph": [
+    385.12,
+    158.53,
+    391.89,
+    171.81
+   ],
+   "baseline": 169.22,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    264.44,
+    173.84,
+    545.58,
+    174.44
+   ],
+   "line_kind": "rect",
+   "ratio": 41.54
+  },
+  {
+   "page": 81,
+   "sign": "=",
+   "raw": "=",
+   "new": "≡",
+   "glyph": [
+    102.29,
+    175.87,
+    109.06,
+    189.15
+   ],
+   "baseline": 186.56,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    66.54,
+    191.24,
+    545.58,
+    191.84
+   ],
+   "line_kind": "rect",
+   "ratio": 70.78
+  },
+  {
+   "page": 93,
+   "sign": "=",
+   "raw": "=",
+   "new": "≡",
+   "glyph": [
+    199.77,
+    184.15,
+    206.54,
+    197.43
+   ],
+   "baseline": 194.84,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    72.6,
+    197.6,
+    539.64,
+    198.2
+   ],
+   "line_kind": "rect",
+   "ratio": 69.01
+  },
+  {
+   "page": 93,
+   "sign": "+",
+   "raw": "+",
+   "new": "±",
+   "glyph": [
+    299.96,
+    184.15,
+    306.73,
+    197.43
+   ],
+   "baseline": 194.84,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    72.6,
+    197.6,
+    539.64,
+    198.2
+   ],
+   "line_kind": "rect",
+   "ratio": 69.01
+  },
+  {
+   "page": 93,
+   "sign": "=",
+   "raw": "=",
+   "new": "≡",
+   "glyph": [
+    392.32,
+    184.15,
+    399.09,
+    197.43
+   ],
+   "baseline": 194.84,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    72.6,
+    197.6,
+    539.64,
+    198.2
+   ],
+   "line_kind": "rect",
+   "ratio": 69.01
+  },
+  {
+   "page": 175,
+   "sign": "<",
+   "raw": "<",
+   "new": "≤",
+   "glyph": [
+    163.7,
+    230.77,
+    170.47,
+    244.05
+   ],
+   "baseline": 241.46,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    72.6,
+    244.16,
+    328.24,
+    244.76
+   ],
+   "line_kind": "rect",
+   "ratio": 37.77
+  },
+  {
+   "page": 175,
+   "sign": ">",
+   "raw": ">",
+   "new": "≥",
+   "glyph": [
+    149.46,
+    316.57,
+    156.22,
+    329.85
+   ],
+   "baseline": 327.26,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    72.6,
+    329.96,
+    328.24,
+    330.56
+   ],
+   "line_kind": "rect",
+   "ratio": 37.77
+  },
+  {
+   "page": 175,
+   "sign": ">",
+   "raw": ">",
+   "new": "≥",
+   "glyph": [
+    405.86,
+    316.57,
+    412.62,
+    329.85
+   ],
+   "baseline": 327.26,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    328.84,
+    329.96,
+    539.64,
+    330.56
+   ],
+   "line_kind": "rect",
+   "ratio": 31.15
+  },
+  {
+   "page": 175,
+   "sign": ">",
+   "raw": ">",
+   "new": "≥",
+   "glyph": [
+    448.78,
+    330.85,
+    455.55,
+    344.13
+   ],
+   "baseline": 341.54,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    328.84,
+    344.3,
+    539.64,
+    344.9
+   ],
+   "line_kind": "rect",
+   "ratio": 31.15
+  },
+  {
+   "page": 175,
+   "sign": "<",
+   "raw": "<",
+   "new": "≤",
+   "glyph": [
+    99.24,
+    358.93,
+    106.01,
+    372.21
+   ],
+   "baseline": 369.62,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    72.6,
+    372.38,
+    328.24,
+    372.98
+   ],
+   "line_kind": "rect",
+   "ratio": 37.77
+  },
+  {
+   "page": 175,
+   "sign": "<",
+   "raw": "<",
+   "new": "≤",
+   "glyph": [
+    178.58,
+    358.93,
+    185.35,
+    372.21
+   ],
+   "baseline": 369.62,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    72.6,
+    372.38,
+    328.24,
+    372.98
+   ],
+   "line_kind": "rect",
+   "ratio": 37.77
+  },
+  {
+   "page": 181,
+   "sign": ">",
+   "raw": ">",
+   "new": "≥",
+   "glyph": [
+    488.38,
+    200.6,
+    494.57,
+    212.75
+   ],
+   "baseline": 210.38,
+   "size": 11.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    468.34,
+    212.84,
+    539.64,
+    213.44
+   ],
+   "line_kind": "rect",
+   "ratio": 11.51
+  },
+  {
+   "page": 181,
+   "sign": "<",
+   "raw": "<",
+   "new": "≤",
+   "glyph": [
+    257.3,
+    226.82,
+    263.49,
+    238.97
+   ],
+   "baseline": 236.6,
+   "size": 11.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    229.82,
+    239.18,
+    310.22,
+    239.78
+   ],
+   "line_kind": "rect",
+   "ratio": 12.98
+  },
+  {
+   "page": 181,
+   "sign": ">",
+   "raw": ">",
+   "new": "≥",
+   "glyph": [
+    491.2,
+    226.82,
+    497.39,
+    238.97
+   ],
+   "baseline": 236.6,
+   "size": 11.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    468.34,
+    239.18,
+    539.64,
+    239.78
+   ],
+   "line_kind": "rect",
+   "ratio": 11.51
+  },
+  {
+   "page": 252,
+   "sign": "<",
+   "raw": "<",
+   "new": "≤",
+   "glyph": [
+    394.84,
+    404.19,
+    401.61,
+    417.47
+   ],
+   "baseline": 414.88,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    72.6,
+    417.58,
+    490.24,
+    418.18
+   ],
+   "line_kind": "rect",
+   "ratio": 61.71
+  },
+  {
+   "page": 261,
+   "sign": ">",
+   "raw": ">",
+   "new": "≥",
+   "glyph": [
+    155.48,
+    293.96,
+    161.67,
+    306.11
+   ],
+   "baseline": 303.74,
+   "size": 11.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    126.5,
+    306.32,
+    400.18,
+    306.92
+   ],
+   "line_kind": "rect",
+   "ratio": 44.19
+  },
+  {
+   "page": 261,
+   "sign": "<",
+   "raw": "<",
+   "new": "≤",
+   "glyph": [
+    225.8,
+    320.96,
+    231.99,
+    333.11
+   ],
+   "baseline": 330.74,
+   "size": 11.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    126.5,
+    333.38,
+    400.18,
+    333.98
+   ],
+   "line_kind": "rect",
+   "ratio": 44.19
+  },
+  {
+   "page": 289,
+   "sign": "<",
+   "raw": "<",
+   "new": "≤",
+   "glyph": [
+    154.34,
+    345.19,
+    161.11,
+    358.47
+   ],
+   "baseline": 355.88,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    121.88,
+    358.64,
+    220.58,
+    359.24
+   ],
+   "line_kind": "rect",
+   "ratio": 14.58
+  },
+  {
+   "page": 289,
+   "sign": "<",
+   "raw": "<",
+   "new": "≤",
+   "glyph": [
+    166.46,
+    359.53,
+    173.23,
+    372.81
+   ],
+   "baseline": 370.22,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    121.88,
+    372.92,
+    220.58,
+    373.52
+   ],
+   "line_kind": "rect",
+   "ratio": 14.58
+  },
+  {
+   "page": 289,
+   "sign": "<",
+   "raw": "<",
+   "new": "≤",
+   "glyph": [
+    167.96,
+    373.81,
+    174.73,
+    387.09
+   ],
+   "baseline": 384.5,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    121.88,
+    387.2,
+    220.58,
+    387.8
+   ],
+   "line_kind": "rect",
+   "ratio": 14.58
+  },
+  {
+   "page": 289,
+   "sign": "<",
+   "raw": "<",
+   "new": "≤",
+   "glyph": [
+    167.96,
+    388.11,
+    174.73,
+    401.39
+   ],
+   "baseline": 398.8,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    121.88,
+    401.56,
+    220.58,
+    402.16
+   ],
+   "line_kind": "rect",
+   "ratio": 14.58
+  },
+  {
+   "page": 289,
+   "sign": ">",
+   "raw": ">",
+   "new": "≥",
+   "glyph": [
+    154.34,
+    402.45,
+    161.11,
+    415.73
+   ],
+   "baseline": 413.14,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    121.88,
+    415.84,
+    220.58,
+    416.44
+   ],
+   "line_kind": "rect",
+   "ratio": 14.58
+  },
+  {
+   "page": 289,
+   "sign": ">",
+   "raw": ">",
+   "new": "≥",
+   "glyph": [
+    191.6,
+    416.73,
+    198.37,
+    430.01
+   ],
+   "baseline": 427.42,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    121.88,
+    430.12,
+    468.66,
+    430.72
+   ],
+   "line_kind": "rect",
+   "ratio": 51.24
+  },
+  {
+   "page": 290,
+   "sign": "+",
+   "raw": "+",
+   "new": "±",
+   "glyph": [
+    156.25,
+    145.03,
+    163.02,
+    158.31
+   ],
+   "baseline": 155.72,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    44.16,
+    158.3,
+    298.3,
+    158.9
+   ],
+   "line_kind": "rect",
+   "ratio": 37.55
+  },
+  {
+   "page": 295,
+   "sign": ">",
+   "raw": ">",
+   "new": "≥",
+   "glyph": [
+    119.3,
+    581.15,
+    124.95,
+    592.24
+   ],
+   "baseline": 590.08,
+   "size": 10.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    28.86,
+    592.36,
+    254.84,
+    592.96
+   ],
+   "line_kind": "rect",
+   "ratio": 39.99
+  },
+  {
+   "page": 295,
+   "sign": "<",
+   "raw": "<",
+   "new": "≤",
+   "glyph": [
+    119.3,
+    605.15,
+    124.95,
+    616.24
+   ],
+   "baseline": 614.08,
+   "size": 10.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    28.86,
+    616.36,
+    254.84,
+    616.96
+   ],
+   "line_kind": "rect",
+   "ratio": 39.99
+  },
+  {
+   "page": 295,
+   "sign": ">",
+   "raw": ">",
+   "new": "≥",
+   "glyph": [
+    119.3,
+    617.15,
+    124.95,
+    628.24
+   ],
+   "baseline": 626.08,
+   "size": 10.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    28.86,
+    628.36,
+    254.84,
+    628.96
+   ],
+   "line_kind": "rect",
+   "ratio": 39.99
+  },
+  {
+   "page": 295,
+   "sign": ">",
+   "raw": ">",
+   "new": "≥",
+   "glyph": [
+    119.3,
+    653.17,
+    124.95,
+    664.26
+   ],
+   "baseline": 662.1,
+   "size": 10.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    28.86,
+    664.32,
+    254.84,
+    664.92
+   ],
+   "line_kind": "rect",
+   "ratio": 39.99
+  },
+  {
+   "page": 295,
+   "sign": "<",
+   "raw": "<",
+   "new": "≤",
+   "glyph": [
+    127.64,
+    665.11,
+    133.29,
+    676.2
+   ],
+   "baseline": 674.04,
+   "size": 10.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    28.86,
+    676.32,
+    254.84,
+    676.92
+   ],
+   "line_kind": "rect",
+   "ratio": 39.99
+  },
+  {
+   "page": 295,
+   "sign": "<",
+   "raw": "<",
+   "new": "≤",
+   "glyph": [
+    119.3,
+    677.11,
+    124.95,
+    688.2
+   ],
+   "baseline": 686.04,
+   "size": 10.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    28.86,
+    688.32,
+    254.84,
+    688.92
+   ],
+   "line_kind": "rect",
+   "ratio": 39.99
+  },
+  {
+   "page": 296,
+   "sign": ">",
+   "raw": ">",
+   "new": "≥",
+   "glyph": [
+    57.01,
+    108.41,
+    63.78,
+    121.69
+   ],
+   "baseline": 119.1,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    28.98,
+    121.8,
+    227.96,
+    122.4
+   ],
+   "line_kind": "rect",
+   "ratio": 29.4
+  },
+  {
+   "page": 296,
+   "sign": ">",
+   "raw": ">",
+   "new": "≥",
+   "glyph": [
+    34.02,
+    122.71,
+    40.79,
+    135.99
+   ],
+   "baseline": 133.4,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    28.98,
+    136.1,
+    227.96,
+    136.7
+   ],
+   "line_kind": "rect",
+   "ratio": 29.4
+  },
+  {
+   "page": 296,
+   "sign": ">",
+   "raw": ">",
+   "new": "≥",
+   "glyph": [
+    145.68,
+    136.99,
+    152.44,
+    150.27
+   ],
+   "baseline": 147.68,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    28.98,
+    150.44,
+    227.96,
+    151.04
+   ],
+   "line_kind": "rect",
+   "ratio": 29.4
+  },
+  {
+   "page": 296,
+   "sign": "<",
+   "raw": "<",
+   "new": "≤",
+   "glyph": [
+    74.14,
+    151.33,
+    80.9,
+    164.61
+   ],
+   "baseline": 162.02,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    28.98,
+    164.72,
+    227.96,
+    165.32
+   ],
+   "line_kind": "rect",
+   "ratio": 29.4
+  },
+  {
+   "page": 296,
+   "sign": ">",
+   "raw": ">",
+   "new": "≥",
+   "glyph": [
+    99.48,
+    179.89,
+    106.25,
+    193.17
+   ],
+   "baseline": 190.58,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    28.98,
+    193.34,
+    311.26,
+    193.94
+   ],
+   "line_kind": "rect",
+   "ratio": 41.71
+  },
+  {
+   "page": 296,
+   "sign": "<",
+   "raw": "<",
+   "new": "≤",
+   "glyph": [
+    332.86,
+    259.81,
+    339.63,
+    273.09
+   ],
+   "baseline": 270.5,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    327.7,
+    273.2,
+    453.1,
+    273.8
+   ],
+   "line_kind": "rect",
+   "ratio": 18.53
+  },
+  {
+   "page": 296,
+   "sign": ">",
+   "raw": ">",
+   "new": "≥",
+   "glyph": [
+    206.84,
+    288.43,
+    213.61,
+    301.71
+   ],
+   "baseline": 299.12,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    93.96,
+    301.82,
+    327.1,
+    302.42
+   ],
+   "line_kind": "rect",
+   "ratio": 34.45
+  },
+  {
+   "page": 296,
+   "sign": ">",
+   "raw": ">",
+   "new": "≥",
+   "glyph": [
+    332.86,
+    288.43,
+    339.63,
+    301.71
+   ],
+   "baseline": 299.12,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    327.7,
+    301.82,
+    453.1,
+    302.42
+   ],
+   "line_kind": "rect",
+   "ratio": 18.53
+  },
+  {
+   "page": 296,
+   "sign": "<",
+   "raw": "<",
+   "new": "≤",
+   "glyph": [
+    332.86,
+    330.79,
+    339.63,
+    344.07
+   ],
+   "baseline": 341.48,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    327.7,
+    344.24,
+    453.1,
+    344.84
+   ],
+   "line_kind": "rect",
+   "ratio": 18.53
+  },
+  {
+   "page": 296,
+   "sign": ">",
+   "raw": ">",
+   "new": "≥",
+   "glyph": [
+    206.84,
+    359.41,
+    213.61,
+    372.69
+   ],
+   "baseline": 370.1,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    93.96,
+    372.8,
+    327.1,
+    373.4
+   ],
+   "line_kind": "rect",
+   "ratio": 34.45
+  },
+  {
+   "page": 296,
+   "sign": ">",
+   "raw": ">",
+   "new": "≥",
+   "glyph": [
+    332.86,
+    359.41,
+    339.63,
+    372.69
+   ],
+   "baseline": 370.1,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    327.7,
+    372.8,
+    453.1,
+    373.4
+   ],
+   "line_kind": "rect",
+   "ratio": 18.53
+  },
+  {
+   "page": 297,
+   "sign": ">",
+   "raw": ">",
+   "new": "≥",
+   "glyph": [
+    133.56,
+    423.39,
+    140.4,
+    436.67
+   ],
+   "baseline": 434.08,
+   "size": 12.0,
+   "font": "TimesNewRomanPS-BoldMT",
+   "line": [
+    28.4,
+    436.89,
+    566.8,
+    437.49
+   ],
+   "line_kind": "line",
+   "ratio": 78.71
+  },
+  {
+   "page": 297,
+   "sign": "<",
+   "raw": "<",
+   "new": "≤",
+   "glyph": [
+    207.8,
+    482.61,
+    214.64,
+    495.89
+   ],
+   "baseline": 493.3,
+   "size": 12.0,
+   "font": "TimesNewRomanPS-BoldMT",
+   "line": [
+    28.4,
+    496.1,
+    566.8,
+    496.7
+   ],
+   "line_kind": "line",
+   "ratio": 78.71
+  },
+  {
+   "page": 297,
+   "sign": "<",
+   "raw": "<",
+   "new": "≤",
+   "glyph": [
+    104.78,
+    497.73,
+    111.62,
+    511.01
+   ],
+   "baseline": 508.42,
+   "size": 12.0,
+   "font": "TimesNewRomanPS-BoldMT",
+   "line": [
+    28.4,
+    511.2,
+    566.8,
+    511.8
+   ],
+   "line_kind": "line",
+   "ratio": 78.71
+  },
+  {
+   "page": 297,
+   "sign": ">",
+   "raw": ">",
+   "new": "≥",
+   "glyph": [
+    133.58,
+    558.33,
+    140.42,
+    571.61
+   ],
+   "baseline": 569.02,
+   "size": 12.0,
+   "font": "TimesNewRomanPS-BoldMT",
+   "line": [
+    28.4,
+    571.86,
+    566.8,
+    572.46
+   ],
+   "line_kind": "line",
+   "ratio": 78.71
+  },
+  {
+   "page": 297,
+   "sign": "<",
+   "raw": "<",
+   "new": "≤",
+   "glyph": [
+    183.7,
+    558.33,
+    190.54,
+    571.61
+   ],
+   "baseline": 569.02,
+   "size": 12.0,
+   "font": "TimesNewRomanPS-BoldMT",
+   "line": [
+    28.4,
+    571.86,
+    566.8,
+    572.46
+   ],
+   "line_kind": "line",
+   "ratio": 78.71
+  },
+  {
+   "page": 302,
+   "sign": ">",
+   "raw": ">",
+   "new": "≥",
+   "glyph": [
+    176.72,
+    288.73,
+    183.49,
+    302.01
+   ],
+   "baseline": 299.42,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    131.12,
+    302.12,
+    517.6,
+    302.84
+   ],
+   "line_kind": "rect",
+   "ratio": 57.1
+  },
+  {
+   "page": 305,
+   "sign": "=",
+   "raw": "=",
+   "new": "≡",
+   "glyph": [
+    210.54,
+    556.59,
+    217.3,
+    569.87
+   ],
+   "baseline": 567.28,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    126.08,
+    568.6,
+    328.28,
+    569.2
+   ],
+   "line_kind": "rect",
+   "ratio": 29.88
+  },
+  {
+   "page": 305,
+   "sign": "=",
+   "raw": "=",
+   "new": "≡",
+   "glyph": [
+    281.72,
+    556.59,
+    288.49,
+    569.87
+   ],
+   "baseline": 567.28,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    126.08,
+    568.6,
+    328.28,
+    569.2
+   ],
+   "line_kind": "rect",
+   "ratio": 29.88
+  },
+  {
+   "page": 324,
+   "sign": "+",
+   "raw": "+",
+   "new": "±",
+   "glyph": [
+    442.68,
+    527.91,
+    449.45,
+    541.19
+   ],
+   "baseline": 538.6,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    72.54,
+    541.36,
+    522.9,
+    541.96
+   ],
+   "line_kind": "rect",
+   "ratio": 66.54
+  },
+  {
+   "page": 324,
+   "sign": ">",
+   "raw": ">",
+   "new": "≥",
+   "glyph": [
+    128.05,
+    542.25,
+    134.82,
+    555.53
+   ],
+   "baseline": 552.94,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    72.54,
+    555.64,
+    522.9,
+    556.24
+   ],
+   "line_kind": "rect",
+   "ratio": 66.54
+  },
+  {
+   "page": 324,
+   "sign": "+",
+   "raw": "+",
+   "new": "±",
+   "glyph": [
+    442.68,
+    542.25,
+    449.45,
+    555.53
+   ],
+   "baseline": 552.94,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    72.54,
+    555.64,
+    522.9,
+    556.24
+   ],
+   "line_kind": "rect",
+   "ratio": 66.54
+  },
+  {
+   "page": 324,
+   "sign": "+",
+   "raw": "+",
+   "new": "±",
+   "glyph": [
+    442.68,
+    556.53,
+    449.45,
+    569.81
+   ],
+   "baseline": 567.22,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    72.54,
+    569.92,
+    522.9,
+    570.52
+   ],
+   "line_kind": "rect",
+   "ratio": 66.54
+  },
+  {
+   "page": 324,
+   "sign": "+",
+   "raw": "+",
+   "new": "±",
+   "glyph": [
+    447.18,
+    570.81,
+    453.95,
+    584.09
+   ],
+   "baseline": 581.5,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    72.54,
+    584.26,
+    522.9,
+    584.86
+   ],
+   "line_kind": "rect",
+   "ratio": 66.54
+  },
+  {
+   "page": 324,
+   "sign": "+",
+   "raw": "+",
+   "new": "±",
+   "glyph": [
+    447.18,
+    585.15,
+    453.95,
+    598.43
+   ],
+   "baseline": 595.84,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    72.54,
+    598.54,
+    522.9,
+    599.14
+   ],
+   "line_kind": "rect",
+   "ratio": 66.54
+  },
+  {
+   "page": 324,
+   "sign": "+",
+   "raw": "+",
+   "new": "±",
+   "glyph": [
+    447.18,
+    599.43,
+    453.95,
+    612.71
+   ],
+   "baseline": 610.12,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    72.54,
+    612.82,
+    522.9,
+    613.42
+   ],
+   "line_kind": "rect",
+   "ratio": 66.54
+  },
+  {
+   "page": 324,
+   "sign": "+",
+   "raw": "+",
+   "new": "±",
+   "glyph": [
+    447.18,
+    613.71,
+    453.95,
+    626.99
+   ],
+   "baseline": 624.4,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    72.54,
+    627.16,
+    522.9,
+    627.76
+   ],
+   "line_kind": "rect",
+   "ratio": 66.54
+  },
+  {
+   "page": 325,
+   "sign": "<",
+   "raw": "<",
+   "new": "≤",
+   "glyph": [
+    206.54,
+    184.51,
+    213.31,
+    197.79
+   ],
+   "baseline": 195.2,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    72.54,
+    197.78,
+    522.9,
+    198.38
+   ],
+   "line_kind": "rect",
+   "ratio": 66.54
+  },
+  {
+   "page": 333,
+   "sign": "<",
+   "raw": "<",
+   "new": "≤",
+   "glyph": [
+    327.16,
+    374.47,
+    333.93,
+    387.75
+   ],
+   "baseline": 385.16,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    297.32,
+    387.86,
+    382.0,
+    388.46
+   ],
+   "line_kind": "rect",
+   "ratio": 12.51
+  },
+  {
+   "page": 333,
+   "sign": "<",
+   "raw": "<",
+   "new": "≤",
+   "glyph": [
+    468.82,
+    374.47,
+    475.59,
+    387.75
+   ],
+   "baseline": 385.16,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    382.6,
+    387.86,
+    521.62,
+    388.46
+   ],
+   "line_kind": "rect",
+   "ratio": 20.54
+  },
+  {
+   "page": 337,
+   "sign": "<",
+   "raw": "<",
+   "new": "≤",
+   "glyph": [
+    299.9,
+    169.41,
+    305.55,
+    180.5
+   ],
+   "baseline": 178.34,
+   "size": 10.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    41.34,
+    181.88,
+    387.52,
+    182.48
+   ],
+   "line_kind": "rect",
+   "ratio": 61.26
+  },
+  {
+   "page": 340,
+   "sign": ">",
+   "raw": ">",
+   "new": "≥",
+   "glyph": [
+    133.82,
+    586.65,
+    140.59,
+    599.93
+   ],
+   "baseline": 597.34,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    82.92,
+    599.92,
+    280.34,
+    600.52
+   ],
+   "line_kind": "rect",
+   "ratio": 29.17
+  },
+  {
+   "page": 392,
+   "sign": ">",
+   "raw": ">",
+   "new": "≥",
+   "glyph": [
+    169.22,
+    465.21,
+    175.99,
+    478.49
+   ],
+   "baseline": 475.9,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    95.72,
+    479.08,
+    288.28,
+    479.68
+   ],
+   "line_kind": "rect",
+   "ratio": 28.45
+  },
+  {
+   "page": 392,
+   "sign": "<",
+   "raw": "<",
+   "new": "≤",
+   "glyph": [
+    362.44,
+    465.21,
+    369.21,
+    478.49
+   ],
+   "baseline": 475.9,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    288.88,
+    479.08,
+    499.8,
+    479.68
+   ],
+   "line_kind": "rect",
+   "ratio": 31.16
+  },
+  {
+   "page": 392,
+   "sign": ">",
+   "raw": ">",
+   "new": "≥",
+   "glyph": [
+    173.54,
+    479.97,
+    180.31,
+    493.25
+   ],
+   "baseline": 490.66,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    95.72,
+    495.22,
+    288.28,
+    495.82
+   ],
+   "line_kind": "rect",
+   "ratio": 28.45
+  },
+  {
+   "page": 392,
+   "sign": "<",
+   "raw": "<",
+   "new": "≤",
+   "glyph": [
+    366.76,
+    479.97,
+    373.53,
+    493.25
+   ],
+   "baseline": 490.66,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    288.88,
+    495.22,
+    499.8,
+    495.82
+   ],
+   "line_kind": "rect",
+   "ratio": 31.16
+  },
+  {
+   "page": 402,
+   "sign": "+",
+   "raw": "+",
+   "new": "±",
+   "glyph": [
+    448.14,
+    259.39,
+    454.91,
+    272.67
+   ],
+   "baseline": 270.08,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    400.86,
+    272.78,
+    508.26,
+    273.38
+   ],
+   "line_kind": "rect",
+   "ratio": 15.87
+  },
+  {
+   "page": 402,
+   "sign": "+",
+   "raw": "+",
+   "new": "±",
+   "glyph": [
+    448.14,
+    301.75,
+    454.91,
+    315.03
+   ],
+   "baseline": 312.44,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    400.86,
+    315.2,
+    508.26,
+    315.8
+   ],
+   "line_kind": "rect",
+   "ratio": 15.87
+  },
+  {
+   "page": 402,
+   "sign": "+",
+   "raw": "+",
+   "new": "±",
+   "glyph": [
+    448.14,
+    316.09,
+    454.91,
+    329.37
+   ],
+   "baseline": 326.78,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    400.86,
+    329.48,
+    508.26,
+    330.08
+   ],
+   "line_kind": "rect",
+   "ratio": 15.87
+  },
+  {
+   "page": 402,
+   "sign": "+",
+   "raw": "+",
+   "new": "±",
+   "glyph": [
+    448.14,
+    330.37,
+    454.91,
+    343.65
+   ],
+   "baseline": 341.06,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    400.86,
+    343.76,
+    508.26,
+    344.36
+   ],
+   "line_kind": "rect",
+   "ratio": 15.87
+  },
+  {
+   "page": 402,
+   "sign": "<",
+   "raw": "<",
+   "new": "≤",
+   "glyph": [
+    448.14,
+    387.63,
+    454.91,
+    400.91
+   ],
+   "baseline": 398.32,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    400.86,
+    401.08,
+    508.26,
+    401.68
+   ],
+   "line_kind": "rect",
+   "ratio": 15.87
+  },
+  {
+   "page": 402,
+   "sign": ">",
+   "raw": ">",
+   "new": "≥",
+   "glyph": [
+    448.14,
+    416.19,
+    454.91,
+    429.47
+   ],
+   "baseline": 426.88,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    400.86,
+    429.58,
+    508.26,
+    430.18
+   ],
+   "line_kind": "rect",
+   "ratio": 15.87
+  },
+  {
+   "page": 403,
+   "sign": "<",
+   "raw": "<",
+   "new": "≤",
+   "glyph": [
+    193.08,
+    594.75,
+    199.84,
+    608.03
+   ],
+   "baseline": 605.44,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    147.8,
+    608.2,
+    390.34,
+    608.8
+   ],
+   "line_kind": "rect",
+   "ratio": 35.84
+  },
+  {
+   "page": 403,
+   "sign": ">",
+   "raw": ">",
+   "new": "≥",
+   "glyph": [
+    218.89,
+    666.29,
+    225.66,
+    679.57
+   ],
+   "baseline": 676.98,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    147.8,
+    679.68,
+    390.34,
+    680.28
+   ],
+   "line_kind": "rect",
+   "ratio": 35.84
+  },
+  {
+   "page": 405,
+   "sign": "<",
+   "raw": "<",
+   "new": "≤",
+   "glyph": [
+    212.3,
+    197.65,
+    219.07,
+    210.93
+   ],
+   "baseline": 208.34,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    138.92,
+    211.04,
+    444.18,
+    211.64
+   ],
+   "line_kind": "rect",
+   "ratio": 45.1
+  },
+  {
+   "page": 405,
+   "sign": ">",
+   "raw": ">",
+   "new": "≥",
+   "glyph": [
+    246.16,
+    226.27,
+    252.93,
+    239.55
+   ],
+   "baseline": 236.96,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    138.92,
+    239.66,
+    444.18,
+    240.26
+   ],
+   "line_kind": "rect",
+   "ratio": 45.1
+  },
+  {
+   "page": 405,
+   "sign": "<",
+   "raw": "<",
+   "new": "≤",
+   "glyph": [
+    276.34,
+    240.55,
+    283.11,
+    253.83
+   ],
+   "baseline": 251.24,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    138.92,
+    253.94,
+    444.18,
+    254.54
+   ],
+   "line_kind": "rect",
+   "ratio": 45.1
+  },
+  {
+   "page": 428,
+   "sign": "<",
+   "raw": "<",
+   "new": "≤",
+   "glyph": [
+    229.1,
+    301.09,
+    235.87,
+    314.37
+   ],
+   "baseline": 311.78,
+   "size": 12.0,
+   "font": "TimesNewRomanPSMT",
+   "line": [
+    203.72,
+    314.3,
+    521.56,
+    314.9
+   ],
+   "line_kind": "rect",
+   "ratio": 46.96
+  }
+ ],
+ "signs_checked": {
+  "=": 155,
+  "<": 274,
+  "+": 176,
+  ">": 284
+ }
+}

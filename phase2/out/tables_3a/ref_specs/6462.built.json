@@ -1,0 +1,152 @@
+{
+ "rid": 6462,
+ "page": 323,
+ "nrows": 4,
+ "ncols": 2,
+ "header_rows": 1,
+ "cells": [
+  {
+   "r": 0,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "box": [
+    72.1,
+    269.9,
+    523.6,
+    285.0
+   ],
+   "text": "Key points about thrombolytic therapy for PE",
+   "word_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "r": 1,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    72.1,
+    285.0,
+    210.8,
+    299.3
+   ],
+   "text": "Agent",
+   "word_ids": [
+    7
+   ]
+  },
+  {
+   "r": 1,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    210.8,
+    285.0,
+    523.6,
+    299.3
+   ],
+   "text": "Alteplase (tPA)",
+   "word_ids": [
+    8,
+    9
+   ]
+  },
+  {
+   "r": 2,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    72.1,
+    299.3,
+    210.8,
+    313.6
+   ],
+   "text": "Administration",
+   "word_ids": [
+    10
+   ]
+  },
+  {
+   "r": 2,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    210.8,
+    299.3,
+    523.6,
+    313.6
+   ],
+   "text": "IV infusion",
+   "word_ids": [
+    11,
+    12
+   ]
+  },
+  {
+   "r": 3,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    72.1,
+    313.6,
+    210.8,
+    328.2
+   ],
+   "text": "Dosing protocol",
+   "word_ids": [
+    13,
+    14
+   ]
+  },
+  {
+   "r": 3,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    210.8,
+    313.6,
+    523.6,
+    328.2
+   ],
+   "text": "100 mg infusion over 2 hours",
+   "word_ids": [
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ]
+  }
+ ],
+ "words_total": 21,
+ "words_unassigned": [],
+ "image_table": false,
+ "notes": "title row spans both columns; first column bold",
+ "mode": "geometry",
+ "rows": [
+  269.9,
+  285.0,
+  299.3,
+  313.6,
+  328.2
+ ],
+ "cols": [
+  72.1,
+  210.8,
+  523.6
+ ]
+}

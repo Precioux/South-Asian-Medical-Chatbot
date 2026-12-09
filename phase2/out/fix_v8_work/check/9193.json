@@ -1,0 +1,9 @@
+{
+ "region_id": 9193,
+ "agree": true,
+ "problems": [],
+ "minor": [
+  "Table breaks at the page end: cells 1,0 ('SLE,') and 1,1 ('Emergency cesarean') continue on PDF p461 (continues_to 9195).",
+  "Cell 1,2: 'post- partum.' is a line-wrap hyphen."
+ ]
+}

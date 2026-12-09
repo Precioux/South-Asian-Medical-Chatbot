@@ -1,0 +1,8 @@
+{
+ "region_id": 1222,
+ "agree": true,
+ "problems": [],
+ "minor": [
+  "Not linked as a continuation (continues_from None), but it continues the septic shock table at the bottom of p56 (Supportive Treatment | Etiologic Treatment); without that link col 0 / col 1 have no printed header on this page"
+ ]
+}

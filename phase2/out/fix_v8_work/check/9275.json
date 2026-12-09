@@ -1,0 +1,11 @@
+{
+ "region_id": 9275,
+ "agree": true,
+ "problems": [],
+ "minor": [
+  "Row 18 (Common examples | FDA | Teratogenic Risks | Other pregnancy | Suggested | Lactation | Notes) is printed at the foot of this page but is the first half of the NEXT page's repeated header, not drug data under 'Anticoagulants'. It must not be read as a data row.",
+  "Row 0 holds only the second half of the header; the first half (Common examples, FDA, Teratogenic Risks, Other pregnancy, Suggested, Lactation, Notes) is printed at the foot of PDF p465, so columns 1, 6 and 7 have no header on this page. info.txt shows continues_from=None; a continuation / header_from link is needed.",
+  "Cell 3,5: 'echocardiograph y' is a word broken by line wrap, as printed.",
+  "Printed typos kept: 'epoprosterol' (6,6), 'stared' (13,7)."
+ ]
+}

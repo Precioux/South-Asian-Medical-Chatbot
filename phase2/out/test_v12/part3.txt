@@ -1,0 +1,158 @@
+
+=================== s50_cardiovascular_drugs_pregnancy_0011 table 9277 pages [467] printed [454]
+--- flags: ['title_added'] -> ['title_added', 'fda_definitions_added']
+--- pdf_pages: [465, 467] -> [467]
+--- printed_pages: [452, 454] -> [454]
+--- region_ids -set() +{9259, 9260, 9261}
+--- regions removed []
+    added ['{"region_id": 9260, "page": 464, "box": [209.96, 408.016, 385.42, 418.109], "type": "caption", "role": "note"}', '{"region_id": 9261, "page": 464, "box": [65.492, 427.379, 521.412, 706.76], "type": "table", "role": "note"}', '{"region_id": 9259, "page": 464, "box": [72.0, 373.244, 523.416, 397.396], "type": "text", "role": "note"}']
+--- text
+--- 
++++ 
+@@ -10,0 +11,8 @@
++
++Table 1. FDA Drug Classifications (short form, printed page 451)
++Rating A: Controlled study in women fall to demonstrate a risk to the fetus in the first trimester; no evidence of a risk
++Rating B: Either animal-reproduction studies have note demonstrate a fetal risk but there are no controlled studies in pregnant women or animal-reproduction studies have shown adverse effect … that was not confirmed in controlled studies in women in the first trimester (and there is no evidence of a risk in later trimesters)
++Rating C: Either studies in animals have revealed adverse effects on the fetus … and there are no controlled studies in women or studies in women and animal are not available. Drugs should be given only if the potential benefits justify the potential risk to the fetus.
++Rating D: There is positive evidence of human fetal risk, but the benefits from use in pregnant women may be acceptable despite the risk …
++Rating X: Studies in animals or human beings have demonstrated fetal abnormalities … and the risk of the use of the drug in pregnant women clearly outweigh any possible benefit. There drug is contraindicated in women who are or may become pregnant.
++Decision making based on former US Food and Drug Administration (FAD) categories alone is no longer recommended.
+--- tokens: 493 -> 775
+=== FULL TEXT
+**Table 2. Medications during pregnancy (continued)**
+
+|  |  | Pregnancy Category | (First trimester) | concerns (second and Third Trimesters) | Evaluation |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Anticoagulants (continued) (merged: applies to all columns) | Anticoagulants (continued) | Anticoagulants (continued) | Anticoagulants (continued) | Anticoagulants (continued) | Anticoagulants (continued) | Anticoagulants (continued) | Anticoagulants (continued) |
+| Direct factor Xa inhibitors | Rivaroxaban | C | None reported | Theoretical risk of maternal hemorrhage |  | Unknown |  |
+| Fibrinolytics | Streptokinase | C | None reported |  |  | Unknown |  |
+| Inotropic / Vasopressors (merged: applies to all columns) | Inotropic / Vasopressors | Inotropic / Vasopressors | Inotropic / Vasopressors | Inotropic / Vasopressors | Inotropic / Vasopressors | Inotropic / Vasopressors | Inotropic / Vasopressors |
+| Cardiac glycosides | Digoxin Digitalis | C | None reported |  |  | Yes |  |
+| Adrenergic agents | Epinephrine Norepinephrine Phenylephrine Dopamine Isoproterenol | C | Possible association with gastroschisis or hemifacial microsomia (phenylephrine) |  |  | Probably safe (dopamine) Unknown (epinephrine, norepinephrine , phenylephrine, isoproterenol) |  |
+
+Table 1. FDA Drug Classifications (short form, printed page 451)
+Rating A: Controlled study in women fall to demonstrate a risk to the fetus in the first trimester; no evidence of a risk
+Rating B: Either animal-reproduction studies have note demonstrate a fetal risk but there are no controlled studies in pregnant women or animal-reproduction studies have shown adverse effect … that was not confirmed in controlled studies in women in the first trimester (and there is no evidence of a risk in later trimesters)
+Rating C: Either studies in animals have revealed adverse effects on the fetus … and there are no controlled studies in women or studies in women and animal are not available. Drugs should be given only if the potential benefits justify the potential risk to the fetus.
+Rating D: There is positive evidence of human fetal risk, but the benefits from use in pregnant women may be acceptable despite the risk …
+Rating X: Studies in animals or human beings have demonstrated fetal abnormalities … and the risk of the use of the drug in pregnant women clearly outweigh any possible benefit. There drug is contraindicated in women who are or may become pregnant.
+Decision making based on former US Food and Drug Administration (FAD) categories alone is no longer recommended.
+
+=================== s50_cardiovascular_drugs_pregnancy_0012 table 9277 pages [467] printed [454]
+--- flags: ['title_added'] -> ['title_added', 'fda_definitions_added']
+--- pdf_pages: [465, 467] -> [467]
+--- printed_pages: [452, 454] -> [454]
+--- region_ids -set() +{9259, 9260, 9261}
+--- regions removed []
+    added ['{"region_id": 9260, "page": 464, "box": [209.96, 408.016, 385.42, 418.109], "type": "caption", "role": "note"}', '{"region_id": 9261, "page": 464, "box": [65.492, 427.379, 521.412, 706.76], "type": "table", "role": "note"}', '{"region_id": 9259, "page": 464, "box": [72.0, 373.244, 523.416, 397.396], "type": "text", "role": "note"}']
+--- text
+--- 
++++ 
+@@ -8,0 +9,8 @@
++
++Table 1. FDA Drug Classifications (short form, printed page 451)
++Rating A: Controlled study in women fall to demonstrate a risk to the fetus in the first trimester; no evidence of a risk
++Rating B: Either animal-reproduction studies have note demonstrate a fetal risk but there are no controlled studies in pregnant women or animal-reproduction studies have shown adverse effect … that was not confirmed in controlled studies in women in the first trimester (and there is no evidence of a risk in later trimesters)
++Rating C: Either studies in animals have revealed adverse effects on the fetus … and there are no controlled studies in women or studies in women and animal are not available. Drugs should be given only if the potential benefits justify the potential risk to the fetus.
++Rating D: There is positive evidence of human fetal risk, but the benefits from use in pregnant women may be acceptable despite the risk …
++Rating X: Studies in animals or human beings have demonstrated fetal abnormalities … and the risk of the use of the drug in pregnant women clearly outweigh any possible benefit. There drug is contraindicated in women who are or may become pregnant.
++Decision making based on former US Food and Drug Administration (FAD) categories alone is no longer recommended.
+--- tokens: 514 -> 796
+=== FULL TEXT
+**Table 2. Medications during pregnancy (continued)**
+
+|  |  | Pregnancy Category | (First trimester) | concerns (second and Third Trimesters) | Evaluation |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Antiarrhythmics (merged: applies to all columns) | Antiarrhythmics | Antiarrhythmics | Antiarrhythmics | Antiarrhythmics | Antiarrhythmics | Antiarrhythmics | Antiarrhythmics |
+| ß-Blockers (merged: same for 4 rows, not all in this part) | Metoprolol | C | None reported (merged: same for 4 rows, not all in this part) | Association with fetal growth restriction in second and third trimesters (atenolol, propranolol), neonatal bradycardia (esmolol, nadolol) (merged: same for 4 rows, not all in this part) | Consider serial fetal sonography to assess interval fetal growth in second and third trimesters. (merged: same for 4 rows, not all in this part) | Except for atenolol, probably safe (merged: same for 4 rows, not all in this part) |  |
+| ß-Blockers | Propranolol | C | None reported | Association with fetal growth restriction in second and third trimesters (atenolol, propranolol), neonatal bradycardia (esmolol, nadolol) | Consider serial fetal sonography to assess interval fetal growth in second and third trimesters. | Except for atenolol, probably safe |  |
+| ß-Blockers | Carvedilol | C | None reported | Association with fetal growth restriction in second and third trimesters (atenolol, propranolol), neonatal bradycardia (esmolol, nadolol) | Consider serial fetal sonography to assess interval fetal growth in second and third trimesters. | Except for atenolol, probably safe |  |
+
+Table 1. FDA Drug Classifications (short form, printed page 451)
+Rating A: Controlled study in women fall to demonstrate a risk to the fetus in the first trimester; no evidence of a risk
+Rating B: Either animal-reproduction studies have note demonstrate a fetal risk but there are no controlled studies in pregnant women or animal-reproduction studies have shown adverse effect … that was not confirmed in controlled studies in women in the first trimester (and there is no evidence of a risk in later trimesters)
+Rating C: Either studies in animals have revealed adverse effects on the fetus … and there are no controlled studies in women or studies in women and animal are not available. Drugs should be given only if the potential benefits justify the potential risk to the fetus.
+Rating D: There is positive evidence of human fetal risk, but the benefits from use in pregnant women may be acceptable despite the risk …
+Rating X: Studies in animals or human beings have demonstrated fetal abnormalities … and the risk of the use of the drug in pregnant women clearly outweigh any possible benefit. There drug is contraindicated in women who are or may become pregnant.
+Decision making based on former US Food and Drug Administration (FAD) categories alone is no longer recommended.
+
+=================== s50_cardiovascular_drugs_pregnancy_0013 table 9277 pages [467] printed [454]
+--- flags: ['title_added'] -> ['title_added', 'fda_definitions_added']
+--- pdf_pages: [465, 467] -> [467]
+--- printed_pages: [452, 454] -> [454]
+--- region_ids -set() +{9259, 9260, 9261}
+--- regions removed []
+    added ['{"region_id": 9260, "page": 464, "box": [209.96, 408.016, 385.42, 418.109], "type": "caption", "role": "note"}', '{"region_id": 9261, "page": 464, "box": [65.492, 427.379, 521.412, 706.76], "type": "table", "role": "note"}', '{"region_id": 9259, "page": 464, "box": [72.0, 373.244, 523.416, 397.396], "type": "text", "role": "note"}']
+--- text
+--- 
++++ 
+@@ -10,0 +11,8 @@
++
++Table 1. FDA Drug Classifications (short form, printed page 451)
++Rating A: Controlled study in women fall to demonstrate a risk to the fetus in the first trimester; no evidence of a risk
++Rating B: Either animal-reproduction studies have note demonstrate a fetal risk but there are no controlled studies in pregnant women or animal-reproduction studies have shown adverse effect … that was not confirmed in controlled studies in women in the first trimester (and there is no evidence of a risk in later trimesters)
++Rating C: Either studies in animals have revealed adverse effects on the fetus … and there are no controlled studies in women or studies in women and animal are not available. Drugs should be given only if the potential benefits justify the potential risk to the fetus.
++Rating D: There is positive evidence of human fetal risk, but the benefits from use in pregnant women may be acceptable despite the risk …
++Rating X: Studies in animals or human beings have demonstrated fetal abnormalities … and the risk of the use of the drug in pregnant women clearly outweigh any possible benefit. There drug is contraindicated in women who are or may become pregnant.
++Decision making based on former US Food and Drug Administration (FAD) categories alone is no longer recommended.
+--- tokens: 484 -> 766
+=== FULL TEXT
+**Table 2. Medications during pregnancy (continued)**
+
+|  |  | Pregnancy Category | (First trimester) | concerns (second and Third Trimesters) | Evaluation |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Antiarrhythmics (merged: applies to all columns) | Antiarrhythmics | Antiarrhythmics | Antiarrhythmics | Antiarrhythmics | Antiarrhythmics | Antiarrhythmics | Antiarrhythmics |
+| ß-Blockers (merged: same for 4 rows, not all in this part) | Atenolol | D | None reported (merged: same for 4 rows, not all in this part) | Association with fetal growth restriction in second and third trimesters (atenolol, propranolol), neonatal bradycardia (esmolol, nadolol) (merged: same for 4 rows, not all in this part) | Consider serial fetal sonography to assess interval fetal growth in second and third trimesters. (merged: same for 4 rows, not all in this part) | Except for atenolol, probably safe (merged: same for 4 rows, not all in this part) |  |
+| Class 1A (merged: same for 2 rows) | Quinidine | C | None reported (merged: same for 2 rows) |  |  | Yes (merged: same for 2 rows) |  |
+| Class 1A | Procainamide | C | None reported |  |  | Yes |  |
+| Class 1C | Flecainide | C | None reported |  |  | Yes |  |
+|  | Common examples | FDA | Teratogenic Risks | Other pregnancy | Suggested | Lactation | Notes |
+
+Table 1. FDA Drug Classifications (short form, printed page 451)
+Rating A: Controlled study in women fall to demonstrate a risk to the fetus in the first trimester; no evidence of a risk
+Rating B: Either animal-reproduction studies have note demonstrate a fetal risk but there are no controlled studies in pregnant women or animal-reproduction studies have shown adverse effect … that was not confirmed in controlled studies in women in the first trimester (and there is no evidence of a risk in later trimesters)
+Rating C: Either studies in animals have revealed adverse effects on the fetus … and there are no controlled studies in women or studies in women and animal are not available. Drugs should be given only if the potential benefits justify the potential risk to the fetus.
+Rating D: There is positive evidence of human fetal risk, but the benefits from use in pregnant women may be acceptable despite the risk …
+Rating X: Studies in animals or human beings have demonstrated fetal abnormalities … and the risk of the use of the drug in pregnant women clearly outweigh any possible benefit. There drug is contraindicated in women who are or may become pregnant.
+Decision making based on former US Food and Drug Administration (FAD) categories alone is no longer recommended.
+
+=================== s50_cardiovascular_drugs_pregnancy_0014 table 9279 pages [468] printed [455]
+--- flags: ['title_added'] -> ['title_added', 'fda_definitions_added']
+--- pdf_pages: [465, 468] -> [468]
+--- printed_pages: [452, 455] -> [455]
+--- region_ids -set() +{9259, 9260, 9261}
+--- regions removed []
+    added ['{"region_id": 9260, "page": 464, "box": [209.96, 408.016, 385.42, 418.109], "type": "caption", "role": "note"}', '{"region_id": 9261, "page": 464, "box": [65.492, 427.379, 521.412, 706.76], "type": "table", "role": "note"}', '{"region_id": 9259, "page": 464, "box": [72.0, 373.244, 523.416, 397.396], "type": "text", "role": "note"}']
+--- text
+--- 
++++ 
+@@ -10,0 +11,8 @@
++
++Table 1. FDA Drug Classifications (short form, printed page 451)
++Rating A: Controlled study in women fall to demonstrate a risk to the fetus in the first trimester; no evidence of a risk
++Rating B: Either animal-reproduction studies have note demonstrate a fetal risk but there are no controlled studies in pregnant women or animal-reproduction studies have shown adverse effect … that was not confirmed in controlled studies in women in the first trimester (and there is no evidence of a risk in later trimesters)
++Rating C: Either studies in animals have revealed adverse effects on the fetus … and there are no controlled studies in women or studies in women and animal are not available. Drugs should be given only if the potential benefits justify the potential risk to the fetus.
++Rating D: There is positive evidence of human fetal risk, but the benefits from use in pregnant women may be acceptable despite the risk …
++Rating X: Studies in animals or human beings have demonstrated fetal abnormalities … and the risk of the use of the drug in pregnant women clearly outweigh any possible benefit. There drug is contraindicated in women who are or may become pregnant.
++Decision making based on former US Food and Drug Administration (FAD) categories alone is no longer recommended.
+--- tokens: 246 -> 528
+=== FULL TEXT
+**Table 2. Medications during pregnancy (continued)**
+
+**Antiarrhythmics (Continued)**
+
+|  |  | Pregnancy Category | (First trimester) | concerns (second and Third Trimesters) | Evaluation |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Class III (merged: same for 2 rows) | Sotalol | B | None reported |  |  | No |  |
+| Class III | Amiodarone | D |  | Thyroid dysfunction |  | No WHO / (AAP Yes) |  |
+| Purine nucleosides | Adenosine | C | None reported |  |  | Unkown |  |
+AAP: American Academy of Pediatrics; FDA: US Food and Drug administration; LMWH: low-molecular- weight heparin; PDA: Paten ductus arteriosus; and WHO: World Health Organization.
+
+Table 1. FDA Drug Classifications (short form, printed page 451)
+Rating A: Controlled study in women fall to demonstrate a risk to the fetus in the first trimester; no evidence of a risk
+Rating B: Either animal-reproduction studies have note demonstrate a fetal risk but there are no controlled studies in pregnant women or animal-reproduction studies have shown adverse effect … that was not confirmed in controlled studies in women in the first trimester (and there is no evidence of a risk in later trimesters)
+Rating C: Either studies in animals have revealed adverse effects on the fetus … and there are no controlled studies in women or studies in women and animal are not available. Drugs should be given only if the potential benefits justify the potential risk to the fetus.
+Rating D: There is positive evidence of human fetal risk, but the benefits from use in pregnant women may be acceptable despite the risk …
+Rating X: Studies in animals or human beings have demonstrated fetal abnormalities … and the risk of the use of the drug in pregnant women clearly outweigh any possible benefit. There drug is contraindicated in women who are or may become pregnant.
+Decision making based on former US Food and Drug Administration (FAD) categories alone is no longer recommended.

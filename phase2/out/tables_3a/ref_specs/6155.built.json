@@ -1,0 +1,369 @@
+{
+ "rid": 6155,
+ "page": 302,
+ "nrows": 9,
+ "ncols": 2,
+ "header_rows": 2,
+ "cells": [
+  {
+   "r": 0,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "box": [
+    76,
+    188,
+    492,
+    203.5
+   ],
+   "text": "Chronic coronary syndrome categories according to the ESC Guidelines:",
+   "word_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "r": 1,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    76,
+    203.5,
+    133,
+    217.5
+   ],
+   "text": "Category",
+   "word_ids": [
+    9
+   ]
+  },
+  {
+   "r": 1,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    133,
+    203.5,
+    492,
+    217.5
+   ],
+   "text": "Description",
+   "word_ids": [
+    10
+   ]
+  },
+  {
+   "r": 2,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    76,
+    217.5,
+    133,
+    232
+   ],
+   "text": "1",
+   "word_ids": [
+    11
+   ]
+  },
+  {
+   "r": 2,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    133,
+    217.5,
+    492,
+    232
+   ],
+   "text": "Patients with suspected CAD and “stable” angina symptoms*",
+   "word_ids": [
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "r": 3,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    76,
+    232,
+    133,
+    260.5
+   ],
+   "text": "2",
+   "word_ids": [
+    20
+   ]
+  },
+  {
+   "r": 3,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    133,
+    232,
+    492,
+    260.5
+   ],
+   "text": "Patient with new onset of heart failure or left ventricular dysfunction and suspected CAD",
+   "word_ids": [
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34
+   ]
+  },
+  {
+   "r": 4,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    76,
+    260.5,
+    133,
+    288.5
+   ],
+   "text": "3",
+   "word_ids": [
+    35
+   ]
+  },
+  {
+   "r": 4,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    133,
+    260.5,
+    492,
+    288.5
+   ],
+   "text": "Asymptomatic and symptomatic patients <1 year after an ACS or recent revascularisation",
+   "word_ids": [
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47
+   ]
+  },
+  {
+   "r": 5,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    76,
+    288.5,
+    133,
+    302.5
+   ],
+   "text": "4",
+   "word_ids": [
+    48
+   ]
+  },
+  {
+   "r": 5,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    133,
+    288.5,
+    492,
+    302.5
+   ],
+   "text": "Patients > 1 year after initial angina diagnosis or revascularisation",
+   "word_ids": [
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58
+   ]
+  },
+  {
+   "r": 6,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    76,
+    302.5,
+    133,
+    316.5
+   ],
+   "text": "5",
+   "word_ids": [
+    59
+   ]
+  },
+  {
+   "r": 6,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    133,
+    302.5,
+    492,
+    316.5
+   ],
+   "text": "Patients with angina and suspected vasospastic or microvascular disease",
+   "word_ids": [
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68
+   ]
+  },
+  {
+   "r": 7,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    76,
+    316.5,
+    133,
+    331.5
+   ],
+   "text": "6",
+   "word_ids": [
+    69
+   ]
+  },
+  {
+   "r": 7,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    133,
+    316.5,
+    492,
+    331.5
+   ],
+   "text": "Asymptomatic patients in whom CAD is detected at screening",
+   "word_ids": [
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78
+   ]
+  },
+  {
+   "r": 8,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "box": [
+    76,
+    331.5,
+    492,
+    360
+   ],
+   "text": "* including dyspnoea as angina equivalent. ACS: acute coronary syndrome, CAD: coronary artery disease, ESC European Society of Cardiology.",
+   "word_ids": [
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97
+   ]
+  }
+ ],
+ "words_total": 98,
+ "words_unassigned": [],
+ "image_table": false,
+ "notes": "Row 0 = title row spanning both columns; row 1 = Category/Description; last row = footnote spanning both columns.",
+ "mode": "geometry",
+ "rows": [
+  188,
+  203.5,
+  217.5,
+  232,
+  260.5,
+  288.5,
+  302.5,
+  316.5,
+  331.5,
+  360
+ ],
+ "cols": [
+  76,
+  133,
+  492
+ ]
+}

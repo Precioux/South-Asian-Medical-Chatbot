@@ -1,0 +1,394 @@
+{
+ "rid": 1031,
+ "is_table": true,
+ "header_rows": 1,
+ "continuation": false,
+ "cells": [
+  {
+   "r": 0,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": ""
+  },
+  {
+   "r": 0,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "Danger"
+  },
+  {
+   "r": 0,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "Abnormal"
+  },
+  {
+   "r": 0,
+   "c": 4,
+   "rs": 1,
+   "cs": 1,
+   "text": "Normal"
+  },
+  {
+   "r": 0,
+   "c": 5,
+   "rs": 1,
+   "cs": 1,
+   "text": "Abnormal"
+  },
+  {
+   "r": 0,
+   "c": 6,
+   "rs": 1,
+   "cs": 1,
+   "text": "Danger"
+  },
+  {
+   "r": 0,
+   "c": 7,
+   "rs": 1,
+   "cs": 1,
+   "text": "Treatment if danger signs"
+  },
+  {
+   "r": 1,
+   "c": 0,
+   "rs": 2,
+   "cs": 1,
+   "text": "A Airway"
+  },
+  {
+   "r": 1,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "GCS"
+  },
+  {
+   "r": 1,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "3 – 8"
+  },
+  {
+   "r": 1,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "9 – 14"
+  },
+  {
+   "r": 1,
+   "c": 4,
+   "rs": 1,
+   "cs": 1,
+   "text": "15"
+  },
+  {
+   "r": 1,
+   "c": 5,
+   "rs": 1,
+   "cs": 1,
+   "text": ""
+  },
+  {
+   "r": 1,
+   "c": 6,
+   "rs": 1,
+   "cs": 1,
+   "text": ""
+  },
+  {
+   "r": 1,
+   "c": 7,
+   "rs": 2,
+   "cs": 1,
+   "text": "PROTECT AIRWAY Lateral position Chin tilt / jaw thrust Oro-pharyngeal airway suction"
+  },
+  {
+   "r": 2,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Airway sound"
+  },
+  {
+   "r": 2,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": ""
+  },
+  {
+   "r": 2,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": ""
+  },
+  {
+   "r": 2,
+   "c": 4,
+   "rs": 1,
+   "cs": 1,
+   "text": "Normal airway sound"
+  },
+  {
+   "r": 2,
+   "c": 5,
+   "rs": 1,
+   "cs": 1,
+   "text": ""
+  },
+  {
+   "r": 2,
+   "c": 6,
+   "rs": 1,
+   "cs": 1,
+   "text": "Abnormal airway sound"
+  },
+  {
+   "r": 3,
+   "c": 0,
+   "rs": 3,
+   "cs": 1,
+   "text": "B Breathing"
+  },
+  {
+   "r": 3,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "RR/min"
+  },
+  {
+   "r": 3,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "< 8"
+  },
+  {
+   "r": 3,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "8 – 11"
+  },
+  {
+   "r": 3,
+   "c": 4,
+   "rs": 1,
+   "cs": 1,
+   "text": "12 – 18"
+  },
+  {
+   "r": 3,
+   "c": 5,
+   "rs": 1,
+   "cs": 1,
+   "text": "19 – 30"
+  },
+  {
+   "r": 3,
+   "c": 6,
+   "rs": 1,
+   "cs": 1,
+   "text": "> 30"
+  },
+  {
+   "r": 3,
+   "c": 7,
+   "rs": 3,
+   "cs": 1,
+   "text": "HYPOXIA? Sit patient up (if no shock) Increase Oxygen"
+  },
+  {
+   "r": 4,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "FiO2"
+  },
+  {
+   "r": 4,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": ""
+  },
+  {
+   "r": 4,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": ""
+  },
+  {
+   "r": 4,
+   "c": 4,
+   "rs": 1,
+   "cs": 1,
+   "text": "Air"
+  },
+  {
+   "r": 4,
+   "c": 5,
+   "rs": 1,
+   "cs": 1,
+   "text": "< 80% or ≤10L/min"
+  },
+  {
+   "r": 4,
+   "c": 6,
+   "rs": 1,
+   "cs": 1,
+   "text": "80-100% or > 10l/min"
+  },
+  {
+   "r": 5,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "SpO2 (%)"
+  },
+  {
+   "r": 5,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "< 90%"
+  },
+  {
+   "r": 5,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "90 - 94"
+  },
+  {
+   "r": 5,
+   "c": 4,
+   "rs": 1,
+   "cs": 1,
+   "text": "95 - 100"
+  },
+  {
+   "r": 5,
+   "c": 5,
+   "rs": 1,
+   "cs": 1,
+   "text": ""
+  },
+  {
+   "r": 5,
+   "c": 6,
+   "rs": 1,
+   "cs": 1,
+   "text": ""
+  },
+  {
+   "r": 6,
+   "c": 0,
+   "rs": 2,
+   "cs": 1,
+   "text": "C Circulation"
+  },
+  {
+   "r": 6,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "HR/min"
+  },
+  {
+   "r": 6,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "< 40"
+  },
+  {
+   "r": 6,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "40 – 59"
+  },
+  {
+   "r": 6,
+   "c": 4,
+   "rs": 1,
+   "cs": 1,
+   "text": "60 – 100"
+  },
+  {
+   "r": 6,
+   "c": 5,
+   "rs": 1,
+   "cs": 1,
+   "text": "101 – 130"
+  },
+  {
+   "r": 6,
+   "c": 6,
+   "rs": 1,
+   "cs": 1,
+   "text": "> 130"
+  },
+  {
+   "r": 6,
+   "c": 7,
+   "rs": 2,
+   "cs": 1,
+   "text": "SHOCK? Tip bed head-down IV RL/NS 500ml in 30min Recheck & repeat as long as sign persists If > 2L given in 2h: call doctor"
+  },
+  {
+   "r": 7,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "SBP (mmHg)"
+  },
+  {
+   "r": 7,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "< 90"
+  },
+  {
+   "r": 7,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "90 - 99"
+  },
+  {
+   "r": 7,
+   "c": 4,
+   "rs": 1,
+   "cs": 1,
+   "text": "100 - 180"
+  },
+  {
+   "r": 7,
+   "c": 5,
+   "rs": 1,
+   "cs": 1,
+   "text": "> 180"
+  },
+  {
+   "r": 7,
+   "c": 6,
+   "rs": 1,
+   "cs": 1,
+   "text": ""
+  }
+ ],
+ "notes": "Low-resolution image. Line-wrap hyphens joined (Abnormal, Breathing, Circulation). Cell [4,6] litre letter looks lowercase \"l\" in \"10l/min\" (uncertain l/L). FiO2/SpO2 digits are not printed as subscripts. Table title above the grid not included."
+}

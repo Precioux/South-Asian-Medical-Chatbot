@@ -1,0 +1,13 @@
+page,region_id,mention,number,status,targets
+91,1945,Table-2,2,resolved,[1949]
+109,2230,table_ 1,1,resolved,[2244]
+113,2294,Table 2,2,resolved,[2258]
+116,2307,Table 6,6,unresolved,[]
+296,6041,Table 3,3,resolved,[6051]
+296,6041,Table 4,4,resolved,[6052]
+315,6343,Table 1,1,unresolved,[]
+436,8636,table 2,2,unresolved,[]
+455,9082,Table 4,4,resolved,[9089]
+460,9191,Table 7,7,resolved,[9193]
+460,9191,Table 8,8,resolved,[9197]
+464,9256,Table 2,2,resolved,[9273]

@@ -1,0 +1,10 @@
+page,kind,line_or_wrap,pdf_pair,why,containers_of_part1,containers_of_part2,text1,text2
+72,times10,line,75 × 10 9,"same container, not adjacent in its text","('reg', 1561)","('reg', 1561)",10^9/L o Consider transfusion of platelets when the platelet count is < 75 × bas,10^9/L o Consider transfusion of platelets when the platelet count is < 75 × bas
+86,sign_num,line,≤ 8,"same container, not adjacent in its text","('reg', 1824)","('reg', 1824)","Priority on arrival is making sure that airway (A), breathing (B), and circulati","Priority on arrival is making sure that airway (A), breathing (B), and circulati"
+140,num_unit,line,2 mg,"same container, not adjacent in its text","('reg', 2777)","('reg', 2777)",1–2 • Administer test dose mg IV/IM:,1–2 • Administer test dose mg IV/IM:
+253,sign_num,line,≤ 180,"same container, not adjacent in its text","('reg', 5072)","('reg', 5072)",• (≤ Glucose control 180 mg/dL),• (≤ Glucose control 180 mg/dL)
+296,sign_num,line,≤ 108,SPLIT,"('cell', 6032, 3)","('cell', 6032, 5)",Low ≤,108 < 1
+296,sign_num,line,> 3,SPLIT,"('cell', 6032, 11)","('cell', 6032, 10)",>,>140 3
+309,num_unit,wrap,0.75 mg,"same container, not adjacent in its text","('reg', 6293)","('reg', 6293)","Lidocaine IV: 1 mg/kg bolus, 1–3mg/min or 1-1.5 mg/kg. Repeat 0.5–0.75 ■ mg/kg b","Lidocaine IV: 1 mg/kg bolus, 1–3mg/min or 1-1.5 mg/kg. Repeat 0.5–0.75 ■ mg/kg b"
+452,sign_num,line,> 27,"same container, not adjacent in its text","('reg', 9014)","('reg', 9014)",- Intervention before pregnancy is recommended if ascending aorta ≥ 45mm in pati,- Intervention before pregnancy is recommended if ascending aorta ≥ 45mm in pati
+452,sign_num,wrap,≥ 50,"same container, not adjacent in its text","('reg', 9014)","('reg', 9014)",- Intervention before pregnancy is recommended if ascending aorta ≥ 45mm in pati,- Intervention before pregnancy is recommended if ascending aorta ≥ 45mm in pati

@@ -1,0 +1,4016 @@
+[
+ {
+  "table": 795,
+  "page": 31,
+  "chunks": [
+   "s02_oxygen_therapy_respiratory_0004"
+  ],
+  "cells": [
+   {
+    "table": 795,
+    "row": 0,
+    "col": 0,
+    "row_span": 5,
+    "col_span": 1,
+    "text": "Non-invasive O2 delivery devices",
+    "note": "(merged: same for 5 rows)"
+   },
+   {
+    "table": 795,
+    "row": 5,
+    "col": 0,
+    "row_span": 5,
+    "col_span": 1,
+    "text": "Advanced non- invasive O2 delivery devices",
+    "note": "(merged: same for 5 rows)"
+   },
+   {
+    "table": 795,
+    "row": 6,
+    "col": 2,
+    "row_span": 4,
+    "col_span": 1,
+    "text": "10 – 80L/min",
+    "note": "(merged: same for 4 rows)"
+   },
+   {
+    "table": 795,
+    "row": 6,
+    "col": 3,
+    "row_span": 4,
+    "col_span": 1,
+    "text": "0.21 – 1.0",
+    "note": "(merged: same for 4 rows)"
+   }
+  ]
+ },
+ {
+  "table": 965,
+  "page": 43,
+  "chunks": [
+   "s03_early_warning_score_0003",
+   "s03_early_warning_score_0004"
+  ],
+  "cells": [
+   {
+    "table": 965,
+    "row": 0,
+    "col": 0,
+    "row_span": 2,
+    "col_span": 1,
+    "text": "Physiological parameter",
+    "note": "(merged: same for 2 rows)"
+   },
+   {
+    "table": 965,
+    "row": 0,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 7,
+    "text": "SCORE",
+    "note": "(merged: same for 7 columns)"
+   }
+  ]
+ },
+ {
+  "table": 1031,
+  "page": 47,
+  "chunks": [
+   "s03_early_warning_score_0014",
+   "s03_early_warning_score_0015"
+  ],
+  "cells": [
+   {
+    "table": 1031,
+    "row": 1,
+    "col": 0,
+    "row_span": 2,
+    "col_span": 1,
+    "text": "A Airway",
+    "note": "(merged: same for 2 rows)"
+   },
+   {
+    "table": 1031,
+    "row": 1,
+    "col": 7,
+    "row_span": 2,
+    "col_span": 1,
+    "text": "PROTECT AIRWAY Lateral position Chin tilt / jaw thrust Oro-pharyngeal airway suction",
+    "note": "(merged: same for 2 rows)"
+   },
+   {
+    "table": 1031,
+    "row": 3,
+    "col": 0,
+    "row_span": 3,
+    "col_span": 1,
+    "text": "B Breath-ing",
+    "note": "(merged: same for 3 rows)"
+   },
+   {
+    "table": 1031,
+    "row": 3,
+    "col": 7,
+    "row_span": 3,
+    "col_span": 1,
+    "text": "HYPOXIA? Sit patient up (if no shock) Increase Oxygen",
+    "note": "(merged: same for 3 rows)"
+   },
+   {
+    "table": 1031,
+    "row": 6,
+    "col": 0,
+    "row_span": 2,
+    "col_span": 1,
+    "text": "C Circula-tion",
+    "note": "(merged: same for 2 rows)"
+   },
+   {
+    "table": 1031,
+    "row": 6,
+    "col": 7,
+    "row_span": 2,
+    "col_span": 1,
+    "text": "SHOCK? Tip bed head-down IV RL/NS 500ml in 30min Recheck & repeat as long as sign persists If > 2L given in 2h: call doctor",
+    "note": "(merged: same for 2 rows)"
+   }
+  ]
+ },
+ {
+  "table": 1145,
+  "page": 53,
+  "chunks": [
+   "s04_shock_0016",
+   "s04_shock_0017"
+  ],
+  "cells": [
+   {
+    "table": 1145,
+    "row": 0,
+    "col": 0,
+    "row_span": 2,
+    "col_span": 1,
+    "text": "Variable",
+    "note": "(merged: same for 2 rows)"
+   },
+   {
+    "table": 1145,
+    "row": 0,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 5,
+    "text": "SOFA Score",
+    "note": "(merged: same for 5 columns)"
+   }
+  ]
+ },
+ {
+  "table": 1215,
+  "page": 56,
+  "chunks": [
+   "s04_shock_0024",
+   "s04_shock_0025"
+  ],
+  "cells": [
+   {
+    "table": 1215,
+    "row": 2,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Notes: ▪ The presence or likelihood of severe, ongoing hemorrhage, Massive Transfusion Protocol (MTP) in a 1:1:1 ratio of plasma to platelets to pRBCs is generally used.",
+    "note": "(merged: applies to all columns)"
+   }
+  ]
+ },
+ {
+  "table": 1730,
+  "page": 81,
+  "chunks": [
+   "s06_stroke_syndrome_emergency_0016"
+  ],
+  "cells": [
+   {
+    "table": 1730,
+    "row": 5,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Score = sum of points.",
+    "note": "(merged: applies to all columns)"
+   }
+  ]
+ },
+ {
+  "table": 1949,
+  "page": 92,
+  "chunks": [
+   "s07_coma_0007"
+  ],
+  "cells": [
+   {
+    "table": 1949,
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Eye Opening Response",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 1949,
+    "row": 5,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Verbal Response",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 1949,
+    "row": 11,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Motor Response",
+    "note": "(merged: applies to all columns)"
+   }
+  ]
+ },
+ {
+  "table": 1959,
+  "page": 93,
+  "chunks": [
+   "s07_coma_0010"
+  ],
+  "cells": [
+   {
+    "table": 1959,
+    "row": 0,
+    "col": 0,
+    "row_span": 2,
+    "col_span": 1,
+    "text": "Coma",
+    "note": "(merged: same for 2 rows)"
+   },
+   {
+    "table": 1959,
+    "row": 0,
+    "col": 2,
+    "row_span": 2,
+    "col_span": 1,
+    "text": "Delirium / Dementia",
+    "note": "(merged: same for 2 rows)"
+   },
+   {
+    "table": 1959,
+    "row": 2,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 4,
+    "text": "arousal = Awake, content of consciousness = cognitive function + psychic function = Aware",
+    "note": "(merged: applies to all columns)"
+   }
+  ]
+ },
+ {
+  "table": 1989,
+  "page": 95,
+  "chunks": [
+   "s07_coma_0016",
+   "s07_coma_0017"
+  ],
+  "cells": [
+   {
+    "table": 1989,
+    "row": 4,
+    "col": 0,
+    "row_span": 2,
+    "col_span": 1,
+    "text": "If the patient is hypertensive (And Intracranial hemorrhage or acute ischemic stroke) if there is clinical suspicion for raised intracranial pressure (with HTN)",
+    "note": "(merged: same for 2 rows)"
+   }
+  ]
+ },
+ {
+  "table": 2090,
+  "page": 102,
+  "chunks": [
+   "s08_allergic_reaction_0010"
+  ],
+  "cells": [
+   {
+    "table": 2090,
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Differential Diagnosis of Anaphylaxis",
+    "note": "(merged: applies to all columns)"
+   }
+  ]
+ },
+ {
+  "table": 2303,
+  "page": 115,
+  "chunks": [
+   "s09_general_management_poisoning_0020",
+   "s09_general_management_poisoning_0021",
+   "s09_general_management_poisoning_0022"
+  ],
+  "cells": [
+   {
+    "table": 2303,
+    "row": 14,
+    "col": 0,
+    "row_span": 2,
+    "col_span": 1,
+    "text": "Pyridoxine",
+    "note": "(merged: same for 2 rows)"
+   },
+   {
+    "table": 2303,
+    "row": 14,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "g for g if amount of isoniazid ingested is unknown, otherwise:",
+    "note": "(merged: same for both columns \"Initial pediatric dose\" and \"Initial adult Dose\")"
+   },
+   {
+    "table": 2303,
+    "row": 14,
+    "col": 3,
+    "row_span": 2,
+    "col_span": 1,
+    "text": "Isoniazid",
+    "note": "(merged: same for 2 rows)"
+   }
+  ]
+ },
+ {
+  "table": 2305,
+  "page": 116,
+  "chunks": [
+   "s09_general_management_poisoning_0023"
+  ],
+  "cells": [
+   {
+    "table": 2305,
+    "row": 0,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "1-2 mEq/kg IV over 1-2min followed by 0.3 mEq/kg/h IV infusion",
+    "note": "(merged: same for both columns \"Initial pediatric dose\" and \"Initial adult Dose\")"
+   }
+  ]
+ },
+ {
+  "table": 3189,
+  "page": 159,
+  "chunks": [
+   "s14_cardiopulmonary_arrest_basic_0017",
+   "s14_cardiopulmonary_arrest_basic_0018",
+   "s14_cardiopulmonary_arrest_basic_0019",
+   "s14_cardiopulmonary_arrest_basic_0020",
+   "s14_cardiopulmonary_arrest_basic_0052",
+   "s14_cardiopulmonary_arrest_basic_0053"
+  ],
+  "cells": [
+   {
+    "table": 3189,
+    "row": 3,
+    "col": 0,
+    "row_span": 2,
+    "col_span": 1,
+    "text": "Atropine",
+    "note": "(merged: same for 2 rows)"
+   },
+   {
+    "table": 3189,
+    "row": 3,
+    "col": 3,
+    "row_span": 2,
+    "col_span": 1,
+    "text": "• Cardiac and BP monitoring • Do not use in glaucoma or tachyarrhythmias • Minimum dose 1 mg",
+    "note": "(merged: same for 2 rows)"
+   },
+   {
+    "table": 3189,
+    "row": 6,
+    "col": 0,
+    "row_span": 3,
+    "col_span": 1,
+    "text": "Epinephrine",
+    "note": "(merged: same for 3 rows)"
+   },
+   {
+    "table": 3189,
+    "row": 6,
+    "col": 3,
+    "row_span": 3,
+    "col_span": 1,
+    "text": "• Continuous cardiac monitoring • Note: Distinguish between 1:1000 and 1:10000 concentrations • Give via central line when possible",
+    "note": "(merged: same for 3 rows)"
+   },
+   {
+    "table": 3189,
+    "row": 9,
+    "col": 0,
+    "row_span": 2,
+    "col_span": 1,
+    "text": "Lidocaine (Lidocaine is recommended when Amiodarone is not available)",
+    "note": "(merged: same for 2 rows)"
+   },
+   {
+    "table": 3189,
+    "row": 9,
+    "col": 3,
+    "row_span": 2,
+    "col_span": 1,
+    "text": "• Cardiac and BP monitoring • Rapid bolus can cause hypotension and bradycardia • Use with caution in renal failure",
+    "note": "(merged: same for 2 rows)"
+   },
+   {
+    "table": 3189,
+    "row": 11,
+    "col": 0,
+    "row_span": 2,
+    "col_span": 1,
+    "text": "Magnesium Sulfate",
+    "note": "(merged: same for 2 rows)"
+   },
+   {
+    "table": 3189,
+    "row": 11,
+    "col": 3,
+    "row_span": 2,
+    "col_span": 1,
+    "text": "• Cardiac and BP monitoring • Rapid bolus can cause hypotension and bradycardia • Use with caution in renal failure • Calcium chloride can reverse hypermagnesemia",
+    "note": "(merged: same for 2 rows)"
+   }
+  ]
+ },
+ {
+  "table": 3445,
+  "page": 175,
+  "chunks": [
+   "s15_acute_metabolic_complication_0008",
+   "s15_acute_metabolic_complication_0009"
+  ],
+  "cells": [
+   {
+    "table": 3445,
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Precipitant factors",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 3445,
+    "row": 6,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Course of illness",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 3445,
+    "row": 8,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Clinical finding",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 3445,
+    "row": 12,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Diagnostic laboratory Criteria",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 3445,
+    "row": 16,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Concomitant Laboratory Abnormalities",
+    "note": "(merged: applies to all columns)"
+   }
+  ]
+ },
+ {
+  "table": 5039,
+  "page": 252,
+  "chunks": [
+   "s24_sepsis_septic_shock_0008",
+   "s24_sepsis_septic_shock_0009"
+  ],
+  "cells": [
+   {
+    "table": 5039,
+    "row": 0,
+    "col": 0,
+    "row_span": 2,
+    "col_span": 1,
+    "text": "Physiological parameter",
+    "note": "(merged: same for 2 rows)"
+   },
+   {
+    "table": 5039,
+    "row": 0,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 7,
+    "text": "Score",
+    "note": "(merged: same for 7 columns)"
+   }
+  ]
+ },
+ {
+  "table": 5392,
+  "page": 269,
+  "chunks": [
+   "s26_snake_bites_0010"
+  ],
+  "cells": [
+   {
+    "table": 5392,
+    "row": 0,
+    "col": 0,
+    "row_span": 2,
+    "col_span": 1,
+    "text": "Category 1",
+    "note": "(merged: same for 2 rows)"
+   },
+   {
+    "table": 5392,
+    "row": 2,
+    "col": 0,
+    "row_span": 2,
+    "col_span": 1,
+    "text": "Category 2",
+    "note": "(merged: same for 2 rows)"
+   }
+  ]
+ },
+ {
+  "table": 5886,
+  "page": 289,
+  "chunks": [
+   "s28_acute_coronary_syndrome_0014"
+  ],
+  "cells": [
+   {
+    "table": 5886,
+    "row": 6,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 3,
+    "text": "In patient > 75years of age, the dose should be reduced by 50%",
+    "note": "(merged: applies to all columns)"
+   }
+  ]
+ },
+ {
+  "table": 6026,
+  "page": 295,
+  "chunks": [
+   "s29_acute_coronary_syndrome_0011"
+  ],
+  "cells": [
+   {
+    "table": 6026,
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 3,
+    "text": "Heart Score",
+    "note": "(merged: applies to all columns)"
+   }
+  ]
+ },
+ {
+  "table": 6049,
+  "page": 297,
+  "chunks": [
+   "s29_acute_coronary_syndrome_0021"
+  ],
+  "cells": [
+   {
+    "table": 6049,
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "o Hemodynamic instability or cardiogenic shock.",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 6049,
+    "row": 2,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "o Recurrent or ongoing chest pain refractory to medical treatment",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 6049,
+    "row": 3,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "o Life-threatening arrhythmias or cardiac arrest",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 6049,
+    "row": 4,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "o Mechanical complications of myocardial infarction",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 6049,
+    "row": 5,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "o Acute Heart failure",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 6049,
+    "row": 6,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "o Recurrent dynamic ST-T wave change, particularly with intermittent ST-elevation",
+    "note": "(merged: applies to all columns)"
+   }
+  ]
+ },
+ {
+  "table": 6155,
+  "page": 302,
+  "chunks": [
+   "s30_chronic_coronary_syndrome_0001"
+  ],
+  "cells": [
+   {
+    "table": 6155,
+    "row": 8,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "* including dyspnoea as angina equivalent. ACS: acute coronary syndrome, CAD: coronary artery disease, ESC European Society of Cardiology.",
+    "note": "(merged: applies to all columns)"
+   }
+  ]
+ },
+ {
+  "table": 6450,
+  "page": 322,
+  "chunks": [
+   "s33_pulmonary_embolism_0007"
+  ],
+  "cells": [
+   {
+    "table": 6450,
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Key points about UFH for PE treatment",
+    "note": "(merged: applies to all columns)"
+   }
+  ]
+ },
+ {
+  "table": 6452,
+  "page": 322,
+  "chunks": [
+   "s33_pulmonary_embolism_0008"
+  ],
+  "cells": [
+   {
+    "table": 6452,
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Key points about LMWH for PE treatment",
+    "note": "(merged: applies to all columns)"
+   }
+  ]
+ },
+ {
+  "table": 6454,
+  "page": 322,
+  "chunks": [
+   "s33_pulmonary_embolism_0009"
+  ],
+  "cells": [
+   {
+    "table": 6454,
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Key points about DOAC for PE treatment",
+    "note": "(merged: applies to all columns)"
+   }
+  ]
+ },
+ {
+  "table": 6459,
+  "page": 323,
+  "chunks": [
+   "s33_pulmonary_embolism_0011"
+  ],
+  "cells": [
+   {
+    "table": 6459,
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Key points about VKA for PE treatment",
+    "note": "(merged: applies to all columns)"
+   }
+  ]
+ },
+ {
+  "table": 6462,
+  "page": 323,
+  "chunks": [
+   "s33_pulmonary_embolism_0012"
+  ],
+  "cells": [
+   {
+    "table": 6462,
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Key points about thrombolytic therapy for PE",
+    "note": "(merged: applies to all columns)"
+   }
+  ]
+ },
+ {
+  "table": 6499,
+  "page": 325,
+  "chunks": [
+   "s33_pulmonary_embolism_0017"
+  ],
+  "cells": [
+   {
+    "table": 6499,
+    "row": 5,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Symptoms",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 6499,
+    "row": 8,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Clinical Signs",
+    "note": "(merged: applies to all columns)"
+   }
+  ]
+ },
+ {
+  "table": 6536,
+  "page": 327,
+  "chunks": [
+   "s34_acute_pulmonary_edema_0005"
+  ],
+  "cells": [
+   {
+    "table": 6536,
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "New York Heart Association Dyspnea Classification",
+    "note": "(merged: applies to all columns)"
+   }
+  ]
+ },
+ {
+  "table": 6550,
+  "page": 328,
+  "chunks": [
+   "s34_acute_pulmonary_edema_0008"
+  ],
+  "cells": [
+   {
+    "table": 6550,
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "History",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 6550,
+    "row": 3,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Physical examination",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 6550,
+    "row": 10,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "ECG",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 6550,
+    "row": 12,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Chest X-ray",
+    "note": "(merged: applies to all columns)"
+   }
+  ]
+ },
+ {
+  "table": 6710,
+  "page": 335,
+  "chunks": [
+   "s35_hypertension_0007"
+  ],
+  "cells": [
+   {
+    "table": 6710,
+    "row": 0,
+    "col": 0,
+    "row_span": 2,
+    "col_span": 1,
+    "text": "Hypertension disease staging",
+    "note": "(merged: same for 2 rows)"
+   },
+   {
+    "table": 6710,
+    "row": 0,
+    "col": 1,
+    "row_span": 2,
+    "col_span": 1,
+    "text": "Other risk factors, HMOD, or disease",
+    "note": "(merged: same for 2 rows)"
+   },
+   {
+    "table": 6710,
+    "row": 0,
+    "col": 2,
+    "row_span": 1,
+    "col_span": 4,
+    "text": "BP (mmHg) grading",
+    "note": "(merged: same for 4 columns)"
+   },
+   {
+    "table": 6710,
+    "row": 2,
+    "col": 0,
+    "row_span": 3,
+    "col_span": 1,
+    "text": "Stage 1 (uncomplicated)",
+    "note": "(merged: same for 3 rows)"
+   }
+  ]
+ },
+ {
+  "table": 6794,
+  "page": 338,
+  "chunks": [
+   "s35_hypertension_0012",
+   "s35_hypertension_0013"
+  ],
+  "cells": [
+   {
+    "table": 6794,
+    "row": 1,
+    "col": 0,
+    "row_span": 2,
+    "col_span": 1,
+    "text": "Diuretic thiazide",
+    "note": "(merged: same for 2 rows)"
+   },
+   {
+    "table": 6794,
+    "row": 3,
+    "col": 0,
+    "row_span": 6,
+    "col_span": 1,
+    "text": "B-blocker",
+    "note": "(merged: same for 6 rows)"
+   },
+   {
+    "table": 6794,
+    "row": 9,
+    "col": 0,
+    "row_span": 4,
+    "col_span": 1,
+    "text": "Calcium channel blocker (dihydropyridines)",
+    "note": "(merged: same for 4 rows)"
+   },
+   {
+    "table": 6794,
+    "row": 13,
+    "col": 0,
+    "row_span": 2,
+    "col_span": 1,
+    "text": "Calcium channel blocker (non dihydropyridines)",
+    "note": "(merged: same for 2 rows)"
+   },
+   {
+    "table": 6794,
+    "row": 15,
+    "col": 0,
+    "row_span": 5,
+    "col_span": 1,
+    "text": "ACEi",
+    "note": "(merged: same for 5 rows)"
+   },
+   {
+    "table": 6794,
+    "row": 20,
+    "col": 0,
+    "row_span": 6,
+    "col_span": 1,
+    "text": "ARB",
+    "note": "(merged: same for 6 rows)"
+   }
+  ]
+ },
+ {
+  "table": 7127,
+  "page": 353,
+  "chunks": [
+   "s36_chronic_heart_failure_0019"
+  ],
+  "cells": [
+   {
+    "table": 7127,
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 3,
+    "text": "ACE-I",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 7127,
+    "row": 7,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 3,
+    "text": "ARNI",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 7127,
+    "row": 9,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 3,
+    "text": "Beta-blockers",
+    "note": "(merged: applies to all columns)"
+   }
+  ]
+ },
+ {
+  "table": 7129,
+  "page": 354,
+  "chunks": [
+   "s36_chronic_heart_failure_0020"
+  ],
+  "cells": [
+   {
+    "table": 7129,
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 3,
+    "text": "MRA",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 7129,
+    "row": 3,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 3,
+    "text": "SGLT2 inhibitor",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 7129,
+    "row": 6,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 3,
+    "text": "Other agents",
+    "note": "(merged: applies to all columns)"
+   }
+  ]
+ },
+ {
+  "table": 7803,
+  "page": 386,
+  "chunks": [
+   "s41_mitral_stenosis_ms_0007"
+  ],
+  "cells": [
+   {
+    "table": 7803,
+    "row": 8,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Class indicates New York Heart Association Functional class.",
+    "note": "(merged: applies to all columns)"
+   }
+  ]
+ },
+ {
+  "table": 7940,
+  "page": 393,
+  "chunks": [
+   "s42_management_surveillance_prosthetic_0005"
+  ],
+  "cells": [
+   {
+    "table": 7940,
+    "row": 0,
+    "col": 0,
+    "row_span": 2,
+    "col_span": 1,
+    "text": "Prosthesis thrombogenicity",
+    "note": "(merged: same for 2 rows)"
+   },
+   {
+    "table": 7940,
+    "row": 0,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Patient-related risk factors^a",
+    "note": "(merged: same for 2 columns)"
+   }
+  ]
+ },
+ {
+  "table": 8032,
+  "page": 398,
+  "chunks": [
+   "s43_deep_venous_thrombosis_0005"
+  ],
+  "cells": [
+   {
+    "table": 8032,
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Key points about LMWH for DVT treatment",
+    "note": "(merged: applies to all columns)"
+   }
+  ]
+ },
+ {
+  "table": 8034,
+  "page": 398,
+  "chunks": [
+   "s43_deep_venous_thrombosis_0006"
+  ],
+  "cells": [
+   {
+    "table": 8034,
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Key points about UFH for DVT treatment",
+    "note": "(merged: applies to all columns)"
+   }
+  ]
+ },
+ {
+  "table": 8037,
+  "page": 399,
+  "chunks": [
+   "s43_deep_venous_thrombosis_0007"
+  ],
+  "cells": [
+   {
+    "table": 8037,
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Key points about VKA for DVT treatment",
+    "note": "(merged: applies to all columns)"
+   }
+  ]
+ },
+ {
+  "table": 8039,
+  "page": 399,
+  "chunks": [
+   "s43_deep_venous_thrombosis_0008"
+  ],
+  "cells": [
+   {
+    "table": 8039,
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Key points about DOAC for DVT treatment",
+    "note": "(merged: applies to all columns)"
+   }
+  ]
+ },
+ {
+  "table": 8144,
+  "page": 406,
+  "chunks": [
+   "s44_prevention_deep_venous_0010"
+  ],
+  "cells": [
+   {
+    "table": 8144,
+    "row": 2,
+    "col": 0,
+    "row_span": 2,
+    "col_span": 1,
+    "text": "Orthopedics Hip/Knee replacement Hip Fracture",
+    "note": "(merged: same for 2 rows)"
+   }
+  ]
+ },
+ {
+  "table": 8269,
+  "page": 411,
+  "chunks": [
+   "s45_infectious_endocarditis_0014",
+   "s45_infectious_endocarditis_0015",
+   "s45_infectious_endocarditis_0016",
+   "s45_infectious_endocarditis_0017",
+   "s45_infectious_endocarditis_0044",
+   "s45_infectious_endocarditis_0045"
+  ],
+  "cells": [
+   {
+    "table": 8269,
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Paediatric antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8269,
+    "row": 5,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 4,
+    "text": "Allergy to beta-lactams",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 8269,
+    "row": 6,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "In patients allergic to beta-lactams and with IE due to oral streptococci and S. gallolyticus, vancomycin for 4 weeks in NVE or for 6 weeks in PVE is recommended using the following doses:^292",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8269,
+    "row": 6,
+    "col": 2,
+    "row_span": 5,
+    "col_span": 1,
+    "text": "I",
+    "note": "(merged: same for 5 rows)"
+   },
+   {
+    "table": 8269,
+    "row": 6,
+    "col": 3,
+    "row_span": 5,
+    "col_span": 1,
+    "text": "C",
+    "note": "(merged: same for 5 rows)"
+   },
+   {
+    "table": 8269,
+    "row": 7,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Adult antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8269,
+    "row": 9,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Paediatric antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8269,
+    "row": 11,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 4,
+    "text": "Oral streptococci and Streptococcus gallolyticus group susceptible, increased exposure or resistant to penicillin",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 8269,
+    "row": 12,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "In patients with NVE due to oral streptococci and S. gallolyticus, penicillin G, amoxicillin, or ceftriaxone for 4 weeks in combination with gentamicin for 2 weeks is recommended using the following doses:^285–290",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8269,
+    "row": 12,
+    "col": 2,
+    "row_span": 6,
+    "col_span": 1,
+    "text": "I",
+    "note": "(merged: same for 6 rows)"
+   },
+   {
+    "table": 8269,
+    "row": 12,
+    "col": 3,
+    "row_span": 6,
+    "col_span": 1,
+    "text": "B",
+    "note": "(merged: same for 6 rows)"
+   },
+   {
+    "table": 8269,
+    "row": 13,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Adult antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8269,
+    "row": 18,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "In patients with PVE due to oral streptococci and S. gallolyticus, penicillin G, amoxicillin, or ceftriaxone for 6 weeks combined with gentamicin for 2 weeks is recommended using the following doses:^285–290",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8269,
+    "row": 18,
+    "col": 2,
+    "row_span": 6,
+    "col_span": 1,
+    "text": "I",
+    "note": "(merged: same for 6 rows)"
+   },
+   {
+    "table": 8269,
+    "row": 18,
+    "col": 3,
+    "row_span": 6,
+    "col_span": 1,
+    "text": "B",
+    "note": "(merged: same for 6 rows)"
+   },
+   {
+    "table": 8269,
+    "row": 19,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Adult antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8269,
+    "row": 24,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 4,
+    "text": "Allergy to beta-lactams",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 8269,
+    "row": 25,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "In patients with NVE due to oral streptococci and S. gallolyticus and who are allergic to beta-lactams, vancomycin for 4 weeks is recommended using the following doses:",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8269,
+    "row": 25,
+    "col": 2,
+    "row_span": 5,
+    "col_span": 1,
+    "text": "I",
+    "note": "(merged: same for 5 rows)"
+   },
+   {
+    "table": 8269,
+    "row": 25,
+    "col": 3,
+    "row_span": 5,
+    "col_span": 1,
+    "text": "C",
+    "note": "(merged: same for 5 rows)"
+   },
+   {
+    "table": 8269,
+    "row": 26,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Adult antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8269,
+    "row": 28,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Paediatric antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8269,
+    "row": 30,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "In patients with PVE due to oral streptococci and S. gallolyticus and who are allergic to beta-lactams, vancomycin for 6 weeks combined with gentamicin for 2 weeks is recommended using the following doses:",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8269,
+    "row": 30,
+    "col": 2,
+    "row_span": 7,
+    "col_span": 1,
+    "text": "I",
+    "note": "(merged: same for 7 rows)"
+   },
+   {
+    "table": 8269,
+    "row": 30,
+    "col": 3,
+    "row_span": 7,
+    "col_span": 1,
+    "text": "C",
+    "note": "(merged: same for 7 rows)"
+   },
+   {
+    "table": 8269,
+    "row": 31,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Adult antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8269,
+    "row": 34,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Paediatric antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 9382,
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Recommendations",
+    "note": "(merged: same for 2 columns)"
+   }
+  ]
+ },
+ {
+  "table": 8274,
+  "page": 412,
+  "chunks": [
+   "s45_infectious_endocarditis_0019",
+   "s45_infectious_endocarditis_0020",
+   "s45_infectious_endocarditis_0021",
+   "s45_infectious_endocarditis_0022",
+   "s45_infectious_endocarditis_0023",
+   "s45_infectious_endocarditis_0024",
+   "s45_infectious_endocarditis_0046"
+  ],
+  "cells": [
+   {
+    "table": 8274,
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Recommendations",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8274,
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 4,
+    "text": "IE caused by methicillin-susceptible staphylococci",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 8274,
+    "row": 2,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "In patients with NVE due to methicillin-susceptible staphylococci, (flu)cloxacillin or cefazolin is recommended for 4–6 weeks using the following doses:^264,314,316–318",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8274,
+    "row": 2,
+    "col": 2,
+    "row_span": 7,
+    "col_span": 1,
+    "text": "I",
+    "note": "(merged: same for 7 rows)"
+   },
+   {
+    "table": 8274,
+    "row": 2,
+    "col": 3,
+    "row_span": 7,
+    "col_span": 1,
+    "text": "B",
+    "note": "(merged: same for 7 rows)"
+   },
+   {
+    "table": 8274,
+    "row": 3,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Adult antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8274,
+    "row": 6,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Paediatric antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8274,
+    "row": 9,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "In patients with PVE due to methicillin-susceptible staphylococci, (flu)cloxacillin or cefazolin with rifampin for at least 6 weeks and gentamicin for 2 weeks is recommended using the following doses:^264,314,316–318,320",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8274,
+    "row": 9,
+    "col": 2,
+    "row_span": 11,
+    "col_span": 1,
+    "text": "I",
+    "note": "(merged: same for 11 rows)"
+   },
+   {
+    "table": 8274,
+    "row": 9,
+    "col": 3,
+    "row_span": 11,
+    "col_span": 1,
+    "text": "B",
+    "note": "(merged: same for 11 rows)"
+   },
+   {
+    "table": 8274,
+    "row": 10,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Adult antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8274,
+    "row": 15,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Paediatric antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8274,
+    "row": 20,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 4,
+    "text": "Allergy to beta-lactams",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 8274,
+    "row": 21,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "In patients with NVE due to methicillin-susceptible staphylococci who are allergic to penicillin, cefazolin for 4–6 weeks is recommended using the following doses:^322–327",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8274,
+    "row": 21,
+    "col": 2,
+    "row_span": 5,
+    "col_span": 1,
+    "text": "I",
+    "note": "(merged: same for 5 rows)"
+   },
+   {
+    "table": 8274,
+    "row": 21,
+    "col": 3,
+    "row_span": 5,
+    "col_span": 1,
+    "text": "B",
+    "note": "(merged: same for 5 rows)"
+   },
+   {
+    "table": 8274,
+    "row": 22,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Adult antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8274,
+    "row": 24,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Paediatric antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8274,
+    "row": 26,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "In patients with PVE due to methicillin-susceptible staphylococci who are allergic to penicillin, cefazolin combined with rifampin for at least 6 weeks and gentamicin for 2 weeks is recommended using the following doses:^344",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8274,
+    "row": 26,
+    "col": 2,
+    "row_span": 9,
+    "col_span": 1,
+    "text": "I",
+    "note": "(merged: same for 9 rows)"
+   },
+   {
+    "table": 8274,
+    "row": 26,
+    "col": 3,
+    "row_span": 9,
+    "col_span": 1,
+    "text": "B",
+    "note": "(merged: same for 9 rows)"
+   },
+   {
+    "table": 8274,
+    "row": 27,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Adult antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8274,
+    "row": 31,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Paediatric antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8274,
+    "row": 35,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "In patients with NVE due to methicillin-susceptible staphylococci who are allergic to penicillin, daptomycin combined with ceftaroline or fosfomycin may be considered.^322–327",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8274,
+    "row": 35,
+    "col": 2,
+    "row_span": 4,
+    "col_span": 1,
+    "text": "IIb",
+    "note": "(merged: same for 4 rows)"
+   },
+   {
+    "table": 8274,
+    "row": 35,
+    "col": 3,
+    "row_span": 4,
+    "col_span": 1,
+    "text": "C",
+    "note": "(merged: same for 4 rows)"
+   },
+   {
+    "table": 8274,
+    "row": 36,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Adult antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8274,
+    "row": 39,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "In patients with PVE due to methicillin-susceptible staphylococci who are allergic to penicillin, daptomycin combined with ceftaroline or fosfomycin or gentamicin with rifampin for at least 6 weeks and gentamicin for 2 weeks may be considered using the following doses:^344",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8274,
+    "row": 39,
+    "col": 2,
+    "row_span": 6,
+    "col_span": 1,
+    "text": "IIb",
+    "note": "(merged: same for 6 rows)"
+   },
+   {
+    "table": 8274,
+    "row": 39,
+    "col": 3,
+    "row_span": 6,
+    "col_span": 1,
+    "text": "C",
+    "note": "(merged: same for 6 rows)"
+   },
+   {
+    "table": 8274,
+    "row": 40,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Adult antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   }
+  ]
+ },
+ {
+  "table": 8276,
+  "page": 413,
+  "chunks": [
+   "s45_infectious_endocarditis_0025",
+   "s45_infectious_endocarditis_0026",
+   "s45_infectious_endocarditis_0027"
+  ],
+  "cells": [
+   {
+    "table": 8274,
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Recommendations",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8276,
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 4,
+    "text": "IE caused by methicillin-resistant staphylococci",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 8276,
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "In patients with NVE due to methicillin-resistant staphylococci, vancomycin is recommended for 4–6 weeks using the following doses:^345",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8276,
+    "row": 1,
+    "col": 2,
+    "row_span": 5,
+    "col_span": 1,
+    "text": "I",
+    "note": "(merged: same for 5 rows)"
+   },
+   {
+    "table": 8276,
+    "row": 1,
+    "col": 3,
+    "row_span": 5,
+    "col_span": 1,
+    "text": "B",
+    "note": "(merged: same for 5 rows)"
+   },
+   {
+    "table": 8276,
+    "row": 2,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Adult antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8276,
+    "row": 4,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Paediatric antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8276,
+    "row": 6,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "In patients with PVE due to methicillin-resistant staphylococci, vancomycin with rifampin for at least 6 weeks and gentamicin for 2 weeks is recommended using the following doses:",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8276,
+    "row": 6,
+    "col": 2,
+    "row_span": 9,
+    "col_span": 1,
+    "text": "I",
+    "note": "(merged: same for 9 rows)"
+   },
+   {
+    "table": 8276,
+    "row": 6,
+    "col": 3,
+    "row_span": 9,
+    "col_span": 1,
+    "text": "B",
+    "note": "(merged: same for 9 rows)"
+   },
+   {
+    "table": 8276,
+    "row": 7,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Adult antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8276,
+    "row": 11,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Paediatric antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8276,
+    "row": 15,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "In patients with NVE due to methicillin-resistant staphylococci, daptomycin combined with cloxacillin, ceftaroline or fosfomycin may be considered using the following doses:^335,345–349",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8276,
+    "row": 15,
+    "col": 2,
+    "row_span": 4,
+    "col_span": 1,
+    "text": "IIb",
+    "note": "(merged: same for 4 rows)"
+   },
+   {
+    "table": 8276,
+    "row": 15,
+    "col": 3,
+    "row_span": 4,
+    "col_span": 1,
+    "text": "C",
+    "note": "(merged: same for 4 rows)"
+   },
+   {
+    "table": 8276,
+    "row": 16,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Adult antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   }
+  ]
+ },
+ {
+  "table": 8280,
+  "page": 413,
+  "chunks": [
+   "s45_infectious_endocarditis_0029",
+   "s45_infectious_endocarditis_0030",
+   "s45_infectious_endocarditis_0031",
+   "s45_infectious_endocarditis_0047"
+  ],
+  "cells": [
+   {
+    "table": 8280,
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Recommendations",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8280,
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 4,
+    "text": "Beta-lactam and gentamicin-susceptible strains",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 8280,
+    "row": 2,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "In patients with NVE due to non-HLAR Enterococcus spp., the combination of ampicillin or amoxicillin with ceftriaxone for 6 weeks or with gentamicin for 2 weeks is recommended using the following doses:^355,360,361",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8280,
+    "row": 2,
+    "col": 2,
+    "row_span": 10,
+    "col_span": 1,
+    "text": "I",
+    "note": "(merged: same for 10 rows)"
+   },
+   {
+    "table": 8280,
+    "row": 2,
+    "col": 3,
+    "row_span": 10,
+    "col_span": 1,
+    "text": "B",
+    "note": "(merged: same for 10 rows)"
+   },
+   {
+    "table": 8280,
+    "row": 3,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Adult antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8280,
+    "row": 8,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Paediatric antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8280,
+    "row": 12,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "In patients with PVE and patients with complicated NVE or >3 months of symptoms due to non-HLAR Enterococcus spp., the combination of ampicillin or amoxicillin with ceftriaxone for 6 weeks or with gentamicin for 2 weeks is recommended using the following doses:^355,360,361",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8280,
+    "row": 12,
+    "col": 2,
+    "row_span": 11,
+    "col_span": 1,
+    "text": "I",
+    "note": "(merged: same for 11 rows)"
+   },
+   {
+    "table": 8280,
+    "row": 12,
+    "col": 3,
+    "row_span": 11,
+    "col_span": 1,
+    "text": "B",
+    "note": "(merged: same for 11 rows)"
+   },
+   {
+    "table": 8280,
+    "row": 13,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Adult antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8280,
+    "row": 18,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Paediatric antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   }
+  ]
+ },
+ {
+  "table": 8420,
+  "page": 420,
+  "chunks": [
+   "s46_infectious_endocarditis_0011",
+   "s46_infectious_endocarditis_0012",
+   "s46_infectious_endocarditis_0041"
+  ],
+  "cells": [
+   {
+    "table": 8420,
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Recommendations",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8420,
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 4,
+    "text": "Penicillin-susceptible oral streptococci and Streptococcus gallolyticus group",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 8420,
+    "row": 2,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 4,
+    "text": "Standard treatment: 4-week duration in NVE or 6-week duration in PVE",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 8420,
+    "row": 3,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "In patients with IE due to oral streptococci and S. gallolyticus group, penicillin G, amoxicillin, or ceftriaxone are recommended for 4 (in NVE) or 6 weeks (in PVE), using the following doses:^277,278",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8420,
+    "row": 3,
+    "col": 2,
+    "row_span": 9,
+    "col_span": 1,
+    "text": "I",
+    "note": "(merged: same for 9 rows)"
+   },
+   {
+    "table": 8420,
+    "row": 3,
+    "col": 3,
+    "row_span": 9,
+    "col_span": 1,
+    "text": "B",
+    "note": "(merged: same for 9 rows)"
+   },
+   {
+    "table": 8420,
+    "row": 4,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Adult antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8420,
+    "row": 8,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Paediatric antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8420,
+    "row": 12,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 4,
+    "text": "Standard treatment: 2-week duration (not applicable to PVE)",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 8420,
+    "row": 13,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "2-week treatment with penicillin G, amoxicillin, ceftriaxone combined with gentamicin is recommended only for the treatment of non-complicated NVE due to oral streptococci and S. gallolyticus in patients with normal renal function using the following doses:^277,278",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8420,
+    "row": 13,
+    "col": 2,
+    "row_span": 6,
+    "col_span": 1,
+    "text": "I",
+    "note": "(merged: same for 6 rows)"
+   },
+   {
+    "table": 8420,
+    "row": 13,
+    "col": 3,
+    "row_span": 6,
+    "col_span": 1,
+    "text": "B",
+    "note": "(merged: same for 6 rows)"
+   },
+   {
+    "table": 8420,
+    "row": 14,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Adult antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   }
+  ]
+ },
+ {
+  "table": 8423,
+  "page": 421,
+  "chunks": [
+   "s46_infectious_endocarditis_0013",
+   "s46_infectious_endocarditis_0014",
+   "s46_infectious_endocarditis_0015",
+   "s46_infectious_endocarditis_0016",
+   "s46_infectious_endocarditis_0017",
+   "s46_infectious_endocarditis_0042",
+   "s46_infectious_endocarditis_0043"
+  ],
+  "cells": [
+   {
+    "table": 8420,
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Recommendations",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8423,
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Paediatric antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8423,
+    "row": 5,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 4,
+    "text": "Allergy to beta-lactams",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 8423,
+    "row": 6,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "In patients allergic to beta-lactams and with IE due to oral streptococci and S. gallolyticus, vancomycin for 4 weeks in NVE or for 6 weeks in PVE is recommended using the following doses:^292",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8423,
+    "row": 6,
+    "col": 2,
+    "row_span": 5,
+    "col_span": 1,
+    "text": "I",
+    "note": "(merged: same for 5 rows)"
+   },
+   {
+    "table": 8423,
+    "row": 6,
+    "col": 3,
+    "row_span": 5,
+    "col_span": 1,
+    "text": "C",
+    "note": "(merged: same for 5 rows)"
+   },
+   {
+    "table": 8423,
+    "row": 7,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Adult antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8423,
+    "row": 9,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Paediatric antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8423,
+    "row": 11,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 4,
+    "text": "Oral streptococci and Streptococcus gallolyticus group susceptible, increased exposure or resistant to penicillin",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 8423,
+    "row": 12,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "In patients with NVE due to oral streptococci and S. gallolyticus, penicillin G, amoxicillin, or ceftriaxone for 4 weeks in combination with gentamicin for 2 weeks is recommended using the following doses:^285–290",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8423,
+    "row": 12,
+    "col": 2,
+    "row_span": 6,
+    "col_span": 1,
+    "text": "I",
+    "note": "(merged: same for 6 rows)"
+   },
+   {
+    "table": 8423,
+    "row": 12,
+    "col": 3,
+    "row_span": 6,
+    "col_span": 1,
+    "text": "B",
+    "note": "(merged: same for 6 rows)"
+   },
+   {
+    "table": 8423,
+    "row": 13,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Adult antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8423,
+    "row": 18,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "In patients with PVE due to oral streptococci and S. gallolyticus, penicillin G, amoxicillin, or ceftriaxone for 6 weeks combined with gentamicin for 2 weeks is recommended using the following doses:^285–290",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8423,
+    "row": 18,
+    "col": 2,
+    "row_span": 6,
+    "col_span": 1,
+    "text": "I",
+    "note": "(merged: same for 6 rows)"
+   },
+   {
+    "table": 8423,
+    "row": 18,
+    "col": 3,
+    "row_span": 6,
+    "col_span": 1,
+    "text": "B",
+    "note": "(merged: same for 6 rows)"
+   },
+   {
+    "table": 8423,
+    "row": 19,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Adult antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8423,
+    "row": 24,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 4,
+    "text": "Allergy to beta-lactams",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 8423,
+    "row": 25,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "In patients with NVE due to oral streptococci and S. gallolyticus and who are allergic to beta-lactams, vancomycin for 4 weeks is recommended using the following doses:",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8423,
+    "row": 25,
+    "col": 2,
+    "row_span": 5,
+    "col_span": 1,
+    "text": "I",
+    "note": "(merged: same for 5 rows)"
+   },
+   {
+    "table": 8423,
+    "row": 25,
+    "col": 3,
+    "row_span": 5,
+    "col_span": 1,
+    "text": "C",
+    "note": "(merged: same for 5 rows)"
+   },
+   {
+    "table": 8423,
+    "row": 26,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Adult antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8423,
+    "row": 28,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Paediatric antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8423,
+    "row": 30,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "In patients with PVE due to oral streptococci and S. gallolyticus and who are allergic to beta-lactams, vancomycin for 6 weeks combined with gentamicin for 2 weeks is recommended using the following doses:",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8423,
+    "row": 30,
+    "col": 2,
+    "row_span": 7,
+    "col_span": 1,
+    "text": "I",
+    "note": "(merged: same for 7 rows)"
+   },
+   {
+    "table": 8423,
+    "row": 30,
+    "col": 3,
+    "row_span": 7,
+    "col_span": 1,
+    "text": "C",
+    "note": "(merged: same for 7 rows)"
+   },
+   {
+    "table": 8423,
+    "row": 31,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Adult antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8423,
+    "row": 34,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Paediatric antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   }
+  ]
+ },
+ {
+  "table": 8427,
+  "page": 422,
+  "chunks": [
+   "s46_infectious_endocarditis_0018",
+   "s46_infectious_endocarditis_0019",
+   "s46_infectious_endocarditis_0020",
+   "s46_infectious_endocarditis_0021",
+   "s46_infectious_endocarditis_0022",
+   "s46_infectious_endocarditis_0023",
+   "s46_infectious_endocarditis_0044"
+  ],
+  "cells": [
+   {
+    "table": 8427,
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Recommendations",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8427,
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 4,
+    "text": "IE caused by methicillin-susceptible staphylococci",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 8427,
+    "row": 2,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "In patients with NVE due to methicillin-susceptible staphylococci, (flu)cloxacillin or cefazolin is recommended for 4–6 weeks using the following doses:^264,314,316–318",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8427,
+    "row": 2,
+    "col": 2,
+    "row_span": 7,
+    "col_span": 1,
+    "text": "I",
+    "note": "(merged: same for 7 rows)"
+   },
+   {
+    "table": 8427,
+    "row": 2,
+    "col": 3,
+    "row_span": 7,
+    "col_span": 1,
+    "text": "B",
+    "note": "(merged: same for 7 rows)"
+   },
+   {
+    "table": 8427,
+    "row": 3,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Adult antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8427,
+    "row": 6,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Paediatric antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8427,
+    "row": 9,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "In patients with PVE due to methicillin-susceptible staphylococci, (flu)cloxacillin or cefazolin with rifampin for at least 6 weeks and gentamicin for 2 weeks is recommended using the following doses:^264,314,316–318,320",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8427,
+    "row": 9,
+    "col": 2,
+    "row_span": 11,
+    "col_span": 1,
+    "text": "I",
+    "note": "(merged: same for 11 rows)"
+   },
+   {
+    "table": 8427,
+    "row": 9,
+    "col": 3,
+    "row_span": 11,
+    "col_span": 1,
+    "text": "B",
+    "note": "(merged: same for 11 rows)"
+   },
+   {
+    "table": 8427,
+    "row": 10,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Adult antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8427,
+    "row": 15,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Paediatric antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8427,
+    "row": 20,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 4,
+    "text": "Allergy to beta-lactams",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 8427,
+    "row": 21,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "In patients with NVE due to methicillin-susceptible staphylococci who are allergic to penicillin, cefazolin for 4–6 weeks is recommended using the following doses:^322–327",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8427,
+    "row": 21,
+    "col": 2,
+    "row_span": 5,
+    "col_span": 1,
+    "text": "I",
+    "note": "(merged: same for 5 rows)"
+   },
+   {
+    "table": 8427,
+    "row": 21,
+    "col": 3,
+    "row_span": 5,
+    "col_span": 1,
+    "text": "B",
+    "note": "(merged: same for 5 rows)"
+   },
+   {
+    "table": 8427,
+    "row": 22,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Adult antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8427,
+    "row": 24,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Paediatric antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8427,
+    "row": 26,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "In patients with PVE due to methicillin-susceptible staphylococci who are allergic to penicillin, cefazolin combined with rifampin for at least 6 weeks and gentamicin for 2 weeks is recommended using the following doses:^344",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8427,
+    "row": 26,
+    "col": 2,
+    "row_span": 9,
+    "col_span": 1,
+    "text": "I",
+    "note": "(merged: same for 9 rows)"
+   },
+   {
+    "table": 8427,
+    "row": 26,
+    "col": 3,
+    "row_span": 9,
+    "col_span": 1,
+    "text": "B",
+    "note": "(merged: same for 9 rows)"
+   },
+   {
+    "table": 8427,
+    "row": 27,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Adult antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8427,
+    "row": 31,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Paediatric antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8427,
+    "row": 35,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "In patients with NVE due to methicillin-susceptible staphylococci who are allergic to penicillin, daptomycin combined with ceftaroline or fosfomycin may be considered.^322–327",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8427,
+    "row": 35,
+    "col": 2,
+    "row_span": 4,
+    "col_span": 1,
+    "text": "IIb",
+    "note": "(merged: same for 4 rows)"
+   },
+   {
+    "table": 8427,
+    "row": 35,
+    "col": 3,
+    "row_span": 4,
+    "col_span": 1,
+    "text": "C",
+    "note": "(merged: same for 4 rows)"
+   },
+   {
+    "table": 8427,
+    "row": 36,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Adult antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8427,
+    "row": 39,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "In patients with PVE due to methicillin-susceptible staphylococci who are allergic to penicillin, daptomycin combined with ceftaroline or fosfomycin or gentamicin with rifampin for at least 6 weeks and gentamicin for 2 weeks may be considered using the following doses:^344",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8427,
+    "row": 39,
+    "col": 2,
+    "row_span": 6,
+    "col_span": 1,
+    "text": "IIb",
+    "note": "(merged: same for 6 rows)"
+   },
+   {
+    "table": 8427,
+    "row": 39,
+    "col": 3,
+    "row_span": 6,
+    "col_span": 1,
+    "text": "C",
+    "note": "(merged: same for 6 rows)"
+   },
+   {
+    "table": 8427,
+    "row": 40,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Adult antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   }
+  ]
+ },
+ {
+  "table": 8429,
+  "page": 423,
+  "chunks": [
+   "s46_infectious_endocarditis_0024",
+   "s46_infectious_endocarditis_0025",
+   "s46_infectious_endocarditis_0026"
+  ],
+  "cells": [
+   {
+    "table": 8427,
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Recommendations",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8429,
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 4,
+    "text": "IE caused by methicillin-resistant staphylococci",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 8429,
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "In patients with NVE due to methicillin-resistant staphylococci, vancomycin is recommended for 4–6 weeks using the following doses:^345",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8429,
+    "row": 1,
+    "col": 2,
+    "row_span": 5,
+    "col_span": 1,
+    "text": "I",
+    "note": "(merged: same for 5 rows)"
+   },
+   {
+    "table": 8429,
+    "row": 1,
+    "col": 3,
+    "row_span": 5,
+    "col_span": 1,
+    "text": "B",
+    "note": "(merged: same for 5 rows)"
+   },
+   {
+    "table": 8429,
+    "row": 2,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Adult antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8429,
+    "row": 4,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Paediatric antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8429,
+    "row": 6,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "In patients with PVE due to methicillin-resistant staphylococci, vancomycin with rifampin for at least 6 weeks and gentamicin for 2 weeks is recommended using the following doses:",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8429,
+    "row": 6,
+    "col": 2,
+    "row_span": 9,
+    "col_span": 1,
+    "text": "I",
+    "note": "(merged: same for 9 rows)"
+   },
+   {
+    "table": 8429,
+    "row": 6,
+    "col": 3,
+    "row_span": 9,
+    "col_span": 1,
+    "text": "B",
+    "note": "(merged: same for 9 rows)"
+   },
+   {
+    "table": 8429,
+    "row": 7,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Adult antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8429,
+    "row": 11,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Paediatric antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8429,
+    "row": 15,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "In patients with NVE due to methicillin-resistant staphylococci, daptomycin combined with cloxacillin, ceftaroline or fosfomycin may be considered using the following doses:^335,345–349",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8429,
+    "row": 15,
+    "col": 2,
+    "row_span": 4,
+    "col_span": 1,
+    "text": "IIb",
+    "note": "(merged: same for 4 rows)"
+   },
+   {
+    "table": 8429,
+    "row": 15,
+    "col": 3,
+    "row_span": 4,
+    "col_span": 1,
+    "text": "C",
+    "note": "(merged: same for 4 rows)"
+   },
+   {
+    "table": 8429,
+    "row": 16,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Adult antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   }
+  ]
+ },
+ {
+  "table": 8432,
+  "page": 423,
+  "chunks": [
+   "s46_infectious_endocarditis_0028",
+   "s46_infectious_endocarditis_0029",
+   "s46_infectious_endocarditis_0030",
+   "s46_infectious_endocarditis_0045"
+  ],
+  "cells": [
+   {
+    "table": 8432,
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Recommendations",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8432,
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 4,
+    "text": "Beta-lactam and gentamicin-susceptible strains",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 8432,
+    "row": 2,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "In patients with NVE due to non-HLAR Enterococcus spp., the combination of ampicillin or amoxicillin with ceftriaxone for 6 weeks or with gentamicin for 2 weeks is recommended using the following doses:^355,360,361",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8432,
+    "row": 2,
+    "col": 2,
+    "row_span": 10,
+    "col_span": 1,
+    "text": "I",
+    "note": "(merged: same for 10 rows)"
+   },
+   {
+    "table": 8432,
+    "row": 2,
+    "col": 3,
+    "row_span": 10,
+    "col_span": 1,
+    "text": "B",
+    "note": "(merged: same for 10 rows)"
+   },
+   {
+    "table": 8432,
+    "row": 3,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Adult antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8432,
+    "row": 8,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Paediatric antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8432,
+    "row": 12,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "In patients with PVE and patients with complicated NVE or >3 months of symptoms due to non-HLAR Enterococcus spp., the combination of ampicillin or amoxicillin with ceftriaxone for 6 weeks or with gentamicin for 2 weeks is recommended using the following doses:^355,360,361",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8432,
+    "row": 12,
+    "col": 2,
+    "row_span": 11,
+    "col_span": 1,
+    "text": "I",
+    "note": "(merged: same for 11 rows)"
+   },
+   {
+    "table": 8432,
+    "row": 12,
+    "col": 3,
+    "row_span": 11,
+    "col_span": 1,
+    "text": "B",
+    "note": "(merged: same for 11 rows)"
+   },
+   {
+    "table": 8432,
+    "row": 13,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Adult antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 8432,
+    "row": 18,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Paediatric antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   }
+  ]
+ },
+ {
+  "table": 8630,
+  "page": 435,
+  "chunks": [
+   "s48_constrictive_pericarditis_0011",
+   "s48_constrictive_pericarditis_0012"
+  ],
+  "cells": [
+   {
+    "table": 8630,
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 4,
+    "text": "First-line therapy for most patients:^Δ",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 8630,
+    "row": 3,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 4,
+    "text": "or",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 8630,
+    "row": 5,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 4,
+    "text": "or",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 8630,
+    "row": 7,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 4,
+    "text": "plus",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 8630,
+    "row": 9,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 4,
+    "text": "Second-line therapy (for refractory cases or patients with a contraindication to NSAID therapy):",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 8630,
+    "row": 11,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 4,
+    "text": "plus",
+    "note": "(merged: applies to all columns)"
+   }
+  ]
+ },
+ {
+  "table": 9089,
+  "page": 456,
+  "chunks": [
+   "s49_management_cardiovascular_diseases_0037"
+  ],
+  "cells": [
+   {
+    "table": 9089,
+    "row": 0,
+    "col": 0,
+    "row_span": 2,
+    "col_span": 1,
+    "text": "Prothesis Thrombogenicity",
+    "note": "(merged: same for 2 rows)"
+   },
+   {
+    "table": 9089,
+    "row": 0,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Risk factors",
+    "note": "(merged: same for 2 columns)"
+   }
+  ]
+ },
+ {
+  "table": 9138,
+  "page": 458,
+  "chunks": [
+   "s49_management_cardiovascular_diseases_0045",
+   "s49_management_cardiovascular_diseases_0046"
+  ],
+  "cells": [
+   {
+    "table": 9138,
+    "row": 0,
+    "col": 0,
+    "row_span": 2,
+    "col_span": 1,
+    "text": "Descriptions of action to be planned",
+    "note": "(merged: same for 2 rows)"
+   },
+   {
+    "table": 9138,
+    "row": 0,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 3,
+    "text": "Surveillance level",
+    "note": "(merged: same for 3 columns)"
+   }
+  ]
+ },
+ {
+  "table": 9273,
+  "page": 465,
+  "chunks": [
+   "s50_cardiovascular_drugs_pregnancy_0006",
+   "s50_cardiovascular_drugs_pregnancy_0007",
+   "s50_cardiovascular_drugs_pregnancy_0016"
+  ],
+  "cells": [
+   {
+    "table": 9273,
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 8,
+    "text": "Antihypertensives",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 9273,
+    "row": 2,
+    "col": 0,
+    "row_span": 4,
+    "col_span": 1,
+    "text": "ß-Blockers",
+    "note": "(merged: same for 4 rows)"
+   },
+   {
+    "table": 9273,
+    "row": 2,
+    "col": 3,
+    "row_span": 4,
+    "col_span": 1,
+    "text": "None reported",
+    "note": "(merged: same for 4 rows)"
+   },
+   {
+    "table": 9273,
+    "row": 2,
+    "col": 4,
+    "row_span": 4,
+    "col_span": 1,
+    "text": "Possible association with fetal growth restriction in second and third trimesters (atenolol, propranolol), neonatal bradycardia (esmolol, nadolol)",
+    "note": "(merged: same for 4 rows)"
+   },
+   {
+    "table": 9273,
+    "row": 2,
+    "col": 5,
+    "row_span": 4,
+    "col_span": 1,
+    "text": "Consider serial fetal sonography to assess interval fetal growth in second and third trimesters.",
+    "note": "(merged: same for 4 rows)"
+   },
+   {
+    "table": 9273,
+    "row": 2,
+    "col": 6,
+    "row_span": 4,
+    "col_span": 1,
+    "text": "Except for atenolol, probably safe",
+    "note": "(merged: same for 4 rows)"
+   }
+  ]
+ },
+ {
+  "table": 9277,
+  "page": 467,
+  "chunks": [
+   "s50_cardiovascular_drugs_pregnancy_0009",
+   "s50_cardiovascular_drugs_pregnancy_0010",
+   "s50_cardiovascular_drugs_pregnancy_0011",
+   "s50_cardiovascular_drugs_pregnancy_0012",
+   "s50_cardiovascular_drugs_pregnancy_0013"
+  ],
+  "cells": [
+   {
+    "table": 9277,
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 8,
+    "text": "Anticoagulants (continued)",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 9277,
+    "row": 3,
+    "col": 0,
+    "row_span": 2,
+    "col_span": 1,
+    "text": "Antiplatelet agents",
+    "note": "(merged: same for 2 rows)"
+   },
+   {
+    "table": 9277,
+    "row": 3,
+    "col": 3,
+    "row_span": 2,
+    "col_span": 1,
+    "text": "None reported",
+    "note": "(merged: same for 2 rows)"
+   },
+   {
+    "table": 9277,
+    "row": 3,
+    "col": 4,
+    "row_span": 2,
+    "col_span": 1,
+    "text": "Premature closure of fetal ductus arteriosus at ≥ 32 wk of gestation",
+    "note": "(merged: same for 2 rows)"
+   },
+   {
+    "table": 9277,
+    "row": 3,
+    "col": 5,
+    "row_span": 2,
+    "col_span": 1,
+    "text": "Empirical recommendation to discontinue clopidogrel 7d in advance of anticipated delivery.",
+    "note": "(merged: same for 2 rows)"
+   },
+   {
+    "table": 9277,
+    "row": 3,
+    "col": 6,
+    "row_span": 2,
+    "col_span": 1,
+    "text": "Unknown (AAP) No (WHO)",
+    "note": "(merged: same for 2 rows)"
+   },
+   {
+    "table": 9277,
+    "row": 3,
+    "col": 7,
+    "row_span": 2,
+    "col_span": 1,
+    "text": "Low dose aspirin (≤ 100mg/d) does not appear to have deleterious effects",
+    "note": "(merged: same for 2 rows)"
+   },
+   {
+    "table": 9277,
+    "row": 9,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 8,
+    "text": "Inotropic / Vasopressors",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 9277,
+    "row": 12,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 8,
+    "text": "Antiarrhythmics",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 9277,
+    "row": 13,
+    "col": 0,
+    "row_span": 4,
+    "col_span": 1,
+    "text": "ß-Blockers",
+    "note": "(merged: same for 4 rows)"
+   },
+   {
+    "table": 9277,
+    "row": 13,
+    "col": 3,
+    "row_span": 4,
+    "col_span": 1,
+    "text": "None reported",
+    "note": "(merged: same for 4 rows)"
+   },
+   {
+    "table": 9277,
+    "row": 13,
+    "col": 4,
+    "row_span": 4,
+    "col_span": 1,
+    "text": "Association with fetal growth restriction in second and third trimesters (atenolol, propranolol), neonatal bradycardia (esmolol, nadolol)",
+    "note": "(merged: same for 4 rows)"
+   },
+   {
+    "table": 9277,
+    "row": 13,
+    "col": 5,
+    "row_span": 4,
+    "col_span": 1,
+    "text": "Consider serial fetal sonography to assess interval fetal growth in second and third trimesters.",
+    "note": "(merged: same for 4 rows)"
+   },
+   {
+    "table": 9277,
+    "row": 13,
+    "col": 6,
+    "row_span": 4,
+    "col_span": 1,
+    "text": "Except for atenolol, probably safe",
+    "note": "(merged: same for 4 rows)"
+   },
+   {
+    "table": 9277,
+    "row": 17,
+    "col": 0,
+    "row_span": 2,
+    "col_span": 1,
+    "text": "Class 1A",
+    "note": "(merged: same for 2 rows)"
+   },
+   {
+    "table": 9277,
+    "row": 17,
+    "col": 3,
+    "row_span": 2,
+    "col_span": 1,
+    "text": "None reported",
+    "note": "(merged: same for 2 rows)"
+   },
+   {
+    "table": 9277,
+    "row": 17,
+    "col": 6,
+    "row_span": 2,
+    "col_span": 1,
+    "text": "Yes",
+    "note": "(merged: same for 2 rows)"
+   }
+  ]
+ },
+ {
+  "table": 9279,
+  "page": 468,
+  "chunks": [
+   "s50_cardiovascular_drugs_pregnancy_0014"
+  ],
+  "cells": [
+   {
+    "table": 9279,
+    "row": 2,
+    "col": 0,
+    "row_span": 2,
+    "col_span": 1,
+    "text": "Class III",
+    "note": "(merged: same for 2 rows)"
+   }
+  ]
+ },
+ {
+  "table": 9379,
+  "page": 169,
+  "chunks": [
+   "s14_cardiopulmonary_arrest_basic_0046"
+  ],
+  "cells": [
+   {
+    "table": 9379,
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Pregnancy-Related Causes of Maternal Cardiopulmonary Arrest",
+    "note": "(merged: applies to all columns)"
+   }
+  ]
+ },
+ {
+  "table": 9382,
+  "page": 410,
+  "chunks": [
+   "s45_infectious_endocarditis_0011",
+   "s45_infectious_endocarditis_0012",
+   "s45_infectious_endocarditis_0013"
+  ],
+  "cells": [
+   {
+    "table": 9382,
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Recommendations",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 9382,
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 4,
+    "text": "Penicillin-susceptible oral streptococci and Streptococcus gallolyticus group",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 9382,
+    "row": 2,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 4,
+    "text": "Standard treatment: 4-week duration in NVE or 6-week duration in PVE",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 9382,
+    "row": 3,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "In patients with IE due to oral streptococci and S. gallolyticus group, penicillin G, amoxicillin, or ceftriaxone are recommended for 4 (in NVE) or 6 weeks (in PVE), using the following doses:^277,278",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 9382,
+    "row": 3,
+    "col": 2,
+    "row_span": 9,
+    "col_span": 1,
+    "text": "I",
+    "note": "(merged: same for 9 rows)"
+   },
+   {
+    "table": 9382,
+    "row": 3,
+    "col": 3,
+    "row_span": 9,
+    "col_span": 1,
+    "text": "B",
+    "note": "(merged: same for 9 rows)"
+   },
+   {
+    "table": 9382,
+    "row": 4,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Adult antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 9382,
+    "row": 8,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Paediatric antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 9382,
+    "row": 12,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 4,
+    "text": "Standard treatment: 2-week duration (not applicable to PVE)",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 9382,
+    "row": 13,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "2-week treatment with penicillin G, amoxicillin, ceftriaxone combined with gentamicin is recommended only for the treatment of non-complicated NVE due to oral streptococci and S. gallolyticus in patients with normal renal function using the following doses:^277,278",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 9382,
+    "row": 13,
+    "col": 2,
+    "row_span": 6,
+    "col_span": 1,
+    "text": "I",
+    "note": "(merged: same for 6 rows)"
+   },
+   {
+    "table": 9382,
+    "row": 13,
+    "col": 3,
+    "row_span": 6,
+    "col_span": 1,
+    "text": "B",
+    "note": "(merged: same for 6 rows)"
+   },
+   {
+    "table": 9382,
+    "row": 14,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Adult antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   }
+  ]
+ },
+ {
+  "table": 9383,
+  "page": 414,
+  "chunks": [
+   "s45_infectious_endocarditis_0032",
+   "s45_infectious_endocarditis_0033",
+   "s45_infectious_endocarditis_0034",
+   "s45_infectious_endocarditis_0035",
+   "s45_infectious_endocarditis_0036",
+   "s45_infectious_endocarditis_0037",
+   "s45_infectious_endocarditis_0048"
+  ],
+  "cells": [
+   {
+    "table": 8280,
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Recommendations",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 9383,
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 4,
+    "text": "High-level aminoglycoside resistance^d",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 9383,
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "In patients with NVE or PVE due to HLAR Enterococcus spp., the combination of ampicillin or amoxicillin and ceftriaxone for 6 weeks is recommended using the following doses:^355,360,361",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 9383,
+    "row": 1,
+    "col": 2,
+    "row_span": 9,
+    "col_span": 1,
+    "text": "I",
+    "note": "(merged: same for 9 rows)"
+   },
+   {
+    "table": 9383,
+    "row": 1,
+    "col": 3,
+    "row_span": 9,
+    "col_span": 1,
+    "text": "B",
+    "note": "(merged: same for 9 rows)"
+   },
+   {
+    "table": 9383,
+    "row": 2,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Adult antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 9383,
+    "row": 6,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Paediatric antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 9383,
+    "row": 10,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 4,
+    "text": "Beta-lactam resistant Enterococcus spp. (E. faecium)^e",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 9383,
+    "row": 11,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "In patients with IE due to beta-lactam resistant Enterococcus spp. (E. faecium), vancomycin for 6 weeks combined with gentamicin for 2 weeks is recommended using the following doses:^358,359,369",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 9383,
+    "row": 11,
+    "col": 2,
+    "row_span": 7,
+    "col_span": 1,
+    "text": "I",
+    "note": "(merged: same for 7 rows)"
+   },
+   {
+    "table": 9383,
+    "row": 11,
+    "col": 3,
+    "row_span": 7,
+    "col_span": 1,
+    "text": "C",
+    "note": "(merged: same for 7 rows)"
+   },
+   {
+    "table": 9383,
+    "row": 12,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Adult antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 9383,
+    "row": 15,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Paediatric antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 9383,
+    "row": 18,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 4,
+    "text": "Vancomycin-resistant Enterococcus spp.^f",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 9383,
+    "row": 19,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "In patients with IE due to vancomycin-resistant Enterococcus spp., daptomycin combined with beta-lactams (ampicillin, ertapenem, or ceftaroline) or fosfomycin is recommended using the following doses:^369",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 9383,
+    "row": 19,
+    "col": 2,
+    "row_span": 13,
+    "col_span": 1,
+    "text": "I",
+    "note": "(merged: same for 13 rows)"
+   },
+   {
+    "table": 9383,
+    "row": 19,
+    "col": 3,
+    "row_span": 13,
+    "col_span": 1,
+    "text": "C",
+    "note": "(merged: same for 13 rows)"
+   },
+   {
+    "table": 9383,
+    "row": 20,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Adult antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 9383,
+    "row": 26,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Paediatric antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   }
+  ]
+ },
+ {
+  "table": 9384,
+  "page": 424,
+  "chunks": [
+   "s46_infectious_endocarditis_0031",
+   "s46_infectious_endocarditis_0032",
+   "s46_infectious_endocarditis_0033",
+   "s46_infectious_endocarditis_0034",
+   "s46_infectious_endocarditis_0035",
+   "s46_infectious_endocarditis_0036",
+   "s46_infectious_endocarditis_0046"
+  ],
+  "cells": [
+   {
+    "table": 8432,
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Recommendations",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 9384,
+    "row": 0,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 4,
+    "text": "High-level aminoglycoside resistance^d",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 9384,
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "In patients with NVE or PVE due to HLAR Enterococcus spp., the combination of ampicillin or amoxicillin and ceftriaxone for 6 weeks is recommended using the following doses:^355,360,361",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 9384,
+    "row": 1,
+    "col": 2,
+    "row_span": 9,
+    "col_span": 1,
+    "text": "I",
+    "note": "(merged: same for 9 rows)"
+   },
+   {
+    "table": 9384,
+    "row": 1,
+    "col": 3,
+    "row_span": 9,
+    "col_span": 1,
+    "text": "B",
+    "note": "(merged: same for 9 rows)"
+   },
+   {
+    "table": 9384,
+    "row": 2,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Adult antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 9384,
+    "row": 6,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Paediatric antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 9384,
+    "row": 10,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 4,
+    "text": "Beta-lactam resistant Enterococcus spp. (E. faecium)^e",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 9384,
+    "row": 11,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "In patients with IE due to beta-lactam resistant Enterococcus spp. (E. faecium), vancomycin for 6 weeks combined with gentamicin for 2 weeks is recommended using the following doses:^358,359,369",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 9384,
+    "row": 11,
+    "col": 2,
+    "row_span": 7,
+    "col_span": 1,
+    "text": "I",
+    "note": "(merged: same for 7 rows)"
+   },
+   {
+    "table": 9384,
+    "row": 11,
+    "col": 3,
+    "row_span": 7,
+    "col_span": 1,
+    "text": "C",
+    "note": "(merged: same for 7 rows)"
+   },
+   {
+    "table": 9384,
+    "row": 12,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Adult antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 9384,
+    "row": 15,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Paediatric antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 9384,
+    "row": 18,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 4,
+    "text": "Vancomycin-resistant Enterococcus spp.^f",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 9384,
+    "row": 19,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "In patients with IE due to vancomycin-resistant Enterococcus spp., daptomycin combined with beta-lactams (ampicillin, ertapenem, or ceftaroline) or fosfomycin is recommended using the following doses:^369",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 9384,
+    "row": 19,
+    "col": 2,
+    "row_span": 13,
+    "col_span": 1,
+    "text": "I",
+    "note": "(merged: same for 13 rows)"
+   },
+   {
+    "table": 9384,
+    "row": 19,
+    "col": 3,
+    "row_span": 13,
+    "col_span": 1,
+    "text": "C",
+    "note": "(merged: same for 13 rows)"
+   },
+   {
+    "table": 9384,
+    "row": 20,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Adult antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   },
+   {
+    "table": 9384,
+    "row": 26,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "Paediatric antibiotic dosage and route",
+    "note": "(merged: same for 2 columns)"
+   }
+  ]
+ },
+ {
+  "table": 9385,
+  "page": 287,
+  "chunks": [
+   "s28_acute_coronary_syndrome_0009"
+  ],
+  "cells": [
+   {
+    "table": 9385,
+    "row": 0,
+    "col": 0,
+    "row_span": 2,
+    "col_span": 1,
+    "text": "Total score",
+    "note": "(merged: same for 2 rows)"
+   },
+   {
+    "table": 9385,
+    "row": 0,
+    "col": 1,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "30-day mortality",
+    "note": "(merged: same for 2 columns)"
+   }
+  ]
+ },
+ {
+  "table": 9388,
+  "page": 297,
+  "chunks": [
+   "s29_acute_coronary_syndrome_0022"
+  ],
+  "cells": [
+   {
+    "table": 9388,
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "• Rise of fall in cardiac troponin compatible with myocardial infarction",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 9388,
+    "row": 2,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "• Dynamic ST – or T-wave change (symptomatic or silent)",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 9388,
+    "row": 3,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "• Grace score > 140",
+    "note": "(merged: applies to all columns)"
+   }
+  ]
+ },
+ {
+  "table": 9389,
+  "page": 297,
+  "chunks": [
+   "s29_acute_coronary_syndrome_0023"
+  ],
+  "cells": [
+   {
+    "table": 9389,
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "• Diabetes mellitus",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 9389,
+    "row": 2,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "• Renal insufficiency (eGFR <60ml/mn/1.73m2)",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 9389,
+    "row": 3,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "• LVEF < 40% or congestive heart failure",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 9389,
+    "row": 4,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "• Early post-infarction angina",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 9389,
+    "row": 5,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "• Prior percutaneous coronary intervention",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 9389,
+    "row": 6,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "• Prior coronary artery bypass surgery",
+    "note": "(merged: applies to all columns)"
+   },
+   {
+    "table": 9389,
+    "row": 7,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "• Grace score >109 and < 140",
+    "note": "(merged: applies to all columns)"
+   }
+  ]
+ },
+ {
+  "table": 9390,
+  "page": 297,
+  "chunks": [
+   "s29_acute_coronary_syndrome_0024"
+  ],
+  "cells": [
+   {
+    "table": 9390,
+    "row": 1,
+    "col": 0,
+    "row_span": 1,
+    "col_span": 2,
+    "text": "• Non all criteria above",
+    "note": "(merged: applies to all columns)"
+   }
+  ]
+ }
+]

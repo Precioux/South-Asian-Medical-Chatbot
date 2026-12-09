@@ -1,0 +1,5 @@
+page,region_id,table_cell,printed_sign,text_layer,before,after,line_box_x0_y0_x1_y1,checked_on_page_image
+333,6651,cells[r6c1],≥,>,>180,≥180,327.22 457.96 334.0 458.56,confirmed at 8x zoom (fix_v7_work/figs/cases_zoom.png)
+333,6651,cells[r6c3],≥,>,>110,≥110,466.06 457.96 472.84 458.56,confirmed at 8x zoom (fix_v7_work/figs/cases_zoom.png)
+333,6651,cells[r7c1],≥,>,>140,≥140,327.22 475.3 334.0 475.9,confirmed at 8x zoom (fix_v7_work/figs/cases_zoom.png)
+335,6710,cells[r6c1],≥,>,"Established CVD, CKD grade >4, or diabetes mellitus with organ damage","Established CVD, CKD grade ≥4, or diabetes mellitus with organ damage",215.36 650.2 221.48 650.74,confirmed at 8x zoom (fix_v7_work/figs/cases_zoom.png)

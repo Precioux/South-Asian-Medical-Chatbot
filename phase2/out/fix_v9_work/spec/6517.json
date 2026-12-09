@@ -1,0 +1,1 @@
+{"region_id": 6517, "verdict": "correct", "notes": "3 columns, header row + one ruled body row with a bulleted list per cell; matches print. 3^rd is a true superscript."}

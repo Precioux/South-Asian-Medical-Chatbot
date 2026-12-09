@@ -1,0 +1,7 @@
+page,region_id,to_page,to_region,change
+80,1716,81,1730,removed false continuation
+85,1822,86,1824,removed false continuation
+157,3157,158,3164,removed false continuation
+190,3785,191,3788,removed false continuation
+456,9103,457,9107,removed false continuation
+203,4011,,,removed false mention 'fig1' (inside a web address)

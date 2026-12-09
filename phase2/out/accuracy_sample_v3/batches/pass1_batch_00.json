@@ -1,0 +1,379 @@
+[
+ {
+  "chunk_id": "s48_constrictive_pericarditis_0019",
+  "stratum": "flowchart",
+  "type": "figure",
+  "section": "48. Constrictive Pericarditis",
+  "pdf_pages": [
+   439
+  ],
+  "printed_pages": [
+   426
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 439,
+    "bbox_pt_topleft": [
+     74.9,
+     78.1,
+     539.2,
+     583.5
+    ]
+   }
+  ],
+  "text_shown": "Figure in section 48 (Constrictive Pericarditis), page 426",
+  "image_shown": "out/figures_v1/png/8724.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s48_constrictive_pericarditis_0018",
+   "Figure in section 48 (Constrictive Pericarditis), page 425"
+  ],
+  "next_chunk": [
+   "s48_constrictive_pericarditis_0020",
+   "The conditions which are primarily the leading causes of CP should be adequately managed to prevent the occurrence of CP as listing in Etiology Section above.\nXI. COMPLICATIONS\nConstrictive pericarditis if left untreated will lead to heart failure due to myocardial atrophy or fibrosis (diastolic et systolic dysfunction), Abnormal heart rhythm, liver and kidney dysfunction, which result in severe congestion in limbs, ascites, pleural effusion and dyspnea."
+  ]
+ },
+ {
+  "chunk_id": "s14_cardiopulmonary_arrest_basic_0010",
+  "stratum": "flowchart",
+  "type": "figure",
+  "section": "14. Cardiopulmonary Arrest Basic and Advance Cardiac Life Support",
+  "pdf_pages": [
+   157
+  ],
+  "printed_pages": [
+   144
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 157,
+    "bbox_pt_topleft": [
+     97.4,
+     556.6,
+     497.3,
+     722.4
+    ]
+   }
+  ],
+  "text_shown": "Adult IHCA Chain of Survival",
+  "image_shown": "out/figures_v1/png/3160.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s14_cardiopulmonary_arrest_basic_0009",
+   "|  |  |\n| --- | --- |\n| Circulation (Start chest compression) | High quality chest compression - Middle of chest and lower half of sternum - Depth: 5-6 cm - Rate: 100-120/mn - Full recoil after each compression - Minimize interruption. - 30 compressions / 2 ventilations - Each ventilation in 1 second. Ventilation methods: • Bag Valve Mask (BVM) • Mouth to mask • Mouth to mouth rescue breathing • Mouth to nose rescue breathing • Mouth to stoma |\n| Defibrillation (Assess for need to shock) | - Attach AED - Do not interrupt chest compression. - Follow AED voice prompt. - Immediately continue CPR "
+  ],
+  "next_chunk": [
+   "s14_cardiopulmonary_arrest_basic_0011",
+   "|  |  |\n| --- | --- |\n| Airway (Open the airway) | - Maintain an open airway at all times. - Decide if the benefit of adding an advanced airway outweighs the risk of pausing CPR. If the individual’s chest is rising without using an advanced airway, continue giving CPR without pausing. - if you are in a hospital or near trained professionals who can efficiently insert and use the airway, consider pausing CPR. |\n| Breathing (Assess for normal breathing) | - Administer 100% oxygen (SaO2 ≥ 94%). - High-quality CPR should produce an End-Tidal CO2 (ETCO2) between 10 to 20 mmHg (if < 10 mmHg after 20"
+  ]
+ },
+ {
+  "chunk_id": "s50_cardiovascular_drugs_pregnancy_0009",
+  "stratum": "table",
+  "type": "table",
+  "section": "50. Cardiovascular Drugs and Pregnancy",
+  "pdf_pages": [
+   467
+  ],
+  "printed_pages": [
+   454
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 467,
+    "bbox_pt_topleft": [
+     7.2,
+     69.9,
+     588.3,
+     766.3
+    ]
+   }
+  ],
+  "text_shown": "|  |  | Pregnancy Category | (First trimester) | concerns (second and Third Trimesters) | Evaluation |  |  |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| Anticoagulants (continued) |  |  |  |  |  |  |  |\n| Vitamin K antagonists | Warfarin | X | Fetal warfarin syndrome (craniofacial and skeletal anomalies) with exposure in weeks 6-9; fetal intracranial hemorrhage in second and third trimesters. |  | Comprehensive fetal sonography at 18-20 wk of gestation | Yes | Teratogenicit y appears to be related to dose > 5mg daily |\n| Antiplatelet agents | Aspirin (full dose) | D (third trimester) | None reported | Premature closure of fetal ductus arteriosus at ≥ 32 wk of gestation | Empirical recommendation to discontinue clopidogrel 7d in advance of anticipated delivery. | Unknown (AAP) No (WHO) | Low dose aspirin (≤ 100mg/d) does not appear to have deleterious effects |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 5,
+   "rows": [
+    0,
+    2
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s50_cardiovascular_drugs_pregnancy_0008",
+   "See the table image."
+  ],
+  "next_chunk": [
+   "s50_cardiovascular_drugs_pregnancy_0010",
+   "|  |  | Pregnancy Category | (First trimester) | concerns (second and Third Trimesters) | Evaluation |  |  |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| Antiplatelet agents | Clopidogrel | B | None reported | Premature closure of fetal ductus arteriosus at ≥ 32 wk of gestation | Empirical recommendation to discontinue clopidogrel 7d in advance of anticipated delivery. | Unknown (AAP) No (WHO) | Low dose aspirin (≤ 100mg/d) does not appear to have deleterious effects |\n| Direct thrombin inhibitors | Argatroban | B | None reported |  |  | Unknown |  |\n| Indirect factor Xa inhibitors | Fo"
+  ]
+ },
+ {
+  "chunk_id": "s01_assessment_patients_emergency_0025",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "1. Assessment the Patients in Emergency Room",
+  "pdf_pages": [
+   26
+  ],
+  "printed_pages": [
+   13
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 26,
+    "bbox_pt_topleft": [
+     71.9,
+     256.1,
+     514.9,
+     487.0
+    ]
+   }
+  ],
+  "text_shown": "▪ Coordination (finger to nose, heel to shin, rapid alternating finger movements, hand supination →pronation)\n▪ Gait, Romberg\nIV. ANAGEMENT\n1. A = Airway management\nIf the patient is unconscious and not breathing normally and:\n▪ NO TRAUMA: open the airway using the head-tilt and chin-lift maneuver.\n▪ Place one hand on the patient’s forehead and the other under the chin.\n▪ Tilt the forehead back whilst lifting the chin forward to extend the neck.\n▪ CONCERN FOR TRAUMA: maintain cervical spine immobilization and open the airway using the jaw thrust maneuver.\n▪ Identify the angle of the mandible\n▪ Place two fingers under the angle of the mandible (on both sides) and anchor your thumbs on the patient’s cheeks\n▪ Lift the mandible forwards\n▪ Place an oropharyngeal or nasopharyngeal airway to maintain the airway.\n▪ If a foreign body is suspected: – If the object is visible, remove it– be careful not to push the object any deeper.\n▪ If the patient is able to cough or make noises, keep the patient calm and encourage coughing.",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s01_assessment_patients_emergency_0024",
+   "▪ CN 3, 4, & 6 – extra-ocular movements\n▪ CN 5 sensory & motor face; corneal reflex\n▪ (sensory 5, motor 7) – (Describe only)\n▪ CN7 – facial expression; smile, puff cheeks, close eyes against resistance\n▪ CN8 – hearing assessment\n▪ CN 9 & 10 – gag, palate rise\n▪ CN 11 – neck turn/shoulder shrug\n▪ CN12 – tongue movement\n▪ Motor testing (patient seated):\n▪ Muscle bulk of major groups (see below)\n▪ Tone of major groups (see below)\n▪ Strength of major groups – shoulders, elbows, wrists, hand, hips, knees, ankle\n▪ Sensory testing - in distal lower extremities:\n▪ Pain\n▪ Light touch\n▪ Proprioception\n▪"
+  ],
+  "next_chunk": [
+   "s01_assessment_patients_emergency_0026",
+   "▪ If the patient is able to cough or make noises, keep the patient calm and encourage coughing.\n▪ If the patient is choking (unable to cough, not making sounds) use age-appropriate chest thrusts/ abdominal thrusts/back blows.\n▪ If the patient becomes unconscious while choking, follow relevant CPR protocols.\n▪ If secretions or vomit are present, suction when available, or wipe clean. Consider placing patient in the recovery position if the rest of the ABCDE is normal and no trauma is suspected.\n▪ If the patient has swelling, hives or stridor, consider severe allergic reaction (anaphylaxis), and"
+  ]
+ },
+ {
+  "chunk_id": "s46_infectious_endocarditis_0009",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "46. Infectious Endocarditis",
+  "pdf_pages": [
+   419,
+   420
+  ],
+  "printed_pages": [
+   406,
+   407
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 419,
+    "bbox_pt_topleft": [
+     66.8,
+     660.2,
+     436.4,
+     694.9
+    ]
+   },
+   {
+    "page": 420,
+    "bbox_pt_topleft": [
+     69.0,
+     75.1,
+     540.3,
+     698.4
+    ]
+   }
+  ],
+  "text_shown": "• 1 major criterion and 1 or 2 minor criteria.\n• 3–4 minor criteria.\nRejected:\n• Does not meet criteria for definite or possible at admission with or without a firm alternative diagnosis.\nVI. DIFFERENTIAL DIAGNOSIS\nThe differential diagnosis for endocarditis is broad and should be considered based on two clinical categories: presence of bacteremia in the absence of valvular vegetation and presence of valvular vegetation(s) in the absence of bacteremia.\nVII. MANAGEMENT\n1. Antimicrobial therapy:\n- Penicillin-susceptible oral streptococci and Streptococcus gallolyticus group and Oral streptococci and Streptococcus gallolyticus group susceptible, increased exposure or resistant to penicillin\nContinue",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s46_infectious_endocarditis_0008",
+   "Predisposing conditions (i.e. predisposing heart condition at high or intermediate risk of IE or PWIDs)\nFever defined as temperature >38°C\nEmbolic vascular dissemination (including those asymptomatic detected by imaging only):\n• Major systemic and pulmonary emboli/infarcts and abscesses.\n• Haematogenous osteoarticular septic complications (i.e. spondylodiscitis).\n• Mycotic aneurysms\n• Intracranial ischaemic/haemorrhagic lesions\n• Conjunctival haemorrhages\n• J w ’\nImmunological phenomena:\n• Glomerulonephritis\n• Osler nodes and Roth spots\n• Rheumatoid factor\nMicrobiological evidence:\n• Positive "
+  ],
+  "next_chunk": [
+   "s46_infectious_endocarditis_0010",
+   "| Presence of bacteremia in the absence of valvular vegetation | Presence of valvular vegetation(s) in the absence of bacteremia |\n| --- | --- |\n| • Intravascular catheter infection • Cardiac device infection • Prosthetic joint infection • Hematogenous osteomyelitis • Septic thrombophlebitis • Infected arterial aneurysm | • Culture-negative endocarditis or sterile vegetation(s) (marantic endocarditis or Libman-Sachs endocarditis) due to a noninfectious etiology or antiphospholipid syndrome. |"
+  ]
+ },
+ {
+  "chunk_id": "s14_cardiopulmonary_arrest_basic_0015",
+  "stratum": "figure",
+  "type": "figure",
+  "section": "14. Cardiopulmonary Arrest Basic and Advance Cardiac Life Support",
+  "pdf_pages": [
+   158
+  ],
+  "printed_pages": [
+   145
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 158,
+    "bbox_pt_topleft": [
+     456.2,
+     672.4,
+     548.3,
+     778.5
+    ]
+   }
+  ],
+  "text_shown": "Figure in section 14 (Cardiopulmonary Arrest Basic and Advance Cardiac Life Support), page 145",
+  "image_shown": "out/figures_v1/png/3178.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s14_cardiopulmonary_arrest_basic_0014",
+   "Figure in section 14 (Cardiopulmonary Arrest Basic and Advance Cardiac Life Support), page 145"
+  ],
+  "next_chunk": [
+   "s14_cardiopulmonary_arrest_basic_0016",
+   "- Laryngeal mask airway (D)\n- Laryngeal tube (E)\n- Esophageal-tracheal tube (F)\n6. Treatment adjustment A) Pharmacological tools\nB) Defibrillation\ni. Patient selection\n- Shockable rhythms: Ventricular fibrillation (VF) and Pulseless Ventricular tachycardia (VT)\n- Unshockable rhythms: Asystole or PEA\nDefibrillation is contraindicated for sinus rhythm, conscious patient with a pulse, or when there is danger to the operator or other (e.g., from a wet patient or wet surroundings).\nii. Equipment\nThere are two types of defibrillation’s waveforms: monophasic and biphasic. The amount of energy require"
+  ]
+ },
+ {
+  "chunk_id": "s31_emergency_tachy_arrhythmia_0013",
+  "stratum": "flowchart",
+  "type": "figure",
+  "section": "31. Emergency Tachy-Arrhythmia",
+  "pdf_pages": [
+   310
+  ],
+  "printed_pages": [
+   297
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 310,
+    "bbox_pt_topleft": [
+     71.1,
+     71.1,
+     528.2,
+     637.5
+    ]
+   }
+  ],
+  "text_shown": "Figure 3. Acute management for regular wide QRS complex tachycardia [1]",
+  "image_shown": "out/figures_v1/png/6307.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s31_emergency_tachy_arrhythmia_0012",
+   "Figure 2. Acute management for narrow QRS complex tachycardia [1]"
+  ],
+  "next_chunk": [
+   "s31_emergency_tachy_arrhythmia_0014",
+   "Figure 4. Pediatric Tachycardia with a pulse algorithm [7]"
+  ]
+ },
+ {
+  "chunk_id": "s41_mitral_stenosis_ms_0003",
+  "stratum": "figure",
+  "type": "figure",
+  "section": "41. Mitral Stenosis (MS)",
+  "pdf_pages": [
+   385
+  ],
+  "printed_pages": [
+   372
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 385,
+    "bbox_pt_topleft": [
+     42.0,
+     72.5,
+     274.4,
+     275.8
+    ]
+   }
+  ],
+  "text_shown": "Figure 1. A, Normal left ventricular (LV), left atrial, and aortic (Ao) pressure tracings are shown.",
+  "image_shown": "out/figures_v1/png/7797.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s41_mitral_stenosis_ms_0002",
+   "This creates a presser gradient across the MV.\nAs the gradient across the MV increases, the LV requires the atrial kick to fill with blood.\n• MS causes an increase int LA pressure. The normal LV diastolic pressure is 5 mmHg. A pressure gradient across the MV of 20 mmHg due to severe MS will cause a LA pressure of about 25 mmHg. This LA pressure is transmitted to the pulmonary vasculature resulting in pulmonary hypertension.\n• A LA pressure remains elevated, the LA will increase in size. As the LA increases in size, there is a greater chance of developing Afib. If Afib develops, the atrial kick"
+  ],
+  "next_chunk": [
+   "s41_mitral_stenosis_ms_0004",
+   "Figure 1. A, Normal left ventricular (LV), left atrial, and aortic (Ao) pressure tracings are shown."
+  ]
+ },
+ {
+  "chunk_id": "s41_mitral_stenosis_ms_0004",
+  "stratum": "figure",
+  "type": "figure",
+  "section": "41. Mitral Stenosis (MS)",
+  "pdf_pages": [
+   385
+  ],
+  "printed_pages": [
+   372
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 385,
+    "bbox_pt_topleft": [
+     329.6,
+     72.5,
+     563.2,
+     274.4
+    ]
+   }
+  ],
+  "text_shown": "Figure 1. A, Normal left ventricular (LV), left atrial, and aortic (Ao) pressure tracings are shown.",
+  "image_shown": "out/figures_v1/png/7798.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s41_mitral_stenosis_ms_0003",
+   "Figure 1. A, Normal left ventricular (LV), left atrial, and aortic (Ao) pressure tracings are shown."
+  ],
+  "next_chunk": [
+   "s41_mitral_stenosis_ms_0005",
+   "Figure in section 41 (Mitral Stenosis (MS)), page 372"
+  ]
+ },
+ {
+  "chunk_id": "s14_cardiopulmonary_arrest_basic_0019",
+  "stratum": "image",
+  "type": "table",
+  "section": "14. Cardiopulmonary Arrest Basic and Advance Cardiac Life Support",
+  "pdf_pages": [
+   159
+  ],
+  "printed_pages": [
+   146
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 159,
+    "bbox_pt_topleft": [
+     33.5,
+     127.5,
+     553.2,
+     740.0
+    ]
+   }
+  ],
+  "text_shown": "| DRUG | MAIN ACLS USE | DOSE/ROUTE | NOTES |\n| --- | --- | --- | --- |\n| Lidocaine (Lidocaine is recommended when Amiodarone is not available) | • Cardiac Arrest (VF/VT) | • Initial: 1 to 1.5 mg/kg IV loading • Second: Half of first dose in 5 to 10 min • Maintain: 1 to 4 mg/min | • Cardiac and BP monitoring • Rapid bolus can cause hypotension and bradycardia • Use with caution in renal failure |\n| Lidocaine (Lidocaine is recommended when Amiodarone is not available) | • Wide complex tachycardia with pulse | • Initial: 0.5 to 1.5 mg/kg IV • Second: Half of first dose in 5 to 10 min • Maintain: 1 to 4 mg/min | • Cardiac and BP monitoring • Rapid bolus can cause hypotension and bradycardia • Use with caution in renal failure |\n| Magnesium Sulfate | • Cardiac arrest/Pulseless torsades | • Cardiac Arrest: 1 to 2 gm diluted in 10 mL D5W IVP | • Cardiac and BP monitoring • Rapid bolus can cause hypotension and bradycardia • Use with caution in renal failure • Calcium chloride can reverse hypermagnesemia |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 3,
+   "of": 4,
+   "rows": [
+    8,
+    10
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s14_cardiopulmonary_arrest_basic_0018",
+   "| DRUG | MAIN ACLS USE | DOSE/ROUTE | NOTES |\n| --- | --- | --- | --- |\n| Atropine | • Specific toxins/overdose (e.g. organophosphates) | • 2 to 4 mg IV/IO may be needed | • Cardiac and BP monitoring • Do not use in glaucoma or tachyarrhythmias • Minimum dose 1 mg |\n| Dopamine | • Shock/CHF • Symptomatic bradycardia | • 2 to 20 mcg/kg/min • Titrate to desired blood pressure | • Fluid resuscitation first • Cardiac and BP monitoring |\n| Epinephrine | • Cardiac Arrest | • Initial: 1.0 mg (1:10000) IV or 2 to 2.5 mg (1:1000) • Maintain: 0.1 to 0.5 mcg/kg/min Titrate to desire blood pressure | • Co"
+  ],
+  "next_chunk": [
+   "s14_cardiopulmonary_arrest_basic_0020",
+   "| DRUG | MAIN ACLS USE | DOSE/ROUTE | NOTES |\n| --- | --- | --- | --- |\n| Magnesium Sulfate | • Torsades de Pointes with pulse | • If not cardiac arrest: 1 to 2 gm IV over 5 to 60 min • Maintain: 0.5 to 1 gm/hr IV | • Cardiac and BP monitoring • Rapid bolus can cause hypotension and bradycardia • Use with caution in renal failure • Calcium chloride can reverse hypermagnesemia |\n| Procainamide | • Wide QRS tachycardia • Preferred for VT with pulse (stable) | • 20 to 50 mg/min IV until rhythm improves, hypotension occurs, QRS widens by 50% or MAX dose is given • MAX dose: 17 mg/kg • Drip: 1 to 2"
+  ]
+ }
+]

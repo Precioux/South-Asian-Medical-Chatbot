@@ -1,0 +1,37 @@
+{
+ "rid": 8434,
+ "agree": true,
+ "disagreements": [],
+ "numbers": [
+  {
+   "cell": [
+    1,
+    2
+   ],
+   "claude": "I",
+   "mineru": "355,360 / 361 / 6 (text of cell [1,0])",
+   "printed": "I",
+   "winner": "claude"
+  },
+  {
+   "cell": [
+    11,
+    2
+   ],
+   "claude": "I",
+   "mineru": "355,360 / 361 / 6 (text of cell [1,0])",
+   "printed": "I",
+   "winner": "claude"
+  },
+  {
+   "cell": [
+    19,
+    2
+   ],
+   "claude": "I",
+   "mineru": "355,360 / 361 / 6 (text of cell [1,0])",
+   "printed": "I",
+   "winner": "claude"
+  }
+ ]
+}

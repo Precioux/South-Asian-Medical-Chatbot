@@ -1,0 +1,477 @@
+{
+ "rid": 7101,
+ "page": 353,
+ "nrows": 6,
+ "ncols": 3,
+ "header_rows": 1,
+ "cells": [
+  {
+   "r": 0,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    29,
+    129,
+    463,
+    145
+   ],
+   "text": "Recommendations",
+   "word_ids": [
+    17
+   ]
+  },
+  {
+   "r": 0,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    463,
+    129,
+    497,
+    145
+   ],
+   "text": "Class",
+   "word_ids": [
+    18
+   ]
+  },
+  {
+   "r": 0,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    497,
+    129,
+    532,
+    145
+   ],
+   "text": "Level",
+   "word_ids": [
+    19
+   ]
+  },
+  {
+   "r": 1,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    29,
+    145,
+    463,
+    177.5
+   ],
+   "text": "An ACE-I is recommended for patients with HFrEF to reduce the risk of HF hospitalization and death.",
+   "word_ids": [
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    36,
+    37,
+    38
+   ]
+  },
+  {
+   "r": 1,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    463,
+    145,
+    497,
+    177.5
+   ],
+   "text": "I",
+   "word_ids": [
+    34
+   ]
+  },
+  {
+   "r": 1,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    497,
+    145,
+    532,
+    177.5
+   ],
+   "text": "A",
+   "word_ids": [
+    35
+   ]
+  },
+  {
+   "r": 2,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    29,
+    177.5,
+    463,
+    210
+   ],
+   "text": "A beta-blocker is recommended for patients with stable HFrEF to reduce the risk of HF hospitalization and death.",
+   "word_ids": [
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    54,
+    55,
+    56,
+    57,
+    58
+   ]
+  },
+  {
+   "r": 2,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    463,
+    177.5,
+    497,
+    210
+   ],
+   "text": "I",
+   "word_ids": [
+    52
+   ]
+  },
+  {
+   "r": 2,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    497,
+    177.5,
+    532,
+    210
+   ],
+   "text": "A",
+   "word_ids": [
+    53
+   ]
+  },
+  {
+   "r": 3,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    29,
+    210,
+    463,
+    243
+   ],
+   "text": "An MRA is recommended for patients with HFrEF to reduce the risk of HF hospitalization and death.",
+   "word_ids": [
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    75,
+    76,
+    77
+   ]
+  },
+  {
+   "r": 3,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    463,
+    210,
+    497,
+    243
+   ],
+   "text": "I",
+   "word_ids": [
+    73
+   ]
+  },
+  {
+   "r": 3,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    497,
+    210,
+    532,
+    243
+   ],
+   "text": "A",
+   "word_ids": [
+    74
+   ]
+  },
+  {
+   "r": 4,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    29,
+    243,
+    463,
+    276
+   ],
+   "text": "Dapagliflozin or empagliflozin are recommended for patients with HFrEF to reduce the risk of HF hospitalization and death.",
+   "word_ids": [
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97
+   ]
+  },
+  {
+   "r": 4,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    463,
+    243,
+    497,
+    276
+   ],
+   "text": "I",
+   "word_ids": [
+    88
+   ]
+  },
+  {
+   "r": 4,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    497,
+    243,
+    532,
+    276
+   ],
+   "text": "A",
+   "word_ids": [
+    89
+   ]
+  },
+  {
+   "r": 5,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    29,
+    276,
+    463,
+    309
+   ],
+   "text": "Sacubitril/valsartan is recommended as a replacement for an ACE-I in patients with HFrEF to reduce the risk of HF hospitalization and death.",
+   "word_ids": [
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121
+   ]
+  },
+  {
+   "r": 5,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    463,
+    276,
+    497,
+    309
+   ],
+   "text": "I",
+   "word_ids": [
+    109
+   ]
+  },
+  {
+   "r": 5,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "box": [
+    497,
+    276,
+    532,
+    309
+   ],
+   "text": "B",
+   "word_ids": [
+    110
+   ]
+  }
+ ],
+ "words_total": 177,
+ "words_unassigned": [
+  "Pharmacological",
+  "treatments",
+  "indicated",
+  "in",
+  "patients",
+  "with",
+  "(NYHA",
+  "class",
+  "II-IV)",
+  "heart",
+  "failure",
+  "with",
+  "reduced",
+  "ejection",
+  "fraction",
+  "(LVEF",
+  "≤40%)",
+  "ACE-I",
+  "=",
+  "angiotensin-converting",
+  "enzyme",
+  "inhibitor;",
+  "HF",
+  "=",
+  "heart",
+  "failure;",
+  "HFrEF",
+  "=",
+  "heart",
+  "failure",
+  "with",
+  "reduced",
+  "ejection",
+  "fraction;",
+  "LVEF",
+  "=",
+  "left",
+  "ventricular",
+  "ejection",
+  "fraction;",
+  "MRA",
+  "=",
+  "mineralocorticoid",
+  "receptor",
+  "antagonist;",
+  "NYHA=",
+  "New",
+  "York",
+  "Heart",
+  "Association.",
+  "©ESC",
+  "2021",
+  "ESC",
+  "Guidelines",
+  "for",
+  "the",
+  "diagnosis",
+  "and",
+  "treatment",
+  "of",
+  "acute",
+  "and",
+  "chronic",
+  "heart",
+  "failure",
+  "www.escardio.org/guidelines",
+  "(European",
+  "Heart",
+  "Journal",
+  "2021",
+  "–",
+  "doi:10.1093/eurheartj/ehab368)"
+ ],
+ "image_table": false,
+ "notes": "Table = ruled slide table. Unassigned on purpose (outside the table): picture title words 0-16 (Pharmacological ... LVEF <=40%), abbreviation footnote words 122-154, (c)ESC 155, footer words 156-176.",
+ "mode": "geometry",
+ "rows": [
+  129,
+  145,
+  177.5,
+  210,
+  243,
+  276,
+  309
+ ],
+ "cols": [
+  29,
+  463,
+  497,
+  532
+ ]
+}

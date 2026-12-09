@@ -1,0 +1,8 @@
+{
+ "region_id": 1220,
+ "agree": true,
+ "problems": [],
+ "minor": [
+  "Table continues on p57 (region 1222: 'Crystalloids: 30 ml/kg ...' directly continues 'Fluid therapy:'), but info.txt shows continues_to=None and tables_v3 1222 has continues_from=None and header_rows 0; the link and header_from should be set (metadata, not a grid error)."
+ ]
+}

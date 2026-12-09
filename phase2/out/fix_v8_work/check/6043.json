@@ -1,0 +1,10 @@
+{
+ "region_id": 6043,
+ "agree": true,
+ "problems": [],
+ "minor": [
+  "Row 1,0 '8. Betablocker 9.': '9.' is printed as a number with no item inside the same ruled row.",
+  "Row 5: no column line in print; the drug names run past the column boundary and were assigned to column 0, which is right.",
+  "'Hight', 'contre-indication' are as printed."
+ ]
+}

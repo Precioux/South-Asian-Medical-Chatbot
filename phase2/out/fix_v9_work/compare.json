@@ -1,0 +1,332 @@
+{
+ "1068": {
+  "n_tables": [
+   1,
+   1
+  ],
+  "diff": [],
+  "print_misaligned": false,
+  "blind_notes": "Leading '-' dashes treated as bullets and omitted."
+ },
+ "1072": {
+  "n_tables": [
+   1,
+   1
+  ],
+  "diff": [],
+  "print_misaligned": false,
+  "blind_notes": "Continuation of the Septic / Non-septic table on the previous page; no header printed on this page."
+ },
+ "1074": {
+  "n_tables": [
+   1,
+   1
+  ],
+  "diff": [],
+  "print_misaligned": false,
+  "blind_notes": ""
+ },
+ "1714": {
+  "n_tables": [
+   1,
+   1
+  ],
+  "diff": [],
+  "print_misaligned": false,
+  "blind_notes": "Hunt & Hess title is printed above the frame, not included."
+ },
+ "2067": {
+  "n_tables": [
+   1,
+   1
+  ],
+  "diff": [],
+  "print_misaligned": false,
+  "blind_notes": ""
+ },
+ "2090": {
+  "n_tables": [
+   1,
+   1
+  ],
+  "diff": [],
+  "print_misaligned": false,
+  "blind_notes": "'Carcinoid tumor Peri-/menopause' is printed as one item broken over two lines (probably two items in the source, printed as shown). Abbreviation footnote sits inside the right cell."
+ },
+ "2244": {
+  "n_tables": [
+   1,
+   1
+  ],
+  "diff": [],
+  "print_misaligned": false,
+  "blind_notes": "'Withdraw/al opioid' is wrapped mid-word, typed as 'Withdrawal opioid'. 'organophosphate' / ', carbamates-' line wrap joined."
+ },
+ "2298": {
+  "n_tables": [
+   1,
+   1
+  ],
+  "diff": [
+   "t0 shape 28x2 vs 29x2",
+   "t0 cell (28, 0) only in blind"
+  ],
+  "print_misaligned": false,
+  "blind_notes": "Last row is an empty full-width row inside the frame. Table title and abbreviation line are outside the frame. 'calcium disodium, EDTA' comma printed as such; 'Andenaxet' as printed."
+ },
+ "3155": {
+  "n_tables": [
+   1,
+   1
+  ],
+  "diff": [],
+  "print_misaligned": false,
+  "blind_notes": ""
+ },
+ "4069": {
+  "n_tables": [
+   1,
+   1
+  ],
+  "diff": [],
+  "print_misaligned": false,
+  "blind_notes": ""
+ },
+ "4071": {
+  "n_tables": [
+   1,
+   1
+  ],
+  "diff": [],
+  "print_misaligned": false,
+  "blind_notes": "No header row on this page (continuation of the surgical causes table on the previous page)."
+ },
+ "4073": {
+  "n_tables": [
+   1,
+   1
+  ],
+  "diff": [],
+  "print_misaligned": false,
+  "blind_notes": "No header row printed."
+ },
+ "5363": {
+  "n_tables": [
+   1,
+   1
+  ],
+  "diff": [],
+  "print_misaligned": false,
+  "blind_notes": "Title 'Common venomous snakes in Cambodia' is outside the ruled frame, not included."
+ },
+ "5821": {
+  "n_tables": [
+   1,
+   1
+  ],
+  "diff": [],
+  "print_misaligned": false,
+  "blind_notes": "Caption 'Table1: ...' below the frame, not included. Columns are independent lists."
+ },
+ "6013": {
+  "n_tables": [
+   2,
+   1
+  ],
+  "diff": [
+   "table count 2 vs 1",
+   "t0 shape 8x3 vs 14x3",
+   "t0 cell (8, 0) only in blind",
+   "t0 cell (8, 1) only in blind",
+   "t0 cell (8, 2) only in blind",
+   "t0 cell (9, 0) only in blind",
+   "t0 cell (9, 1) only in blind",
+   "t0 cell (9, 2) only in blind",
+   "t0 cell (10, 0) only in blind",
+   "t0 cell (10, 1) only in blind",
+   "t0 cell (10, 2) only in blind",
+   "t0 cell (11, 0) only in blind",
+   "t0 cell (11, 1) only in blind",
+   "t0 cell (11, 2) only in blind",
+   "t0 cell (12, 0) only in blind",
+   "t0 cell (12, 1) only in blind",
+   "t0 cell (12, 2) only in blind",
+   "t0 cell (13, 0) only in blind",
+   "t0 cell (13, 1) only in blind",
+   "t0 cell (13, 2) only in blind"
+  ],
+  "print_misaligned": false,
+  "blind_notes": "One ruled frame; row 8 (0-based) is a second bold header row (Gastro- intestinal / Orthopedic / Other) in mid-table, not counted in header_rows."
+ },
+ "6248": {
+  "n_tables": [
+   1,
+   1
+  ],
+  "diff": [],
+  "print_misaligned": false,
+  "blind_notes": "Spellings 'Aquired', 'amyoloidosis', 'Bronchodilatators', 'Opoids' as printed. Line 'Causes of tachyarrhythmia: [6]' is above the frame."
+ },
+ "6260": {
+  "n_tables": [
+   1,
+   1
+  ],
+  "diff": [],
+  "print_misaligned": false,
+  "blind_notes": "'st' printed as superscript."
+ },
+ "6344": {
+  "n_tables": [
+   1,
+   1
+  ],
+  "diff": [],
+  "print_misaligned": false,
+  "blind_notes": "'Table 1: ...' text below the frame, not included."
+ },
+ "6517": {
+  "n_tables": [
+   1,
+   1
+  ],
+  "diff": [],
+  "print_misaligned": false,
+  "blind_notes": "Dash bullets omitted. 'Pregnancy (peripartum cardiomyopathy' has no closing parenthesis in print. 'rd' is superscript. Caption 'Table. 1' is outside the frame, not included."
+ },
+ "6536": {
+  "n_tables": [
+   1,
+   1
+  ],
+  "diff": [],
+  "print_misaligned": false,
+  "blind_notes": "'Symptoms event' is as printed. Caption 'Table. 2' outside the frame."
+ },
+ "6548": {
+  "n_tables": [
+   1,
+   1
+  ],
+  "diff": [],
+  "print_misaligned": false,
+  "blind_notes": "Caption 'Table. 3' outside the frame."
+ },
+ "8167": {
+  "n_tables": [
+   1,
+   1
+  ],
+  "diff": [],
+  "print_misaligned": false,
+  "blind_notes": "Upper of two separate tables on the page (the risk-factor table below is separate)."
+ },
+ "8168": {
+  "n_tables": [
+   1,
+   1
+  ],
+  "diff": [],
+  "print_misaligned": false,
+  "blind_notes": "'Recent hospitalization Haemodialysis' is one bullet in print (possibly two items merged in the source)."
+ },
+ "8262": {
+  "n_tables": [
+   1,
+   1
+  ],
+  "diff": [],
+  "print_misaligned": false,
+  "blind_notes": "Header row is not bold but is the column header."
+ },
+ "8297": {
+  "n_tables": [
+   1,
+   1
+  ],
+  "diff": [],
+  "print_misaligned": false,
+  "blind_notes": "Dash and dot bullets omitted. 'aorta-atrial' breaks across lines at the hyphen."
+ },
+ "8322": {
+  "n_tables": [
+   1,
+   1
+  ],
+  "diff": [],
+  "print_misaligned": false,
+  "blind_notes": "Upper of two separate tables on the page (the risk-factor table below is separate)."
+ },
+ "8323": {
+  "n_tables": [
+   1,
+   1
+  ],
+  "diff": [],
+  "print_misaligned": false,
+  "blind_notes": "The crop also shows the bottom of a separate table above (Bacteria / Source of Infection); not included."
+ },
+ "8416": {
+  "n_tables": [
+   1,
+   1
+  ],
+  "diff": [],
+  "print_misaligned": false,
+  "blind_notes": "Header row is not bold."
+ },
+ "8449": {
+  "n_tables": [
+   1,
+   1
+  ],
+  "diff": [],
+  "print_misaligned": false,
+  "blind_notes": "Dash and dot bullets omitted."
+ },
+ "8512": {
+  "n_tables": [
+   1,
+   1
+  ],
+  "diff": [],
+  "print_misaligned": false,
+  "blind_notes": "Lists in the three columns are independent, not paired line by line."
+ },
+ "8857": {
+  "n_tables": [
+   1,
+   1
+  ],
+  "diff": [],
+  "print_misaligned": false,
+  "blind_notes": "Printed as is: 'sever morbidity'; 'if pregnancy decided upon' repeated. Caption 'Table 2. Modified WHO risk classification' is outside the frame."
+ },
+ "9138": {
+  "n_tables": [
+   1,
+   1
+  ],
+  "diff": [],
+  "print_misaligned": false,
+  "blind_notes": "Ticked box written as ☑; blank cells have no box. Caption 'Table 6...' is outside the frame."
+ },
+ "9261": {
+  "n_tables": [
+   1,
+   1
+  ],
+  "diff": [],
+  "print_misaligned": false,
+  "blind_notes": "No header row. Printed as is: 'fall to demonstrate', 'note demonstrate', 'life-threating', 'There drug is'."
+ },
+ "9279": {
+  "n_tables": [
+   1,
+   1
+  ],
+  "diff": [],
+  "print_misaligned": false,
+  "blind_notes": "Class III ruled row split into Sotalol / Amiodarone line pairs. 'None reported' sits only on the Sotalol line (Amiodarone line blank in that column). Header row is a partial, cut-off header (column titles start mid-phrase, columns 0,1,6,7 blank) as printed at the top of the page. header_rows=2 counts the 'Antiarrhythmics (Continued)' section bar. 'Unkown' as printed. Footnote below the frame not included."
+ }
+}

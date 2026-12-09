@@ -1,0 +1,439 @@
+[
+ {
+  "chunk_id": "s36_chronic_heart_failure_0018",
+  "stratum": "table",
+  "type": "table",
+  "section": "36. Chronic Heart failure",
+  "pdf_pages": [
+   353
+  ],
+  "printed_pages": [
+   340
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 353,
+    "bbox_pt_topleft": [
+     2.7,
+     70.5,
+     591.5,
+     390.2
+    ]
+   }
+  ],
+  "text_shown": "| Recommendations | Class | Level |\n| --- | --- | --- |\nSacubitril/valsartan is recommended as a replacement for an ACE-I in patients\nwith HFrEF to reduce the risk of HF hospitalization and death.\nI\nB\nACE-I = angiotensin-converting enzyme inhibitor; HF = heart failure; HFrEF = heart failure with reduced ejection fraction; LVEF = left ventricular ejection fraction;\nMRA = mineralocorticoid receptor antagonist; NYHA= New York Heart Association.\n©ESC\nwww.escardio.org/guidelines\n2021 ESC Guidelines for the diagnosis and treatment of acute and chronic heart failure\n(European Heart Journal 2021 – doi:10.1093/eurheartj/ehab368)",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 2,
+   "of": 2,
+   "rows": null,
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s36_chronic_heart_failure_0017",
+   "| Recommendations | Class | Level |\n| --- | --- | --- |\n| An ACE-I is recommended for patients with HFrEF to reduce the risk of HF hospitalization and death. | I | A |\n| A beta-blocker is recommended for patients with stable HFrEF to reduce the risk of HF hospitalization and death. | I | A |\n| An MRA is recommended for patients with HFrEF to reduce the risk of HF hospitalization and death. | I | A |\n| Dapagliflozin or empagliflozin are recommended for patients with HFrEF to reduce the risk of HF hospitalization and death. | I | A |\n| Sacubitril/valsartan is recommended as a replacement for an "
+  ],
+  "next_chunk": [
+   "s36_chronic_heart_failure_0019",
+   "|  | Starting dose | Target dose |\n| --- | --- | --- |\n| ACE-I |  |  |\n| Captopril^a | 6.25 mg t.i.d. | 50 mg t.i.d. |\n| Enalapril | 2.5 mg b.i.d. | 10–20 mg b.i.d. |\n| Lisinopril^b | 2.5–5 mg o.d. | 20–35 mg o.d. |\n| Ramipril | 2.5 mg b.i.d. | 5 mg b.i.d. |\n| Trandolapril^a | 0.5 mg o.d. | 4 mg o.d. |\n| ARNI |  |  |\n| Sacubitril/valsartan | 49/51 mg b.i.d.^c | 97/103 mg b.i.d. |\n| Beta-blockers |  |  |\n| Bisoprolol | 1.25 mg o.d. | 10 mg o.d. |\n| Carvedilol | 3.125 mg b.i.d. | 25 mg b.i.d.^e |\n| Metoprolol succinate (CR/XL) | 12.5–25 mg o.d. | 200 mg o.d. |\n| Nebivolol^d | 1.25 mg o.d. | 10 m"
+  ],
+  "pass1": {
+   "verdict": "right",
+   "severity": "",
+   "error_type": "",
+   "confidence": "high",
+   "note": "",
+   "evidence": "Part 2 of 2: the sacubitril/valsartan row (I, B), header, footnotes and ESC footer match the slide on p353; other rows belong to part 1."
+  },
+  "pass2": {
+   "verdict": "wrong",
+   "severity": "major",
+   "error_type": "duplicate;other",
+   "confidence": "medium",
+   "note": "Part 2 of 2 contains only the Sacubitril/valsartan row (I, B), but the row is output as loose lines (sentence, then 'I', then 'B' on separate lines) instead of a markdown table row, and the same row appears to be already at the end of part 1 (previous chunk). Values themselves (Class I, Level B) match the page. Slide title and footer text are included as plain lines.",
+   "evidence": "p353 last table row: Sacubitril/valsartan ... | I | B; text_shown has the header then unstructured lines with the I/B outside any cell; previous chunk already starts that row."
+  },
+  "reason": "verdict; severity; error_type"
+ },
+ {
+  "chunk_id": "s04_shock_0026",
+  "stratum": "table",
+  "type": "table",
+  "section": "4. Shock",
+  "pdf_pages": [
+   56
+  ],
+  "printed_pages": [
+   43
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 56,
+    "bbox_pt_topleft": [
+     67.7,
+     619.4,
+     531.6,
+     764.5
+    ]
+   }
+  ],
+  "text_shown": "i. Septic shock\n\n| Supportive Treatment | Etiologic Treatment |\n| --- | --- |\n| ▪ Oxygen therapy (6-10L/min) - Intubation - Ventilation ▪ 2 larges peripheral IV, Central venous catheter (CVC) if needed ▪ Measure serum lactate ▪ Fluid therapy: | ▪ BLOOD CULTURE prior to antibiotic use ▪ Empiric antibiotic therapy: ▪ IV - dual therapy ▪ Choice according to clinical context, suspected infectious source |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    0
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s04_shock_0025",
+   "A. Hypovolemic Shock\n\n| Supportive Treatment | Etiologic Treatment |\n| --- | --- |\n| Notes: ▪ The presence or likelihood of severe, ongoing hemorrhage, Massive Transfusion Protocol (MTP) in a 1:1:1 ratio of plasma to platelets to pRBCs is generally used. |  |\nNotes:\n▪ The presence or likelihood of severe, ongoing hemorrhage, Massive Transfusion Protocol (MTP) in a 1:1:1 ratio of plasma to platelets to pRBCs is generally used."
+  ],
+  "next_chunk": [
+   "s04_shock_0027",
+   "|  |  |\n| --- | --- |\n| ▪ Crystalloids: 30 ml/kg (usually 500 to 1000ml) ▪ Red blood cells if Hb < 8g/dl ▪ Norepinephrine: Goal MAP > 65 mmHg, dose 5-30 mcg/min IV ▪ If no response: Acute adrenal insufficiency ▪ Hydrocortisone: 200 to 300mg IV or 3 to 4 injections (during 5 days then titrated) | ▪ Nosocomial pneumonia: ▪ Carbapenem + Vancomycin ▪ Urinary or biliary infections: ▪ C3G or Quinolones + Aminosides ▪ Soft tissue infections ▪ C3G + Flagyl + Aminosides ▪ Fulminant purpuras: ▪ Carbapenem +/- Vancomycin ▪ Source control: close-space infection drained or debrided (eg, empyema, abscess) |"
+  ],
+  "pass1": {
+   "verdict": "wrong",
+   "severity": "minor",
+   "error_type": "heading_split",
+   "confidence": "medium",
+   "note": "Page prints heading 'B. Distributive Shock' above 'i. Septic shock'; it is not in this chunk and not in the previous chunk (A. Hypovolemic table) or the next. Table cells themselves match the page; the row is cut after 'Fluid therapy:' at the page end and continues in the next chunk (which has an empty header).",
+   "evidence": "Page p56 shows 'B. Distributive Shock' then 'i. Septic shock' then the 2-column table; chunk text starts at 'i. Septic shock' and all bullets/numbers (6-10L/min, 2 larges peripheral IV) match."
+  },
+  "pass2": {
+   "verdict": "wrong",
+   "severity": "minor",
+   "error_type": "heading_split",
+   "confidence": "low",
+   "note": "Page has heading 'B. Distributive Shock' above 'i. Septic shock'; it is not in this chunk nor in the visible previous chunk. Table content itself matches the page; last cell 'Fluid therapy:' continues in the next chunk (table row split across page).",
+   "evidence": "p56 shows 'B. Distributive Shock' then 'i. Septic shock' then the 2-column table; text_shown starts at 'i. Septic shock'; all table text matches."
+  },
+  "reason": "pass2 confidence low"
+ },
+ {
+  "chunk_id": "s50_cardiovascular_drugs_pregnancy_0009",
+  "stratum": "table",
+  "type": "table",
+  "section": "50. Cardiovascular Drugs and Pregnancy",
+  "pdf_pages": [
+   467
+  ],
+  "printed_pages": [
+   454
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 467,
+    "bbox_pt_topleft": [
+     7.2,
+     69.9,
+     588.3,
+     766.3
+    ]
+   }
+  ],
+  "text_shown": "|  |  | Pregnancy Category | (First trimester) | concerns (second and Third Trimesters) | Evaluation |  |  |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| Anticoagulants (continued) |  |  |  |  |  |  |  |\n| Vitamin K antagonists | Warfarin | X | Fetal warfarin syndrome (craniofacial and skeletal anomalies) with exposure in weeks 6-9; fetal intracranial hemorrhage in second and third trimesters. |  | Comprehensive fetal sonography at 18-20 wk of gestation | Yes | Teratogenicit y appears to be related to dose > 5mg daily |\n| Antiplatelet agents | Aspirin (full dose) | D (third trimester) | None reported | Premature closure of fetal ductus arteriosus at ≥ 32 wk of gestation | Empirical recommendation to discontinue clopidogrel 7d in advance of anticipated delivery. | Unknown (AAP) No (WHO) | Low dose aspirin (≤ 100mg/d) does not appear to have deleterious effects |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 5,
+   "rows": [
+    0,
+    2
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s50_cardiovascular_drugs_pregnancy_0008",
+   "See the table image."
+  ],
+  "next_chunk": [
+   "s50_cardiovascular_drugs_pregnancy_0010",
+   "|  |  | Pregnancy Category | (First trimester) | concerns (second and Third Trimesters) | Evaluation |  |  |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| Antiplatelet agents | Clopidogrel | B | None reported | Premature closure of fetal ductus arteriosus at ≥ 32 wk of gestation | Empirical recommendation to discontinue clopidogrel 7d in advance of anticipated delivery. | Unknown (AAP) No (WHO) | Low dose aspirin (≤ 100mg/d) does not appear to have deleterious effects |\n| Direct thrombin inhibitors | Argatroban | B | None reported |  |  | Unknown |  |\n| Indirect factor Xa inhibitors | Fo"
+  ],
+  "pass1": {
+   "verdict": "wrong",
+   "severity": "critical",
+   "error_type": "other;wrong_cell",
+   "confidence": "high",
+   "note": "Aspirin row: page cell for drug holds 'Aspirin (full dose)' and 'Clopidogrel'; category cell holds 'D (third trimester)' and 'B'. Chunk omits 'Clopidogrel' and its category 'B'.",
+   "evidence": "Row 'Antiplatelet agents' on p467: Drug column has Clopidogrel and Pregnancy Category has B below D; both missing in chunk. Warfarin row, header and the 'Anticoagulants (continued)' bar match."
+  },
+  "pass2": {
+   "verdict": "wrong",
+   "severity": "critical",
+   "error_type": "missing_row;wrong_cell",
+   "confidence": "high",
+   "note": "Aspirin row: the page cell holds 'Aspirin (full dose)' and 'Clopidogrel', with Pregnancy Category 'D (third trimester)' and 'B'. The chunk omits 'Clopidogrel' and category 'B' (the evaluation sentence about clopidogrel remains, so it is no longer attributable).",
+   "evidence": "Page 467 row Antiplatelet agents, cols 2-3: 'Aspirin (full dose) / Clopidogrel' and 'D (third trimester) / B'; chunk has only Aspirin and D."
+  },
+  "reason": "error_type"
+ },
+ {
+  "chunk_id": "s48_constrictive_pericarditis_0019",
+  "stratum": "flowchart",
+  "type": "figure",
+  "section": "48. Constrictive Pericarditis",
+  "pdf_pages": [
+   439
+  ],
+  "printed_pages": [
+   426
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 439,
+    "bbox_pt_topleft": [
+     74.9,
+     78.1,
+     539.2,
+     583.5
+    ]
+   }
+  ],
+  "text_shown": "Figure in section 48 (Constrictive Pericarditis), page 426",
+  "image_shown": "out/figures_v1/png/8724.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s48_constrictive_pericarditis_0018",
+   "Figure in section 48 (Constrictive Pericarditis), page 425"
+  ],
+  "next_chunk": [
+   "s48_constrictive_pericarditis_0020",
+   "The conditions which are primarily the leading causes of CP should be adequately managed to prevent the occurrence of CP as listing in Etiology Section above.\nXI. COMPLICATIONS\nConstrictive pericarditis if left untreated will lead to heart failure due to myocardial atrophy or fibrosis (diastolic et systolic dysfunction), Abnormal heart rhythm, liver and kidney dysfunction, which result in severe congestion in limbs, ascites, pleural effusion and dyspnea."
+  ],
+  "pass1": {
+   "verdict": "wrong",
+   "severity": "minor",
+   "error_type": "caption",
+   "confidence": "medium",
+   "note": "Page prints the title 'Approach to treatment of subacute constrictive pericarditis in adults' above the flowchart; chunk shows a generic 'Figure in section 48 ... page 426' caption instead. Picture itself is complete and correct.",
+   "evidence": "Page 439 has a printed bold title above the flowchart box; generic caption is by design only for untitled pictures. Flowchart text in the picture matches the page."
+  },
+  "pass2": {
+   "verdict": "right",
+   "severity": "",
+   "error_type": "",
+   "confidence": "medium",
+   "note": "",
+   "evidence": "Picture 8724 is the whole flowchart (all boxes and branches present) at the hint box; printed title is a heading above it (generic caption by design); page 439-13=426 correct, section 48 correct."
+  },
+  "reason": "verdict; severity; error_type"
+ },
+ {
+  "chunk_id": "s21_hypokalemia_0015",
+  "stratum": "flowchart",
+  "type": "figure",
+  "section": "21. Hypokalemia",
+  "pdf_pages": [
+   229
+  ],
+  "printed_pages": [
+   216
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 229,
+    "bbox_pt_topleft": [
+     62.1,
+     139.5,
+     548.3,
+     661.9
+    ]
+   }
+  ],
+  "text_shown": "Figure in section 21 (Hypokalemia), page 216",
+  "image_shown": "out/figures_v1/png/4553.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s21_hypokalemia_0014",
+   "o Central line preferred\n• If patient is hypomagnesemic\no First, give 4 mL MgSO4 50% (8 mmol) in 10 mL of NaCl 0.9% >20 minutes and then start first 40 mmol KCl infusion followed by magnesium replacement.\n7. Algorithm for treatment of hypokalemia (next page).\nAlgorithm for treatment of hypokalemia\nVIII-SPECIAL CASES\n1. Hypokalemia in Diabetic Ketoacidosis (DKA)\nIn diabetic ketoacidosis, potassium shifts from the intracellular to the extracellular space due to insulin deficiency and hyperglycemia. Despite normal or elevated serum potassium levels on initial presentation, total body potassium is"
+  ],
+  "next_chunk": [
+   "s21_hypokalemia_0016",
+   "Close monitoring of serum potassium is essential, and potassium replacement is continued until the patient is stable and potassium levels normalize.\n2. Hypokalemia in Hyperaldosteronism (Conn’s Syndrome)\nPrimary hyperaldosteronism is a condition where the adrenal glands produce too much aldosterone, leading to increased renal potassium excretion. Common symptoms include hypertension, muscle weakness, and hypokalemia with metabolic alkalosis. Treatment of the underlying condition, such as adrenalectomy in the case of adrenal adenoma or medical therapy with aldosterone antagonists (e.g., spirono"
+  ],
+  "pass1": {
+   "verdict": "right",
+   "severity": "",
+   "error_type": "",
+   "confidence": "high",
+   "note": "",
+   "evidence": "Picture shows the full hypokalaemia treatment flowchart from p229 (Check K to Consider cause, legend), nothing cut; generic caption has right section and printed page 216."
+  },
+  "pass2": {
+   "verdict": "wrong",
+   "severity": "minor",
+   "error_type": "caption",
+   "confidence": "medium",
+   "note": "Page 229 prints the title 'Algorithm for treatment of hypokalemia' directly above the flowchart; the chunk uses the generic 'Figure in section 21 (Hypokalemia), page 216' instead (page/section numbers themselves are right). Picture is complete and correct.",
+   "evidence": "Printed title line at top of p229 vs generic caption shown; picture matches the page figure completely."
+  },
+  "reason": "verdict; severity; error_type"
+ },
+ {
+  "chunk_id": "s41_mitral_stenosis_ms_0003",
+  "stratum": "figure",
+  "type": "figure",
+  "section": "41. Mitral Stenosis (MS)",
+  "pdf_pages": [
+   385
+  ],
+  "printed_pages": [
+   372
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 385,
+    "bbox_pt_topleft": [
+     42.0,
+     72.5,
+     274.4,
+     275.8
+    ]
+   }
+  ],
+  "text_shown": "Figure 1. A, Normal left ventricular (LV), left atrial, and aortic (Ao) pressure tracings are shown.",
+  "image_shown": "out/figures_v1/png/7797.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s41_mitral_stenosis_ms_0002",
+   "This creates a presser gradient across the MV.\nAs the gradient across the MV increases, the LV requires the atrial kick to fill with blood.\n• MS causes an increase int LA pressure. The normal LV diastolic pressure is 5 mmHg. A pressure gradient across the MV of 20 mmHg due to severe MS will cause a LA pressure of about 25 mmHg. This LA pressure is transmitted to the pulmonary vasculature resulting in pulmonary hypertension.\n• A LA pressure remains elevated, the LA will increase in size. As the LA increases in size, there is a greater chance of developing Afib. If Afib develops, the atrial kick"
+  ],
+  "next_chunk": [
+   "s41_mitral_stenosis_ms_0004",
+   "Figure 1. A, Normal left ventricular (LV), left atrial, and aortic (Ao) pressure tracings are shown."
+  ],
+  "pass1": {
+   "verdict": "wrong",
+   "severity": "minor",
+   "error_type": "caption",
+   "confidence": "medium",
+   "note": "Printed Figure 1 caption continues with 'DFP indicates diastolic filling period; SEP, systolic ejection period. Taken from Carabello and Grossman with permission. B, Pressure gradient ...'; chunk shows only the first sentence 'A, Normal LV, left atrial, and aortic (Ao) pressure tracings are shown.' Picture shown is panel A, correct.",
+   "evidence": "Caption on p385 is longer than the text shown; shown part is only the first sentence (and for panel A it omits abbreviation definitions)."
+  },
+  "pass2": {
+   "verdict": "wrong",
+   "severity": "minor",
+   "error_type": "caption",
+   "confidence": "low",
+   "note": "Printed caption continues after 'tracings are shown.' (DFP indicates diastolic filling period; SEP, systolic ejection period. Taken from Carabello and Grossman with permission. B, Pressure gradient ...). Chunk shows only the first sentence and the next chunk repeats the same short caption, so the rest is in no visible chunk. Picture shown is panel A only (correct for A).",
+   "evidence": "Page 385 caption under the two-panel figure has 5+ lines; text_shown has only the first sentence; image 7797 = panel A, correctly matches the caption's A part."
+  },
+  "reason": "pass2 confidence low"
+ },
+ {
+  "chunk_id": "s14_cardiopulmonary_arrest_basic_0039",
+  "stratum": "figure",
+  "type": "figure",
+  "section": "14. Cardiopulmonary Arrest Basic and Advance Cardiac Life Support",
+  "pdf_pages": [
+   167
+  ],
+  "printed_pages": [
+   154
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 167,
+    "bbox_pt_topleft": [
+     90.0,
+     455.8,
+     523.3,
+     645.4
+    ]
+   }
+  ],
+  "text_shown": "Figure in section 14 (Cardiopulmonary Arrest Basic and Advance Cardiac Life Support), page 154",
+  "image_shown": "out/figures_v1/png/3271.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s14_cardiopulmonary_arrest_basic_0038",
+   "- Be sure that between each compression you completely stop pressing on the chest and allow the chest wall to return to its natural position to make CPR less effective.\n- After 15 compressions, stop compressions and open the airway by tilting the head and lifting the chin or jaw thrust (neck injury is suspect)\n- Give a breath while watching the chest rise. Repeat while giving a second breath. Breaths should be delivered over one second.\n- Resume chest compressions. Switch quickly between compressions and rescue breaths to minimize interruptions in chest compressions.\nDefibrillate\n- Attach the "
+  ],
+  "next_chunk": [
+   "s14_cardiopulmonary_arrest_basic_0040",
+   "Figure in section 14 (Cardiopulmonary Arrest Basic and Advance Cardiac Life Support), page 154"
+  ],
+  "pass1": {
+   "verdict": "right",
+   "severity": "",
+   "error_type": "",
+   "confidence": "medium",
+   "note": "",
+   "evidence": "Generic caption with section 14 and printed page 154 (167-13) is right by design. Picture shown is only the left photo (child/infant mouth-to-mask ventilation), while locate box spans both photos; the right photo is presumably the next generic chunk 0040."
+  },
+  "pass2": {
+   "verdict": "right",
+   "severity": "",
+   "error_type": "",
+   "confidence": "low",
+   "note": "",
+   "evidence": "Page 167 shows two photos (mouth-to-mask, bag-valve-mask); the shown picture 3271 is the mouth-to-mask photo (heading half clipped at its top edge); generic caption has section 14 and printed page 154 (167-13), correct."
+  },
+  "reason": "pass2 confidence low"
+ },
+ {
+  "chunk_id": "s41_mitral_stenosis_ms_0004",
+  "stratum": "figure",
+  "type": "figure",
+  "section": "41. Mitral Stenosis (MS)",
+  "pdf_pages": [
+   385
+  ],
+  "printed_pages": [
+   372
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 385,
+    "bbox_pt_topleft": [
+     329.6,
+     72.5,
+     563.2,
+     274.4
+    ]
+   }
+  ],
+  "text_shown": "Figure 1. A, Normal left ventricular (LV), left atrial, and aortic (Ao) pressure tracings are shown.",
+  "image_shown": "out/figures_v1/png/7798.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s41_mitral_stenosis_ms_0003",
+   "Figure 1. A, Normal left ventricular (LV), left atrial, and aortic (Ao) pressure tracings are shown."
+  ],
+  "next_chunk": [
+   "s41_mitral_stenosis_ms_0005",
+   "Figure in section 41 (Mitral Stenosis (MS)), page 372"
+  ],
+  "pass1": {
+   "verdict": "wrong",
+   "severity": "minor",
+   "error_type": "caption",
+   "confidence": "medium",
+   "note": "Picture is panel B, but the caption shown is the panel A sentence only; the printed caption's B part ('Pressure gradient between PCW and LV ... patient with MS') is not shown.",
+   "evidence": "Image 7798 is panel B of Figure 1; text_shown is identical to panel A's truncated caption."
+  },
+  "pass2": {
+   "verdict": "right",
+   "severity": "",
+   "error_type": "",
+   "confidence": "medium",
+   "note": "",
+   "evidence": "Picture 7798 is panel B of Figure 1 on p385; caption 'Figure 1. A, Normal left ventricular ... are shown.' is the first sentence of the printed Figure 1 caption (shared with panel A by design)."
+  },
+  "reason": "verdict; severity; error_type"
+ }
+]

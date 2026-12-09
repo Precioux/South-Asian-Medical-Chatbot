@@ -1,0 +1,10 @@
+{
+ "region_id": 5837,
+ "agree": true,
+ "problems": [],
+ "minor": [
+  "Split into two tables is right (points rows do not pair with total score/mortality rows).",
+  "Point digits are printed about half a line above their items, so cell boxes in table 0 cut through the digits; pairing by order is right (3,2,1 / 3,2,2,1 / 1,1).",
+  "The TIMI title above is outside both tables; each part needs it as caption (especially the Total score / mortality part)."
+ ]
+}

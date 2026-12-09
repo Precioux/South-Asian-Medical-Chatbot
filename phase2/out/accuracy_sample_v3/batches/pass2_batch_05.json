@@ -1,0 +1,400 @@
+[
+ {
+  "chunk_id": "s31_emergency_tachy_arrhythmia_0017",
+  "stratum": "figure",
+  "type": "figure",
+  "section": "31. Emergency Tachy-Arrhythmia",
+  "pdf_pages": [
+   312
+  ],
+  "printed_pages": [
+   299
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 312,
+    "bbox_pt_topleft": [
+     70.9,
+     357.7,
+     525.0,
+     668.7
+    ]
+   }
+  ],
+  "text_shown": "Figure 6. After 6mg of adenosine IV, her ECG is converted to sinus rhythm and the patient was diagnosed with ‘Slow-Fast AVNRT’ (Atrioventricular Nodal Reentrant Tachycardia) by electrophysiological study and successfully treated by RF catheter ablation. [5]",
+  "image_shown": "out/figures_v1/png/6317.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s31_emergency_tachy_arrhythmia_0016",
+   "Figure 5. Regular narrow QRS complex tachycardia with short RP’. [5]"
+  ],
+  "next_chunk": [
+   "s31_emergency_tachy_arrhythmia_0018",
+   "She had a normal physical exam; non-invasive evaluation showed no structural heart disease.\nShe was referred for catheter ablation of her SVT. [4]\nCase 2: The patient was a 28-year-old woman referred for management of palpitations for the last 2 years. Episodes began after birth of the eighth child and often worsened when she was upset. Ambulatory recorder showed sustained ventricular tachycardia originated from right ventricular outflow tract (having a left bundle branch block (LBBB) and right-inferior axis with a precordial R-wave transition at V3 and smooth R-wave contours in inferior leads"
+  ]
+ },
+ {
+  "chunk_id": "s45_infectious_endocarditis_0041",
+  "stratum": "table",
+  "type": "table",
+  "section": "45. Infectious Endocarditis",
+  "pdf_pages": [
+   416
+  ],
+  "printed_pages": [
+   403
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 416,
+    "bbox_pt_topleft": [
+     67.7,
+     187.8,
+     554.8,
+     361.0
+    ]
+   }
+  ],
+  "text_shown": "| Cardiac complications | Metastatic infection |\n| --- | --- |\n| - Heart failure - Perivalvular abscess - Pericarditis (suppurative or nonsuppurative) - Intracardiac fistula (eg, aorta- atrial or aorta-ventricular) | - Forms of metastatic infection include Septic embolization, metastatic abscess, and mycotic aneurysm. - Emboli can occlude or damage virtually any vessel in the systemic or pulmonary arterial circulation: • Stroke • Paralysis (due to embolic infarction of either the brain or spinal cord) • Blindness (due to embolism or due to endophthalmitis as a result of bacteremic seeding) • Ischemia of the extremities • Splenic or renal infarction • Pulmonary embolism • Acute myocardial infarction |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    0
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s45_infectious_endocarditis_0040",
+   "VIII. EVOLUTION AND PROGNOSIS\n• Relapse is a repeat episode of IE caused by the same microorganism and represents a failure of treatment and mandates a search for a persistent focus of infection and an evaluation towards surgical therapy.\n• Reinfection is an infection caused by a different microorganism, usually more than 6 months after the initial episode.\n• Once antibiotic treatment has been completed, blood cultures should be performed.\n• Patients discharged after the first episode of IE should remain under close surveillance for potential long-term complications.\nIX. COMPLICATIONS\nComplica"
+  ],
+  "next_chunk": [
+   "s45_infectious_endocarditis_0042",
+   "More than one complication can occur simultaneously.\nX. PREVENTION AND RECOMMENDATION\nMeasures for prevention of IE include:\n• Maintenance of oral hygiene\n• Antibiotic prophylaxis prior to invasive dental or invasive oral procedures\n• Timely treatment of infections with pathogens likely to cause endocarditis\n• Antibiotic prophylaxis prior to surgery reduces the risk of surgical site infection, as discussed separately, and has been postulated to reduce the risk of subsequent endocarditis.\n• Closure of a patent ductus arteriosus or ventricular septal defect."
+  ]
+ },
+ {
+  "chunk_id": "s12_organophosphate_carbamate_insecticides_0013",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "12. Organophosphate and Carbamate Insecticides Poisoning",
+  "pdf_pages": [
+   141
+  ],
+  "printed_pages": [
+   128
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 141,
+    "bbox_pt_topleft": [
+     72.0,
+     215.2,
+     516.2,
+     424.0
+    ]
+   }
+  ],
+  "text_shown": "• Synergistic with atropine – muscarinic signs/symptoms will start to resolve in 10–40 min\n• 1–2 g (peds: 25–50 mg/kg) dissolved in 0.9% NS over 30 min IV; repeat in 1 hr if necessary, then q6h as needed:\no Some propose continuous infusion (500 mg/hr) for serum concentration of 4 mg/L\n• Side effects: Neuromuscular blockade with rapid infusion, respiratory arrest, HTN, nausea/vomiting, dizziness, blurred vision\n• End point is resolution of muscle weakness and fasciculations\n• Effective before enzyme aging occurs (permanent inactivation of cholinesterase)\n• Onset of aging varies among products\n• No restriction to its use even if 24–48 hr have passed\nSupportive care:\n• Dermal decontamination: Remove clothes and flush skin with water\n• Gastric lavage (early presentation of severe ingestion):\no Gastric emptying with continuous suction via a nasogastric tube\no Handle contents with care – avoid direct contact to prevent personal exposure",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s12_organophosphate_carbamate_insecticides_0012",
+   "• No effect on nicotinic receptors\n• Onset of action is 1–4 min, peaks at 8 min\n• Goal of therapy/end point:\no Drying secretions of tracheobronchial tree\n• Administer test dose 1–2 mg IV/IM:\no No clinical response: Double dose q5min until muscarinic findings subside\n• Dose: 1–4 mg IV q5min (peds: 0.05–0.2 mg/kg)\n• Common pitfalls in therapy:\no Not giving enough atropine\no Using pupillary findings (mydriasis) as end point of treatment\no Dilated pupils or tachycardia are not contraindications to atropine\nPralidoxime (2-PAM):\n• Regenerates cholinesterase by reversing the phosphorylation of the en"
+  ],
+  "next_chunk": [
+   "s12_organophosphate_carbamate_insecticides_0014",
+   "o Gastric emptying with continuous suction via a nasogastric tube\no Handle contents with care – avoid direct contact to prevent personal exposure\n• Respiratory difficulty:\no Frequent oropharyngeal suction\no Treat bronchospasm with atropine, not bronchodilators\no Tachycardia may result from hypoxia (pulmonary secretions and bronchospasm)\no Atropine will dry secretions and paradoxically lower the heart rate\no Intubate and ventilate if necessary\no Avoid succinylcholine; may have prolonged duration as it is metabolized by cholinesterase\n6. Treatment adjustment\n• In case of carbamate intoxication, "
+  ]
+ },
+ {
+  "chunk_id": "s28_acute_coronary_syndrome_0016",
+  "stratum": "table",
+  "type": "table",
+  "section": "28. Acute Coronary Syndrome St-elevation Myocardial Infarction (STEMI)",
+  "pdf_pages": [
+   290
+  ],
+  "printed_pages": [
+   277
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 290,
+    "bbox_pt_topleft": [
+     43.2,
+     42.9,
+     554.0,
+     184.2
+    ]
+   }
+  ],
+  "text_shown": "c.4. Results of Thrombolysis :\n\n| Successful Fibrinolysis | Failed Fibrinolysis |\n| --- | --- |\n| - Resolution chest pain - Early return ST elevation > 50% within 60-90min of initiation of fibrinolysis - Early peaking of CK-MB levels - Restoration +/- maintenance of hemodynamic +/- electrical stability | - Contiuing chest pain - Persistent hyper-acute ECG changes (<50% resolution of ST elevation) - Hemodynamic and electrical instability |\n| Pharmaco-invasive therapy- Elective PCI (3-24hours) | Rescue PCI-Very early(1-2hours) |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    1
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s28_acute_coronary_syndrome_0015",
+   "– Gastrointestinal bleeding within the past month\n– Known bleeding disorder (excluding menstrual)\n– Aortic dissection\n– Non-compressible punctures in the past 24h (e.g. liver biopsy, lumbar puncture)\nRelative\n– Transient ischemic attack in the preceding 6 months\n– Oral anticoagulant therapy\n– Pregnancy or within 1-week post-partum\n– Refractory hypertension (systolic blood pressure > 180mmHg and/or diastolic blood pressure >110mmHg)\n– Advanced liver disease\n– Infective endocarditis\n– Active peptic ulcer\n– Prolonged or traumatic resuscitation\nB. STEMI > 12hours:\ni. Hospitalization in Cardiac Car"
+  ],
+  "next_chunk": [
+   "s28_acute_coronary_syndrome_0017",
+   "– Chest x-ray and echocardiography on bedside\n– Aspirin 250mg i.v or PO\n– Anticoagulant:\no Heparin: 400IU/kg/24H (max. 24.000IU) continues i.v, ACT monitoring 4 after with target treatment >250ms or ACT 2 times upper normal value.\no Or LWMH: Enoxaparin: 1mg(100IU)/Kg s.c, 2 times/day\n– Nitroglycerine: if present LV dysfunction signs (stop if SBP < 100mmHg)\n– Betablocker: for all patient if no contraindication\n– ACE-Is: for all patient if no contraindication\n– High dose Statins: for all patient if no contraindication\nii. Reperfusion indication:\n– Delayed PCI indicated:\no Ongoing symptoms sugges"
+  ]
+ },
+ {
+  "chunk_id": "s45_infectious_endocarditis_0026",
+  "stratum": "image",
+  "type": "table",
+  "section": "45. Infectious Endocarditis",
+  "pdf_pages": [
+   413
+  ],
+  "printed_pages": [
+   400
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 413,
+    "bbox_pt_topleft": [
+     114.6,
+     65.8,
+     534.3,
+     348.2
+    ]
+   }
+  ],
+  "text_shown": "| Recommendations |  | Class^a | Level^b |\n| --- | --- | --- | --- |\n| Gentamicin^d | 3 mg/kg/day i.v. or i.m. in 1 (preferred) or 2 doses | I | B |\n| Paediatric antibiotic dosage and route |  | I | B |\n| Vancomycin^h | 30 mg/kg/day i.v. in 2–3 equally divided doses | I | B |\n| Rifampin | 20 mg/kg/day i.v. or orally in 2 or 3 divided doses | I | B |\n| Gentamicin^d | 3 mg/kg/day i.v. or i.m. in 1 (preferred) or 2 doses | I | B |\n| In patients with NVE due to methicillin-resistant staphylococci, daptomycin combined with cloxacillin, ceftaroline or fosfomycin may be considered using the following doses:^335,345–349 |  | IIb | C |\n| Adult antibiotic dosage and route |  | IIb | C |\n| Daptomycin | 10 mg/kg/day i.v. in 1 dose | IIb | C |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 2,
+   "of": 3,
+   "rows": [
+    10,
+    17
+   ],
+   "header_from": 8274
+  },
+  "previous_chunk": [
+   "s45_infectious_endocarditis_0025",
+   "| Recommendations |  | Class^a | Level^b |\n| --- | --- | --- | --- |\n| IE caused by methicillin-resistant staphylococci |  |  |  |\n| In patients with NVE due to methicillin-resistant staphylococci, vancomycin is recommended for 4–6 weeks using the following doses:^345 |  | I | B |\n| Adult antibiotic dosage and route |  | I | B |\n| Vancomycin^h | 30–60 mg/kg/day i.v. in 2–3 doses | I | B |\n| Paediatric antibiotic dosage and route |  | I | B |\n| Vancomycin^h | 30 mg/kg/day i.v. in 2–3 equally divided doses | I | B |\n| In patients with PVE due to methicillin-resistant staphylococci, vancomycin wi"
+  ],
+  "next_chunk": [
+   "s45_infectious_endocarditis_0027",
+   "| Recommendations |  | Class^a | Level^b |\n| --- | --- | --- | --- |\n| Cloxacillin^c OR Ceftaroline^f OR Fosfomycin^g | 12 g/day i.v. in 6 doses OR 1800 mg/day i.v. in 3 doses OR 8–12 g/day i.v. in 4 doses | IIb | C |"
+  ]
+ },
+ {
+  "chunk_id": "s43_deep_venous_thrombosis_0013",
+  "stratum": "table",
+  "type": "table",
+  "section": "43. Deep Venous Thrombosis",
+  "pdf_pages": [
+   402
+  ],
+  "printed_pages": [
+   389
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 402,
+    "bbox_pt_topleft": [
+     71.3,
+     111.8,
+     509.3,
+     487.6
+    ]
+   }
+  ],
+  "text_shown": "Annex 1: The Wells Score\n\n| Clinical variable | Points |\n| --- | --- |\n| Active cancer (treatment ongoing or within previous 6 months or palliative) | +1 |\n| Paralysis, paresis or recent plaster immobilization of the lower extremities | +1 |\n| Recently bedridden for 3 days or more, or major surgery within the previous 12 weeks requiring general or regional anesthesia | +1 |\n| Localized tenderness along the distribution of the deep venous system | +1 |\n| Entire leg swelling | +1 |\n| Calf swelling at least 3 cm larger than that on the asymptomatic leg (measured 10 cm below the tibial tuberosity) | +1 |\n| Pitting edema confined to the symptomatic leg | +1 |\n| Collateral superficial veins (non varicose) | +1 |\n| Previously documented DVT | +1 |\n| Alternative diagnosis at least as likely as DVT | -2 |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    9
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s43_deep_venous_thrombosis_0012",
+   "• Pulmonary embolism (PE)\n• Post-thrombotic syndrome (PTS): resulting from damage to veins and valves\n• Recurrent DVT\n• Chronic venous insufficiency: long-term damage to veins lead to varicoses veins and skin ulcer\n• Phlegmasia Cerulea Dolens: a rare, severe condition where extensive thrombosis causes blue discoloration of the limb, leading to tissue ischemia and necrosis.\n• Venous gangrene: a rare but critical complication (death of tissue due to compromised blood flow)\nXl. PREVENTION AND RECOMMENDATION\n• Identify individuals at high risk (e.g. surgery patients, those with cancer, or prolonge"
+  ],
+  "next_chunk": [
+   "s43_deep_venous_thrombosis_0014",
+   "| 3-level Wells score |  |\n| --- | --- |\n| Low | <1 |\n| Intermediate | 1-2 |\n| High | >2 |"
+  ]
+ },
+ {
+  "chunk_id": "s13_methanol_ethylene_glycol_0004",
+  "stratum": "body_text",
+  "type": "text",
+  "section": "13. Methanol And Ethylene Glycol Intoxication",
+  "pdf_pages": [
+   146
+  ],
+  "printed_pages": [
+   133
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 146,
+    "bbox_pt_topleft": [
+     56.9,
+     199.5,
+     546.0,
+     474.7
+    ]
+   }
+  ],
+  "text_shown": "Decrease in ATP produces effects similar to hypoxia, although tissue oxygenation may be increased with reduced cellular oxygen uptake.\n• Formate is toxic to:\no central nervous system\no basal ganglia and subcortical white matter in untreated patients.\no retinal and optic nerves.\n▪ Retinal dysfunction occurs at lower formic acid concentrations than optical neuropathy\n▪ Acidosis enhances toxicity by increasing diffusion of undissociated formic acid into cells, especially optic disc and retrolaminar section of optic nerve.\n• Estimated formate elimination half-life is 1-3 hours for low concentrations and 24 hours for high concentrations.\n• small amounts of methanol are excreted in urine and eliminated by lungs (due to high vapor pressure)\nV. DIAGNOSIS\nA. Clinic\n• Clinical presentation is characterized by early, latent, and delayed stages.\no Early stage of methanol intoxication usually presents with similar symptoms as ethanol inebriation, including mild euphoria, drowsiness, gastric symptoms, sedation and central nervous system (CNS) depression, and faint alcoholic odor on breath.",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s13_methanol_ethylene_glycol_0003",
+   "Toxicodynamic\n• Methanol has low toxicity on its own, but is metabolized into toxic products (formic acid)\n• First metabolized in liver by alcohol dehydrogenase to produce formaldehyde (slowly) which is then oxidized by aldehyde dehydrogenase to produce formic acid (1- to 2-minute half-life) and does not accumulate most formic acid dissociates into hydrogen cation and formate anion hydrogen cation reduces pH of body fluids, resulting in acidemia.\n• Formate accumulates and inhibits cellular functions by disrupting oxidative phosphorylation in mitochondria and decreasing production of adenosine "
+  ],
+  "next_chunk": [
+   "s13_methanol_ethylene_glycol_0005",
+   "o Latent period occurs after inebriation subsides and methanol is slowly metabolized to formic acid, lasting from 6-30 hours. Patients may be asymptomatic or have blurred vision during this period.\no Delayed period begins after significant amounts of methanol have been metabolized, formate accumulates, and acidosis worsens. Serious effects of methanol poisoning begin to present. Visual disturbances and central nervous system symptoms (such as seizures) predominate.\n• Gastrointestinal symptoms may include hemorrhagic gastritis or pancreatitis.\n• Hyperpnea (Kussmaul respirations) may be present "
+  ]
+ },
+ {
+  "chunk_id": "s50_cardiovascular_drugs_pregnancy_0009",
+  "stratum": "table",
+  "type": "table",
+  "section": "50. Cardiovascular Drugs and Pregnancy",
+  "pdf_pages": [
+   467
+  ],
+  "printed_pages": [
+   454
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 467,
+    "bbox_pt_topleft": [
+     7.2,
+     69.9,
+     588.3,
+     766.3
+    ]
+   }
+  ],
+  "text_shown": "|  |  | Pregnancy Category | (First trimester) | concerns (second and Third Trimesters) | Evaluation |  |  |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| Anticoagulants (continued) |  |  |  |  |  |  |  |\n| Vitamin K antagonists | Warfarin | X | Fetal warfarin syndrome (craniofacial and skeletal anomalies) with exposure in weeks 6-9; fetal intracranial hemorrhage in second and third trimesters. |  | Comprehensive fetal sonography at 18-20 wk of gestation | Yes | Teratogenicit y appears to be related to dose > 5mg daily |\n| Antiplatelet agents | Aspirin (full dose) | D (third trimester) | None reported | Premature closure of fetal ductus arteriosus at ≥ 32 wk of gestation | Empirical recommendation to discontinue clopidogrel 7d in advance of anticipated delivery. | Unknown (AAP) No (WHO) | Low dose aspirin (≤ 100mg/d) does not appear to have deleterious effects |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 5,
+   "rows": [
+    0,
+    2
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s50_cardiovascular_drugs_pregnancy_0008",
+   "See the table image."
+  ],
+  "next_chunk": [
+   "s50_cardiovascular_drugs_pregnancy_0010",
+   "|  |  | Pregnancy Category | (First trimester) | concerns (second and Third Trimesters) | Evaluation |  |  |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| Antiplatelet agents | Clopidogrel | B | None reported | Premature closure of fetal ductus arteriosus at ≥ 32 wk of gestation | Empirical recommendation to discontinue clopidogrel 7d in advance of anticipated delivery. | Unknown (AAP) No (WHO) | Low dose aspirin (≤ 100mg/d) does not appear to have deleterious effects |\n| Direct thrombin inhibitors | Argatroban | B | None reported |  |  | Unknown |  |\n| Indirect factor Xa inhibitors | Fo"
+  ]
+ },
+ {
+  "chunk_id": "s04_shock_0005",
+  "stratum": "table",
+  "type": "table",
+  "section": "4. Shock",
+  "pdf_pages": [
+   50
+  ],
+  "printed_pages": [
+   37
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 50,
+    "bbox_pt_topleft": [
+     72.0,
+     297.6,
+     532.6,
+     552.9
+    ]
+   }
+  ],
+  "text_shown": "3. Cardiogenic Shock\n\n|  |  |\n| --- | --- |\n| Cardiomyopathic | • Myocardial infarction • Severe right ventricle infarction • Acute exacerbation of severe heart failure • Stunned myocardium from prolonged ischemia (eg, Cardiac arrest, hypotension) • Advanced septic shock • Myocarditis • Myocardial contusion • Drug-induced (eg, beta blockers) |\n| Arrhythmogenic | • Tachyarrhythmia - Atrial tachycardias (fibrillation, flutter, reentrant tachycardia), ventricular tachycardia and fibrillation • Bradyarrhythmia – Complete heart block, Mobitz type II second degree heart block |\n| Mechanical | • Severe valvular insufficiency, acute valvular rupture, critical valvular stenosis, acute or severe ventricular septal wall defect, ruptured ventricular wall aneurysm, atrial myxoma |",
+  "image_shown": null,
+  "show_image_only": false,
+  "part": {
+   "part": 1,
+   "of": 1,
+   "rows": [
+    0,
+    2
+   ],
+   "header_from": null
+  },
+  "previous_chunk": [
+   "s04_shock_0004",
+   "|  |  |\n| --- | --- |\n| Neisseria, Moraxella, Rickettsia, Francisella [tularemia]) Fungal (Candida, Aspergillus) Viral (influenza, cytomegalovirus, Ebola, varicella) Parasitic (Plasmodium, Ascaris, Babesia) Mycobacterium (Mycobacterium tuberculosis, Mycobacterium abscesses) | - Anaphylactic shock – IgE-mediated (eg, foods, medications, insect bites or stings), IgE-independent (eg, iron dextran), nonimmunologic (eg, exercise or heat-induced), idiopathic Other – Liver failure, transfusion reactions, vasoplegia (eg, vasodilatory agents, cardiopulmonary bypass), toxic shock syndrome, toxicologic ("
+  ],
+  "next_chunk": [
+   "s04_shock_0006",
+   "▪ Pericardial tamponade (trauma, viral/bacterial infection, autoimmune…)\n▪ Constrictive pericarditis\nIV. PATHOPHYSIOLOGY\nCellular hypoxia causes cell membrane ion pump dysfunction, intracellular edema, leakage of intracellular contents into the extracellular space, and inadequate regulation of intracellular pH. These processes progress to the systemic level, resulting in acidosis, and endothelial dysfunction, as well as further stimulation of inflammatory or anti-inflammatory cascades. Compounding this process is further reduction in tissue perfusion from complex humoral and microcirculatory p"
+  ]
+ },
+ {
+  "chunk_id": "s18_initial_management_chest_0009",
+  "stratum": "figure",
+  "type": "figure",
+  "section": "18. Initial Management of chest Trauma",
+  "pdf_pages": [
+   200
+  ],
+  "printed_pages": [
+   187
+  ],
+  "locate_hint_crop_boxes_pt": [
+   {
+    "page": 200,
+    "bbox_pt_topleft": [
+     162.0,
+     433.1,
+     453.8,
+     559.4
+    ]
+   }
+  ],
+  "text_shown": "Hemothorax",
+  "image_shown": "out/figures_v1/png/3959.png",
+  "show_image_only": false,
+  "part": null,
+  "previous_chunk": [
+   "s18_initial_management_chest_0008",
+   "• O2 – Nasal cannula, Face Mask\n• Monitor: Place the patient on a cardiac monitor.\nSpecific management\n• Hemothorax: is an accumulation of fluid in the pleural space after blunt or penetrating traumatic chest injury. Most commonly finding on clinical examination is the diminution or absent breath sound of affected side.\no Pleural tapping: removal of pleural fluid\no Chest tube insertion: to drain excess fluid\no Oxygen support\no Maintaining of tissue perfusion\n• Flail Chest: Loss of stability of chest wall as the result of multiple rib fractures, or combined rib and sternum fractures. It is call"
+  ],
+  "next_chunk": [
+   "s18_initial_management_chest_0010",
+   "Figure in section 18 (Initial Management of chest Trauma), page 187"
+  ]
+ }
+]

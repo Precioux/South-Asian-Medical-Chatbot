@@ -1,0 +1,345 @@
+{
+ "rid": 867,
+ "is_table": true,
+ "header_rows": 1,
+ "continuation": false,
+ "cells": [
+  {
+   "r": 0,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": ""
+  },
+  {
+   "r": 0,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "D"
+  },
+  {
+   "r": 0,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "E"
+  },
+  {
+   "r": 0,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "F"
+  },
+  {
+   "r": 0,
+   "c": 4,
+   "rs": 1,
+   "cs": 1,
+   "text": "G"
+  },
+  {
+   "r": 0,
+   "c": 5,
+   "rs": 1,
+   "cs": 1,
+   "text": "J"
+  },
+  {
+   "r": 1,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Nominal content/oxygen capacity (L)"
+  },
+  {
+   "r": 1,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "340"
+  },
+  {
+   "r": 1,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "680"
+  },
+  {
+   "r": 1,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "1360"
+  },
+  {
+   "r": 1,
+   "c": 4,
+   "rs": 1,
+   "cs": 1,
+   "text": "3400"
+  },
+  {
+   "r": 1,
+   "c": 5,
+   "rs": 1,
+   "cs": 1,
+   "text": "6800"
+  },
+  {
+   "r": 2,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Water capacity (L)"
+  },
+  {
+   "r": 2,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "2.3"
+  },
+  {
+   "r": 2,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "4.7"
+  },
+  {
+   "r": 2,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "9.4"
+  },
+  {
+   "r": 2,
+   "c": 4,
+   "rs": 1,
+   "cs": 1,
+   "text": "23.6"
+  },
+  {
+   "r": 2,
+   "c": 5,
+   "rs": 1,
+   "cs": 1,
+   "text": "47.2"
+  },
+  {
+   "r": 3,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Dimensions (height × diameter) (mm)"
+  },
+  {
+   "r": 3,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "535 × 102"
+  },
+  {
+   "r": 3,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "865 × 102"
+  },
+  {
+   "r": 3,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "930 × 140"
+  },
+  {
+   "r": 3,
+   "c": 4,
+   "rs": 1,
+   "cs": 1,
+   "text": "1320 × 178"
+  },
+  {
+   "r": 3,
+   "c": 5,
+   "rs": 1,
+   "cs": 1,
+   "text": "1520 × 229"
+  },
+  {
+   "r": 4,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Approximate full weight (kg)"
+  },
+  {
+   "r": 4,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "3.9"
+  },
+  {
+   "r": 4,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "6.5"
+  },
+  {
+   "r": 4,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "17"
+  },
+  {
+   "r": 4,
+   "c": 4,
+   "rs": 1,
+   "cs": 1,
+   "text": "39"
+  },
+  {
+   "r": 4,
+   "c": 5,
+   "rs": 1,
+   "cs": 1,
+   "text": "78"
+  },
+  {
+   "r": 5,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Valve outlet connection (and specification)"
+  },
+  {
+   "r": 5,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Pin index (ISO 407)"
+  },
+  {
+   "r": 5,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "Pin index (ISO 407)"
+  },
+  {
+   "r": 5,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "Bullnose (BS 341)"
+  },
+  {
+   "r": 5,
+   "c": 4,
+   "rs": 1,
+   "cs": 1,
+   "text": "Bullnose (BS 341)"
+  },
+  {
+   "r": 5,
+   "c": 5,
+   "rs": 1,
+   "cs": 1,
+   "text": "Pin index side spindle (ISO 407)"
+  },
+  {
+   "r": 6,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Nominal service pressure (kPa/bar/psi)"
+  },
+  {
+   "r": 6,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "13 700 kPa (137 bar/1987 psi)"
+  },
+  {
+   "r": 6,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "13 700 kPa (137 bar/1987 psi)"
+  },
+  {
+   "r": 6,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "13 700 kPa (137 bar/1987 psi)"
+  },
+  {
+   "r": 6,
+   "c": 4,
+   "rs": 1,
+   "cs": 1,
+   "text": "13 700 kPa (137 bar/1987 psi)"
+  },
+  {
+   "r": 6,
+   "c": 5,
+   "rs": 1,
+   "cs": 1,
+   "text": "13 700 kPa (137 bar/1987 psi)"
+  },
+  {
+   "r": 7,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Health facility use"
+  },
+  {
+   "r": 7,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "Emergency and ambulance transport"
+  },
+  {
+   "r": 7,
+   "c": 2,
+   "rs": 1,
+   "cs": 1,
+   "text": "Emergency and ambulance transport"
+  },
+  {
+   "r": 7,
+   "c": 3,
+   "rs": 1,
+   "cs": 1,
+   "text": "Stand-alone"
+  },
+  {
+   "r": 7,
+   "c": 4,
+   "rs": 1,
+   "cs": 1,
+   "text": "Stand-alone"
+  },
+  {
+   "r": 7,
+   "c": 5,
+   "rs": 1,
+   "cs": 1,
+   "text": "Manifold connection and stand-alone"
+  }
+ ],
+ "notes": "Stray glyph fragment above the table in the crop ignored."
+}

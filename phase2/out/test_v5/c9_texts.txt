@@ -1,0 +1,185 @@
+### 0 text s27_massive_blood_transfusion_0020 pages [283] nreg 21 verified auto
+▪ neonates, patients with cardiac and renal insufficiency and tissue injury at higher risk
+o hypokalemia due to
+▪ restoration of RBC membrane ATPase pump and potassium uptake by RBCs
+▪ release of aldosterone, antidiuretic hormone, and catecholamines
+▪ co-transfusion of low potassium solutions such as platelets, plasma, and crystalloids
+o hypothermia
+▪ due to rapid infusion of blood products in cold storage
+▪ infants 
+
+### 0 table s33_pulmonary_embolism_0012 pages [323] nreg 2 verified reviewed
+• Indication: for patients with massive PE or those who are hemodynamically unstable (e.g hypotension)
+
+| Key points about thrombolytic therapy for PE |  |
+| --- | --- |
+| Agent | Alteplase (tPA) |
+| Administration | IV infusion |
+| Dosing protocol | 100 mg infusion over 2 hours |
+
+### 0 figure s41_mitral_stenosis_ms_0012 pages [387] nreg 1 verified auto
+Figure in section 41 (Mitral Stenosis (MS)), page 374
+
+### 1 text s08_allergic_reaction_0005 pages [100, 101] nreg 6 verified auto
+This causes these cells to degranulate, releasing a number of inflammatory mediators.
+• Non-immunologic anaphylaxis being a result of sudden basophil or mast cell degranulation in the absence of immunoglobulins.
+V. DIAGNOSIS
+1. Clinical features
+Anaphylactic reactions vary in duration and severity but typically are rapid in onset with most occurring within 2 hours of allergen exposure. Clinical presentations depend o
+
+### 1 table s14_cardiopulmonary_arrest_basic_0048 pages [170] nreg 2 verified false
+e. Medication in pregnancy
+**Medications Used During Resuscitation: Considerations in Pregnancy**
+
+| Drug | Indications | Pregnancy Risk Category |
+| --- | --- | --- |
+| Dobutamine | Short-term inotropic support of patients with depressed myocardial contractility | Category B. Not teratogenic in animal studies. |
+| Norepinephrine | Vasopressor for septic shock after adequate volume replacement | Category C. No animal
+
+### 1 figure s35_hypertension_0015 pages [340] nreg 55 verified auto
+Figure in section 35 (Hypertension), page 327
+
+### 2 text s44_prevention_deep_venous_0001 pages [403, 404, 405] nreg 13 verified auto
+• Surgery: orthopedic (hip and knee) or major abdominal/pelvic surgeries
+• Previous DVT or pulmonary embolism (PE)
+• Thrombophilias: inherited or acquired conditions (e.g. Factor V leiden, antiphospholipid syndrome)
+• Others: obesity (BMI > 30), pregnancy, hormonal therapy (oral contraceptives, or hormonal replacement)
+2. Assessment tools
+• Padua Prediciton Score (for hospitalized medical patients)
+• Caprini Risk Sco
+
+### 2 table s44_prevention_deep_venous_0003 pages [404] nreg 2 verified reviewed
+2, Risk Stratification and Prophylactic Recommendation of Medical Patients
+**Risk Stratification and Prophylactic Recommendation**
+
+| Category | Recommendation |
+| --- | --- |
+| Low Risk (PPS < 4) | Early mobilization or mechanical prophylaxis |
+| High Risk (PPS ≥ 4) | Pharmacological prophylaxis (e.g : LMWH, UFH) |
+
+### 2 figure s43_deep_venous_thrombosis_0010 pages [400] nreg 1 verified auto
+Figure in section 43 (Deep Venous Thrombosis), page 387
+
+### 3 text s01_assessment_patients_emergency_0026 pages [26, 27, 28] nreg 8 verified auto
+▪ If the patient is able to cough or make noises, keep the patient calm and encourage coughing.
+▪ If the patient is choking (unable to cough, not making sounds) use age-appropriate chest thrusts/ abdominal thrusts/back blows.
+▪ If the patient becomes unconscious while choking, follow relevant CPR protocols.
+▪ If secretions or vomit are present, suction when available, or wipe clean. Consider placing patient in the re
+
+### 3 table s35_hypertension_0018 pages [341] nreg 2 verified reviewed
+Drug for parenteral treatment of hypertensive emergencies
+
+| Drug | Ons et of actio | Durat ion of action | Dosing (by IV route) | Mechanism of action | Contraindications | Adverse effects |
+| --- | --- | --- | --- | --- | --- | --- |
+| Phentolamine | 1-2 min | 10-30 min | 0.5-1 mg/kg bolus injections; 50-300 mcg/kg/min as continuous infusion | Non- selective alpha adrenergic blocker |  | Tachyarrh ythmias, chest pai
+
+### 3 figure s48_constrictive_pericarditis_0018 pages [438] nreg 13 verified auto
+Figure in section 48 (Constrictive Pericarditis), page 425
+
+### 4 text s30_chronic_coronary_syndrome_0000 pages [302] nreg 4 verified auto
+CHRONIC CORONARY SYNDROME
+Dr. SUY Sovannara, Dr. SAN Samrany, Dr. SOR Sokhan, Dr. KHMAO Pichmanil, Dr. KIRY Samnang, Dr. LIM Eaksrong, Dr. SRENG Dina, Dr. MEN Sengleap, Dr. PHOUY Sonaroth, Dr. THENG Youdaline, Dr. SAING Leang, Dr. LIM Sivutha, Dr. SOK Phang, Dr. CHAN Sokha, Ass Prof. CHHUN Lay, Prof. SOK Chour
+II. EPIDEMIOLOGY:
+• CCD is a heterogeneous group of conditions that includes obstructive and nonobstructive 
+
+### 4 table s36_chronic_heart_failure_0017 pages [353] nreg 27 verified reviewed
+| Recommendations | Class | Level |
+| --- | --- | --- |
+| An ACE-I is recommended for patients with HFrEF to reduce the risk of HF hospitalization and death. | I | A |
+| A beta-blocker is recommended for patients with stable HFrEF to reduce the risk of HF hospitalization and death. | I | A |
+| An MRA is recommended for patients with HFrEF to reduce the risk of HF hospitalization and death. | I | A |
+| Dapagliflozin o
+
+### 4 figure s32_emergency_bradycardia_0009 pages [317] nreg 2 verified auto
+Figure (1). Complete AV dissociation with heart rate 37 bpm suggested complete atrioventricular block.
+
+### 5 text s44_prevention_deep_venous_0008 pages [405, 406] nreg 13 verified auto
+• Graduated Compression Stocking (GCS): Elastic stockings that apply pressure to the legs, reducing venous stasis.
+2. Pharmacological prophylaxis
+• Low molecular weight heparin (LMWH):
+▪ Enoxaparin 40 mg (SC) daily
+▪ Enoxaparin 20 mg (SC) daily (for renal impairment with eGFR 15 – 30 ml/min)
+• Unfractionated Heparin (UFH): 5000 units (SC) every 8 – 12 h, preferred in patients with severe renal impairment (eGFR< 30 ml
+
+### 5 table s48_constrictive_pericarditis_0011 pages [435] nreg 2 verified reviewed
+Drug therapy in acute and recurrent pericarditis for adult patients
+
+| Drug | Antiinflammatory dose | Duration of initial or maintenance dose* | Tapering regimen |
+| --- | --- | --- | --- |
+| First-line therapy for most patients:^Δ |  |  |  |
+| Aspirin | 650 to 1000 mg orally 3 times daily | 1 to 2 weeks | Decrease dose by about 250 mg per week |
+| or |  |  |  |
+| Ibuprofen | 600 to 800 mg orally 3 times daily^s | 1 
+
+### 5 figure s31_emergency_tachy_arrhythmia_0014 pages [311] nreg 2 verified auto
+Figure 4. Pediatric Tachycardia with a pulse algorithm [7]
+
+### 6 text s19_acute_abdominal_syndrome_0012 pages [209, 210] nreg 6 verified auto
+• Others: upper GI endoscopy, sigmoidoscopy, or colonoscopy; cholangiography (endoscopic, percutaneous, or via MRI), angiography (direct or via CT or MRI), and radionuclide scanning, Arterial blood gas, Liver function test, Kidney function test, Amylase test.
+VI. IFFERENTIAL DIAGNOSIS
+Acute abdominal syndrome can arise from a wide range of medical, surgical, and gynecological conditions. A comprehensive differential 
+
+### 6 table s45_infectious_endocarditis_0014 pages [411] nreg 1 verified false
+| Recommendations |  | Class^a | Level^b |
+| --- | --- | --- | --- |
+| Paediatric antibiotic dosage and route |  |  |  |
+| Penicillin G | 200 000 U/kg/day i.v. in 4–6 divided doses |  |  |
+| Amoxicillin | 100–200 mg/kg/day^c i.v. in 4–6 doses |  |  |
+| Ceftriaxone | 100 mg/kg i.v. in 1 dose |  |  |
+| Gentamicin^d | 3 mg/kg/day i.v. or i.m. in 1 dose or 3 equally divided doses^d |  |  |
+| Allergy to beta-lactams |  | 
+
+### 6 figure s06_stroke_syndrome_emergency_0005 pages [77] nreg 1 verified auto
+Figure in section 6 (Stroke Syndrome in Emergency), page 64
+
+### 7 text s16_traumatism_adult_0012 pages [184] nreg 10 verified auto
+▪ Open chest wounds: Cover with a 3-sided adherent dressing and consider tube thoracostomy.
+▪ Flail segment, pulmonary contusion, burns: Treat respiratory distress with mechanical ventilation (use low tidal volume + PEEP for lung protection)
+o Circulation:
+▪ Place on a cardiac monitor.
+▪ Obtain IV access (ideally 2 large-bore peripheral IVs; alternatives include intraosseous lines, central lines, or venous cut down)
+
+
+### 7 table s45_infectious_endocarditis_0016 pages [411] nreg 1 verified false
+| Recommendations |  | Class^a | Level^b |
+| --- | --- | --- | --- |
+| In patients with PVE due to oral streptococci and S. gallolyticus, penicillin G, amoxicillin, or ceftriaxone for 6 weeks combined with gentamicin for 2 weeks is recommended using the following doses:^285–290 |  | I | B |
+| Adult antibiotic dosage and route |  | I | B |
+| Penicillin G | 24 million U/day i.v. either in 4–6 doses or continuously | I 
+
+### 7 figure s04_shock_0031 pages [59] nreg 2 verified auto
+Algorithm 1: Management of shock
+
+### 8 text s05_hemorrhagic_shock_0027 pages [74] nreg 7 verified auto
+• Use of colloids should be restricted due to adverse effects on hemostasis.
+• Target Hb is 7-9 g/dL.
+• In initial management of patients with expected massive hemorrhage, one of the following strategies should be used: Plasma (FFP or pathogen-inactivated plasma) should be provided at a plasma-to-RBC ratio of at least 1:2 as needed, with fibrinogen concentrate and RBC according to Hb level.
+• Tranexamic acid should b
+
+### 8 table s44_prevention_deep_venous_0011 pages [406] nreg 2 verified reviewed
+2. Surgical patients
+
+| Indication | Duration |
+| --- | --- |
+| Major General Surgery | Until hospital discharge (7 – 10 days) |
+| Orthopedic Surgery Hip/Knee Replacement Hip Fracture repair | Minimum duration: 10 – 14 days Extended duration: up to 35 days post-operatively is recommended |
+
+### 8 figure s40_mitral_regurgitation_mr_0008 pages [379] nreg 1 verified false
+Carpentier's Classification
+
+### 9 text s38_aortic_stenosis_as_0005 pages [367, 368] nreg 11 verified auto
+In severe aortic stenosis with these symptoms indicated the time to surgery, if patients delay surgery will have mortality approximately 100% in five years in coming.
+b. Signs:
+- Heart Auscultation:
+. Systolic murmur: Maximal at left sternum, 2^nd space of intercostal (ribs), radiation to jaw, apec. The second heart sound may lack a split and can be heard as a single sound during inspiration.
+. Palpation: Carotid ups
+
+### 9 table s19_acute_abdominal_syndrome_0003 pages [207] nreg 1 verified reviewed
+| Cause | Diagnostic clue |
+| --- | --- |
+| Acute pancreatitis (Acute pancreatitis) | History of alcohol consumption. Consider gallstones as possible etiology. Urine and serum amylase may be normal in chronic or recurrent cases. |
+| Mesenterial thrombosis | May be difficult to diagnose on the basis of clinical manifestations; often resembles strangulation. Clear peritonitis is initially absent but the patient is obvi
+
+### 9 figure s16_traumatism_adult_0017 pages [187] nreg 1 verified false
+Decision making algorithm, peri-arrest situation and trauma
+

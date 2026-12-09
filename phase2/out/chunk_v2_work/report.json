@@ -1,0 +1,688 @@
+{
+ "regions_not_in_any_chunk": [],
+ "excluded_or_unknown_regions_in_chunks": [],
+ "text_region_words_total": 98025,
+ "text_region_words_missing_from_chunks": 0,
+ "missing_examples": [],
+ "table_cells_missing": [],
+ "table_cells_missing_n": 0,
+ "cells_of_show_image_only_tables_in_search_text_only": 153,
+ "words_outside_cells_regions": [
+  6871,
+  8423
+ ],
+ "over_max": [],
+ "embed_over_max": [
+  [
+   "s02_oxygen_therapy_respiratory_0019",
+   "figure",
+   577
+  ],
+  [
+   "s04_shock_0031",
+   "figure",
+   699
+  ],
+  [
+   "s05_hemorrhagic_shock_0020",
+   "figure",
+   958
+  ],
+  [
+   "s08_allergic_reaction_0018",
+   "figure",
+   412
+  ],
+  [
+   "s09_general_management_poisoning_0008",
+   "table",
+   385
+  ],
+  [
+   "s09_general_management_poisoning_0018",
+   "table",
+   386
+  ],
+  [
+   "s13_methanol_ethylene_glycol_0019",
+   "figure",
+   435
+  ],
+  [
+   "s14_cardiopulmonary_arrest_basic_0018",
+   "table",
+   400
+  ],
+  [
+   "s14_cardiopulmonary_arrest_basic_0047",
+   "table",
+   400
+  ],
+  [
+   "s14_cardiopulmonary_arrest_basic_0048",
+   "table",
+   385
+  ],
+  [
+   "s15_acute_metabolic_complication_0008",
+   "table",
+   402
+  ],
+  [
+   "s15_acute_metabolic_complication_0016",
+   "figure",
+   868
+  ],
+  [
+   "s17_initial_management_head_0016",
+   "figure",
+   866
+  ],
+  [
+   "s20_hyperkalemia_0012",
+   "figure",
+   450
+  ],
+  [
+   "s25_severe_acute_respiratory_0017",
+   "figure",
+   1376
+  ],
+  [
+   "s29_acute_coronary_syndrome_0003",
+   "figure",
+   15973
+  ],
+  [
+   "s29_acute_coronary_syndrome_0027",
+   "figure",
+   394
+  ],
+  [
+   "s31_emergency_tachy_arrhythmia_0007",
+   "figure",
+   4991
+  ],
+  [
+   "s32_emergency_bradycardia_0007",
+   "figure",
+   4962
+  ],
+  [
+   "s34_acute_pulmonary_edema_0014",
+   "figure",
+   933
+  ],
+  [
+   "s35_hypertension_0008",
+   "figure",
+   393
+  ],
+  [
+   "s36_chronic_heart_failure_0010",
+   "figure",
+   2375
+  ],
+  [
+   "s36_chronic_heart_failure_0016",
+   "figure",
+   931
+  ],
+  [
+   "s37_aortic_regurgitation_ar_0005",
+   "figure",
+   3310
+  ],
+  [
+   "s37_aortic_regurgitation_ar_0009",
+   "figure",
+   595
+  ],
+  [
+   "s38_aortic_stenosis_as_0007",
+   "figure",
+   653
+  ],
+  [
+   "s38_aortic_stenosis_as_0013",
+   "figure",
+   645
+  ],
+  [
+   "s40_mitral_regurgitation_mr_0011",
+   "figure",
+   848
+  ],
+  [
+   "s45_infectious_endocarditis_0012",
+   "table",
+   396
+  ],
+  [
+   "s45_infectious_endocarditis_0016",
+   "table",
+   393
+  ],
+  [
+   "s45_infectious_endocarditis_0022",
+   "table",
+   393
+  ],
+  [
+   "s45_infectious_endocarditis_0025",
+   "table",
+   389
+  ],
+  [
+   "s45_infectious_endocarditis_0029",
+   "table",
+   395
+  ],
+  [
+   "s45_infectious_endocarditis_0030",
+   "table",
+   395
+  ],
+  [
+   "s45_infectious_endocarditis_0032",
+   "table",
+   395
+  ],
+  [
+   "s45_infectious_endocarditis_0035",
+   "table",
+   385
+  ],
+  [
+   "s45_infectious_endocarditis_0037",
+   "table",
+   385
+  ],
+  [
+   "s45_infectious_endocarditis_0038",
+   "figure",
+   528
+  ],
+  [
+   "s46_infectious_endocarditis_0011",
+   "table",
+   394
+  ],
+  [
+   "s46_infectious_endocarditis_0015",
+   "table",
+   393
+  ],
+  [
+   "s46_infectious_endocarditis_0021",
+   "table",
+   393
+  ],
+  [
+   "s46_infectious_endocarditis_0024",
+   "table",
+   389
+  ],
+  [
+   "s46_infectious_endocarditis_0028",
+   "table",
+   395
+  ],
+  [
+   "s46_infectious_endocarditis_0029",
+   "table",
+   395
+  ],
+  [
+   "s46_infectious_endocarditis_0031",
+   "table",
+   395
+  ],
+  [
+   "s46_infectious_endocarditis_0034",
+   "table",
+   385
+  ],
+  [
+   "s46_infectious_endocarditis_0036",
+   "table",
+   385
+  ],
+  [
+   "s46_infectious_endocarditis_0037",
+   "figure",
+   490
+  ],
+  [
+   "s48_constrictive_pericarditis_0011",
+   "table",
+   386
+  ],
+  [
+   "s49_management_cardiovascular_diseases_0006",
+   "table",
+   396
+  ],
+  [
+   "s49_management_cardiovascular_diseases_0009",
+   "figure",
+   488
+  ],
+  [
+   "s50_cardiovascular_drugs_pregnancy_0008",
+   "table",
+   609
+  ],
+  [
+   "s50_cardiovascular_drugs_pregnancy_0010",
+   "table",
+   395
+  ],
+  [
+   "s50_cardiovascular_drugs_pregnancy_0011",
+   "table",
+   391
+  ],
+  [
+   "s51_cardiac_evaluation_before_0006",
+   "figure",
+   595
+  ]
+ ],
+ "chunks_crossing_a_section": [],
+ "chunks_with_more_than_one_table_or_figure": [],
+ "text_chunks_with_table_or_picture_regions": [],
+ "by_type": {
+  "text": 797,
+  "table": 245,
+  "figure": 171
+ },
+ "by_section": {
+  "Abbreviation": {
+   "text": 5
+  },
+  "Introduction": {
+   "text": 5
+  },
+  "1. Assessment the Patients in Emergency Room": {
+   "text": 26,
+   "table": 4,
+   "figure": 4
+  },
+  "2. Oxygen Therapy and Respiratory Supports": {
+   "text": 21,
+   "table": 4,
+   "figure": 9
+  },
+  "3. Early Warning Score in Hospital": {
+   "text": 13,
+   "table": 6
+  },
+  "4. Shock": {
+   "text": 24,
+   "table": 12,
+   "figure": 3
+  },
+  "5. Hemorrhagic Shock": {
+   "text": 28,
+   "figure": 1
+  },
+  "6. Stroke Syndrome in Emergency": {
+   "text": 29,
+   "figure": 4,
+   "table": 3
+  },
+  "7. Coma": {
+   "text": 15,
+   "table": 7,
+   "figure": 1
+  },
+  "8. Allergic Reaction": {
+   "text": 20,
+   "table": 2,
+   "figure": 1
+  },
+  "9. General Management of Poisoning": {
+   "text": 20,
+   "table": 11,
+   "figure": 1
+  },
+  "10. Paracetamol Poisoning": {
+   "text": 17,
+   "figure": 3
+  },
+  "11. Methamphetamines Poisoning": {
+   "text": 16,
+   "table": 1,
+   "figure": 1
+  },
+  "12. Organophosphate and Carbamate Insecticides Poisoning": {
+   "text": 18,
+   "figure": 1
+  },
+  "13. Methanol And Ethylene Glycol Intoxication": {
+   "text": 20,
+   "figure": 2
+  },
+  "14. Cardiopulmonary Arrest Basic and Advance Cardiac Life Support": {
+   "text": 21,
+   "figure": 20,
+   "table": 11
+  },
+  "15. Acute Metabolic Complication of Diabetes Mellitus, Hyperosmolar Hyperglycemia State": {
+   "text": 15,
+   "table": 2,
+   "figure": 1
+  },
+  "16. Traumatism In Adult": {
+   "text": 22,
+   "table": 1,
+   "figure": 1
+  },
+  "17. Initial Management of Head Trauma": {
+   "text": 16,
+   "table": 2,
+   "figure": 2
+  },
+  "18. Initial Management of chest Trauma": {
+   "text": 13,
+   "figure": 8
+  },
+  "19. Acute Abdominal Syndrome": {
+   "text": 22,
+   "table": 3,
+   "figure": 1
+  },
+  "20. Hyperkalemia": {
+   "text": 16,
+   "figure": 2
+  },
+  "21. Hypokalemia": {
+   "text": 18,
+   "figure": 2
+  },
+  "22. Hypernatremia": {
+   "text": 15,
+   "figure": 1
+  },
+  "23. Hyponatremia": {
+   "text": 16,
+   "figure": 2
+  },
+  "24. Sepsis and Septic Shock, Empirical Antibiotherapy": {
+   "text": 17,
+   "table": 3,
+   "figure": 1
+  },
+  "25. Severe Acute Respiratory infection (SARI) And Influenza": {
+   "text": 20,
+   "table": 2,
+   "figure": 1
+  },
+  "26. Snake Bites": {
+   "text": 20,
+   "table": 3,
+   "figure": 10
+  },
+  "27. Massive blood Transfusion": {
+   "text": 17,
+   "table": 5
+  },
+  "28. Acute Coronary Syndrome St-elevation Myocardial Infarction (STEMI)": {
+   "text": 13,
+   "figure": 4,
+   "table": 6
+  },
+  "29. Acute Coronary Syndrome (ACS)NON-ST Elevation Myocardial Infarction (NSTEMI)": {
+   "text": 10,
+   "figure": 3,
+   "table": 17
+  },
+  "30. Chronic Coronary Syndrome": {
+   "text": 8,
+   "table": 2
+  },
+  "31. Emergency Tachy-Arrhythmia": {
+   "text": 10,
+   "figure": 9,
+   "table": 2
+  },
+  "32. Emergency Bradycardia": {
+   "text": 10,
+   "table": 1,
+   "figure": 5
+  },
+  "33. Pulmonary Embolism": {
+   "text": 8,
+   "figure": 2,
+   "table": 9
+  },
+  "34. Acute Pulmonary Edema": {
+   "text": 10,
+   "table": 4,
+   "figure": 3
+  },
+  "35. Hypertension": {
+   "text": 7,
+   "table": 12,
+   "figure": 4
+  },
+  "36. Chronic Heart failure": {
+   "text": 16,
+   "figure": 6,
+   "table": 4
+  },
+  "37. Aortic regurgitation (AR)": {
+   "text": 10,
+   "figure": 6
+  },
+  "38. Aortic Stenosis (AS)": {
+   "text": 9,
+   "figure": 5
+  },
+  "39. Management of Aortic Aneurysm": {
+   "text": 13
+  },
+  "40. Mitral Regurgitation (MR)": {
+   "text": 11,
+   "figure": 11,
+   "table": 1
+  },
+  "41. Mitral Stenosis (MS)": {
+   "text": 12,
+   "figure": 9,
+   "table": 1
+  },
+  "42. Management And Surveillance of Prosthetic Valves": {
+   "text": 8,
+   "table": 4,
+   "figure": 1
+  },
+  "43. Deep Venous Thrombosis": {
+   "text": 8,
+   "table": 7,
+   "figure": 1
+  },
+  "44. Prevention Of Deep Venous Thrombosis": {
+   "text": 5,
+   "table": 7
+  },
+  "45. Infectious Endocarditis": {
+   "text": 12,
+   "table": 29,
+   "figure": 2
+  },
+  "46. Infectious Endocarditis": {
+   "text": 10,
+   "table": 29,
+   "figure": 2
+  },
+  "47. Pericarditis": {
+   "text": 6,
+   "table": 3,
+   "figure": 1
+  },
+  "48. Constrictive Pericarditis": {
+   "text": 13,
+   "figure": 6,
+   "table": 2
+  },
+  "49. Management of Cardiovascular Diseases During Pregnancy": {
+   "text": 45,
+   "figure": 6,
+   "table": 11
+  },
+  "50. Cardiovascular Drugs and Pregnancy": {
+   "text": 6,
+   "table": 10
+  },
+  "51. Cardiac Evaluation before NON-Cardiac Surgery (NCS)": {
+   "text": 12,
+   "table": 2,
+   "figure": 2
+  }
+ },
+ "tokens_text": {
+  "n": 797,
+  "min": 33,
+  "p10": 181,
+  "p25": 223,
+  "median": 253,
+  "p75": 275,
+  "p90": 287,
+  "max": 349,
+  "mean": 242.5
+ },
+ "tokens_table": {
+  "n": 245,
+  "min": 5,
+  "p10": 103,
+  "p25": 144,
+  "median": 221,
+  "p75": 346,
+  "p90": 372,
+  "max": 383,
+  "mean": 234.9
+ },
+ "tokens_figure": {
+  "n": 171,
+  "min": 2,
+  "p10": 6,
+  "p25": 11,
+  "median": 16,
+  "p75": 19,
+  "p90": 23,
+  "max": 205,
+  "mean": 18.1
+ },
+ "embed_tokens_all": {
+  "n": 1213,
+  "min": 14,
+  "p10": 120,
+  "p25": 198,
+  "median": 260,
+  "p75": 291,
+  "p90": 338,
+  "max": 15973,
+  "mean": 271.0
+ },
+ "text_chunks_under_40_tokens": 2,
+ "overlap": {
+  "chunks_with_overlap": 717,
+  "text_chunks": 797,
+  "tokens": {
+   "n": 717,
+   "min": 1,
+   "p10": 15,
+   "p25": 23,
+   "median": 31,
+   "p75": 37,
+   "p90": 44,
+   "max": 64,
+   "mean": 30.4
+  },
+  "share_of_chunk": 0.127
+ },
+ "flags": {
+  "figure_class": 171,
+  "generic_caption": 80,
+  "nested_in": 6,
+  "print_misaligned": 5
+ },
+ "show_image_only_chunks": [
+  [
+   "s17_initial_management_head_0008",
+   3797
+  ],
+  [
+   "s17_initial_management_head_0009",
+   3799
+  ],
+  [
+   "s29_acute_coronary_syndrome_0019",
+   6043
+  ],
+  [
+   "s29_acute_coronary_syndrome_0025",
+   6051
+  ],
+  [
+   "s50_cardiovascular_drugs_pregnancy_0008",
+   9275
+  ]
+ ],
+ "errata_linked_chunks": 62,
+ "errata_ids_unmatched": [],
+ "errata_rows_with_chunks": {
+  "E01": 2,
+  "E02": 2,
+  "E03": 1,
+  "E04": 3,
+  "E05": 4,
+  "E30": 2,
+  "E06": 1,
+  "E07": 2,
+  "E09": 1,
+  "E31": 1,
+  "E10": 1,
+  "E32": 1,
+  "E11": 1,
+  "E12": 1,
+  "E34": 2,
+  "E35": 2,
+  "E36": 2,
+  "E29": 1,
+  "E13": 4,
+  "E14": 2,
+  "E16": 1,
+  "E15": 3,
+  "E17": 6,
+  "E18": 6,
+  "E19": 6,
+  "E20": 5,
+  "E21": 5,
+  "E23": 1,
+  "E22": 3,
+  "E24": 6,
+  "E25": 6,
+  "E26": 6,
+  "E27": 2,
+  "E33": 1,
+  "E28": 1
+ },
+ "verified": {
+  "('text', 'auto')": 797,
+  "('table', 'false')": 83,
+  "('figure', 'auto')": 129,
+  "('table', 'reviewed')": 161,
+  "('figure', 'false')": 42,
+  "('table', 'auto')": 1
+ },
+ "unique_ids": true,
+ "regions_in_several_chunks": 1179,
+ "text_chunks_ending_with_a_heading": [],
+ "text_chunks_ending_with_a_lead_in_colon": [],
+ "continues_from_pairs_in_different_chunks": [],
+ "partial_region_chunks_not_ending_a_sentence": [],
+ "partial_region_chunks_not_ending_a_sentence_n": 0
+}

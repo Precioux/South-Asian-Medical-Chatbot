@@ -1,0 +1,492 @@
+{
+ "rid": 8423,
+ "nrows": 37,
+ "ncols": 4,
+ "header_rows": 0,
+ "cells": [
+  {
+   "r": 0,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "Paediatric antibiotic dosage and route"
+  },
+  {
+   "r": 1,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Penicillin G"
+  },
+  {
+   "r": 1,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "200 000 U/kg/day i.v. in 4–6 divided doses"
+  },
+  {
+   "r": 2,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Amoxicillin"
+  },
+  {
+   "r": 2,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "100–200 mg/kg/day^c i.v. in 4–6 doses"
+  },
+  {
+   "r": 3,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Ceftriaxone"
+  },
+  {
+   "r": 3,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "100 mg/kg i.v. in 1 dose"
+  },
+  {
+   "r": 4,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Gentamicin^d"
+  },
+  {
+   "r": 4,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "3 mg/kg/day i.v. or i.m. in 1 dose or 3 equally divided doses^d"
+  },
+  {
+   "r": 0,
+   "c": 2,
+   "rs": 5,
+   "cs": 1,
+   "text": ""
+  },
+  {
+   "r": 0,
+   "c": 3,
+   "rs": 5,
+   "cs": 1,
+   "text": ""
+  },
+  {
+   "r": 5,
+   "c": 0,
+   "rs": 1,
+   "cs": 4,
+   "text": "Allergy to beta-lactams"
+  },
+  {
+   "r": 6,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "In patients allergic to beta-lactams and with IE due to oral streptococci and S. gallolyticus, vancomycin for 4 weeks in NVE or for 6 weeks in PVE is recommended using the following doses:^292"
+  },
+  {
+   "r": 7,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "Adult antibiotic dosage and route"
+  },
+  {
+   "r": 8,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Vancomycin^e"
+  },
+  {
+   "r": 8,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "30 mg/kg/day i.v. in 2 doses^e"
+  },
+  {
+   "r": 9,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "Paediatric antibiotic dosage and route"
+  },
+  {
+   "r": 10,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Vancomycin^e"
+  },
+  {
+   "r": 10,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "30 mg/kg/day i.v. in 2 or 3 equally divided doses^e"
+  },
+  {
+   "r": 6,
+   "c": 2,
+   "rs": 5,
+   "cs": 1,
+   "text": "I"
+  },
+  {
+   "r": 6,
+   "c": 3,
+   "rs": 5,
+   "cs": 1,
+   "text": "C"
+  },
+  {
+   "r": 11,
+   "c": 0,
+   "rs": 1,
+   "cs": 4,
+   "text": "Oral streptococci and Streptococcus gallolyticus group susceptible, increased exposure or resistant to penicillin"
+  },
+  {
+   "r": 12,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "In patients with NVE due to oral streptococci and S. gallolyticus, penicillin G, amoxicillin, or ceftriaxone for 4 weeks in combination with gentamicin for 2 weeks is recommended using the following doses:^285–290"
+  },
+  {
+   "r": 13,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "Adult antibiotic dosage and route"
+  },
+  {
+   "r": 14,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Penicillin G"
+  },
+  {
+   "r": 14,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "24 million U/day i.v. either in 4–6 doses or continuously"
+  },
+  {
+   "r": 15,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Amoxicillin"
+  },
+  {
+   "r": 15,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "12 g/day i.v. in 6 doses"
+  },
+  {
+   "r": 16,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Ceftriaxone"
+  },
+  {
+   "r": 16,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "2 g/day i.v. in 1 dose"
+  },
+  {
+   "r": 17,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Gentamicin"
+  },
+  {
+   "r": 17,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "3 mg/kg/day i.v. or i.m. in 1 dose^d"
+  },
+  {
+   "r": 12,
+   "c": 2,
+   "rs": 6,
+   "cs": 1,
+   "text": "I"
+  },
+  {
+   "r": 12,
+   "c": 3,
+   "rs": 6,
+   "cs": 1,
+   "text": "B"
+  },
+  {
+   "r": 18,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "In patients with PVE due to oral streptococci and S. gallolyticus, penicillin G, amoxicillin, or ceftriaxone for 6 weeks combined with gentamicin for 2 weeks is recommended using the following doses:^285–290"
+  },
+  {
+   "r": 19,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "Adult antibiotic dosage and route"
+  },
+  {
+   "r": 20,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Penicillin G"
+  },
+  {
+   "r": 20,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "24 million U/day i.v. either in 4–6 doses or continuously"
+  },
+  {
+   "r": 21,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Amoxicillin"
+  },
+  {
+   "r": 21,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "12 g/day i.v. in 6 doses"
+  },
+  {
+   "r": 22,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Ceftriaxone"
+  },
+  {
+   "r": 22,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "2 g/day i.v. in 1 dose"
+  },
+  {
+   "r": 23,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Gentamicin^d"
+  },
+  {
+   "r": 23,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "3 mg/kg/day i.v. or i.m. in 1 dose^d"
+  },
+  {
+   "r": 18,
+   "c": 2,
+   "rs": 6,
+   "cs": 1,
+   "text": "I"
+  },
+  {
+   "r": 18,
+   "c": 3,
+   "rs": 6,
+   "cs": 1,
+   "text": "B"
+  },
+  {
+   "r": 24,
+   "c": 0,
+   "rs": 1,
+   "cs": 4,
+   "text": "Allergy to beta-lactams"
+  },
+  {
+   "r": 25,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "In patients with NVE due to oral streptococci and S. gallolyticus and who are allergic to beta-lactams, vancomycin for 4 weeks is recommended using the following doses:"
+  },
+  {
+   "r": 26,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "Adult antibiotic dosage and route"
+  },
+  {
+   "r": 27,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Vancomycin^e"
+  },
+  {
+   "r": 27,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "30 mg/kg/day i.v. in 2 doses^e"
+  },
+  {
+   "r": 28,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "Paediatric antibiotic dosage and route"
+  },
+  {
+   "r": 29,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Vancomycin^e"
+  },
+  {
+   "r": 29,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "30 mg/kg/day i.v. in 2 doses^e"
+  },
+  {
+   "r": 25,
+   "c": 2,
+   "rs": 5,
+   "cs": 1,
+   "text": "I"
+  },
+  {
+   "r": 25,
+   "c": 3,
+   "rs": 5,
+   "cs": 1,
+   "text": "C"
+  },
+  {
+   "r": 30,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "In patients with PVE due to oral streptococci and S. gallolyticus and who are allergic to beta-lactams, vancomycin for 6 weeks combined with gentamicin for 2 weeks is recommended using the following doses:"
+  },
+  {
+   "r": 31,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "Adult antibiotic dosage and route"
+  },
+  {
+   "r": 32,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Vancomycin^e"
+  },
+  {
+   "r": 32,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "30 mg/kg/day i.v. in 2 doses^e"
+  },
+  {
+   "r": 33,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Gentamicin^d"
+  },
+  {
+   "r": 33,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "3 mg/kg/day i.v. or i.m. in 1 dose^d"
+  },
+  {
+   "r": 34,
+   "c": 0,
+   "rs": 1,
+   "cs": 2,
+   "text": "Paediatric antibiotic dosage and route"
+  },
+  {
+   "r": 35,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Vancomycin^e"
+  },
+  {
+   "r": 35,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "30 mg/kg/day i.v. in 2 doses^e"
+  },
+  {
+   "r": 36,
+   "c": 0,
+   "rs": 1,
+   "cs": 1,
+   "text": "Gentamicin^d"
+  },
+  {
+   "r": 36,
+   "c": 1,
+   "rs": 1,
+   "cs": 1,
+   "text": "3 mg/kg/day i.v. or i.m. in 1 dose^d"
+  },
+  {
+   "r": 30,
+   "c": 2,
+   "rs": 7,
+   "cs": 1,
+   "text": "I"
+  },
+  {
+   "r": 30,
+   "c": 3,
+   "rs": 7,
+   "cs": 1,
+   "text": "C"
+  }
+ ],
+ "notes": "Image table (12 text-layer words). Continues from previous page: first 5 rows belong to a block whose recommendation class / evidence level cells (green/teal) are empty on this page (printed on previous page). Columns: drug, dose, class of recommendation (green), level of evidence (teal). Band rows (grey) span cols 0-1; section bars span all 4. Superscripts c,d,e are footnote marks; 'S. gallolyticus' italic in print. 'Gentamicin' rows 17 has dose^d only (no ^d on name) as printed."
+}

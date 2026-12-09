@@ -1,0 +1,9 @@
+{
+ "region_id": 6794,
+ "agree": true,
+ "problems": [],
+ "minor": [
+  "cell 0,1: column header is blank in print",
+  "cell 20,2: \"8–32 (od\" without closing bracket, as printed"
+ ]
+}

@@ -1,0 +1,50 @@
+page,picture_region_id,class,shapes_seen,seen_ge,seen_le,text_gt,text_lt,text_ge,text_le,status,note,boxes_pt
+35,874,flowchart,5,0,5,2,4,0,0,sheet view: >= / <= printed in the picture,figure OCR/text has fewer >= / <= than seen: it may store > or <,"< [454.0, 611.8, 457.7, 616.3] | < [171.2, 610.2, 175.9, 615.9] | < [378.1, 196.9, 382.0, 201.4] | < [374.8, 277.7, 378.9, 282.5] | < [312.3, 611.0, 316.0, 615.5]"
+36,876,flowchart,0,0,0,0,7,0,0,no shape found; figure text has < or >: not looked at,,
+37,878,flowchart,0,0,0,1,7,0,0,no shape found; figure text has < or >: not looked at,,
+38,880,flowchart,0,0,0,0,5,0,0,no shape found; figure text has < or >: not looked at,,
+59,1240,flowchart,0,0,0,1,42,0,0,no shape found; figure text has < or >: not looked at,,
+60,1243,flowchart,1,0,1,2,3,0,0,sheet view: >= / <= printed in the picture,figure OCR/text has fewer >= / <= than seen: it may store > or <,"< [364.5, 634.8, 369.5, 640.5]"
+97,2002,flowchart,2,0,2,0,0,0,0,sheet view: >= / <= printed in the picture,figure OCR/text has fewer >= / <= than seen: it may store > or <,"< [241.3, 286.4, 247.1, 293.6] | < [93.0, 475.9, 98.1, 482.4]"
+105,2156,flowchart,0,0,0,2,2,0,0,no shape found; figure text has < or >: not looked at,,
+127,2467,flowchart,0,0,0,5,1,0,0,no shape found; figure text has < or >: not looked at,,
+133,2566,flowchart,0,0,0,2,0,0,0,no shape found; figure text has < or >: not looked at,,
+142,2817,flowchart,0,0,0,3,0,0,0,no shape found; figure text has < or >: not looked at,,
+151,3059,flowchart,0,0,0,1,0,0,0,no shape found; figure text has < or >: not looked at,,
+152,3061,flowchart,0,0,0,4,3,0,0,no shape found; figure text has < or >: not looked at,,
+178,3525,flowchart,0,0,0,5,1,0,0,no shape found; figure text has < or >: not looked at,,
+217,4312,photo_ecg_clinical,0,0,0,29,29,0,0,no shape found; figure text has < or >: not looked at,,
+220,4375,flowchart,0,0,0,3,1,0,0,no shape found; figure text has < or >: not looked at,,
+224,4431,flowchart,0,0,0,2,4,0,0,no shape found; figure text has < or >: not looked at,,
+229,4553,flowchart,0,0,0,1,0,0,1,no shape found; figure text has < or >: not looked at,,
+237,4731,flowchart,0,0,0,1,1,0,0,no shape found; figure text has < or >: not looked at,,
+245,4919,flowchart,1,0,1,2,2,0,1,sheet view: >= / <= printed in the picture,,"< [112.6, 453.4, 116.5, 457.1]"
+246,4921,flowchart,0,0,0,0,1,0,0,no shape found; figure text has < or >: not looked at,,
+263,5314,flowchart,0,0,0,2,2,0,0,no shape found; figure text has < or >: not looked at,,
+268,5382,photo_ecg_clinical,0,0,0,0,0,0,0,sheet view: candidates are false hits,,
+288,5867,flowchart,0,0,0,0,4,0,0,no shape found; figure text has < or >: not looked at,,
+291,5937,flowchart,0,0,0,0,1,0,0,no shape found; figure text has < or >: not looked at,,
+299,6065,flowchart,0,0,0,0,3,0,0,no shape found; figure text has < or >: not looked at,,
+308,6264,flowchart,0,0,0,0,1,0,0,no shape found; figure text has < or >: not looked at,,
+311,6310,flowchart,0,0,0,0,0,0,0,sheet view: candidates are false hits,,
+317,6381,flowchart,0,0,0,0,2,0,0,no shape found; figure text has < or >: not looked at,,
+317,6384,photo_ecg_clinical,0,0,0,0,3,0,0,no shape found; figure text has < or >: not looked at,,
+330,6610,flowchart,3,1,2,3,3,1,1,sheet view: >= / <= printed in the picture,figure OCR/text has fewer >= / <= than seen: it may store > or <,"< [123.5, 216.3, 127.2, 221.0] | > [497.0, 155.0, 501.8, 161.1] | < [439.4, 156.6, 442.9, 160.9]"
+331,6613,flowchart,2,2,0,22,22,1,0,sheet view: >= / <= printed in the picture,figure OCR/text has fewer >= / <= than seen: it may store > or <,"> [374.0, 450.5, 377.1, 454.6] | > [296.7, 285.7, 300.4, 290.7]"
+334,6667,flowchart,5,5,0,0,0,5,0,sheet view: >= / <= printed in the picture,,"> [283.9, 296.1, 290.0, 304.3] | > [118.5, 393.6, 124.6, 401.8] | > [119.7, 407.8, 125.9, 416.0] | > [90.9, 550.1, 96.0, 556.9] | > [181.4, 550.1, 186.6, 556.9]"
+336,6713,flowchart,1,1,0,0,0,1,0,sheet view: >= / <= printed in the picture,,"> [410.0, 143.1, 413.1, 147.0]"
+340,6815,flowchart,0,0,0,3,6,0,0,no shape found; figure text has < or >: not looked at,,
+352,7099,flowchart,0,0,0,1,1,0,0,no shape found; figure text has < or >: not looked at,,
+353,7101,table,1,0,1,0,0,0,0,sheet view: >= / <= printed in the picture,figure OCR/text has fewer >= / <= than seen: it may store > or <,"< [358.6, 114.1, 365.2, 123.1]"
+355,7132,flowchart,0,0,0,1,0,0,0,no shape found; figure text has < or >: not looked at,,
+364,7316,flowchart,0,0,0,0,0,0,0,sheet view: candidates are false hits,,
+370,7420,flowchart,0,0,0,0,1,0,0,no shape found; figure text has < or >: not looked at,,
+400,8050,flowchart,0,0,0,0,1,0,0,no shape found; figure text has < or >: not looked at,,
+415,8287,flowchart,3,3,0,0,0,0,0,sheet view: >= / <= printed in the picture,figure OCR/text has fewer >= / <= than seen: it may store > or <,"> [437.6, 229.0, 441.5, 233.4] | > [437.6, 141.0, 441.5, 145.5] | > [437.6, 312.2, 441.5, 316.3]"
+425,8439,flowchart,2,2,0,0,0,0,0,sheet view: >= / <= printed in the picture,figure OCR/text has fewer >= / <= than seen: it may store > or <,"> [437.2, 371.4, 441.1, 375.9] | > [437.2, 455.3, 441.1, 459.4]"
+444,8817,flowchart,8,7,1,0,0,0,0,sheet view: >= / <= printed in the picture,figure OCR/text has fewer >= / <= than seen: it may store > or <,"> [140.9, 143.3, 145.0, 149.7] | < [242.5, 182.8, 246.0, 187.7] | > [314.3, 305.4, 317.8, 310.4] | > [242.1, 162.4, 245.4, 167.4] | > [213.1, 172.3, 216.4, 177.3] | > [156.5, 295.1, 159.8, 300.1] | > [305.5, 295.1, 308.8, 300.1] | > [211.5, 295.1, 215.0, 300.1]"
+455,9083,flowchart,0,0,0,3,0,0,0,no shape found; figure text has < or >: not looked at,,
+455,9085,flowchart,0,0,0,0,3,0,0,no shape found; figure text has < or >: not looked at,,
+456,9104,flowchart,1,0,0,1,0,0,0,"sheet view: >= / <= printed in the picture; p456 reads ""15<= minutes"", check meaning",,"< [362.7, 608.7, 367.0, 612.8]"
+457,9113,flowchart,0,0,0,3,6,0,0,no shape found; figure text has < or >: not looked at,,
+470,9305,flowchart,0,0,0,0,1,0,0,no shape found; figure text has < or >: not looked at,,

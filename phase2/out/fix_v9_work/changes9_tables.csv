@@ -1,0 +1,35 @@
+page,region_id,verified,verdict,changes
+49,1068,reviewed,header,header rows 0 -> 1
+50,1072,reviewed,correct,
+50,1074,reviewed,correct,
+80,1714,reviewed,correct,
+101,2067,reviewed,correct,
+102,2090,reviewed,correct,
+110,2244,reviewed,correct,
+114,2298,reviewed,correct,
+156,3155,reviewed,correct,
+206,4069,reviewed,correct,
+207,4071,reviewed,correct,
+207,4073,reviewed,correct,
+266,5363,reviewed,header,header rows 0 -> 1
+286,5821,reviewed,correct,
+295,6013,reviewed,fixed,split into 2; rows/cols 14x3 -> 8x3; words moved between cells
+307,6248,reviewed,correct,
+307,6260,reviewed,correct,
+315,6344,reviewed,correct,
+326,6517,reviewed,correct,
+327,6536,reviewed,correct,
+328,6548,reviewed,correct,
+407,8167,reviewed,correct,
+407,8168,reviewed,correct,
+410,8262,reviewed,header,header rows 0 -> 1
+416,8297,reviewed,correct,
+417,8322,reviewed,correct,
+417,8323,reviewed,correct,
+420,8416,reviewed,header,header rows 0 -> 1
+426,8449,reviewed,correct,
+430,8512,reviewed,correct,
+446,8857,reviewed,correct,
+458,9138,reviewed,fixed,spans
+464,9261,reviewed,correct,
+468,9279,reviewed,fixed,rows/cols 4x7 -> 5x8; spans; words moved between cells
