@@ -74,6 +74,7 @@ def main():
         ps = m.prompts(TR_SYSTEM.format(lang=LANGS[lang][1]), [x["en"] for x in uniq])
         for x, ((t, _),) in zip(uniq, m.gen(ps, [200] * len(ps), script=lang)):
             x[lang] = t.strip()
+    os.makedirs(os.path.dirname(OUT), exist_ok=True)       # out/offline/search/ may not exist yet (2026-12-10)
     with open(OUT, "w", encoding="utf-8") as f:
         for x in uniq:
             f.write(json.dumps(x, ensure_ascii=False) + "\n")

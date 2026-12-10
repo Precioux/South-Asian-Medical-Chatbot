@@ -41,3 +41,17 @@ out/offline/**/*.npy
 out/offline/**/*.pkl
 out/offline/search/model.*/
 out/offline/_tests/
+
+# --- phase-2 rebuild (2026-12-10) ---
+# first-corpus copy: same large-file rules as out/offline
+out/offline_v1/report/
+out/offline_v1/**/*.npz
+out/offline_v1/**/*.npy
+out/offline_v1/**/*.pkl
+out/offline_v1/search/model.*/
+# model weights / symlinks to them
+out/offline/search/reranker.ft-odd/
+out/offline/search_v1_design/
+# expert validation: contains the expert questions and answer key (test only; source xlsx in data/ is ignored too)
+out/offline/validation/
+out/offline/REBUILD_REPORT.md

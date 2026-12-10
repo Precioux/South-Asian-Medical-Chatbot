@@ -1,133 +1,68 @@
 # Q&A bank cleaning
 
-7729 items in, **7282 out** (`out/offline/qa_bank.clean.jsonl`).
+5752 items in, **5445 out** (`out/offline/qa_bank.clean.jsonl`).
 
-- meta questions dropped: 81
-- same-question same-answer items merged into another item: 366 (232 groups; their questions/paraphrases kept as `alt_questions`)
-- confusable items (question cosine >= 0.92 to an item with a different answer): 641; rewritten: 627, accepted after the pick check: 413 (failed pick 151, number leak 6)
-- rewrites whose translation failed (old question kept in that language): km 8, lo 6, vi 1
+- meta questions dropped: 16
+- same-question same-answer items merged into another item: 291 (246 groups; their questions/paraphrases kept as `alt_questions`)
+- confusable items (question cosine >= 0.92 to an item with a different answer): 367; rewritten: 336, accepted after the pick check: 161 (failed pick 85, number leak 2)
+- rewrites whose translation failed (old question kept in that language): km 7, lo 1, vi 1
 
 ## Dropped meta questions
 
-- According to this excerpt, what conditions are listed under column A?
-- What color is used in the diagram to represent the 'MEASURE' component?
-- What does this section cover?
-- Who wrote this guideline section?
-- What sizes of medical gas cylinders are shown in the diagram?
-- What is the purpose of the diagram?
-- What does this guideline cover regarding oxygen?
-- What are some examples of procedures covered by this guideline?
-- Who wrote this section on shock?
-- What is this guideline about?
-- What does this guideline section cover?
-- Who wrote this section on coma?
-- What does this section cover?
-- Who wrote this guideline?
-- What does this guideline cover?
-- Who wrote this guideline?
-- What experts contributed to this guideline on methamphetamines poisoning?
-- What kind of poisoning does this guideline cover?
-- What is shown in this diagram?
-- What are the two people in the diagram doing?
-- What does this section describe?
-- What does this table cover?
-- Who wrote this section on acute metabolic complications of diabetes?
-- What does this section cover?
-- Who wrote this section on adult traumatism?
-- What does this section cover?
-- What does this guideline cover?
-- What does this section cover?
-- What is the purpose of the diagram in this section?
-- What does this section cover?
-- What does this guideline section cover?
-- Who wrote this section on snake bites?
-- What volume is shown in the diagram?
-- Who wrote this section on massive blood transfusion?
-- What is the lowest risk score shown in this table?
-- What does this section cover?
-- What makes up unstable angina according to this diagram?
-- How does NSTEMI look different from unstable angina in this diagram?
-- What characterizes STEMI in this diagram?
-- What is this chapter about?
-- Who wrote this chapter?
-- What is this section about?
-- What is this section about?
-- Who wrote this section on Pulmonary Embolism?
-- Who wrote this section on acute pulmonary edema?
-- What is a key effect of reduced cardiac output, according to this diagram?
-- What does this guideline section cover?
-- Who wrote this section on hypertension?
-- What does this guideline section cover?
-- Who wrote this guideline on chronic heart failure?
-- What happens first in chronic heart failure, according to this diagram?
-- What do yellow boxes represent in the diagram?
-- What does this guideline cover?
-- Who wrote this section on aortic stenosis?
-- What does a green box in the diagram represent?
-- What does an orange box in the diagram represent?
-- What does this guideline cover?
-- What is this section about?
-- What does 'class' refer to in this table about mitral stenosis survival?
-- Who wrote this section on prosthetic valve management?
-- What is this section about?
-- Who wrote this section on deep venous thrombosis?
-- What is this section about?
-- Who wrote this section on preventing blood clots?
-- What is this section about?
-- Who wrote this section on infectious endocarditis?
-- What does this guideline cover?
-- What is the lowest level of surgery recommended in this excerpt?
-- Who wrote this section on infectious endocarditis?
-- What kind of IE does this section cover?
-- What does a green column labeled 'I' mean in this table?
-- What does a blue column labeled 'B' or 'C' mean in this table?
-- How is the information in this table organised?
-- What does this guideline cover?
-- Who wrote this section on constrictive pericarditis?
-- Who authored this section on cardiovascular diseases in pregnancy?
-- What is this guideline about?
-- What does this section cover?
-- Who wrote this section?
-- Name the endothelin receptor antagonists listed in the excerpt.
-- What is this section about?
+- What types of algorithms are mentioned in this excerpt?
+- Give examples of systemic poisons listed in this excerpt.
+- Give examples of cancerogenic substances listed in this excerpt.
+- According to this excerpt, what age range defines a 'child' for CPR purposes?
+- What is this guideline section about?
+- Who authored this guideline section on hyperosmolar hyperglycemia state?
+- What are the two serious acute complications of diabetes mentioned in this excerpt?
+- Who authored this guideline section on snake bites?
+- A 70-year-old patient is diagnosed with SVT. According to this excerpt, how does their risk compare to a younger person?
+- A woman is diagnosed with SVT. According to this excerpt, how does her risk compare to a man?
+- What are the two main types of tachycardia mentioned in this excerpt?
+- What types of LMWH are mentioned in the excerpt?
+- What are the cardiovascular risk factors listed in this excerpt?
+- According to this excerpt, what symptoms indicate a need for surgery in aortic stenosis?
+- Name some other causes of pericarditis listed in the excerpt.
+- According to this excerpt, is decision making based solely on former FDA categories recommended?
 
 ## Rewrites (first 25 accepted)
 
-- What signs suggest a severely blocked airway?  ->  **What signs suggest a severely blocked airway in the context of a possible allergic reaction?**
-- What oxygen saturation levels should I aim for?  ->  **What oxygen saturation levels should I aim for during initial assessment?**
-- What should I look for when assessing breathing?  ->  **When assessing a patient in the emergency room, what signs should I look for when assessing breathing?**
-- What is the target urine output?  ->  **What is the target urine output during initial assessment?**
-- How do you perform the head-tilt/chin-lift maneuver?  ->  **How do you perform the head-tilt/chin-lift maneuver for airway opening?**
-- What should you do if you suspect a foreign body is blocking the airway?  ->  **What should you do if you suspect a visible foreign body is blocking the airway?**
-- What is happening in this picture?  ->  **What is happening after a cosmetic filler injection?**
-- What do I do if a patient is not breathing adequately?  ->  **What do I do if a patient in the emergency room is not breathing adequately?**
-- What is the first step if a patient is unconscious and not breathing normally?  ->  **What is the first step for an unconscious patient with abnormal breathing?**
-- How is oxygen content in the blood often measured?  ->  **How is oxygen content in the blood often measured using a non-invasive method?**
-- What is the range for FiO2?  ->  **What is the range for FiO2 as defined in oxygen therapy?**
-- How is oxygen level in blood measured?  ->  **How is oxygen level in blood measured for assessment?**
-- How often should the water level in a bubble humidifier be checked?  ->  **How often should the water level in a bubble humidifier be checked during respiratory support?**
-- How often should a bubble humidifier be filled with clean water?  ->  **How often should a bubble humidifier be filled with clean water for respiratory support?**
-- What does NIV stand for?  ->  **What does NIV stand for in respiratory support?**
-- What does CPAP stand for?  ->  **What does CPAP stand for when using an ICU ventilator?**
-- What SpO2 level should prompt me to increase oxygen therapy?  ->  **What SpO2 level should prompt me to increase oxygen therapy according to the algorithm?**
-- What should be used with HFNO?  ->  **What should be used with HFNO for respiratory support?**
-- What SpO2 level should I aim for when giving oxygen?  ->  **What SpO2 level should I aim for when weaning oxygen?**
-- What does CPAP stand for?  ->  **What does CPAP stand for in respiratory support?**
-- What is oxygen toxicity?  ->  **What is oxygen toxicity according to this guideline?**
-- After alerting the medical team for an EWS of 5 or more, what else should the nurse do?  ->  **After alerting the medical team for an EWS of 5 or more, what further action should the nurse take?**
-- What are the two main categories of shock causes listed here?  ->  **According to this guideline, what are the two main categories of etiological shock causes?**
-- What causes obstructive shock?  ->  **What is the underlying mechanism of obstructive shock?**
-- What happens in distributive shock?  ->  **What happens to blood vessels in distributive shock?**
+- What does the L in the L-M-N-O-P mnemonic stand for in emergency resuscitation?  ->  **During emergency resuscitation, what do the 'Laboratory studies' ('L') in the L-M-N-O-P mnemonic cover?**
+- What is the purpose of the L-M-N-O-P mnemonic in emergency resuscitation?  ->  **What is the purpose of the L-M-N-O-P mnemonic for resuscitation monitoring in the emergency room?**
+- What should you do regarding patient positioning?  ->  **What should you do regarding patient positioning during initial assessment in the emergency room?**
+- What is the first step for external bleeding?  ->  **What is the first step for external bleeding in the emergency room?**
+- What should be considered if the cause of a patient's condition is unknown?  ->  **If the cause of a patient's condition is unknown during initial assessment, what should be considered regarding potential injury?**
+- How is arterial oxygen partial pressure measured?  ->  **How is arterial oxygen partial pressure measured using a blood gas analyzer?**
+- What oxygen flow rates are recommended for nasal cannula in adults?  ->  **What oxygen flow rates are recommended for nasal cannula in adults requiring supplemental oxygen?**
+- What pulse rate gets a score of 3 in NEWS-2?  ->  **What pulse rate gets a score of 3 on the NEWS-2 in hospital?**
+- What NEWS-2 score should prompt consideration of sepsis?  ->  **What NEWS-2 score should prompt consideration of sepsis in hospital?**
+- What is recommended for positioning a patient?  ->  **What is recommended for positioning a patient according to their pathology?**
+- What are the neurologic signs of tissue hypoperfusion in shock?  ->  **What are the neurologic signs of shock?**
+- What findings might suggest hypovolemic shock?  ->  **What findings might suggest hypovolemic shock in a patient?**
+- What EKG findings suggest cardiogenic shock in a patient with undifferentiated shock?  ->  **What EKG findings suggest cardiogenic shock specifically in a patient with undifferentiated shock and clinical signs of cardiac origin?**
+- What findings suggest cardiogenic shock in a patient with undifferentiated shock?  ->  **What findings besides EKG suggest cardiogenic shock in a patient with undifferentiated shock?**
+- What SOFA score is associated with a mortality greater than 90%?  ->  **What SOFA score in shock is associated with a mortality greater than 90%?**
+- What are the two main categories of treatment for hypovolemic shock?  ->  **What are the two main treatment categories for hypovolemic shock?**
+- What should people do to prevent infection-related shock?  ->  **What should people do to prevent infection-related shock from bacterial, fungal or parasitic infections?**
+- What blood volume loss defines Class I hemorrhage?  ->  **What blood volume loss defines Class I hemorrhage in a patient with a total blood volume of approximately 3850ml?**
+- What INR value reliably predicts the need for massive transfusion?  ->  **What INR value reliably predicts the need for massive transfusion in hemorrhagic shock?**
+- What monitoring is recommended for a patient with hemorrhagic shock?  ->  **What monitoring is recommended for a patient during resuscitation for hemorrhagic shock?**
+- What is the cause of intracerebral hemorrhage (ICH)?  ->  **What causes intracerebral hemorrhage (ICH) specifically due to weakened blood vessels?**
+- What are some frequent causes of intracerebral hemorrhage (ICH)?  ->  **What are some frequent causes of intracerebral hemorrhage (ICH) in stroke?**
+- What are the two main objectives in the management of ischemic stroke?  ->  **What are the two initial objectives in the management of ischemic stroke?**
+- How is cerebral perfusion pressure (CPP) calculated?  ->  **How is cerebral perfusion pressure (CPP) calculated in coma?**
+- What GCS score is typically indicative of coma?  ->  **What GCS score is indicative of any coma?**
 
 ## Rejected rewrites (first 10)
 
-- What should you do to assess breathing?  ->  When assessing a patient in the emergency room, what steps should you take to assess breathing? (pick ok False, leak [])
-- When assessing breathing, what should I observe?  ->  When assessing breathing in initial patient assessment, what should I observe? (pick ok False, leak [])
-- If a patient is unconscious and not breathing normally, and there's no sign of trauma, what is the first step?  ->  If a patient is unconscious and not breathing normally with no sign of trauma, what is the first step? (pick ok False, leak [])
-- What oxygen saturation target should I aim for in a stable adult?  ->  What oxygen saturation target should I aim for in a stable adult? (pick ok True, leak [])
-- What FiO2 range is expected with initial nasal prongs?  ->  What FiO2 range is expected with initial nasal prongs? (pick ok True, leak [])
-- What is the overall FiO2 range possible?  ->  What is the FiO2 range achievable with oxygen therapy? (pick ok False, leak [])
-- What should I use with HFNO?  ->  What should be used with High-Flow Nasal Oxygen according to the algorithm? (pick ok False, leak [])
-- What SpO2 level suggests I need to increase oxygen flow?  ->  What SpO2 level suggests I need to increase oxygen flow during oxygen therapy? (pick ok False, leak [])
-- What causes oxygen toxicity?  ->  What causes oxygen toxicity related to oxygen therapy? (pick ok False, leak [])
-- If a patient's EWS is 5 or more, what should the nurse do first?  ->  If a patient's Early Warning Score is 5 or more, what is the first action the nurse should take? (pick ok False, leak [])
+- When assessing circulation, what should you obtain?  ->  When assessing circulation in the emergency room, what should you obtain? (pick ok False, leak [])
+- What aspects of the abdomen should be observed and inspected?  ->  When assessing a patient, what aspects of the abdomen should be observed and inspected? (pick ok False, leak [])
+- What should be considered if the cause of a patient's condition is unknown?  ->  When the cause of a patient's condition is unknown in the emergency room, what should be considered? (pick ok False, leak [])
+- How is oxygen partial pressure measured?  ->  How is oxygen partial pressure measured using a machine? (pick ok False, leak [])
+- What oxygen flow rate should be used with a nasal cannula?  ->  What oxygen flow rate should be used with a nasal cannula for routine oxygen therapy? (pick ok False, leak [])
+- What respiratory rate gets a score of 3 in NEWS-2?  ->  What respiratory rate gets a score of 3 in NEWS-2 in hospital? (pick ok False, leak [])
+- What are the two main categories of hypovolemic shock?  ->  What are the two main categories of hypovolemic shock? (pick ok True, leak [])
+- What cutaneous signs suggest tissue hypoperfusion in shock?  ->  What cutaneous signs suggest tissue hypoperfusion in shock? (pick ok True, leak [])
+- What imaging findings suggest hypovolemic shock?  ->  What imaging findings suggest hypovolemic shock? (pick ok True, leak [])
+- What clinical signs suggest tension pneumothorax?  ->  What clinical signs suggest tension pneumothorax in shock? (pick ok False, leak [])

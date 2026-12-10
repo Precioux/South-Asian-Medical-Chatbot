@@ -114,6 +114,34 @@ def drug_ok(d, tr):
     return any(drug_found(n, tr) for n in names)
 
 
+TAG_RE = re.compile(r"</?[a-zA-Z][^<>]{0,20}>")                     # <br>, <i>, <sup>: not comparators
+NUM_SEQ = re.compile(r"(?<![\d.])\d+(?:\.\d+)?")
+
+
+def comparators_lost(en, tr):
+    """A comparator symbol of the English is missing from the translation (>= written as 'below' passed every other
+    check: s51 p? 'risk of MACE of >=1%' -> vi 'below 1%'). Mutation test 2026-12-10: catches 77% of flipped
+    comparators, 2% of passing translations flagged."""
+    en, tr = TAG_RE.sub(" ", en), TAG_RE.sub(" ", tr)
+    return [x for x in "≥≤<>" if tr.count(x) < en.count(x)]
+
+
+def number_order_broken(en, tr):
+    """Every English number must appear in the translation in the same order (longest common subsequence). Catches
+    numbers attached to the wrong drug / row (98% of swapped number pairs; 0.8% of passing translations flagged)."""
+    a, b = NUM_SEQ.findall(en), NUM_SEQ.findall(to_western(tr)[0])
+    if len(a) < 2:
+        return False
+    d = [0] * (len(b) + 1)
+    for x in a:
+        prev = 0
+        for j, y in enumerate(b):
+            cur = d[j + 1]
+            d[j + 1] = prev + 1 if x == y else max(d[j + 1], d[j])
+            prev = cur
+    return d[-1] < len(a)
+
+
 def check(en, tr, lang, cut_off):
     """Failed checks (empty list = all pass) + details."""
     code = LANGS[lang][0]
@@ -154,6 +182,12 @@ def check(en, tr, lang, cut_off):
     info["extra"] = extra[:10]
     if len(big) >= 2 or (extra and len(en) >= 40 and len(tr) > 1.5 * len(en)):
         fails.append("added_content")
+    lost = comparators_lost(en, tr)
+    if lost:
+        fails.append("comparators")
+        info["lost_comparators"] = lost
+    if hit == len(ref) and number_order_broken(en, tr):           # only when no number is missing (else 'numbers')
+        fails.append("number_order")
     if not tr.strip():
         fails.append("empty")
     return fails, info
@@ -331,8 +365,18 @@ def citation(c, titles, lang):
     return c["citation"].replace(c["section_title"], t, 1) if c["section_title"] in c["citation"] else c["citation"]
 
 
+def load_fixes(lang):
+    """Reviewed fixes of flagged translations (out/offline/translate/fixes.<lang>.jsonl, written by a Claude review agent):
+    {chunk_id, verdict: fixed | false_alarm | cannot_fix, text (only for fixed), note}. A fixed text replaces the cached
+    translation and goes through the same checks; every fix is tagged in metadata.translation.<lang>.review so it stays
+    visible for native review. Later lines win."""
+    p = os.path.join(ROOT, "out", "offline", "translate", f"fixes.{lang}.jsonl")
+    return {r["chunk_id"]: r for r in read_jsonl(p)} if os.path.exists(p) else {}
+
+
 def build(chunks, caches, titles, out_path, model_name):
     stats = {lang: collections.Counter() for lang in LANGS}
+    fixes = {lang: load_fixes(lang) for lang in LANGS}
     flagged, review = [], []
     with open(out_path, "w", encoding="utf-8") as f:
         for c in chunks:
@@ -344,12 +388,19 @@ def build(chunks, caches, titles, out_path, model_name):
                 r = caches[lang].get(c["chunk_id"])
                 if r is None:
                     continue
+                fx = fixes[lang].get(c["chunk_id"])
+                if fx and fx.get("verdict") == "fixed" and fx.get("text"):
+                    r = {**r, "text": fx["text"], "attempt": "review_fix", "fails": []}
                 # normalise, then re-run the checks on the result (check fixes apply without the GPU)
                 text = normalise(c["text_en"], r["text"], lang)
                 fails, info = check(c["text_en"], text, lang, "cut_off" in r["fails"])
                 r = {**r, "text": text, "fails": fails, "info": info}
                 c[f"text_{lang}"] = r["text"]
                 meta["translation"][lang] = {"ok": not r["fails"], "fails": r["fails"], "attempt": r["attempt"], **r["info"]}
+                if fx:
+                    meta["translation"][lang]["review"] = {"by": fx.get("by", "claude"), "verdict": fx["verdict"],
+                                                           "note": fx.get("note", "")}
+                    stats[lang][f"review_{fx['verdict']}"] += 1
                 meta["i18n"][lang] = {"section_title": titles.get(lang, {}).get(c["section_title"]),
                                       "subsection": titles.get(lang, {}).get(c.get("subsection") or ""),
                                       "citation": citation(c, titles, lang)}
@@ -444,16 +495,19 @@ def main():
                "flagged": [{"chunk_id": i, "lang": l, "fails": f, "citation": c} for i, l, f, c in flagged]},
               open(os.path.join(D, "report.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     lines = [f"# Chunk translation ({base}, {len(chunks)} chunks, {os.path.basename(a.model.rstrip('/'))})", "",
-             "| lang | translated | all checks pass | greedy ok | fixed by sampling | numbers | units | negation | drugs | script | foreign script | loop | cut off | too short | added content |",
-             "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
+             "| lang | translated | all checks pass | greedy ok | fixed by sampling | numbers | units | negation | drugs | script | foreign script | loop | cut off | too short | added content | comparators | number order |",
+             "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
     for lang, s in stats.items():
         n = s["chunks"] or 1
         lines.append(f"| {lang} | {s['chunks']} | {s['ok']} ({100 * s['ok'] / n:.1f}%) | {s['attempt_greedy']} | "
                      f"{s['chunks'] - s['attempt_greedy']} | " + " | ".join(str(s[f'fail_{x}']) for x in
                      ("numbers", "units", "negation", "drugs", "script", "foreign_script", "loop", "cut_off", "too_short",
-                      "added_content")) + " |")
+                      "added_content", "comparators", "number_order")) + " |")
     lines += ["", "Failure columns count chunks that still fail that check after retries. "
               "\"fixed by sampling\" = the kept translation is a sampled one (it had fewer failed checks than greedy).",
+              "", "Review agent (fixes.<lang>.jsonl): " + "; ".join(
+                  f"{lang} fixed {s['review_fixed']}, false alarm {s['review_false_alarm']}, cannot fix {s['review_cannot_fix']}"
+                  for lang, s in stats.items()),
               "", f"## Chunks for native review ({len(flagged)})", ""]
     lines += [f"- `{i}` {l}: {', '.join(f)} ({c})" for i, l, f, c in flagged[:300]]
     open(os.path.join(D, "report.md"), "w", encoding="utf-8").write("\n".join(lines) + "\n")

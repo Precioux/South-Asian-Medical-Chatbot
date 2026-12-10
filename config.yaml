@@ -122,4 +122,4 @@ validate:
 
 # Offline mode (offline/): translated chunks + generated Q&A bank. Outputs in out/offline/.
 offline:
-  chunks: out/pipeline/stage4_chunk/chunks_256.jsonl
+  chunks: out/phase2/chunks_256.jsonl

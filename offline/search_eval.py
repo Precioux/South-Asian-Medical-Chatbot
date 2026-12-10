@@ -38,7 +38,7 @@ import search as SR  # noqa: E402
 # SEARCH_DIR / SEARCH_QA: run the same evaluation on another bank (e.g. the uncleaned one, for the cleaning ablation)
 D = os.environ.get("SEARCH_DIR") or os.path.join(ROOT, "out", "offline", "search")
 QA = os.environ.get("SEARCH_QA") or os.path.join(ROOT, "out", "offline", "qa_bank.clean.jsonl")
-CHUNKS = os.path.join(ROOT, "out", "offline", "chunks_256.translated.jsonl")
+CHUNKS = os.environ.get("SEARCH_CHUNKS") or os.path.join(ROOT, "out", "offline", "chunks_256.translated.jsonl")
 OLD_EMBED = os.path.join(ROOT, "out", "offline", "embed")
 LANGS = SR.LANGS
 MAHDI_CACHE = "/scratch/__USERNAME__/hf_cache/hub"
@@ -369,7 +369,7 @@ def tune_and_run(ev, rho=0.0, fixed=None, sec_SS=None):
     # 3. inside the chosen section (+ rerank)
     n = len(S)
     s1, mg, r1, r2, r3 = (np.full(n, -9.0), np.full(n, -9.0), np.zeros(n, bool), np.zeros(n, bool), np.zeros(n, bool))
-    secfirst1, secfirst2 = np.zeros(n, bool), np.zeros(n, bool)
+    secfirst1, secfirst2, secfirst3 = np.zeros(n, bool), np.zeros(n, bool), np.zeros(n, bool)
     for k in range(n):
         for sec_k, store in ((chosen[k], True), (ev.tsec[k] if in3[k] else -1, False)):
             if sec_k < 0:
@@ -386,14 +386,21 @@ def tune_and_run(ev, rho=0.0, fixed=None, sec_SS=None):
             if store:
                 s1[k], mg[k], r1[k], r2[k], r3[k] = a, mgn, rr[0], any(rr[:2]), any(rr)
             else:
-                secfirst1[k], secfirst2[k] = rr[0], any(rr[:2])
+                secfirst1[k], secfirst2[k], secfirst3[k] = rr[0], any(rr[:2]), any(rr)
     res = {"params": {"w": w, "beta": b, "gamma": g, "lam": lam, "tau_off": round(tau_off, 4), "delta_s": delta_s, "rho": rho}}
     for kd in ("in_bank", "in_bank_nllb", "new_sealion", "new_nllb"):
         mm = (kind == kd) & (half == "test")
         res.setdefault("metrics", {})[kd] = {
             "n": int(mm.sum()), "flat_answer@1": float(flat[mm].mean()), "section@1": float((top_sec[mm] == ev.tsec[mm]).mean()),
             "section@3": float(in3[mm].mean()), "secfirst_answer@1": float(secfirst1[mm].mean()),
-            "secfirst_answer@2": float(secfirst2[mm].mean())}
+            "secfirst_answer@2": float(secfirst2[mm].mean()),
+            # the app's design (2026-12-10): 3 sections shown, the worker picks the true one if it is there, then the
+            # top 3 stored questions with different answers in it: right = a right answer among those 3
+            "design_right_in_3": float(secfirst3[mm].mean()),
+            "design_right_in_3_gated": float((secfirst3 & (sec_best >= tau_off))[mm].mean()),
+            # success (user's definition): bank has the answer -> right answer among the 3 questions (true section in
+            # the 3 shown); bank has no answer (NEW questions) -> the true section is among the 3 (its page is shown)
+            "design_success": float((secfirst3 if kd.startswith("in_bank") else (in3 | secfirst3))[mm].mean())}
     for p_new in P_NEWS:
         wt = np.zeros(n)
         inb = np.isin(kind, pos_kinds) & (half == "tune") & (chosen >= 0)
@@ -569,6 +576,26 @@ def stage_report():
             "(share of questions with no stored twin). `direct WRONG` is the share of all queries of that kind that get "
             "a wrong stored answer directly (the harmful outcome); suggestions always end with \"None of these\" -> "
             "section page.", ""]
+    rows += ["## App design: success", "",
+             "Base BGE-M3 shows 3 sections; the health worker picks the true section if it is among them; inside it the "
+             "top 3 stored questions with different answers are shown, then \"None of these\" -> the section page. "
+             "**Success**: if the bank holds the answer (in_bank kinds), the true section is among the 3 AND a right "
+             "answer is among the 3 questions; if it does not (NEW kinds: no stored twin), the true section is among the "
+             "3 (or an equivalent stored answer is shown). `in_bank gated` = in_bank success that the off-topic gate "
+             "(section score) also lets through. Test half (even sections), rerank_qa variant.", "",
+             "| setup | lang | in_bank | in_bank_nllb | new_sealion | new_nllb | in_bank gated |", "|---|---|---|---|---|---|---|"]
+    for name in ("base", "ft-all", "split-ft-all", "split-ft-odd"):
+        p = os.path.join(D, f"results.{name}.json")
+        if not os.path.exists(p):
+            continue
+        r = json.load(open(p))
+        for l in LANGS:
+            m = r.get(l, {}).get("rerank_qa", {}).get("metrics", {})
+            if "design_success" not in m.get("in_bank", {}):
+                continue
+            rows.append(f"| {name} | {l} | " + " | ".join(f"{m[k]['design_success']:.3f}" for k in
+                        ("in_bank", "in_bank_nllb", "new_sealion", "new_nllb")) + f" | {m['in_bank']['design_right_in_3_gated']:.3f} |")
+    rows.append("")
     for name in ("base", "ft-odd", "ft-all", "split-ft-odd", "split-ft-all"):
         p = os.path.join(D, f"results.{name}.json")
         if not os.path.exists(p):

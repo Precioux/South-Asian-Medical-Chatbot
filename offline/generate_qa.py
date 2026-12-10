@@ -18,9 +18,11 @@ Stages (cache in out/offline/qa/):
   build      out/offline/qa_bank.jsonl (one row per Q&A, all 4 languages, chunk_id + citation per language),
              near-duplicates within a chunk removed, out/offline/qa/report.md.
 
-The expert validation questions (data/*Validation_Questions*.xlsx) are NOT shown to the model. They belong to other MOH
-guidelines and may become test data when the corpus is expanded; only the question *styles* they show are described
-in the prompt (general and practical, adaptable to a patient, dose/threshold/duration, what to do next).
+The expert validation questions (data/*Validation_Questions*.xlsx) are NEVER shown to the model and never used for
+training or tuning: they are the test set (offline/validate_expert.py). Only the question *styles* they show are
+described in the prompt (one concrete fact, condition named, thresholds / regimens / score components / mnemonics,
+whole regimen in the answer). The Paediatric sheet belongs to other MOH guidelines; the Medicine sheet (20 questions)
+is from this guideline.
 """
 import argparse, collections, difflib, json, os, re, sys, time
 
@@ -54,6 +56,13 @@ when to refer or escalate, what to check, what to avoid, what to do if treatment
 - Mix the types: overview, management, dosing, threshold (cut-offs, targets, normal ranges), diagnosis, red_flag \
 (danger signs, when to refer), next_step, scenario (a short concrete patient: "A 60-year-old with BP 80/50 after a \
 bee sting: what first?"), contraindication, definition.
+- Write questions the way clinical experts write test questions for such a guideline: one concrete, answerable fact \
+per question, with the condition or patient group named in it ("... in a patient with renal failure", "... in \
+pregnancy", "... after the first dose fails"), so it cannot be confused with the same topic in another section. \
+Good forms: "What <target/threshold> is recommended for <group>?", "What <drug> regimen is recommended for \
+<condition>?", "What are the <N> criteria / components of <score or definition>?", "Which <test/drug/procedure> \
+should be used when <situation>?", "How soon / how often should <action> be done?". Scores and criteria sets deserve \
+their own items (the components, the points, the cut-off and what it means).
 - Do not hyperfocus on small details (a single word in a table, a reference number, page layout, author names). Every \
 question must be worth asking at the bedside.
 - Each question must be self-contained: never "according to the table", "in this section", "the above".
@@ -68,6 +77,11 @@ Answers
 for it. Nothing that is not in the excerpt: no outside knowledge, no extra advice.
 - evidence: copy the shortest exact passage of the excerpt (verbatim, up to 40 words) that supports the answer. \
 It must come from the excerpt, never from the context.
+- Answers to "what are the components / criteria / types" questions list every one that the excerpt gives; answers to \
+dose or regimen questions give the whole regimen (dose, route, timing, follow-on dose or infusion, monitoring) and any \
+exception the excerpt states for another patient group, plus the condition under which the answer applies.
+- Keep every comparator exactly as printed: "≥ 140" is "140 or more" / "at least 140", never "more than 140"; \
+"> 30" is "more than 30"; "< 90" is "below 90", never "90 or less". Keep "and" / "or" between criteria as printed.
 - Plain text: no markdown (no asterisks, no bold) in questions and answers.
 - Never mention "the excerpt", "the text" or "the guideline" in an answer, and never answer that something is not \
 stated: skip such questions.
@@ -87,6 +101,9 @@ unsupported.
 fully answers it (false if it asks for more, e.g. a dose the answer does not give, or something else).
 - reason: a few words, only when something is wrong.
 An answer that says the information is not given ("the excerpt does not define ...") is "no".
+Check every threshold and every negation against the excerpt: a comparator changed ("more than 140" where the \
+excerpt has "≥140", "at most" where it has "<"), "and" turned into "or", a number attached to the wrong drug, \
+patient group or row, or a dropped "not" / "avoid" makes the answer "no", even if everything else is right.
 The section and the text just before the excerpt are given as context. If an item misreads the excerpt (e.g. invents \
 a meaning for unlabelled table columns or letters, or mixes up two lists), it is "no"."""
 

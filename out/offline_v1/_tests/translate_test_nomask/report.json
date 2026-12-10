@@ -1,0 +1,41 @@
+{
+ "chunks": 20,
+ "stats": {
+  "km": {
+   "chunks": 20,
+   "ok": 19,
+   "attempt_greedy": 20,
+   "fail_numbers": 1
+  },
+  "lo": {
+   "chunks": 20,
+   "ok": 20,
+   "attempt_greedy": 19,
+   "attempt_sample2": 1
+  },
+  "vi": {
+   "chunks": 20,
+   "ok": 19,
+   "attempt_greedy": 20,
+   "fail_script": 1
+  }
+ },
+ "flagged": [
+  {
+   "chunk_id": "s01_assessment_the_patients_in_emergency_roo_0001",
+   "lang": "vi",
+   "fails": [
+    "script"
+   ],
+   "citation": "Ch. I §1 Assessment the Patients in Emergency Room, p. 4"
+  },
+  {
+   "chunk_id": "s01_assessment_the_patients_in_emergency_roo_0014",
+   "lang": "km",
+   "fails": [
+    "numbers"
+   ],
+   "citation": "Ch. I §1 Assessment the Patients in Emergency Room, p. 8"
+  }
+ ]
+}

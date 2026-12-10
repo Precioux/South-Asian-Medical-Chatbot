@@ -22,91 +22,91 @@ miss ends at the guideline text, not at a wrong answer.
 
 Even-section test half; negatives = the 57 real out-of-scope questions. Shares of all queries of that kind.
 
-## en  (gate ft_sec+clf, delta_s 0.13, rho 0.3, adaptive: 3rd shown when within 9.0 of the top)
+## en  (gate ft_sec+clf, delta_s 0.09, rho 0.3, adaptive: 3rd shown when within 9.0 of the top)
 
 | kind | suggestions | rejected off-topic | section not in top 3 | right in suggestions | right at #1 | None -> right section page | None -> wrong section page | mean shown |
 |---|---|---|---|---|---|---|---|---|
-| in_bank (n=2801) | 2 | 0.012 | 0.024 | 0.896 | 0.823 | 0.055 | 0.013 | 2.00 |
-| in_bank (n=2801) | 3 | 0.012 | 0.024 | 0.921 | 0.823 | 0.030 | 0.013 | 3.00 |
-| in_bank (n=2801) | adaptive | 0.012 | 0.024 | 0.921 | 0.823 | 0.030 | 0.013 | 3.00 |
-| in_bank_nllb (n=2801) | 2 | 0.036 | 0.083 | 0.776 | 0.696 | 0.084 | 0.021 | 2.00 |
-| in_bank_nllb (n=2801) | 3 | 0.036 | 0.083 | 0.799 | 0.696 | 0.061 | 0.021 | 3.00 |
-| in_bank_nllb (n=2801) | adaptive | 0.036 | 0.083 | 0.799 | 0.696 | 0.061 | 0.021 | 3.00 |
-| new_sealion (n=693) | 2 | 0.022 | 0.051 | 0.105 | 0.092 | 0.788 | 0.035 | 2.00 |
-| new_sealion (n=693) | 3 | 0.022 | 0.051 | 0.114 | 0.092 | 0.779 | 0.035 | 3.00 |
-| new_sealion (n=693) | adaptive | 0.022 | 0.051 | 0.114 | 0.092 | 0.779 | 0.035 | 3.00 |
-| new_nllb (n=693) | 2 | 0.056 | 0.094 | 0.098 | 0.081 | 0.717 | 0.035 | 2.00 |
-| new_nllb (n=693) | 3 | 0.056 | 0.094 | 0.108 | 0.081 | 0.707 | 0.035 | 3.00 |
-| new_nllb (n=693) | adaptive | 0.056 | 0.094 | 0.108 | 0.081 | 0.707 | 0.035 | 3.00 |
-| negative (n=57) | 2 | 0.632 | 0.298 | 0.000 | 0.000 | 0.000 | 0.070 | 2.00 |
-| negative (n=57) | 3 | 0.632 | 0.298 | 0.000 | 0.000 | 0.000 | 0.070 | 3.00 |
-| negative (n=57) | adaptive | 0.632 | 0.298 | 0.000 | 0.000 | 0.000 | 0.070 | 3.00 |
+| in_bank (n=1940) | 2 | 0.006 | 0.010 | 0.946 | 0.894 | 0.025 | 0.013 | 2.00 |
+| in_bank (n=1940) | 3 | 0.006 | 0.010 | 0.957 | 0.894 | 0.014 | 0.013 | 3.00 |
+| in_bank (n=1940) | adaptive | 0.006 | 0.010 | 0.957 | 0.894 | 0.014 | 0.013 | 3.00 |
+| in_bank_nllb (n=1940) | 2 | 0.034 | 0.049 | 0.830 | 0.767 | 0.061 | 0.025 | 2.00 |
+| in_bank_nllb (n=1940) | 3 | 0.034 | 0.049 | 0.852 | 0.767 | 0.040 | 0.025 | 3.00 |
+| in_bank_nllb (n=1940) | adaptive | 0.034 | 0.049 | 0.852 | 0.767 | 0.040 | 0.025 | 3.00 |
+| new_sealion (n=488) | 2 | 0.016 | 0.020 | 0.100 | 0.090 | 0.830 | 0.033 | 2.00 |
+| new_sealion (n=488) | 3 | 0.016 | 0.020 | 0.102 | 0.090 | 0.828 | 0.033 | 3.00 |
+| new_sealion (n=488) | adaptive | 0.016 | 0.020 | 0.102 | 0.090 | 0.828 | 0.033 | 3.00 |
+| new_nllb (n=488) | 2 | 0.041 | 0.070 | 0.090 | 0.076 | 0.773 | 0.027 | 2.00 |
+| new_nllb (n=488) | 3 | 0.041 | 0.070 | 0.096 | 0.076 | 0.766 | 0.027 | 3.00 |
+| new_nllb (n=488) | adaptive | 0.041 | 0.070 | 0.096 | 0.076 | 0.766 | 0.027 | 3.00 |
+| negative (n=57) | 2 | 0.544 | 0.333 | 0.000 | 0.000 | 0.000 | 0.123 | 2.00 |
+| negative (n=57) | 3 | 0.544 | 0.333 | 0.000 | 0.000 | 0.000 | 0.123 | 3.00 |
+| negative (n=57) | adaptive | 0.544 | 0.333 | 0.000 | 0.000 | 0.000 | 0.123 | 3.00 |
 
-Adaptive rule on the tune half (in-bank): delta 0.0: right 0.913 with 2.00 shown, delta 0.02: right 0.913 with 2.00 shown, delta 0.05: right 0.916 with 2.02 shown, delta 0.08: right 0.917 with 2.04 shown, delta 0.12: right 0.920 with 2.07 shown, delta 0.2: right 0.924 with 2.14 shown, delta 9.0: right 0.935 with 3.00 shown
+Adaptive rule on the tune half (in-bank): delta 0.0: right 0.927 with 2.00 shown, delta 0.02: right 0.928 with 2.00 shown, delta 0.05: right 0.930 with 2.02 shown, delta 0.08: right 0.933 with 2.03 shown, delta 0.12: right 0.936 with 2.06 shown, delta 0.2: right 0.941 with 2.14 shown, delta 9.0: right 0.948 with 3.00 shown
 
-## km  (gate ft_sec+clf, delta_s 0.15, rho 0.5, adaptive: 3rd shown when within 9.0 of the top)
-
-| kind | suggestions | rejected off-topic | section not in top 3 | right in suggestions | right at #1 | None -> right section page | None -> wrong section page | mean shown |
-|---|---|---|---|---|---|---|---|---|
-| in_bank (n=2801) | 2 | 0.009 | 0.020 | 0.909 | 0.836 | 0.052 | 0.010 | 2.00 |
-| in_bank (n=2801) | 3 | 0.009 | 0.020 | 0.929 | 0.836 | 0.032 | 0.010 | 3.00 |
-| in_bank (n=2801) | adaptive | 0.009 | 0.020 | 0.929 | 0.836 | 0.032 | 0.010 | 3.00 |
-| in_bank_nllb (n=2801) | 2 | 0.019 | 0.157 | 0.668 | 0.568 | 0.135 | 0.021 | 2.00 |
-| in_bank_nllb (n=2801) | 3 | 0.019 | 0.157 | 0.708 | 0.568 | 0.095 | 0.021 | 3.00 |
-| in_bank_nllb (n=2801) | adaptive | 0.019 | 0.157 | 0.708 | 0.568 | 0.095 | 0.021 | 3.00 |
-| new_sealion (n=693) | 2 | 0.017 | 0.065 | 0.092 | 0.072 | 0.799 | 0.026 | 2.00 |
-| new_sealion (n=693) | 3 | 0.017 | 0.065 | 0.100 | 0.072 | 0.792 | 0.026 | 3.00 |
-| new_sealion (n=693) | adaptive | 0.017 | 0.065 | 0.100 | 0.072 | 0.792 | 0.026 | 3.00 |
-| new_nllb (n=693) | 2 | 0.049 | 0.202 | 0.075 | 0.061 | 0.639 | 0.035 | 2.00 |
-| new_nllb (n=693) | 3 | 0.049 | 0.202 | 0.085 | 0.061 | 0.629 | 0.035 | 3.00 |
-| new_nllb (n=693) | adaptive | 0.049 | 0.202 | 0.085 | 0.061 | 0.629 | 0.035 | 3.00 |
-| negative (n=57) | 2 | 0.421 | 0.509 | 0.000 | 0.000 | 0.000 | 0.070 | 2.00 |
-| negative (n=57) | 3 | 0.421 | 0.509 | 0.000 | 0.000 | 0.000 | 0.070 | 3.00 |
-| negative (n=57) | adaptive | 0.421 | 0.509 | 0.000 | 0.000 | 0.000 | 0.070 | 3.00 |
-
-Adaptive rule on the tune half (in-bank): delta 0.0: right 0.892 with 2.00 shown, delta 0.02: right 0.892 with 2.00 shown, delta 0.05: right 0.895 with 2.02 shown, delta 0.08: right 0.898 with 2.04 shown, delta 0.12: right 0.902 with 2.07 shown, delta 0.2: right 0.908 with 2.14 shown, delta 9.0: right 0.922 with 3.00 shown
-
-## lo  (gate ft_sec+clf, delta_s 0.11, rho 0.3, adaptive: 3rd shown when within 9.0 of the top)
+## km  (gate ft_sec+clf, delta_s 0.11, rho 0.2, adaptive: 3rd shown when within 0.2 of the top)
 
 | kind | suggestions | rejected off-topic | section not in top 3 | right in suggestions | right at #1 | None -> right section page | None -> wrong section page | mean shown |
 |---|---|---|---|---|---|---|---|---|
-| in_bank (n=2801) | 2 | 0.010 | 0.030 | 0.885 | 0.817 | 0.057 | 0.017 | 2.00 |
-| in_bank (n=2801) | 3 | 0.010 | 0.030 | 0.904 | 0.817 | 0.039 | 0.017 | 3.00 |
-| in_bank (n=2801) | adaptive | 0.010 | 0.030 | 0.904 | 0.817 | 0.039 | 0.017 | 3.00 |
-| in_bank_nllb (n=2801) | 2 | 0.035 | 0.107 | 0.718 | 0.615 | 0.103 | 0.036 | 2.00 |
-| in_bank_nllb (n=2801) | 3 | 0.035 | 0.107 | 0.745 | 0.615 | 0.076 | 0.036 | 3.00 |
-| in_bank_nllb (n=2801) | adaptive | 0.035 | 0.107 | 0.745 | 0.615 | 0.076 | 0.036 | 3.00 |
-| new_sealion (n=693) | 2 | 0.032 | 0.075 | 0.101 | 0.081 | 0.755 | 0.038 | 2.00 |
-| new_sealion (n=693) | 3 | 0.032 | 0.075 | 0.108 | 0.081 | 0.747 | 0.038 | 3.00 |
-| new_sealion (n=693) | adaptive | 0.032 | 0.075 | 0.108 | 0.081 | 0.747 | 0.038 | 3.00 |
-| new_nllb (n=693) | 2 | 0.052 | 0.162 | 0.098 | 0.075 | 0.639 | 0.049 | 2.00 |
-| new_nllb (n=693) | 3 | 0.052 | 0.162 | 0.105 | 0.075 | 0.632 | 0.049 | 3.00 |
-| new_nllb (n=693) | adaptive | 0.052 | 0.162 | 0.105 | 0.075 | 0.632 | 0.049 | 3.00 |
-| negative (n=57) | 2 | 0.579 | 0.333 | 0.000 | 0.000 | 0.000 | 0.088 | 2.00 |
-| negative (n=57) | 3 | 0.579 | 0.333 | 0.000 | 0.000 | 0.000 | 0.088 | 3.00 |
-| negative (n=57) | adaptive | 0.579 | 0.333 | 0.000 | 0.000 | 0.000 | 0.088 | 3.00 |
+| in_bank (n=1940) | 2 | 0.008 | 0.012 | 0.934 | 0.873 | 0.036 | 0.010 | 2.00 |
+| in_bank (n=1940) | 3 | 0.008 | 0.012 | 0.947 | 0.873 | 0.023 | 0.010 | 3.00 |
+| in_bank (n=1940) | adaptive | 0.008 | 0.012 | 0.942 | 0.873 | 0.028 | 0.010 | 2.14 |
+| in_bank_nllb (n=1940) | 2 | 0.027 | 0.126 | 0.713 | 0.629 | 0.101 | 0.034 | 2.00 |
+| in_bank_nllb (n=1940) | 3 | 0.027 | 0.126 | 0.737 | 0.629 | 0.077 | 0.034 | 3.00 |
+| in_bank_nllb (n=1940) | adaptive | 0.027 | 0.126 | 0.731 | 0.629 | 0.082 | 0.034 | 2.31 |
+| new_sealion (n=488) | 2 | 0.008 | 0.035 | 0.094 | 0.080 | 0.850 | 0.012 | 2.00 |
+| new_sealion (n=488) | 3 | 0.008 | 0.035 | 0.098 | 0.080 | 0.846 | 0.012 | 3.00 |
+| new_sealion (n=488) | adaptive | 0.008 | 0.035 | 0.098 | 0.080 | 0.846 | 0.012 | 2.49 |
+| new_nllb (n=488) | 2 | 0.057 | 0.164 | 0.086 | 0.074 | 0.658 | 0.035 | 2.00 |
+| new_nllb (n=488) | 3 | 0.057 | 0.164 | 0.088 | 0.074 | 0.656 | 0.035 | 3.00 |
+| new_nllb (n=488) | adaptive | 0.057 | 0.164 | 0.086 | 0.074 | 0.658 | 0.035 | 2.56 |
+| negative (n=57) | 2 | 0.439 | 0.456 | 0.000 | 0.000 | 0.000 | 0.105 | 2.00 |
+| negative (n=57) | 3 | 0.439 | 0.456 | 0.000 | 0.000 | 0.000 | 0.105 | 3.00 |
+| negative (n=57) | adaptive | 0.439 | 0.456 | 0.000 | 0.000 | 0.000 | 0.105 | 2.67 |
 
-Adaptive rule on the tune half (in-bank): delta 0.0: right 0.890 with 2.00 shown, delta 0.02: right 0.891 with 2.00 shown, delta 0.05: right 0.893 with 2.02 shown, delta 0.08: right 0.896 with 2.04 shown, delta 0.12: right 0.901 with 2.08 shown, delta 0.2: right 0.909 with 2.17 shown, delta 9.0: right 0.920 with 3.00 shown
+Adaptive rule on the tune half (in-bank): delta 0.0: right 0.900 with 2.00 shown, delta 0.02: right 0.901 with 2.01 shown, delta 0.05: right 0.904 with 2.03 shown, delta 0.08: right 0.908 with 2.07 shown, delta 0.12: right 0.912 with 2.12 shown, delta 0.2: right 0.920 with 2.23 shown, delta 9.0: right 0.924 with 3.00 shown
 
-## vi  (gate ft_sec+clf, delta_s 0.13, rho 1.0, adaptive: 3rd shown when within 9.0 of the top)
+## lo  (gate ft_sec+clf, delta_s 0.09, rho 0.3, adaptive: 3rd shown when within 9.0 of the top)
 
 | kind | suggestions | rejected off-topic | section not in top 3 | right in suggestions | right at #1 | None -> right section page | None -> wrong section page | mean shown |
 |---|---|---|---|---|---|---|---|---|
-| in_bank (n=2801) | 2 | 0.016 | 0.022 | 0.898 | 0.825 | 0.054 | 0.011 | 2.00 |
-| in_bank (n=2801) | 3 | 0.016 | 0.022 | 0.917 | 0.825 | 0.034 | 0.011 | 3.00 |
-| in_bank (n=2801) | adaptive | 0.016 | 0.022 | 0.917 | 0.825 | 0.034 | 0.011 | 3.00 |
-| in_bank_nllb (n=2801) | 2 | 0.035 | 0.064 | 0.792 | 0.700 | 0.093 | 0.016 | 2.00 |
-| in_bank_nllb (n=2801) | 3 | 0.035 | 0.064 | 0.823 | 0.700 | 0.062 | 0.016 | 3.00 |
-| in_bank_nllb (n=2801) | adaptive | 0.035 | 0.064 | 0.823 | 0.700 | 0.062 | 0.016 | 3.00 |
-| new_sealion (n=693) | 2 | 0.036 | 0.056 | 0.104 | 0.087 | 0.776 | 0.027 | 2.00 |
-| new_sealion (n=693) | 3 | 0.036 | 0.056 | 0.117 | 0.087 | 0.763 | 0.027 | 3.00 |
-| new_sealion (n=693) | adaptive | 0.036 | 0.056 | 0.117 | 0.087 | 0.763 | 0.027 | 3.00 |
-| new_nllb (n=693) | 2 | 0.071 | 0.082 | 0.100 | 0.084 | 0.710 | 0.038 | 2.00 |
-| new_nllb (n=693) | 3 | 0.071 | 0.082 | 0.107 | 0.084 | 0.703 | 0.038 | 3.00 |
-| new_nllb (n=693) | adaptive | 0.071 | 0.082 | 0.107 | 0.084 | 0.703 | 0.038 | 3.00 |
-| negative (n=57) | 2 | 0.632 | 0.316 | 0.000 | 0.000 | 0.000 | 0.053 | 2.00 |
-| negative (n=57) | 3 | 0.632 | 0.316 | 0.000 | 0.000 | 0.000 | 0.053 | 3.00 |
-| negative (n=57) | adaptive | 0.632 | 0.316 | 0.000 | 0.000 | 0.000 | 0.053 | 3.00 |
+| in_bank (n=1940) | 2 | 0.016 | 0.011 | 0.922 | 0.862 | 0.033 | 0.018 | 2.00 |
+| in_bank (n=1940) | 3 | 0.016 | 0.011 | 0.932 | 0.862 | 0.022 | 0.018 | 3.00 |
+| in_bank (n=1940) | adaptive | 0.016 | 0.011 | 0.932 | 0.862 | 0.022 | 0.018 | 3.00 |
+| in_bank_nllb (n=1940) | 2 | 0.038 | 0.081 | 0.762 | 0.675 | 0.070 | 0.048 | 2.00 |
+| in_bank_nllb (n=1940) | 3 | 0.038 | 0.081 | 0.785 | 0.675 | 0.047 | 0.048 | 3.00 |
+| in_bank_nllb (n=1940) | adaptive | 0.038 | 0.081 | 0.785 | 0.675 | 0.047 | 0.048 | 3.00 |
+| new_sealion (n=488) | 2 | 0.045 | 0.047 | 0.090 | 0.078 | 0.795 | 0.023 | 2.00 |
+| new_sealion (n=488) | 3 | 0.045 | 0.047 | 0.092 | 0.078 | 0.793 | 0.023 | 3.00 |
+| new_sealion (n=488) | adaptive | 0.045 | 0.047 | 0.092 | 0.078 | 0.793 | 0.023 | 3.00 |
+| new_nllb (n=488) | 2 | 0.066 | 0.105 | 0.080 | 0.064 | 0.686 | 0.064 | 2.00 |
+| new_nllb (n=488) | 3 | 0.066 | 0.105 | 0.086 | 0.064 | 0.680 | 0.064 | 3.00 |
+| new_nllb (n=488) | adaptive | 0.066 | 0.105 | 0.086 | 0.064 | 0.680 | 0.064 | 3.00 |
+| negative (n=57) | 2 | 0.544 | 0.316 | 0.000 | 0.000 | 0.000 | 0.140 | 2.00 |
+| negative (n=57) | 3 | 0.544 | 0.316 | 0.000 | 0.000 | 0.000 | 0.140 | 3.00 |
+| negative (n=57) | adaptive | 0.544 | 0.316 | 0.000 | 0.000 | 0.000 | 0.140 | 3.00 |
 
-Adaptive rule on the tune half (in-bank): delta 0.0: right 0.920 with 2.00 shown, delta 0.02: right 0.920 with 2.00 shown, delta 0.05: right 0.920 with 2.01 shown, delta 0.08: right 0.922 with 2.02 shown, delta 0.12: right 0.925 with 2.04 shown, delta 0.2: right 0.928 with 2.09 shown, delta 9.0: right 0.945 with 3.00 shown
+Adaptive rule on the tune half (in-bank): delta 0.0: right 0.904 with 2.00 shown, delta 0.02: right 0.905 with 2.00 shown, delta 0.05: right 0.908 with 2.02 shown, delta 0.08: right 0.909 with 2.04 shown, delta 0.12: right 0.913 with 2.08 shown, delta 0.2: right 0.920 with 2.17 shown, delta 9.0: right 0.928 with 3.00 shown
+
+## vi  (gate ft_sec+clf, delta_s 0.1, rho 2.0, adaptive: 3rd shown when within 9.0 of the top)
+
+| kind | suggestions | rejected off-topic | section not in top 3 | right in suggestions | right at #1 | None -> right section page | None -> wrong section page | mean shown |
+|---|---|---|---|---|---|---|---|---|
+| in_bank (n=1940) | 2 | 0.010 | 0.009 | 0.939 | 0.882 | 0.027 | 0.016 | 2.00 |
+| in_bank (n=1940) | 3 | 0.010 | 0.009 | 0.950 | 0.882 | 0.015 | 0.016 | 3.00 |
+| in_bank (n=1940) | adaptive | 0.010 | 0.009 | 0.950 | 0.882 | 0.015 | 0.016 | 3.00 |
+| in_bank_nllb (n=1940) | 2 | 0.027 | 0.039 | 0.855 | 0.779 | 0.056 | 0.024 | 2.00 |
+| in_bank_nllb (n=1940) | 3 | 0.027 | 0.039 | 0.875 | 0.779 | 0.035 | 0.024 | 3.00 |
+| in_bank_nllb (n=1940) | adaptive | 0.027 | 0.039 | 0.875 | 0.779 | 0.035 | 0.024 | 3.00 |
+| new_sealion (n=488) | 2 | 0.033 | 0.020 | 0.094 | 0.084 | 0.818 | 0.035 | 2.00 |
+| new_sealion (n=488) | 3 | 0.033 | 0.020 | 0.096 | 0.084 | 0.816 | 0.035 | 3.00 |
+| new_sealion (n=488) | adaptive | 0.033 | 0.020 | 0.096 | 0.084 | 0.816 | 0.035 | 3.00 |
+| new_nllb (n=488) | 2 | 0.045 | 0.064 | 0.092 | 0.074 | 0.750 | 0.049 | 2.00 |
+| new_nllb (n=488) | 3 | 0.045 | 0.064 | 0.096 | 0.074 | 0.746 | 0.049 | 3.00 |
+| new_nllb (n=488) | adaptive | 0.045 | 0.064 | 0.096 | 0.074 | 0.746 | 0.049 | 3.00 |
+| negative (n=57) | 2 | 0.579 | 0.351 | 0.000 | 0.000 | 0.000 | 0.070 | 2.00 |
+| negative (n=57) | 3 | 0.579 | 0.351 | 0.000 | 0.000 | 0.000 | 0.070 | 3.00 |
+| negative (n=57) | adaptive | 0.579 | 0.351 | 0.000 | 0.000 | 0.000 | 0.070 | 3.00 |
+
+Adaptive rule on the tune half (in-bank): delta 0.0: right 0.923 with 2.00 shown, delta 0.02: right 0.923 with 2.00 shown, delta 0.05: right 0.923 with 2.01 shown, delta 0.08: right 0.924 with 2.01 shown, delta 0.12: right 0.926 with 2.03 shown, delta 0.2: right 0.929 with 2.05 shown, delta 9.0: right 0.945 with 3.00 shown
 

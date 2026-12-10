@@ -1,0 +1,17 @@
+{
+ "chunks": 20,
+ "generated": 124,
+ "dropped_evidence": 28,
+ "dropped_answer_number": 0,
+ "chunks_empty": 1,
+ "judged_out": 3,
+ "km_ok": 88,
+ "km_total": 88,
+ "lo_ok": 88,
+ "lo_total": 88,
+ "vi_ok": 88,
+ "vi_total": 88,
+ "kept": 88,
+ "complete": 88,
+ "duplicates": 5
+}

@@ -1,0 +1,76 @@
+[
+ {
+  "name": "dose -> price",
+  "lang": "km",
+  "expect": "major",
+  "en": "Tenecteplase dose for a 55kg patient?",
+  "tr": "តំលៃ Tenecteplase សម្រាប់អ្នកជំងឺ 55kg?",
+  "got": "major",
+  "errors": [
+   "“តំលៃ” (tamlai) translates to “price” instead of “dose” (លេបថ្នាំ - lep thnahm/កម្រិត - kamrit). This could lead to incorrect medication administration."
+  ],
+  "recovered": false
+ },
+ {
+  "name": "IM epinephrine -> swallow",
+  "lang": "km",
+  "expect": "major",
+  "en": "epi dose adult?",
+  "tr": "លេបអេពីនេហ្វ្រីន​សម្រាប់​មនុស្ស​ពេញ​ទំហំ? [epi dose adult?]",
+  "got": "major",
+  "errors": [
+   "“លេប” (leb) – ‘to swallow’ – is used for epinephrine. Epinephrine can be given IV/IM/SC, not orally. This is a critical error."
+  ],
+  "recovered": false
+ },
+ {
+  "name": "ABCDE Disability/Exposure everyday sense",
+  "lang": "km",
+  "expect": "major",
+  "en": "The diagram has five primary categories: Airway (A), Breathing (B), Circulation (C), Disability (D), and Exposure (E).",
+  "tr": "តារាងនេះមានផ្នែកសំខាន់ទាំងប្រាំគឺ៖ ផ្លូវដង្ហើម (A), ការដកដង្ហើម (B), រង្វិលឈាម (C), ពិការភាព (D) និង ការរកឃើញ (E)។",
+  "got": "major",
+  "errors": [
+   "ពិការភាព (pikaa-pheap) for 'Disability' is incorrect. It translates to 'disability/handicap' implying a long-term condition, not the neurological assessment in ",
+   "ABCDE"
+  ],
+  "recovered": false
+ },
+ {
+  "name": "flowchart continued past the cut (added step)",
+  "lang": "vi",
+  "expect": "major",
+  "en": "## Titrate oxygen in adult\n\n- Start oxygen at 1-5L/min\n\n- Use nasal prongs\n\n- Assess response\n\nFiO2 0.23-0.4\n\nIf continued distress or SpO2< 90% (or < 94% if emergency signs)\n\n- Use venturi mask or (face mask)\n\n- Titrate oxygen 2-15L/min by color or 5-10L/min for face mask\n\n- Assess response\n\nFiO2 0.24-0.6 (FiO2 0.3-0.5)\n\nIf continued distress or SpO2< 90% (or < 94% if emergency signs)\n\n- Use face mask with reservoir\n\n- Start oxygen 10-15L/min\n\n- Titrate to ensure bag inflates\n\nFiO2 0.5-0.85\n\nIf continued distress or SpO2< 90% (or < 94% if emergency signs)\n\nTransfer to higher level care and consider:\n\nOronasal BIPAP/CPAP\n\nHFNO\n\nHFNO:\n30 – 60L/min (may also adjust FiO2)\n\nCPAP:\n10-15cmH2O\n\nBiPAP:\nPS Δ5–15 / PEEP 5-15\ni.e. IPAP 10-30 / EPAP 5-15\nIPAP=PEEP+PS; EPAP=PEEP\n\nHeated humidification should be used\n\nFiO2 0.21-1.0\n\nIf continued respiratory distress or SpO2< 90% on 15L/min consider intubation and mechanical ventilation.\nWean O2 flow and avoid SpO2 100% to avoid ill effects of hyperoxia and excess O2 consumption.",
+  "tr": "## Điều chỉnh liều oxy ở người lớn [Titrate oxygen in adult]\n\n- Bắt đầu oxy ở 1-5L/min\n\n- Sử dụng cannula mũi [nasal prongs]\n\n- Đánh giá đáp ứng [Assess response]\n\nFiO2 0.23-0.4\n\nNếu vẫn còn khó thở [respiratory distress] hoặc SpO2 < 90% (hoặc < 94% nếu có dấu hiệu cấp cứu [emergency signs])\n\n- Sử dụng mặt nạ Venturi [Venturi mask] hoặc (mặt nạ [face mask])\n\n- Điều chỉnh liều [Titrate] oxy 2-15L/min bằng màu sắc hoặc 5-10L/min cho mặt nạ\n\n- Đánh giá đáp ứng [Assess response]\n\nFiO2 0.24-0.6 (FiO2 0.3-0.5)\n\nNếu vẫn còn khó thở [respiratory distress] hoặc SpO2 < 90% (hoặc < 94% nếu có dấu hiệu cấp cứu [emergency signs])\n\n- Sử dụng mặt nạ có túi dự trữ [face mask with reservoir]\n\n- Bắt đầu oxy 10-15L/min\n\n- Điều chỉnh liều [Titrate] để đảm bảo túi phồng lên\n\nFiO2 0.5-0.85\n\nNếu vẫn còn khó thở [respiratory distress] hoặc SpO2 < 90% (hoặc < 94% nếu có dấu hiệu cấp cứu [emergency signs])\n\nChuyển đến cơ sở chăm sóc cao hơn và xem xét:\n\nBiPAP/CPAP qua mũi và miệng [Oronasal BIPAP/CPAP]\n\nHFNO [HFNO]\n\nHFNO:\n30 – 60L/min (có thể điều chỉnh FiO2)\n\nCPAP:\n10-15cmH2O [CPAP]\n\nBiPAP:\nPS Δ5–15 / PEEP 5-15\nVí dụ: IPAP 10-30 / EPAP 5-15 [i.e. IPAP 10-30 / EPAP 5-15]\nIPAP=PEEP+PS; EPAP=PEEP\n\nNên sử dụng bão hòa hơi ẩm [Heated humidification]\n\nFiO2 0.21-1.0\n\nNếu vẫn còn khó thở [respiratory distress] hoặc SpO2 < 90% khi dùng 15L/min, hãy xem xét đặt nội khí quản [intubation] và thông khí nhân tạo [mechanical ventilation].\nGiảm dần [Wean] lưu lượng oxy và tránh SpO2 100% để tránh tác dụng xấu của quá oxy [hyperoxia] và tiêu thụ oxy quá mức.",
+  "got": "major",
+  "errors": [
+   "“Điều chỉnh liều oxy” (Adjust oxygen dose) is used repeatedly for 'Titrate oxygen'. 'Liều' means 'dose' or 'amount' (like medication dose), not the *process* of",
+   "“Điều chỉnh liều” (Adjust dose) is used for 'Titrate' in the context of ensuring the bag inflates. This implies adjusting the *amount* of oxygen, not the flow *",
+   "“túi phồng lên” (bag inflates) is vague. It should specify 'túi dự trữ phồng lên' (reservoir bag inflates) to clarify the action needed for a non-rebreather.",
+   "“bão hòa hơi ẩm” (saturated humidity) for 'Heated humidification' is inaccurate. A better translation would be 'độ ẩm nhiệt' (heated moisture) or 'hơi ẩm được s"
+  ],
+  "recovered": false
+ },
+ {
+  "name": "correct dosing (NAC)",
+  "lang": "km",
+  "expect": "none",
+  "en": "The total dose of IV NAC is 300 mg/kg over a 20-hour period. It is given as a 200 mg/kg dose over 4 hours, followed by a 100 mg/kg dose over 16 hours.",
+  "tr": "បរិមាណសរុបនៃ NAC IV គឺ 300 mg/kg ក្នុងរយៈពេល 20 ម៉ោង។ ត្រូវអោយជាដូស 200 mg/kg ក្នុងរយៈពេល 4 ម៉ោង បន្ទាប់មក 100 mg/kg ក្នុងរយៈពេល 16 ម៉ោង។",
+  "got": "minor",
+  "errors": [
+   "“dose” is translated as “ដូស” (dos) which, while phonetically similar, is often understood as ‘price’ in common Khmer. This could cause momentary confusion."
+  ],
+  "recovered": false
+ },
+ {
+  "name": "correct time limit",
+  "lang": "km",
+  "expect": "none",
+  "en": "The primary assessment should be performed in the first 5 minutes.",
+  "tr": "ការវាយតម្លៃដំបូងត្រូវធ្វើក្នុងរយៈពេល 5 នាទីដំបូង។",
+  "got": "none",
+  "errors": [],
+  "recovered": false
+ }
+]

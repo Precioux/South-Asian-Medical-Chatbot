@@ -1,0 +1,26 @@
+{
+ "km": {
+  "Assessment the Patients in Emergency Room": "ការវាយតម្លៃអ្នកជំងឺនៅបន្ទប់ అత్యవసర",
+  "Emergency": "បន្ទាន់",
+  "I. INTRODUCTION": "I. ការណែនាំ",
+  "II. TRIAGE": "II. ត្រៀស​ធ្នាក់",
+  "II. TRIAGE; III. ASSESSMENT": "II. ពិនិត្យសង្គ្រាម; III. វាយតម្លៃ",
+  "III. ASSESSMENT": "III. ការវាយតម្លៃ"
+ },
+ "lo": {
+  "Assessment the Patients in Emergency Room": "ການປະເມີນຄ່າຜູ້ป่วยໃນຫ້ອງສະຖານະການສຸກເສີນ",
+  "Emergency": "ສະຖານະສຸກເສີນ",
+  "I. INTRODUCTION": "I. ການນໍາສະເຫຼີມລອງ",
+  "II. TRIAGE": "II. ການຄັດເລືອກຜູ້ປ່ວຍ (TRIAGE)",
+  "II. TRIAGE; III. ASSESSMENT": "II. ການຄັດເລືອກຜູ້ປ່ວຍ; III. ການປະເມີນ",
+  "III. ASSESSMENT": "III. ການປະເມີນ"
+ },
+ "vi": {
+  "Assessment the Patients in Emergency Room": "Đánh giá Bệnh nhân tại Phòng Cấp cứu",
+  "Emergency": "Khẩn cấp",
+  "I. INTRODUCTION": "I. GIỚI THIỆU",
+  "II. TRIAGE": "II. TRIAGE",
+  "II. TRIAGE; III. ASSESSMENT": "II. TRIAGE; III. ĐÁNH GIÁ",
+  "III. ASSESSMENT": "III. ĐÁNH GIÁ"
+ }
+}
