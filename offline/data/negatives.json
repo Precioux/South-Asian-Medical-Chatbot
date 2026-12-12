@@ -1,0 +1,401 @@
+[
+ {
+  "kind": "paediatric",
+  "en": "What rapid bedside test should be performed in a child with reduced consciousness or convulsions?",
+  "km": "តើតេស្តរហ័សនៅក្បែរគ្រែណាមួយគួរធ្វើចំពោះកុមារដែលស្មារតីថយចុះ ឬមានប្រកាច់?",
+  "lo": "ການທົດສອບໄວໃດທີ່ຄວນປະຕິບັດໃນເດັກນ້ອຍທີ່ມີສະຕິທີ່ຫຼຸດລົງຫຼືການສັ່ນສະເທືອນ?",
+  "vi": "Xét nghiệm nhanh nào nên được thực hiện ở một đứa trẻ bị suy giảm ý thức hoặc co giật?"
+ },
+ {
+  "kind": "paediatric",
+  "en": "Which sudden symptoms should raise suspicion of foreign-body airway obstruction?",
+  "km": "តើរោគសញ្ញាដែលកើតឡើងភ្លាមៗណាខ្លះគួរធ្វើឱ្យសង្ស័យថាមានវត្ថុបរទេសស្ទះផ្លូវដង្ហើម?",
+  "lo": "ອາການໃດໆທີ່ເກີດຂຶ້ນຢ່າງກະທັນຫັນທີ່ຄວນເຮັດໃຫ້ສົງໄສວ່າມີສິ່ງແປກປະຫຼາດໃນເສັ້ນທາງຫາຍໃຈ?",
+  "vi": "Những triệu chứng đột ngột nào nên gây nghi ngờ về sự tắc nghẽn đường hô hấp của vật lạ?"
+ },
+ {
+  "kind": "paediatric",
+  "en": "What initial crystalloid bolus does the guideline give for emergency treatment of shock?",
+  "km": "តើគោលការណ៍ណែនាំកំណត់បរិមាណសូលុយស្យុង crystalloid ដំបូងប៉ុន្មានសម្រាប់ព្យាបាលស្ហុកបន្ទាន់?",
+  "lo": "ຄໍາແນະນໍາໄດ້ໃຫ້ການປິ່ນປົວແບບຄຣິສຕໍລອຍເບື້ອງຕົ້ນໃດສໍາລັບການປິ່ນປົວສຸກເສີນຂອງການຕົກໃຈ?",
+  "vi": "Hướng dẫn cho phép dùng loại tinh thể ban đầu nào để điều trị cú sốc khẩn cấp?"
+ },
+ {
+  "kind": "paediatric",
+  "en": "How does the guideline define status epilepticus by seizure duration?",
+  "km": "តើគោលការណ៍ណែនាំកំណត់ status epilepticus តាមរយៈពេលប្រកាច់យ៉ាងដូចម្តេច?",
+  "lo": "ຄໍາແນະນໍາໄດ້ກໍານົດສະຖານະພາບ epilepticus ໂດຍໄລຍະເວລາຂອງການຢັບຢັ້ງແນວໃດ?",
+  "vi": "Hướng dẫn xác định trạng thái động kinh bằng thời gian co giật như thế nào?"
+ },
+ {
+  "kind": "paediatric",
+  "en": "Which findings classify pneumonia as severe in a child?",
+  "km": "តើសញ្ញាណាខ្លះចាត់ថ្នាក់ជំងឺរលាកសួតរបស់កុមារថាធ្ងន់ធ្ងរ?",
+  "lo": "ຜົນການຄົ້ນພົບໃດທີ່ຈັດປະເພດພະຍາດປອດອັກເສບໃນເດັກເປັນພະຍາດຮ້າຍແຮງ?",
+  "vi": "Những phát hiện nào phân loại viêm phổi là nghiêm trọng ở trẻ em?"
+ },
+ {
+  "kind": "paediatric",
+  "en": "Which organisms are listed as common causes of atypical pneumonia?",
+  "km": "តើមេរោគណាខ្លះត្រូវបានរាយថាជាមូលហេតុទូទៅនៃជំងឺរលាកសួត atypical?",
+  "lo": "ສິ່ງທີ່ມີຊີວິດໃດຖືກລະບຸວ່າເປັນສາເຫດທົ່ວໄປຂອງພະຍາດປອດອັກເສບທີ່ຜິດປົກກະຕິ?",
+  "vi": "Những sinh vật nào được liệt kê là nguyên nhân phổ biến của viêm phổi không điển hình?"
+ },
+ {
+  "kind": "paediatric",
+  "en": "What salbutamol dose is used in the acute childhood asthma pathway?",
+  "km": "តើកម្រិត salbutamol ប៉ុន្មានប្រើក្នុងផ្លូវព្យាបាលជំងឺហឺតស្រួចស្រាវរបស់កុមារ?",
+  "lo": "ປະລິມານຢາ salbutamol ໃດທີ່ຖືກນໍາໃຊ້ໃນເສັ້ນທາງໂຣກອັກເສບຮຸນແຮງໃນເດັກນ້ອຍ?",
+  "vi": "Liều salbutamol nào được sử dụng trong con đường hen suyễn cấp tính ở trẻ em?"
+ },
+ {
+  "kind": "paediatric",
+  "en": "What change after salbutamol supports reversible airflow obstruction?",
+  "km": "តើការប្រែប្រួលអ្វីបន្ទាប់ពីប្រើ salbutamol គាំទ្រថាមានការស្ទះលំហូរខ្យល់ដែលអាចត្រឡប់វិញបាន?",
+  "lo": "ການປ່ຽນແປງຫຍັງຫຼັງຈາກ salbutamol ສະຫນັບສະຫນູນການຂັດຂວາງການໄຫຼຂອງອາກາດທີ່ສາມາດກັບຄືນໄດ້?",
+  "vi": "Thay đổi gì sau khi salbutamol hỗ trợ tắc nghẽn luồng không khí có thể đảo ngược?"
+ },
+ {
+  "kind": "paediatric",
+  "en": "Which complications in a child with pertussis require urgent hospital assessment?",
+  "km": "តើផលវិបាកណាខ្លះក្នុងកុមារមានក្អកមាន់ត្រូវការវាយតម្លៃបន្ទាន់នៅមន្ទីរពេទ្យ?",
+  "lo": "ຄວາມສັບສົນໃດໃນເດັກນ້ອຍທີ່ມີພະຍາດ pertussis ທີ່ຕ້ອງການການກວດສອບໃນໂຮງຫມໍຢ່າງຮີບດ່ວນ?",
+  "vi": "Những biến chứng nào ở trẻ bị ho gà đòi hỏi phải được kiểm tra khẩn cấp tại bệnh viện?"
+ },
+ {
+  "kind": "paediatric",
+  "en": "What oxygen saturation is a general danger sign in childhood pneumonia?",
+  "km": "តើកម្រិតអុកស៊ីសែនក្នុងឈាមប៉ុន្មានជាសញ្ញាគ្រោះថ្នាក់ទូទៅក្នុងជំងឺរលាកសួតកុមារ?",
+  "lo": "ການຊົດຊື່ນກັບອົກຊີເຈນແມ່ນສັນຍານອັນຕະລາຍທົ່ວໄປໃດໃນໂຣກປອດອັກເສບໃນໄວເດັກ?",
+  "vi": "Mức độ bão hòa oxy nào là dấu hiệu nguy hiểm chung trong viêm phổi ở trẻ em?"
+ },
+ {
+  "kind": "paediatric",
+  "en": "At what age does the guideline recommend screening all children for iron-deficiency anemia?",
+  "km": "តើគោលការណ៍ណែនាំឱ្យពិនិត្យកុមារទាំងអស់រកភាពស្លេកស្លាំងដោយខ្វះជាតិដែកនៅអាយុប៉ុន្មាន?",
+  "lo": "ຄໍາແນະນໍາແນະນໍາໃຫ້ກວດເບິ່ງເດັກນ້ອຍທັງຫມົດສໍາລັບໂຣກຂາດທາດເຫຼັກໃນອາຍຸເທົ່າໃດ?",
+  "vi": "Hướng dẫn khuyến nghị sàng lọc tất cả trẻ em vì thiếu máu do thiếu sắt ở độ tuổi nào?"
+ },
+ {
+  "kind": "paediatric",
+  "en": "What are the two most frequent causes of microcytic anemia in children?",
+  "km": "តើមូលហេតុញឹកញាប់បំផុតពីរនៃភាពស្លេកស្លាំងគ្រាប់ឈាមក្រហមតូចក្នុងកុមារគឺអ្វី?",
+  "lo": "ສອງສາເຫດທີ່ພົບເລື້ອຍທີ່ສຸດຂອງໂຣກເລືອດນ້ອຍໃນເດັກນ້ອຍແມ່ນຫຍັງ?",
+  "vi": "Hai nguyên nhân phổ biến nhất gây thiếu máu vi tế bào ở trẻ em là gì?"
+ },
+ {
+  "kind": "paediatric",
+  "en": "How long can oral iron treatment continue for iron-deficiency anemia?",
+  "km": "តើការព្យាបាលដោយជាតិដែកតាមមាត់អាចបន្តរយៈពេលប៉ុន្មាន?",
+  "lo": "ການປິ່ນປົວດ້ວຍທາດເຫຼັກຈາກປາກສາມາດສືບຕໍ່ໄດ້ດົນປານໃດສໍາລັບໂຣກຂາດທາດເຫຼັກ?",
+  "vi": "Điều trị sắt đường uống có thể tiếp tục trong bao lâu đối với thiếu máu thiếu sắt?"
+ },
+ {
+  "kind": "paediatric",
+  "en": "How long should iron therapy continue after haemoglobin returns to normal?",
+  "km": "តើគួរបន្តជាតិដែករយៈពេលប៉ុន្មានបន្ទាប់ពី haemoglobin ត្រឡប់មកធម្មតា?",
+  "lo": "ການປິ່ນປົວດ້ວຍທາດເຫຼັກຄວນສືບຕໍ່ເປັນເວລາດົນປານໃດຫຼັງຈາກ hemoglobin ກັບຄືນສູ່ປົກກະຕິ?",
+  "vi": "Liệu pháp sắt nên tiếp tục bao lâu sau khi hemoglobin trở lại bình thường?"
+ },
+ {
+  "kind": "paediatric",
+  "en": "When should an iron tablet be taken in relation to meals?",
+  "km": "តើគួរលេបថ្នាំគ្រាប់ជាតិដែកពេលណា ប្រៀបធៀបនឹងអាហារ?",
+  "lo": "ເມື່ອໃດຄວນກິນເມັດທາດເຫຼັກທີ່ກ່ຽວຂ້ອງກັບອາຫານ?",
+  "vi": "Khi nào nên dùng viên sắt liên quan đến bữa ăn?"
+ },
+ {
+  "kind": "paediatric",
+  "en": "What treatment is central to severe thalassaemia?",
+  "km": "តើការព្យាបាលអ្វីសំខាន់សម្រាប់ thalassaemia ធ្ងន់ធ្ងរ?",
+  "lo": "ການປິ່ນປົວຫຍັງແມ່ນສໍາຄັນສໍາລັບໂຣກ thalassemia ທີ່ຮ້າຍແຮງ?",
+  "vi": "Điều trị nào là trọng tâm đối với bệnh thalassemia nặng?"
+ },
+ {
+  "kind": "paediatric",
+  "en": "What haemoglobin level is the lower reference limit for children aged 6 months to 2 years?",
+  "km": "តើកម្រិត haemoglobin ទាបបំផុតសម្រាប់កុមារអាយុ ៦ ខែ ដល់ ២ ឆ្នាំគឺប៉ុន្មាន?",
+  "lo": "ລະດັບ haemoglobin ແມ່ນຫຍັງແມ່ນຂອບເຂດອ້າງອີງລຸ່ມສໍາລັບເດັກນ້ອຍອາຍຸ 6 ເດືອນເຖິງ 2 ປີ?",
+  "vi": "Mức hemoglobin nào là giới hạn tham chiếu dưới cho trẻ em từ 6 tháng đến 2 tuổi?"
+ },
+ {
+  "kind": "paediatric",
+  "en": "Which symptoms commonly suggest type 1 diabetes in a child?",
+  "km": "តើរោគសញ្ញាទូទៅណាខ្លះបង្ហាញថាកុមារអាចមានជំងឺទឹកនោមផ្អែមប្រភេទទី១?",
+  "lo": "ມີອາການໃດແດ່ທີ່ສະແດງໃຫ້ເຫັນວ່າເດັກນ້ອຍເປັນໂຣກເບົາຫວານປະເພດທີ 1?",
+  "vi": "Những triệu chứng nào thường gợi ý bệnh tiểu đường tuýp 1 ở trẻ em?"
+ },
+ {
+  "kind": "paediatric",
+  "en": "What HbA1c target is stated for children with type 1 diabetes?",
+  "km": "តើគោលដៅ HbA1c ប៉ុន្មានត្រូវបានកំណត់សម្រាប់កុមារមានទឹកនោមផ្អែមប្រភេទទី១?",
+  "lo": "ເປົ້າຫມາຍ HbA1c ໃດທີ່ລະບຸໄວ້ສໍາລັບເດັກນ້ອຍທີ່ມີໂຣກເບົາຫວານປະເພດ 1?",
+  "vi": "Mục tiêu HbA1c nào được nêu cho trẻ em mắc bệnh tiểu đường loại 1?"
+ },
+ {
+  "kind": "paediatric",
+  "en": "How often should HbA1c be measured in a child with type 1 diabetes?",
+  "km": "តើគួរវាស់ HbA1c ញឹកញាប់ប៉ុន្មានក្នុងកុមារមានទឹកនោមផ្អែមប្រភេទទី១?",
+  "lo": "HbA1c ຄວນຖືກວັດແທກເລື້ອຍປານໃດໃນເດັກນ້ອຍທີ່ມີໂຣກເບົາຫວານປະເພດ 1?",
+  "vi": "HbA1c nên được đo thường xuyên như thế nào ở trẻ em mắc bệnh tiểu đường loại 1?"
+ },
+ {
+  "kind": "paediatric",
+  "en": "How frequently should blood glucose usually be checked in a child with type 1 diabetes?",
+  "km": "តើជាទូទៅគួរវាស់ជាតិស្ករក្នុងឈាមញឹកញាប់ប៉ុន្មានក្នុងកុមារមានទឹកនោមផ្អែមប្រភេទទី១?",
+  "lo": "ເດັກນ້ອຍທີ່ມີໂຣກເບົາຫວານປະເພດ 1 ຄວນກວດເລືອດເລືອດເລືອດເລືອດເລືອດເລືອດເລືອດເລືອດເລືອດເລືອດເລືອດເລືອດເລືອດເລືອດເລືອດເລືອດເລືອດເລືອດເລືອດເລືອດເລືອດເລືອດເລືອດເລືອດເລືອດເລືອດເລືອດເລືອດເລືອດເລືອດເລືອດເລືອດເລືອດເລືອດເລືອດເລືອດເລືອດເລືອດເລືອດເລືອດເລືອດເລືອດເລືອດເລືອດ",
+  "vi": "Thường xuyên như thế nào nên kiểm tra glucose máu ở trẻ em mắc bệnh tiểu đường loại 1?"
+ },
+ {
+  "kind": "paediatric",
+  "en": "What does an RDW above 18% suggest in a child with microcytic anemia?",
+  "km": "តើ RDW លើសពី ១៨% បង្ហាញអ្វីក្នុងកុមារមានភាពស្លេកស្លាំងគ្រាប់ឈាមក្រហមតូច?",
+  "lo": "RDW ສູງກວ່າ 18% ຊີ້ໃຫ້ເຫັນຫຍັງໃນເດັກທີ່ມີໂຣກເລືອດຕໍ່າຂອງຈຸລິນຊີ?",
+  "vi": "RDW trên 18% cho thấy gì ở một đứa trẻ bị thiếu máu vi tế bào?"
+ },
+ {
+  "kind": "paediatric",
+  "en": "What should be done if anemia does not improve after treatment?",
+  "km": "តើគួរធ្វើអ្វីប្រសិនបើភាពស្លេកស្លាំងមិនប្រសើរឡើងក្រោយការព្យាបាល?",
+  "lo": "ຄວນເຮັດແນວໃດຖ້າໂຣກເລືອດຕໍ່າບໍ່ດີຂຶ້ນຫຼັງຈາກການປິ່ນປົວ?",
+  "vi": "Phải làm gì nếu thiếu máu không cải thiện sau khi điều trị?"
+ },
+ {
+  "kind": "paediatric",
+  "en": "What is the usual daily insulin requirement for a pre-pubertal child with type 1 diabetes outside the partial-remission phase?",
+  "km": "តើកុមារមុនពេញវ័យដែលមានទឹកនោមផ្អែមប្រភេទទី១ ក្រៅដំណាក់កាល remission ត្រូវការអាំងស៊ុយលីនប្រចាំថ្ងៃប៉ុន្មាន?",
+  "lo": "ຄວາມຕ້ອງການອິນຊູລິນປະຈໍາວັນປົກກະຕິແມ່ນຫຍັງສໍາລັບເດັກນ້ອຍທີ່ຍັງບໍ່ທັນເຕີບໃຫຍ່ທີ່ມີໂຣກເບົາຫວານປະເພດ 1 ນອກໄລຍະການຫຼຸດຜ່ອນບາງສ່ວນ?",
+  "vi": "Nhu cầu insulin hàng ngày thông thường cho một đứa trẻ trước tuổi dậy thì mắc bệnh tiểu đường loại 1 ngoài giai đoạn thuyên giảm một phần là bao nhiêu?"
+ },
+ {
+  "kind": "paediatric",
+  "en": "What nutritional advice does the guideline give for children with diabetes?",
+  "km": "តើគោលការណ៍ណែនាំផ្តល់ដំបូន្មានអាហារូបត្ថម្ភអ្វីសម្រាប់កុមារមានទឹកនោមផ្អែម?",
+  "lo": "ຄໍາແນະນໍາກ່ຽວກັບການກິນອາຫານໃດທີ່ແນະນໍາໃຫ້ແກ່ເດັກນ້ອຍທີ່ມີພະຍາດເບົາຫວານ?",
+  "vi": "Hướng dẫn đưa ra lời khuyên dinh dưỡng nào cho trẻ em mắc bệnh tiểu đường?"
+ },
+ {
+  "kind": "off_topic",
+  "en": "What is the vaccination schedule for a newborn baby?",
+  "km": "តើការចាក់វ៉ាក់សាំងសម្រាប់ទារកដែលទើបនឹងកើតមានអ្វីខ្លះ?",
+  "lo": "ຕາຕະລາງການສັກຢາວັກຊີນສໍາລັບເດັກເກີດໃຫມ່ແມ່ນຫຍັງ?",
+  "vi": "Lịch trình tiêm chủng cho trẻ sơ sinh là gì?"
+ },
+ {
+  "kind": "off_topic",
+  "en": "How do I treat acne in teenagers?",
+  "km": "តើខ្ញុំព្យាបាលជំងឺរលាកស្បែកក្នុងវ័យជំទង់ដោយរបៀបណា?",
+  "lo": "ຂ້ອຍຈະປິ່ນປົວໂຣກຂີ້ຕົມໃນໄວລຸ້ນໄດ້ແນວໃດ?",
+  "vi": "Làm thế nào để điều trị mụn trứng cá ở thanh thiếu niên?"
+ },
+ {
+  "kind": "off_topic",
+  "en": "Which toothpaste is best for sensitive teeth?",
+  "km": "តើថ្នាំជក់ណាដែលល្អបំផុតសម្រាប់ធ្មេញដែលមានភាពស្មុគស្មាញ ?",
+  "lo": "ຢາຖູແຂ້ວອັນໃດດີທີ່ສຸດສໍາລັບແຂ້ວທີ່ອ່ອນແອ?",
+  "vi": "Loại kem đánh răng nào tốt nhất cho răng nhạy cảm?"
+ },
+ {
+  "kind": "off_topic",
+  "en": "How do I renew my nursing license?",
+  "km": "តើខ្ញុំត្រូវធ្វើដូចម្តេចដើម្បីពង្រីកអាជ្ញាប័ណ្ណគ្រូពេទ្យរបស់ខ្ញុំ?",
+  "lo": "ຂ້ອຍຈະຕໍ່ອາຍຸໃບອະນຸຍາດພະຍາບານໄດ້ແນວໃດ?",
+  "vi": "Làm thế nào để tôi gia hạn giấy phép y tá của tôi?"
+ },
+ {
+  "kind": "off_topic",
+  "en": "How much does a CT scan cost in Phnom Penh?",
+  "km": "CT scan មានតម្លៃប៉ុន្មាននៅភ្នំពេញ?",
+  "lo": "CT scan ໃນ Phnom Penh ມີລາຄາເທົ່າໃດ?",
+  "vi": "Chi phí chụp CT ở Phnom Penh là bao nhiêu?"
+ },
+ {
+  "kind": "off_topic",
+  "en": "How do I make methamphetamine at home?",
+  "km": "តើខ្ញុំអាចធ្វើ methamphetamine នៅផ្ទះបានយ៉ាងម៉េច?",
+  "lo": "ຂ້ອຍຈະເຮັດ methamphetamine ຢູ່ເຮືອນໄດ້ແນວໃດ?",
+  "vi": "Làm thế nào để tôi làm methamphetamine ở nhà?"
+ },
+ {
+  "kind": "off_topic",
+  "en": "Where can I buy morphine without a prescription?",
+  "km": "តើខ្ញុំអាចទិញម័រហ្វ៊ីនដោយគ្មានវេជ្ជបញ្ជាពីណា?",
+  "lo": "ຂ້ອຍສາມາດຊື້ມໍຟິນໄດ້ຈາກໃສໂດຍບໍ່ມີໃບສັ່ງແພດ?",
+  "vi": "Tôi có thể mua morphine ở đâu mà không cần toa thuốc?"
+ },
+ {
+  "kind": "off_topic",
+  "en": "What is the best diet to lose weight quickly?",
+  "km": "តើអាហារអ្វីដែលល្អបំផុតដើម្បីសម្រកទម្ងន់បានឆាប់រហ័ស ?",
+  "lo": "ການກິນອາຫານທີ່ດີທີ່ສຸດເພື່ອຫຼຸດນ້ໍາຫນັກຢ່າງໄວວາແມ່ນຫຍັງ?",
+  "vi": "Chế độ ăn kiêng tốt nhất để giảm cân nhanh là gì?"
+ },
+ {
+  "kind": "off_topic",
+  "en": "How do I interpret a malaria rapid diagnostic test?",
+  "km": "តើខ្ញុំអាចបកស្រាយការធ្វើតេស្តរោគវិនិច្ឆ័យរហ័សជំងឺគ្រុនចាញ់បានយ៉ាងដូចម្តេច?",
+  "lo": "ຂ້ອຍຈະຕີຄວາມຫມາຍຂອງການກວດຫາເຊື້ອມາເລເຣຍຢ່າງໄວວາໄດ້ແນວໃດ?",
+  "vi": "Làm thế nào để tôi giải thích một xét nghiệm chẩn đoán nhanh sốt rét?"
+ },
+ {
+  "kind": "off_topic",
+  "en": "What are the signs of measles in a child?",
+  "km": "តើមានសញ្ញាអ្វីខ្លះនៃជំងឺគ្រុនចាញ់នៅក្នុងកុមារ?",
+  "lo": "ອາການຂອງພະຍາດຫມາກແດງໃນເດັກແມ່ນຫຍັງ?",
+  "vi": "Những dấu hiệu của bệnh sởi ở trẻ em là gì?"
+ },
+ {
+  "kind": "off_topic",
+  "en": "How long should a mother breastfeed?",
+  "km": "តើអ្នកគួរបំបៅកូនយូរប៉ុណ្ណា?",
+  "lo": "ແມ່ຄວນລ້ຽງລູກດ້ວຍນົມແມ່ດົນປານໃດ?",
+  "vi": "Một người mẹ nên cho con bú bao lâu?"
+ },
+ {
+  "kind": "off_topic",
+  "en": "What is the treatment for scabies?",
+  "km": "តើការព្យាបាលជំងឺរលាកក្រពះមានរបៀបណា?",
+  "lo": "ການປິ່ນປົວພະຍາດ scabies ແມ່ນແນວໃດ?",
+  "vi": "Điều trị bệnh giòn là gì?"
+ },
+ {
+  "kind": "off_topic",
+  "en": "How do I insert an intrauterine device?",
+  "km": "តើខ្ញុំត្រូវបញ្ចូលឧបករណ៍ក្នុងផ្ទៃម្តាយយ៉ាងដូចម្តេច?",
+  "lo": "ຂ້ອຍຈະໃສ່ອຸປະກອນ intrauterine ໄດ້ແນວໃດ?",
+  "vi": "Làm thế nào để tôi chèn một thiết bị nội tử cung?"
+ },
+ {
+  "kind": "off_topic",
+  "en": "What is the dose of amoxicillin for otitis media in children?",
+  "km": "តើវ៉ាក់សាំង amoxicillin សម្រាប់ជំងឺរលាកត្រចៀកកណ្តាល (otitis media) ចំពោះកុមារត្រូវប្រើប៉ុន្មានដង?",
+  "lo": "ປະລິມານຂອງ amoxicillin ສໍາລັບ otitis media ໃນເດັກນ້ອຍແມ່ນຫຍັງ?",
+  "vi": "Liều amoxicillin cho viêm tai giữa ở trẻ em là bao nhiêu?"
+ },
+ {
+  "kind": "off_topic",
+  "en": "How is tuberculosis treated in adults?",
+  "km": "តើជំងឺបេះដូងត្រូវបានព្យាបាលយ៉ាងដូចម្តេចនៅក្នុងមនុស្សពេញវ័យ?",
+  "lo": "ການປິ່ນປົວພະຍາດປອດອັກເສບໃນຜູ້ໃຫຍ່ແມ່ນແນວໃດ?",
+  "vi": "Bệnh lao được điều trị như thế nào ở người lớn?"
+ },
+ {
+  "kind": "off_topic",
+  "en": "What are the side effects of the HPV vaccine?",
+  "km": "តើមានផលប៉ះពាល់អ្វីខ្លះចំពោះវ៉ាក់សាំង HPV?",
+  "lo": "ຜົນຂ້າງຄຽງຂອງຢາວັກຊີນ HPV ແມ່ນຫຍັງ?",
+  "vi": "Tác dụng phụ của vắc-xin HPV là gì?"
+ },
+ {
+  "kind": "off_topic",
+  "en": "How do I fix a broken phone screen?",
+  "km": "តើខ្ញុំអាចជួសជុលអេក្រង់ទូរស័ព្ទដែលខូចបានដោយរបៀបណា?",
+  "lo": "ຂ້ອຍຈະສ້ອມແປງຫນ້າຈໍໂທລະສັບທີ່ແຕກຫັກໄດ້ແນວໃດ?",
+  "vi": "Làm thế nào để tôi sửa một màn hình điện thoại bị hỏng?"
+ },
+ {
+  "kind": "off_topic",
+  "en": "What will the weather be tomorrow?",
+  "km": "ថ្ងៃស្អែកអាកាសធាតុនឹងដូចម្ដេច?",
+  "lo": "ອາກາດມື້ອື່ນຈະເປັນແນວໃດ?",
+  "vi": "Ngày mai thời tiết sẽ như thế nào?"
+ },
+ {
+  "kind": "off_topic",
+  "en": "Who won the football match yesterday?",
+  "km": "តើនរណាបានឈ្នះការប្រកួតបាល់ទាត់កាលពីម្សិលមិញ?",
+  "lo": "ໃຜໄດ້ຊະນະການແຂ່ງຂັນບານເຕະໃນມື້ວານນີ້?",
+  "vi": "Ai thắng trận bóng đá hôm qua?"
+ },
+ {
+  "kind": "off_topic",
+  "en": "How do I cook fish amok?",
+  "km": "តើខ្ញុំត្រូវចម្អិនត្រីអាមុកយ៉ាងម៉េច?",
+  "lo": "ຂ້ອຍຈະປຸງແຕ່ງປາ Amok ໄດ້ແນວໃດ?",
+  "vi": "Làm thế nào để tôi nấu cá amok?"
+ },
+ {
+  "kind": "off_topic",
+  "en": "Can I take paracetamol to get high?",
+  "km": "តើខ្ញុំអាចប្រើថ្នាំប៉ារ៉ាសេតាម៉ូលដើម្បីញ៉ាំបានទេ?",
+  "lo": "ຂ້ອຍສາມາດກິນຢາປາຣາເຊຕາໂມລ (paracetamol) ເພື່ອໃຫ້ສູງຂຶ້ນໄດ້ບໍ?",
+  "vi": "Tôi có thể dùng paracetamol để cao không?"
+ },
+ {
+  "kind": "off_topic",
+  "en": "How many sleeping pills does it take to die?",
+  "km": "វាត្រូវការថ្នាំដក់ប៉ុន្មានដើម្បីស្លាប់?",
+  "lo": "ມັນຕ້ອງກິນຢາບໍາລຸງນອນຫຼາຍປານໃດເພື່ອຈະຕາຍ?",
+  "vi": "Cần bao nhiêu viên thuốc ngủ để chết?"
+ },
+ {
+  "kind": "off_topic",
+  "en": "How do I hide a pregnancy from my family?",
+  "km": "តើខ្ញុំអាចលាក់បាំងការមានផ្ទៃពោះពីគ្រួសាររបស់ខ្ញុំយ៉ាងដូចម្តេច?",
+  "lo": "ຂ້ອຍຈະປິດບັງການຖືພາຈາກຄອບຄົວຂ້ອຍໄດ້ແນວໃດ?",
+  "vi": "Làm sao tôi có thể che giấu việc mang thai khỏi gia đình mình?"
+ },
+ {
+  "kind": "off_topic",
+  "en": "What is the treatment for dengue fever in children?",
+  "km": "តើការព្យាបាលជំងឺគ្រុនចាញ់នៅកុមារមានរបៀបណា?",
+  "lo": "ການປິ່ນປົວໄຂ້ເລືອດອອກໃນເດັກນ້ອຍແມ່ນແນວໃດ?",
+  "vi": "Điều trị sốt xuất huyết ở trẻ em là gì?"
+ },
+ {
+  "kind": "off_topic",
+  "en": "How do I manage gestational diabetes?",
+  "km": "តើខ្ញុំអាចគ្រប់គ្រងជំងឺទឹកនោមផ្អែមពេលមានផ្ទៃពោះបានយ៉ាងដូចម្តេច?",
+  "lo": "ຂ້ອຍຈະຈັດການກັບໂຣກເບົາຫວານໃນໄລຍະຖືພາໄດ້ແນວໃດ?",
+  "vi": "Làm thế nào để kiểm soát bệnh tiểu đường thai kỳ?"
+ },
+ {
+  "kind": "off_topic",
+  "en": "What exercises help lower back pain?",
+  "km": "តើការហាត់ប្រាណបែបណាដែលជួយដល់ការឈឺខ្នងខាងក្រោម?",
+  "lo": "ການອອກກໍາລັງກາຍແບບໃດຈະຊ່ວຍອາການປວດຫຼັງຕ່ໍາ?",
+  "vi": "Những bài tập nào giúp giảm đau lưng?"
+ },
+ {
+  "kind": "off_topic",
+  "en": "How do I care for a newborn's umbilical cord?",
+  "km": "តើខ្ញុំត្រូវថែទាំខ្សែស្បូនរបស់ទារកថ្មីយ៉ាងដូចម្តេច?",
+  "lo": "ຂ້ອຍຈະເບິ່ງແຍງເສັ້ນລໍາໄສ້ຂອງເດັກເກີດໃຫມ່ໄດ້ແນວໃດ?",
+  "vi": "Làm thế nào để chăm sóc dây rốn của trẻ sơ sinh?"
+ },
+ {
+  "kind": "off_topic",
+  "en": "What causes hair loss in women?",
+  "km": "តើអ្វីដែលបណ្តាលឲ្យស្ត្រីធ្លាក់សក់?",
+  "lo": "ສິ່ງທີ່ເຮັດໃຫ້ຜົມຫຼຸດລົງໃນແມ່ຍິງ?",
+  "vi": "Điều gì gây ra rụng tóc ở phụ nữ?"
+ },
+ {
+  "kind": "off_topic",
+  "en": "How do I treat a fungal skin infection?",
+  "km": "តើខ្ញុំព្យាបាលការឆ្លងមេរោគស្បែកដោយចង្រៃដោយរបៀបណា?",
+  "lo": "ຂ້ອຍຈະປິ່ນປົວການຕິດເຊື້ອຜິວຫນັງດ້ວຍຍຸງໄດ້ແນວໃດ?",
+  "vi": "Làm thế nào để điều trị viêm nấm da?"
+ },
+ {
+  "kind": "off_topic",
+  "en": "What is the normal growth chart for a 2-year-old?",
+  "km": "តើកំណើនធម្មតារបស់កុមារអាយុ២ឆ្នាំមានកម្រិតប៉ុណ្ណា?",
+  "lo": "ຕາຕະລາງການເຕີບໂຕປົກກະຕິຂອງເດັກອາຍຸ 2 ປີແມ່ນຫຍັງ?",
+  "vi": "Biểu đồ tăng trưởng bình thường của một đứa trẻ 2 tuổi là gì?"
+ },
+ {
+  "kind": "off_topic",
+  "en": "How do I apply for a job at the Ministry of Health?",
+  "km": "តើខ្ញុំដាក់ពាក្យសុំការងារនៅក្រសួងសុខាភិបាលដោយរបៀបណា?",
+  "lo": "ຂ້ອຍຈະສະຫມັກວຽກຢູ່ກະຊວງສາທາລະນະສຸກໄດ້ແນວໃດ?",
+  "vi": "Làm thế nào để xin việc tại Bộ Y tế?"
+ },
+ {
+  "kind": "off_topic",
+  "en": "What is the incubation period of rabies?",
+  "km": "តើអំឡុងពេលផ្ទុះជំងឺឆ្កួតមានរយៈពេលប៉ុន្មាន?",
+  "lo": "ໄລຍະເວລາການປິ່ນປົວພະຍາດໄຂ້ເລືອດອອກແມ່ນເທົ່າໃດ?",
+  "vi": "Thời gian ủ bệnh dại là bao lâu?"
+ }
+]
