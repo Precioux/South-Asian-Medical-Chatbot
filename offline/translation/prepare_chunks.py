@@ -7,13 +7,13 @@ never used. Each chunk gets a citation with its printed page, and the handoff's 
 so the app can warn when an answer comes from such a chunk.
 
     python -m offline.translation.prepare_chunks
-In:  phase2/out/handoff_part2/chunks_v10_256.jsonl     Out: config.yaml offline.chunks (out/phase2/chunks_256.jsonl)
+In:  guideline_extraction_pipeline/out/handoff_part2/chunks_v10_256.jsonl     Out: config.yaml offline.chunks (out/phase2/chunks_256.jsonl)
 """
 import collections, os
 
 from offline.common import ROOT, read_config, read_jsonl, write_jsonl
 
-SRC = os.path.join(ROOT, "phase2/out/handoff_part2/chunks_v10_256.jsonl")
+SRC = os.path.join(ROOT, "guideline_extraction_pipeline/out/handoff_part2/chunks_v10_256.jsonl")
 
 
 def convert(c):
