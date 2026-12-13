@@ -4,6 +4,17 @@ This folder turns the Cambodian Ministry of Health clinical practice guideline (
 
 `WORKLOG.md` is the full work log, step by step and newest first. This README says how to reproduce the result.
 
+## Start here
+
+- **The result:** `out/handoff_part2/`. It holds `chunks_v10_256.jsonl` (1,215 chunks), the figure and table images, `guideline_errata.csv` and its own `README.md` with every field. This is the only folder Part 2 needs.
+- **The code, steps 1-7** (layout and text): the `.py` files in this folder, run in the order of section 3.
+- **The code, later steps** (tables, figures, chunks): `out/<step>_work/`. Each step keeps its script next to its saved decisions and reports, because every script reads and writes fixed paths under `out/`.
+- **Every intermediate version** (`out/page_text_v*`, `tables_v*`, `map_filled_v*`, `chunks_v*`, ...) stays in `out/`, because each step reads the version before it. The final versions are `chunks_v10_256.jsonl`, `map_filled_v8.jsonl`, `tables_v8.jsonl` and `figures_v4.jsonl`.
+- **Evidence for the report:** `out/tables_3a3/scores.md` (table tools), `out/accuracy_sample_v3/` (error rate), `out/test_v5/` and `out/test_v12/` (tests).
+- **Everything else** that no script reads is in `archive/out/`.
+
+The layout follows the code: the scripts use fixed relative paths, so files were left where the code expects them rather than moved into a tidier tree.
+
 ## Folder map
 
 | Where | What |
