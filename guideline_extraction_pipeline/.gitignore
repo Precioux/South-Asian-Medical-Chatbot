@@ -75,3 +75,5 @@ id_rsa*
 id_ed25519*
 
 # anything over 50 MB (none left after the rules above; checked before commit)
+archive/out/test_v4/*.png
+archive/out/test_v6/tables/
