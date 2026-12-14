@@ -2,7 +2,7 @@
 
 This folder turns the Cambodian Ministry of Health clinical practice guideline (474-page PDF) into **1,215 search chunks**, each linked to its page and box in the PDF. The final output is `out/handoff_part2/`: chunks v10, 173 images and the list of 39 errors found in the printed guideline. Part 2 (offline mode) reads only that folder.
 
-`WORKLOG.md` is the full work log, step by step and newest first. This README says how to reproduce the result.
+`archive/WORKLOG.md` is the full work log, step by step and newest first: why each decision was made, every test and its result, and the known limits. This README says how to reproduce the result.
 
 ## Start here
 
@@ -31,7 +31,7 @@ The layout follows the code: the scripts use fixed relative paths, so files were
 
 ## Archive
 
-`archive/out/` holds what no remaining script reads: the earlier handoff folders `handoff_part2_v6`-`v8`, the first release `release_v1` and its builder `release_work`, the tests `test_v2`-`v4` and `test_v6`-`v10`, and `figures_comparators_to_check.csv`. They were moved, not changed or deleted. The scripts inside still use their original paths (`out/test_v7/...`): to re-run one, move its folder back to `out/` first.
+`archive/WORKLOG.md` is the work log (see the top of this README). `archive/out/` holds what no remaining script reads: the earlier handoff folders `handoff_part2_v6`-`v8`, the first release `release_v1` and its builder `release_work`, the tests `test_v2`-`v4` and `test_v6`-`v10`, and `figures_comparators_to_check.csv`. They were moved, not changed or deleted. The scripts inside still use their original paths (`out/test_v7/...`): to re-run one, move its folder back to `out/` first.
 
 ## 1. What you need
 
@@ -47,7 +47,7 @@ The layout follows the code: the scripts use fixed relative paths, so files were
 
 Every script runs **from this folder** (`guideline_extraction_pipeline/`) with the `senv` Python: `python <script> [outdir]`.
 
-Job scripts and a few paths contain placeholders for the cluster: `__STORAGE__`, `__USERNAME__`, `__UID__`, `__GID__`, `__IMAGE__`. Replace them with your own values before you submit a job. This folder was called `phase2/` while the pipeline was built: the job scripts, the docstrings and `WORKLOG.md` still use that name, so read `phase2/` there as this folder.
+Job scripts and a few paths contain placeholders for the cluster: `__STORAGE__`, `__USERNAME__`, `__UID__`, `__GID__`, `__IMAGE__`. Replace them with your own values before you submit a job. This folder was called `phase2/` while the pipeline was built: the job scripts, the docstrings and `archive/WORKLOG.md` still use that name, so read `phase2/` there as this folder.
 
 ## 2. GPU, OCR and Claude outputs are committed
 
@@ -94,7 +94,7 @@ Each step reads the previous version and writes a new one; no file is changed in
 | 16 | `out/chunk_v10_work/make_v10.py` | `chunks_v9`, `map_filled_v8` | **`chunks_v10_256`**, errata v5 |
 | Handoff | `out/chunk_v10_work/build_handoff.py` | `chunks_v10`, errata v5, images | **`out/handoff_part2/`** |
 
-Chunk settings: BGE-M3 tokens without special tokens, target 256, maximum 384, `embed_text` at most 512. The chunking rules are in `WORKLOG.md`, Step 7.
+Chunk settings: BGE-M3 tokens without special tokens, target 256, maximum 384, `embed_text` at most 512. The chunking rules are in `archive/WORKLOG.md`, Step 7.
 
 ## 4. Rebuild and check
 
