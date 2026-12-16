@@ -1,0 +1,9 @@
+# Server. Tested with: starlette 1.7.0, uvicorn 0.54.0, numpy 2.5.3, scipy 1.18.1, scikit-learn 1.9.1
+starlette>=0.37
+uvicorn>=0.29
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.4
+# Tests and scripts
+requests>=2.31
+pytest>=8.0

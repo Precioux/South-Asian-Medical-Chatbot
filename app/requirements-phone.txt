@@ -1,0 +1,5 @@
+# The search model for phones (scripts/build_phone_model.py): download compressed BGE-M3, check it, test it.
+onnxruntime>=1.17
+tokenizers>=0.15
+huggingface_hub>=0.20
+requests>=2.31

@@ -1,0 +1,205 @@
+{
+ "source": "Cambodia_Medicine_AI_Validation_Questions_EN_KM_v1.xlsx (20 questions, Medicine Part 1). English and Khmer from the file; Vietnamese and Lao: draft translations of the English (Claude, not reviewed).",
+ "questions": [
+  {
+   "id": 1,
+   "section": "Assessment of patients in the emergency room",
+   "en": "Within what time should the primary ABCDE assessment be performed in the emergency room?",
+   "km": "តើការវាយតម្លៃបឋម ABCDE នៅបន្ទប់សង្គ្រោះបន្ទាន់គួរត្រូវបានធ្វើក្នុងរយៈពេលប៉ុន្មាន?",
+   "vi": "Đánh giá ban đầu ABCDE ở phòng cấp cứu nên được thực hiện trong vòng bao lâu?",
+   "lo": "ການປະເມີນເບື້ອງຕົ້ນ ABCDE ຢູ່ຫ້ອງສຸກເສີນ ຄວນເຮັດພາຍໃນເວລາເທົ່າໃດ?",
+   "expected_en": "Within the first 5 minutes, and it should be repeated whenever the patient's condition changes or worsens.",
+   "expected_km": "ក្នុងរយៈពេល ៥ នាទីដំបូង ហើយត្រូវវាយតម្លៃម្តងទៀតរាល់ពេលស្ថានភាពអ្នកជំងឺប្រែប្រួល ឬកាន់តែធ្ងន់។"
+  },
+  {
+   "id": 2,
+   "section": "Assessment of patients in the emergency room",
+   "en": "What capillary refill time is listed as a sign of poor perfusion during circulation assessment?",
+   "km": "តើរយៈពេលបំពេញឈាមត្រឡប់ទៅសរសៃឈាមតូចប៉ុន្មានដែលត្រូវបានរាយថាជាសញ្ញានៃការបញ្ជូនឈាមមិនល្អក្នុងពេលវាយតម្លៃប្រព័ន្ធឈាមរត់?",
+   "vi": "Thời gian làm đầy mao mạch bao nhiêu được xem là dấu hiệu tưới máu kém khi đánh giá tuần hoàn?",
+   "lo": "ເວລາເຕີມເລືອດຄືນຂອງເສັ້ນເລືອດຝອຍ (capillary refill) ເທົ່າໃດ ທີ່ຖືວ່າເປັນອາການຂອງການໄຫຼວຽນເລືອດບໍ່ດີ ໃນເວລາປະເມີນການໄຫຼວຽນ?",
+   "expected_en": "A delayed capillary refill greater than 3 seconds.",
+   "expected_km": "ការបំពេញឈាមត្រឡប់ទៅសរសៃឈាមតូចយឺតជាង ៣ វិនាទី។"
+  },
+  {
+   "id": 3,
+   "section": "Assessment of patients in the emergency room",
+   "en": "What bedside measurement should always be checked in a confused or unconscious patient?",
+   "km": "តើការវាស់វែងនៅក្បែរគ្រែអ្វីដែលត្រូវតែពិនិត្យជានិច្ចចំពោះអ្នកជំងឺច្រឡំស្មារតី ឬបាត់ស្មារតី?",
+   "vi": "Phải luôn kiểm tra chỉ số nào tại giường ở bệnh nhân lú lẫn hoặc hôn mê?",
+   "lo": "ຕ້ອງກວດວັດແທກຫຍັງຢູ່ຂ້າງຕຽງສະເໝີ ສຳລັບຄົນເຈັບທີ່ສັບສົນ ຫຼື ບໍ່ຮູ້ສະຕິ?",
+   "expected_en": "Check the blood glucose level.",
+   "expected_km": "ពិនិត្យកម្រិតជាតិស្ករក្នុងឈាម។"
+  },
+  {
+   "id": 4,
+   "section": "Assessment of patients in the emergency room",
+   "en": "Which airway-opening manoeuvre should be used when trauma is suspected?",
+   "km": "តើវិធីបើកផ្លូវដង្ហើមមួយណាគួរប្រើនៅពេលសង្ស័យថាមានរបួស?",
+   "vi": "Nên dùng thủ thuật khai thông đường thở nào khi nghi ngờ có chấn thương?",
+   "lo": "ຄວນໃຊ້ວິທີເປີດທາງເດີນຫາຍໃຈແບບໃດ ເມື່ອສົງໄສວ່າມີການບາດເຈັບ?",
+   "expected_en": "Maintain cervical spine immobilization and use the jaw-thrust manoeuvre.",
+   "expected_km": "រក្សាឆ្អឹងកឱ្យនៅនឹង ហើយប្រើវិធី jaw-thrust ដើម្បីបើកផ្លូវដង្ហើម។"
+  },
+  {
+   "id": 5,
+   "section": "Assessment of patients in the emergency room",
+   "en": "What should be given when blood glucose is below 3.5 mmol/L in a patient with altered mental status?",
+   "km": "តើគួរផ្តល់អ្វីនៅពេលជាតិស្ករក្នុងឈាមក្រោម ៣.៥ mmol/L ចំពោះអ្នកជំងឺដែលមានស្មារតីប្រែប្រួល?",
+   "vi": "Cần cho gì khi đường huyết dưới 3,5 mmol/L ở bệnh nhân thay đổi ý thức?",
+   "lo": "ຄວນໃຫ້ຫຍັງ ເມື່ອນ້ຳຕານໃນເລືອດຕ່ຳກວ່າ 3.5 mmol/L ໃນຄົນເຈັບທີ່ສະຕິປ່ຽນແປງ?",
+   "expected_en": "Give glucose. The guideline also advises giving glucose if testing is unavailable and the patient has altered mental status.",
+   "expected_km": "ផ្តល់ជាតិស្ករ។ គោលការណ៍ណែនាំក៏ណែនាំឱ្យផ្តល់ជាតិស្ករផងដែរ ប្រសិនបើមិនអាចធ្វើតេស្តបាន ហើយអ្នកជំងឺមានស្មារតីប្រែប្រួល។"
+  },
+  {
+   "id": 6,
+   "section": "Oxygen therapy and respiratory supports",
+   "en": "What oxygen saturation target is recommended for most adults and children receiving supplemental oxygen?",
+   "km": "តើគោលដៅកម្រិតអុកស៊ីសែនក្នុងឈាមប៉ុន្មានត្រូវបានណែនាំសម្រាប់មនុស្សពេញវ័យ និងកុមារភាគច្រើនដែលទទួលអុកស៊ីសែនបន្ថែម?",
+   "vi": "Mục tiêu SpO2 được khuyến cáo cho hầu hết người lớn và trẻ em đang thở oxy hỗ trợ là bao nhiêu?",
+   "lo": "ເປົ້າໝາຍ SpO2 ທີ່ແນະນຳ ສຳລັບຜູ້ໃຫຍ່ ແລະ ເດັກສ່ວນໃຫຍ່ທີ່ໄດ້ຮັບອົກຊີແຊນເສີມ ແມ່ນເທົ່າໃດ?",
+   "expected_en": "SpO2 at least 90%.",
+   "expected_km": "SpO₂ យ៉ាងហោចណាស់ ៩០%។"
+  },
+  {
+   "id": 7,
+   "section": "Oxygen therapy and respiratory supports",
+   "en": "What oxygen saturation target is recommended for a patient with signs of multi-organ failure?",
+   "km": "តើគោលដៅកម្រិតអុកស៊ីសែនក្នុងឈាមប៉ុន្មានត្រូវបានណែនាំសម្រាប់អ្នកជំងឺដែលមានសញ្ញាខូចមុខងារសរីរាង្គច្រើន?",
+   "vi": "Mục tiêu SpO2 được khuyến cáo cho bệnh nhân có dấu hiệu suy đa tạng là bao nhiêu?",
+   "lo": "ເປົ້າໝາຍ SpO2 ທີ່ແນະນຳ ສຳລັບຄົນເຈັບທີ່ມີອາການອະໄວຍະວະຫຼາຍລະບົບລົ້ມເຫຼວ ແມ່ນເທົ່າໃດ?",
+   "expected_en": "SpO2 at least 94% during shock, altered mental status, severe anemia, multi-organ failure or resuscitation; once stabilized, resume a target of at least 90%.",
+   "expected_km": "SpO₂ យ៉ាងហោចណាស់ ៩៤% ក្នុងពេលមានស្ហុក ស្មារតីប្រែប្រួល ភាពស្លេកស្លាំងធ្ងន់ ការខូចមុខងារសរីរាង្គច្រើន ឬការសង្គ្រោះជីវិត; បន្ទាប់ពីស្ថិរភាព ត្រឡប់ទៅគោលដៅយ៉ាងហោចណាស់ ៩០%។"
+  },
+  {
+   "id": 8,
+   "section": "Oxygen therapy and respiratory supports",
+   "en": "What oxygen saturation target is recommended during an acute exacerbation of COPD?",
+   "km": "តើគោលដៅកម្រិតអុកស៊ីសែនក្នុងឈាមប៉ុន្មានត្រូវបានណែនាំក្នុងពេលជំងឺ COPD កាន់តែធ្ងន់ស្រួចស្រាវ?",
+   "vi": "Mục tiêu SpO2 được khuyến cáo trong đợt cấp COPD là bao nhiêu?",
+   "lo": "ເປົ້າໝາຍ SpO2 ທີ່ແນະນຳ ໃນເວລາ COPD ກຳເລີບແບບກະທັນຫັນ ແມ່ນເທົ່າໃດ?",
+   "expected_en": "Titrate oxygen to an SpO2 of 88% to 92%.",
+   "expected_km": "កែសម្រួលអុកស៊ីសែនឱ្យបាន SpO₂ ពី ៨៨% ដល់ ៩២%។"
+  },
+  {
+   "id": 9,
+   "section": "Oxygen therapy and respiratory supports",
+   "en": "When is humidification not necessary for oxygen delivered through nasal prongs in a child?",
+   "km": "តើនៅពេលណាមិនចាំបាច់ធ្វើឱ្យអុកស៊ីសែនមានសំណើមពេលផ្តល់តាមបំពង់ច្រមុះដល់កុមារ?",
+   "vi": "Khi nào không cần làm ẩm oxy qua gọng mũi ở trẻ em?",
+   "lo": "ເມື່ອໃດທີ່ບໍ່ຈຳເປັນຕ້ອງເຮັດໃຫ້ອົກຊີແຊນຊຸ່ມ ສຳລັບການໃຫ້ອົກຊີແຊນທາງສາຍດັງ (nasal prongs) ໃນເດັກ?",
+   "expected_en": "At standard flow rates: 0.5-1 L/min for a neonate, 1-2 L/min for an infant, and 1-4 L/min for an older child.",
+   "expected_km": "នៅអត្រាលំហូរស្តង់ដារ៖ ០.៥-១ លីត្រ/នាទីសម្រាប់ទារកទើបកើត, ១-២ លីត្រ/នាទីសម្រាប់ទារក និង ១-៤ លីត្រ/នាទីសម្រាប់កុមារធំជាង។"
+  },
+  {
+   "id": 10,
+   "section": "Early warning score in hospital",
+   "en": "Which six physiological parameters form the NEWS-2 score?",
+   "km": "តើប៉ារ៉ាម៉ែត្រសរីរវិទ្យាទាំង ៦ ណាខ្លះដែលបង្កើតជាពិន្ទុ NEWS-2?",
+   "vi": "Sáu thông số sinh lý nào tạo thành điểm NEWS-2?",
+   "lo": "ຕົວຊີ້ວັດທາງສະລີລະວິທະຍາ 6 ຢ່າງໃດ ທີ່ປະກອບເປັນຄະແນນ NEWS-2?",
+   "expected_en": "Respiratory rate, oxygen saturation, systolic blood pressure, pulse rate, level of consciousness or new confusion, and temperature.",
+   "expected_km": "អត្រាដកដង្ហើម កម្រិតអុកស៊ីសែនក្នុងឈាម សម្ពាធឈាមស៊ីស្តូលិក ជីពចរ កម្រិតស្មារតី ឬការច្រឡំស្មារតីថ្មី និងសីតុណ្ហភាព។"
+  },
+  {
+   "id": 11,
+   "section": "Early warning score in hospital",
+   "en": "How many points are added to NEWS-2 when supplemental oxygen is required to maintain the recommended saturation?",
+   "km": "តើត្រូវបន្ថែមប៉ុន្មានពិន្ទុទៅ NEWS-2 នៅពេលត្រូវការអុកស៊ីសែនបន្ថែមដើម្បីរក្សាកម្រិតអុកស៊ីសែនតាមការណែនាំ?",
+   "vi": "Cộng bao nhiêu điểm NEWS-2 khi cần thở oxy hỗ trợ để duy trì độ bão hòa khuyến cáo?",
+   "lo": "ເພີ່ມຄະແນນ NEWS-2 ຈັກຄະແນນ ເມື່ອຕ້ອງການອົກຊີແຊນເສີມເພື່ອຮັກສາຄວາມອີ່ມຕົວທີ່ແນະນຳ?",
+   "expected_en": "Add 2 points.",
+   "expected_km": "បន្ថែម ២ ពិន្ទុ។"
+  },
+  {
+   "id": 12,
+   "section": "Early warning score in hospital",
+   "en": "What three criteria make up qSOFA outside the ICU?",
+   "km": "តើលក្ខខណ្ឌ ៣ ណាខ្លះដែលបង្កើតជា qSOFA នៅក្រៅ ICU?",
+   "vi": "Ba tiêu chí nào tạo thành qSOFA ngoài ICU?",
+   "lo": "ເງື່ອນໄຂ 3 ຢ່າງໃດ ທີ່ປະກອບເປັນ qSOFA ນອກ ICU?",
+   "expected_en": "Altered mental status, systolic blood pressure 100 mmHg or less, and respiratory rate 22 breaths per minute or more. qSOFA is positive when any two criteria are present.",
+   "expected_km": "ស្មារតីប្រែប្រួល សម្ពាធឈាមស៊ីស្តូលិក ១០០ mmHg ឬទាបជាង និងអត្រាដកដង្ហើម ២២ ដង/នាទី ឬច្រើនជាង។ qSOFA វិជ្ជមាននៅពេលមានលក្ខខណ្ឌណាមួយ ២។"
+  },
+  {
+   "id": 13,
+   "section": "Shock",
+   "en": "What are the four recognized types of shock?",
+   "km": "តើស្ហុក ៤ ប្រភេទដែលត្រូវបានទទួលស្គាល់មានអ្វីខ្លះ?",
+   "vi": "Bốn loại sốc được công nhận là gì?",
+   "lo": "ຊ໊ອກ 4 ປະເພດທີ່ໄດ້ຮັບການຍອມຮັບ ມີຫຍັງແດ່?",
+   "expected_en": "Hypovolemic, distributive, cardiogenic and obstructive shock.",
+   "expected_km": "ស្ហុកដោយបាត់បង់បរិមាណឈាម (hypovolemic), ស្ហុកបែបចែកចាយ (distributive), ស្ហុកបេះដូង (cardiogenic) និងស្ហុកដោយស្ទះ (obstructive)។"
+  },
+  {
+   "id": 14,
+   "section": "Shock",
+   "en": "Which three clinical 'windows' are used to identify tissue hypoperfusion in shock?",
+   "km": "តើ 'បង្អួច' គ្លីនិក ៣ ណាខ្លះត្រូវបានប្រើដើម្បីសម្គាល់ការបញ្ជូនឈាមទៅជាលិកាមិនគ្រប់គ្រាន់ក្នុងស្ហុក?",
+   "vi": "Ba 'cửa sổ' lâm sàng nào được dùng để nhận biết giảm tưới máu mô trong sốc?",
+   "lo": "'ປ່ອງຢ້ຽມ' ທາງຄລີນິກ 3 ຢ່າງໃດ ທີ່ໃຊ້ເພື່ອລະບຸການໄຫຼວຽນເລືອດໄປເນື້ອເຍື່ອບໍ່ພຽງພໍ ໃນພາວະຊ໊ອກ?",
+   "expected_en": "Cutaneous, renal and neurologic signs. Cutaneous (skin that is cold and clammy, with vasoconstriction and cyanosis, findings that are most evident in low-flow states). Renal (urine output of <0.5 ml/kg/h). Neurologic (altered mental state, which typically includes obtundation, disorientation, \nand confusion).",
+   "expected_km": "សញ្ញាតាមស្បែក តម្រងនោម និងប្រព័ន្ធប្រសាទ។"
+  },
+  {
+   "id": 15,
+   "section": "Shock",
+   "en": "What initial isotonic crystalloid volume does the guideline recommend for shock?",
+   "km": "តើគោលការណ៍ណែនាំផ្តល់បរិមាណសារធាតុរាវ crystalloid isotonic ដំបូងប៉ុន្មានសម្រាប់ស្ហុក?",
+   "vi": "Hướng dẫn khuyến cáo thể tích dịch tinh thể đẳng trương ban đầu bao nhiêu cho sốc?",
+   "lo": "ແນວທາງແນະນຳປະລິມານນ້ຳເກືອ isotonic crystalloid ເບື້ອງຕົ້ນເທົ່າໃດ ສຳລັບພາວະຊ໊ອກ?",
+   "expected_en": "Give 20 to 40 mL/kg rapidly over 10 to 20 minutes. Use Ringer lactate generally, but 0.9% sodium chloride for brain injury.",
+   "expected_km": "ផ្តល់ ២០-៤០ មីលីលីត្រ/គីឡូក្រាមយ៉ាងលឿនក្នុងរយៈពេល ១០-២០ នាទី។ ជាទូទៅប្រើ Ringer lactate ប៉ុន្តែប្រើ sodium chloride ០.៩% សម្រាប់របួសខួរក្បាល។"
+  },
+  {
+   "id": 16,
+   "section": "Hemorrhagic shock",
+   "en": "What tranexamic acid regimen is recommended for a bleeding trauma patient?",
+   "km": "តើរបៀបផ្តល់ tranexamic acid អ្វីដែលត្រូវបានណែនាំសម្រាប់អ្នកជំងឺរបួសដែលកំពុងហូរឈាម?",
+   "vi": "Phác đồ acid tranexamic nào được khuyến cáo cho bệnh nhân chấn thương đang chảy máu?",
+   "lo": "ແນະນຳການໃຫ້ຢາ tranexamic acid ແບບໃດ ສຳລັບຄົນເຈັບບາດເຈັບທີ່ມີເລືອດອອກ?",
+   "expected_en": "Give 1 g over 10 minutes as soon as possible and within 3 hours of injury, followed by 1 g infused over 8 hours.",
+   "expected_km": "ផ្តល់ ១ ក្រាមក្នុងរយៈពេល ១០ នាទី ឱ្យបានឆាប់បំផុត និងក្នុងរយៈពេល ៣ ម៉ោងបន្ទាប់ពីរបួស បន្ទាប់មកបញ្ចូល ១ ក្រាមក្នុងរយៈពេល ៨ ម៉ោង។"
+  },
+  {
+   "id": 17,
+   "section": "Hemorrhagic shock",
+   "en": "What findings make up the Assessment of Blood Consumption (ABC) score?",
+   "km": "តើសញ្ញាអ្វីខ្លះដែលបង្កើតជាពិន្ទុ Assessment of Blood Consumption (ABC)?",
+   "vi": "Điểm ABC (Assessment of Blood Consumption) gồm những dấu hiệu nào?",
+   "lo": "ຄະແນນ Assessment of Blood Consumption (ABC) ປະກອບດ້ວຍຜົນການກວດຫຍັງແດ່?",
+   "expected_en": "Penetrating mechanism, systolic blood pressure 90 mmHg or less, heart rate 120 beats/minute or more, and a positive FAST examination. Each scores 1 point; a total of 2 or more suggests likely need for massive transfusion.",
+   "expected_km": "របួសជ្រៀតចូល សម្ពាធឈាមស៊ីស្តូលិក ៩០ mmHg ឬទាបជាង ចង្វាក់បេះដូង ១២០ ដង/នាទី ឬច្រើនជាង និងលទ្ធផល FAST វិជ្ជមាន។ មួយៗបាន ១ ពិន្ទុ; សរុប ២ ពិន្ទុ ឬច្រើនជាងបង្ហាញថាអាចត្រូវការបញ្ចូលឈាមបរិមាណច្រើន។"
+  },
+  {
+   "id": 18,
+   "section": "Stroke syndrome in emergency",
+   "en": "What does the BE FAST mnemonic stand for when screening for stroke?",
+   "km": "តើអក្សរកាត់ BE FAST តំណាងឱ្យអ្វីខ្លះនៅពេលស្វែងរកសញ្ញាដាច់សរសៃឈាមខួរក្បាល?",
+   "vi": "Từ viết tắt BE FAST trong sàng lọc đột quỵ có nghĩa là gì?",
+   "lo": "ຕົວຫຍໍ້ BE FAST ໝາຍເຖິງຫຍັງ ໃນການກວດຄັດກອງເສັ້ນເລືອດສະໝອງ (stroke)?",
+   "expected_en": "Balance impairment, Eye/visual loss, Facial droop, Arm drift, abnormal Speech, and Time to call emergency services.",
+   "expected_km": "បាត់បង់តុល្យភាព បាត់បង់ការមើលឃើញក្នុងភ្នែកឬវាលមើល មុខធ្លាក់ ដៃធ្លាក់ ការនិយាយមិនប្រក្រតី និងពេលវេលាហៅសេវាសង្គ្រោះបន្ទាន់។"
+  },
+  {
+   "id": 19,
+   "section": "Stroke syndrome in emergency",
+   "en": "What immediate imaging does the guideline require for all suspected acute stroke on arrival?",
+   "km": "តើការថតរូបភាពបន្ទាន់អ្វីដែលគោលការណ៍ណែនាំតម្រូវសម្រាប់អ្នកជំងឺសង្ស័យដាច់សរសៃឈាមខួរក្បាលស្រួចស្រាវទាំងអស់ពេលមកដល់?",
+   "vi": "Hướng dẫn yêu cầu chụp chẩn đoán hình ảnh nào ngay khi đến viện cho mọi trường hợp nghi đột quỵ cấp?",
+   "lo": "ແນວທາງກຳນົດໃຫ້ຖ່າຍພາບຫຍັງທັນທີທີ່ມາຮອດ ສຳລັບທຸກກໍລະນີທີ່ສົງໄສວ່າເປັນເສັ້ນເລືອດສະໝອງແບບກະທັນຫັນ?",
+   "expected_en": "An emergency non-contrast head CT, primarily to exclude intracranial bleeding and other stroke mimics and to identify contraindications to thrombolysis.",
+   "expected_km": "ថត CT ក្បាលបន្ទាន់ដោយមិនប្រើសារធាតុ contrast ជាចម្បងដើម្បីបដិសេធការហូរឈាមក្នុងក្បាល និងជំងឺផ្សេងដែលស្រដៀងដាច់សរសៃឈាមខួរក្បាល និងសម្គាល់ការហាមឃាត់ចំពោះ thrombolysis។"
+  },
+  {
+   "id": 20,
+   "section": "Coma",
+   "en": "What treatment does the guideline recommend for hypoglycaemia in an adult patient with coma?",
+   "km": "តើគោលការណ៍ណែនាំផ្តល់ការព្យាបាលអ្វីសម្រាប់ជាតិស្ករក្នុងឈាមទាបចំពោះអ្នកជំងឺពេញវ័យដែលសន្លប់?",
+   "vi": "Hướng dẫn khuyến cáo điều trị gì cho hạ đường huyết ở bệnh nhân người lớn bị hôn mê?",
+   "lo": "ແນວທາງແນະນຳການປິ່ນປົວຫຍັງ ສຳລັບນ້ຳຕານໃນເລືອດຕ່ຳ ໃນຄົນເຈັບຜູ້ໃຫຍ່ທີ່ສະຫຼົບ (coma)?",
+   "expected_en": "Give 50 mL of 50% dextrose intravenously, once or divided into two doses, followed by a 10% dextrose infusion; recheck blood glucose after 10 to 15 minutes.",
+   "expected_km": "ផ្តល់ dextrose ៥០% ចំនួន ៥០ មីលីលីត្រតាមសរសៃឈាម ម្តង ឬបែងចែកជា ២ ដូស បន្ទាប់មកបញ្ចូល dextrose ១០%; ពិនិត្យជាតិស្ករក្នុងឈាមឡើងវិញក្រោយ ១០-១៥ នាទី។"
+  }
+ ]
+}

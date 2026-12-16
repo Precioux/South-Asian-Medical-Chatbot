@@ -1,0 +1,665 @@
+{
+ "1": {
+  "section": 1,
+  "chapter": "I",
+  "title": {
+   "en": "Assessment the Patients in Emergency Room",
+   "km": "ការវាយតម្លៃអ្នកជំងឺនៅបន្ទប់សង្គ្រោះបន្ទាន់",
+   "lo": "ການປະເມີນຜູ່ປ່ວຍໃນຫ້ອງສະຸກເສີນ",
+   "vi": "Đánh giá Bệnh nhân tại Phòng Cấp cứu"
+  },
+  "first_page": 4,
+  "last_page": 16,
+  "chunks": 30
+ },
+ "2": {
+  "section": 2,
+  "chapter": "I",
+  "title": {
+   "en": "Oxygen Therapy and Respiratory Supports",
+   "km": "ការព្យាបាលដោយអុកស៊ីសែន និងការទ្រទ្រង់ផ្លូវដង្ហើម",
+   "lo": "ການບຳບັດດ້ວຍອົກຊີເຈນ ແລະ ການຊ່ວຍເຫລືອທາງລະບົບຫາຍໃຈ",
+   "vi": "Liệu Pháp Oxy và Hỗ Trợ Hô Hấp"
+  },
+  "first_page": 17,
+  "last_page": 28,
+  "chunks": 25
+ },
+ "3": {
+  "section": 3,
+  "chapter": "I",
+  "title": {
+   "en": "Early Warning Score in Hospital",
+   "km": "Early Warning Score នៅមន្ទីរពេទ្យ",
+   "lo": "ຄະແນນເຕືອນໄພຕົ້ນທີໃນໂຮງໝໍ",
+   "vi": "Điểm Cảnh Báo Sớm trong Bệnh Viện"
+  },
+  "first_page": 29,
+  "last_page": 35,
+  "chunks": 18
+ },
+ "4": {
+  "section": 4,
+  "chapter": "I",
+  "title": {
+   "en": "Shock",
+   "km": "Shock",
+   "lo": "ໂຊ໊ກ",
+   "vi": "Sốc"
+  },
+  "first_page": 36,
+  "last_page": 49,
+  "chunks": 33
+ },
+ "5": {
+  "section": 5,
+  "chapter": "I",
+  "title": {
+   "en": "Hemorrhagic Shock",
+   "km": "ការឆក់ឈាម",
+   "lo": "ການຊ໊ອກຈາກເລືອດອອກ",
+   "vi": "Sốc Xuất Huyết"
+  },
+  "first_page": 50,
+  "last_page": 62,
+  "chunks": 28
+ },
+ "6": {
+  "section": 6,
+  "chapter": "I",
+  "title": {
+   "en": "Stroke Syndrome in Emergency",
+   "km": "ជំងឺសណ្ដកឈាមក្នុងបន្ទប់សង្គ្រោះបន្ទាន់",
+   "lo": "ໂຣກລັກສະນະອັອກຊີເດັນໃນສະຖານະການສຸກເສີນ",
+   "vi": "Hội chứng Đột quỵ trong Cấp cứu"
+  },
+  "first_page": 63,
+  "last_page": 75,
+  "chunks": 32
+ },
+ "7": {
+  "section": 7,
+  "chapter": "I",
+  "title": {
+   "en": "Coma",
+   "km": "ជំងឺ​គុំា",
+   "lo": "ໂຄມາ",
+   "vi": "Tình trạng hôn mê"
+  },
+  "first_page": 76,
+  "last_page": 85,
+  "chunks": 22
+ },
+ "8": {
+  "section": 8,
+  "chapter": "I",
+  "title": {
+   "en": "Allergic Reaction",
+   "km": "ប្រតិកម្ម​អាឡែរហ្សី",
+   "lo": "ການແລ້ວໄພ້ທາງການແພ້",
+   "vi": "Phản Ứng Dị Ứng"
+  },
+  "first_page": 86,
+  "last_page": 94,
+  "chunks": 22
+ },
+ "9": {
+  "section": 9,
+  "chapter": "I",
+  "title": {
+   "en": "General Management of Poisoning",
+   "km": "ការគ្រប់គ្រងជាតិពុលទូទៅ",
+   "lo": "ການຄຸ້ມຄອງພິດທັງໝົດ",
+   "vi": "Quản lý Tổng quát Tình trạng Ngộ độc"
+  },
+  "first_page": 95,
+  "last_page": 106,
+  "chunks": 31
+ },
+ "10": {
+  "section": 10,
+  "chapter": "I",
+  "title": {
+   "en": "Paracetamol Poisoning",
+   "km": "ការពុលដោយ Paracetamol",
+   "lo": "ການເປັນພິດຈາກ Paracetamol",
+   "vi": "Ngộ độc Paracetamol"
+  },
+  "first_page": 107,
+  "last_page": 115,
+  "chunks": 17
+ },
+ "11": {
+  "section": 11,
+  "chapter": "I",
+  "title": {
+   "en": "Methamphetamines Poisoning",
+   "km": "ការពុលដោយ Methamphetamines",
+   "lo": "ການເປັນພິດຈາກ Methamphetamines",
+   "vi": "Ngộ độc Methamphetamines"
+  },
+  "first_page": 116,
+  "last_page": 122,
+  "chunks": 17
+ },
+ "12": {
+  "section": 12,
+  "chapter": "I",
+  "title": {
+   "en": "Organophosphate and Carbamate Insecticides Poisoning",
+   "km": "ការពុលដោយថ្នាំសំលាប់សត្វល្អិតប្រភេទ Organophosphate និង Carbamate",
+   "lo": "ການເປັນພິດຈາກຢາຂ້າແມງໄພອໍແກໂນຟອສເຟດ ແລະ ຄາຣາເມດ",
+   "vi": "Ngộ độc Thuốc trừ sâu Organophosphate và Carbamate"
+  },
+  "first_page": 123,
+  "last_page": 131,
+  "chunks": 18
+ },
+ "13": {
+  "section": 13,
+  "chapter": "I",
+  "title": {
+   "en": "Methanol And Ethylene Glycol Intoxication",
+   "km": "ការស្រវាំងជាតិមេថានុល និងអេទីលេន គ្លីកុល",
+   "lo": "ການເປັນພິດຈາກ Methanol ແລະ Ethylene Glycol",
+   "vi": "Ngộ độc Methanol và Ethylene Glycol"
+  },
+  "first_page": 132,
+  "last_page": 140,
+  "chunks": 20
+ },
+ "14": {
+  "section": 14,
+  "chapter": "I",
+  "title": {
+   "en": "Cardiopulmonary Arrest Basic and Advance Cardiac Life Support",
+   "km": "ការឈប់បេះដូង និងការទ្រទ្រង់ជីវិតបេះដូងជាមូលដ្ឋាន និងកម្រិតខ្ពស់",
+   "lo": "ການຢຸດຫມາຍຄວາມຂອງຫົວໃຈແລະປອດ ການຊ່ວຍຊີບຫົວໃຈຂັ້ນພື້ນຖານ ແລະ ຂັ້ນສູງ",
+   "vi": "Ngừng Tim Phổi Cơ Bản và Hồi Sức Tim Mạch Nâng Cao"
+  },
+  "first_page": 141,
+  "last_page": 158,
+  "chunks": 34
+ },
+ "15": {
+  "section": 15,
+  "chapter": "I",
+  "title": {
+   "en": "Acute Metabolic Complication of Diabetes Mellitus, Hyperosmolar Hyperglycemia State",
+   "km": "ភាពស្មុគស្មាញនៃការប្បញ្ហារ៉ាំរ៉ៃស្រួចស្រាវរបស់ជំងឺទឹកថ្នាំផ្អែម, ស្ថានភាពអ៊ីប៉ើអូស្ម៉ូល័រអ៊ីប៉ើក្លីស៊ីមីយ៉ា",
+   "lo": "ອາການແຊກຊ້ອນທາງເມືອງພັນຂອງໂຣຄເບົາຫວານ, ສະຖະນະພາບ Hyperosmolar Hyperglycemia",
+   "vi": "Biến Chứng Thường Gặp Đột Ngột Do Rối Loạn Chuyển Hóa Trong Đái Tháo Đường, Tình Trạng Tăng Đường Huyết Quá Thẩm Thấu"
+  },
+  "first_page": 159,
+  "last_page": 166,
+  "chunks": 17
+ },
+ "16": {
+  "section": 16,
+  "chapter": "I",
+  "title": {
+   "en": "Traumatism In Adult",
+   "km": "របួសក្នុងមនុស្សពេញវ័យ",
+   "lo": "ການບາດເຈັບໃນຜູ້ໃຫຍ່",
+   "vi": "Chấn Thương Ở Người Lớn"
+  },
+  "first_page": 167,
+  "last_page": 176,
+  "chunks": 23
+ },
+ "17": {
+  "section": 17,
+  "chapter": "I",
+  "title": {
+   "en": "Initial Management of Head Trauma",
+   "km": "ការគ្រប់គ្រងដំបូងនៃរបួសក្បាល",
+   "lo": "ການຈັດການເບື້ອງຕົ້ນຂອງການບາດເຈັບຫົວ",
+   "vi": "Xử trí ban đầu chấn thương sọ não"
+  },
+  "first_page": 177,
+  "last_page": 183,
+  "chunks": 16
+ },
+ "18": {
+  "section": 18,
+  "chapter": "I",
+  "title": {
+   "en": "Initial Management of chest Trauma",
+   "km": "ការគ្រប់គ្រងដំបូងនៃរបួសទ្រូង",
+   "lo": "ການຈັດການເບື້ອງຕົ້ນຂອງການບາດເຈັບບໍລິເວນເອິກ",
+   "vi": "Quản lý ban đầu của chấn thương ngực"
+  },
+  "first_page": 184,
+  "last_page": 192,
+  "chunks": 13
+ },
+ "19": {
+  "section": 19,
+  "chapter": "I",
+  "title": {
+   "en": "Acute Abdominal Syndrome",
+   "km": "ជំងឺបន្ទាន់ពោះស្រួចស្រាវ",
+   "lo": "ໂຣກກໍາມະໂຣກທ້ອງສຸກເສີນ",
+   "vi": "Hội chứng Cấp cứu Thống bụng"
+  },
+  "first_page": 193,
+  "last_page": 200,
+  "chunks": 22
+ },
+ "20": {
+  "section": 20,
+  "chapter": "I",
+  "title": {
+   "en": "Hyperkalemia",
+   "km": "ភាពខ្ពស់នៃប៉ូតាស្យូមក្នុងឈាម (Hyperkalemia)",
+   "lo": "ເກີນໂພແຕດຊີເມີຍ (Hyperkalemia)",
+   "vi": "Tăng kali máu"
+  },
+  "first_page": 202,
+  "last_page": 209,
+  "chunks": 16
+ },
+ "21": {
+  "section": 21,
+  "chapter": "I",
+  "title": {
+   "en": "Hypokalemia",
+   "km": "ភាពខ្វះប៉ូតាស្យូមក្នុងឈាម (Hypokalemia)",
+   "lo": "ໂພແຕສເຊັຽຕ່ຳ",
+   "vi": "Hạ kali máu"
+  },
+  "first_page": 210,
+  "last_page": 218,
+  "chunks": 18
+ },
+ "22": {
+  "section": 22,
+  "chapter": "I",
+  "title": {
+   "en": "Hypernatremia",
+   "km": "ភាពខុសតុល្យភាពជាតិសូដ្យូមខ្ពស់ក្នុងឈាម (Hypernatremia)",
+   "lo": "Hypernatremia",
+   "vi": "Tăng natri máu"
+  },
+  "first_page": 219,
+  "last_page": 225,
+  "chunks": 15
+ },
+ "23": {
+  "section": 23,
+  "chapter": "I",
+  "title": {
+   "en": "Hyponatremia",
+   "km": "ភាពថយចុះជាតិ​សូ​ដ្យូម​ក្នុង​ឈាម (Hyponatremia)",
+   "lo": "ໂຊເດັຽມໃນເລືອດຕ່ຳ",
+   "vi": "Hạ natri máu"
+  },
+  "first_page": 228,
+  "last_page": 234,
+  "chunks": 16
+ },
+ "24": {
+  "section": 24,
+  "chapter": "I",
+  "title": {
+   "en": "Sepsis and Septic Shock, Empirical Antibiotherapy",
+   "km": "ជំងឺ sepsis និង septic shock, ការប្រើ antibiotics ជាមូលដ្ឋាន",
+   "lo": "ເຊັບຊີສ ແລະ ໂຊ໊ກເຊັບຊີສ, ການປິ່ນປົວດ້ວຍຢາຂ້າເຊື້ອແບບປະສົບການ",
+   "vi": "Nhiễm trùng huyết và Sốc nhiễm trùng, Kháng sinh thực nghiệm"
+  },
+  "first_page": 236,
+  "last_page": 243,
+  "chunks": 20
+ },
+ "25": {
+  "section": 25,
+  "chapter": "I",
+  "title": {
+   "en": "Severe Acute Respiratory infection (SARI) And Influenza",
+   "km": "ការឆ្លងមេរោគផ្លូវដង្ហើមស្រួចស្រាវធ្ងន់ (SARI) និងជំងឺគ្រុនផ្តាសាយ",
+   "lo": "ການຕິດເຊື້ອທາງລະບົບຫາຍໃຈຢ່າງຮຸນແຮງ (SARI) ແລະ ອິນຟຼູເອັນຊາ",
+   "vi": "Nhiễm trùng Đường hô hấp Cấp tính Nghiêm trọng (SARI) và Cúm"
+  },
+  "first_page": 244,
+  "last_page": 252,
+  "chunks": 22
+ },
+ "26": {
+  "section": 26,
+  "chapter": "I",
+  "title": {
+   "en": "Snake Bites",
+   "km": "គ្រួសពីពិសាជង្កែ",
+   "lo": "ການກັດງູ",
+   "vi": "Cắn rắn"
+  },
+  "first_page": 253,
+  "last_page": 262,
+  "chunks": 23
+ },
+ "27": {
+  "section": 27,
+  "chapter": "I",
+  "title": {
+   "en": "Massive blood Transfusion",
+   "km": "ការបញ្ចូលឈាមច្រើនលើសលប់",
+   "lo": "ການສູບເລືອດໃນຈໍານວນຫຼວງຫຼາຍ",
+   "vi": "Truyền Máu Khối Lượng Lớn"
+  },
+  "first_page": 263,
+  "last_page": 270,
+  "chunks": 22
+ },
+ "28": {
+  "section": 28,
+  "chapter": "II",
+  "title": {
+   "en": "Acute Coronary Syndrome St-elevation Myocardial Infarction (STEMI)",
+   "km": "ជំងឺបន្ទាន់សរីរទ្រូងបេះដូងប្រភេទ ST-elevation Myocardial Infarction (STEMI)",
+   "lo": "ໂຣງກໍາມະພັນຫຼອດເລືອດຫົວໃຈສຸກເສີນ ອາການຫົວໃຈເສຍຫາຍແບບສູງຂຶ້ນ (STEMI)",
+   "vi": "Hội chứng Động mạch Vành Cấp tính Nhồi máu Cơ tim có ST chênh lên (STEMI)"
+  },
+  "first_page": 272,
+  "last_page": 279,
+  "chunks": 18
+ },
+ "29": {
+  "section": 29,
+  "chapter": "II",
+  "title": {
+   "en": "Acute Coronary Syndrome (ACS)NON-ST Elevation Myocardial Infarction (NSTEMI)",
+   "km": "ជំងឺបន្ទាន់សរីរទ្រូង (ACS) ជំងឺសរីរទ្រូងស្លាប់ដែលមិនមានការលើកឡើង ST (NSTEMI)",
+   "lo": "ໂຣງກໍາມະພັນຫຼອດເລືອດຫົວໃຈສຸກເສີນ (ACS) ການເກີດການເສຍຊີວິດຂອງກ້າມເນື້ອຫົວໃຈແບບບໍ່ສູງຂຶ້ນຂອງ ST (NSTEMI)",
+   "vi": "Hội chứng Động mạch Vành Cấp tính (ACS) Nhồi máu Cơ tim Không ST chênh lên (NSTEMI)"
+  },
+  "first_page": 280,
+  "last_page": 287,
+  "chunks": 25
+ },
+ "30": {
+  "section": 30,
+  "chapter": "II",
+  "title": {
+   "en": "Chronic Coronary Syndrome",
+   "km": "ជំងឺ​សរីរាង្គ​បេះដូង​ជាប់​រាំង​អស់​ពេល​វេលា​វែង",
+   "lo": "ໂຣຄຫຼອດເລືອດຫົວໃຈເຮື້ອຮານ",
+   "vi": "Hội chứng Mạch vành Mạn tính"
+  },
+  "first_page": 289,
+  "last_page": 292,
+  "chunks": 10
+ },
+ "31": {
+  "section": 31,
+  "chapter": "II",
+  "title": {
+   "en": "Emergency Tachy-Arrhythmia",
+   "km": "ស្ថានភាពជំងឺច្រេះបេះដូង​បន្ទាន់",
+   "lo": "ອາການຫົວໃຈເຕັ້ນໄວເກີນໄປໃນສະຖານະການສຸກເສີນ",
+   "vi": "Nhịp tim nhanh xoang cấp cứu"
+  },
+  "first_page": 293,
+  "last_page": 301,
+  "chunks": 11
+ },
+ "32": {
+  "section": 32,
+  "chapter": "II",
+  "title": {
+   "en": "Emergency Bradycardia",
+   "km": "Bradycardia អាសអាត្យ",
+   "lo": "Bradycardia ໄລຍະສຸກເສີນ",
+   "vi": "Bradycardia Khẩn Cấp"
+  },
+  "first_page": 302,
+  "last_page": 305,
+  "chunks": 9
+ },
+ "33": {
+  "section": 33,
+  "chapter": "II",
+  "title": {
+   "en": "Pulmonary Embolism",
+   "km": "ការធ្លាក់កំណាត់ក្នុងសួត (Pulmonary Embolism)",
+   "lo": "ການອຸດຕັນໃນປອດ (Pulmonary Embolism)",
+   "vi": "Thuyên Tắc Phổi"
+  },
+  "first_page": 306,
+  "last_page": 312,
+  "chunks": 17
+ },
+ "34": {
+  "section": 34,
+  "chapter": "II",
+  "title": {
+   "en": "Acute Pulmonary Edema",
+   "km": "ជំងឺ​ហើម​ថ្លើម​ស្រួច​ៗ",
+   "lo": "ໂຣກບວມປອດຢ່າງຮຸນແຮງ",
+   "vi": "Phù Phổi Cấp Tính"
+  },
+  "first_page": 313,
+  "last_page": 319,
+  "chunks": 13
+ },
+ "35": {
+  "section": 35,
+  "chapter": "II",
+  "title": {
+   "en": "Hypertension",
+   "km": "ជំងឺលើសឈាម",
+   "lo": "ຄວາມດັນໂລຫິດສູງ",
+   "vi": "Tăng huyết áp"
+  },
+  "first_page": 320,
+  "last_page": 331,
+  "chunks": 19
+ },
+ "36": {
+  "section": 36,
+  "chapter": "II",
+  "title": {
+   "en": "Chronic Heart failure",
+   "km": "ការបរាជ័យ​នៃ​ជំងឺ​បេះ​ដូង​រ៉ាំ​រ៉ៃ",
+   "lo": "ໄຮ້ຫົວໃຈລົ້ມເຫຼວແບບເຮືອນຮັກ",
+   "vi": "Suy tim mạn tính"
+  },
+  "first_page": 332,
+  "last_page": 344,
+  "chunks": 19
+ },
+ "37": {
+  "section": 37,
+  "chapter": "II",
+  "title": {
+   "en": "Aortic regurgitation (AR)",
+   "km": "ការហូរច្រាសនៃសួត (AR)",
+   "lo": "ການໄຫຼຄືນຂອງເລືອດຜ່ານລິດຈີກ (AR)",
+   "vi": "Hở van động mạch chủ (AR)"
+  },
+  "first_page": 346,
+  "last_page": 352,
+  "chunks": 10
+ },
+ "38": {
+  "section": 38,
+  "chapter": "II",
+  "title": {
+   "en": "Aortic Stenosis (AS)",
+   "km": "ការរួមតូចនៃសរសៃឈាមបេះដូងអ័រតា (AS)",
+   "lo": "ການຄັບແຄບຂອງເສັ້ນເລືອດຫຼອດໃຫຍ່ (AS)",
+   "vi": "Hẹp van động mạch chủ (AS)"
+  },
+  "first_page": 353,
+  "last_page": 358,
+  "chunks": 9
+ },
+ "39": {
+  "section": 39,
+  "chapter": "II",
+  "title": {
+   "en": "Management of Aortic Aneurysm",
+   "km": "ការគ្រប់គ្រងជំងឺបែកតាំងនៃបំពង់ឈាម Aorta",
+   "lo": "ການຄຸ້ມຄອງ Aortic Aneurysm",
+   "vi": "Quản lý Phình Động mạch Chủ"
+  },
+  "first_page": 359,
+  "last_page": 363,
+  "chunks": 12
+ },
+ "40": {
+  "section": 40,
+  "chapter": "II",
+  "title": {
+   "en": "Mitral Regurgitation (MR)",
+   "km": "ការហៀរត្រឡប់នៃលលប Mitral (MR)",
+   "lo": "Mitral Regurgitation (MR) ປະກົດການໄຫຼຄືນຂອງຈິດຫຼັງ (MR)",
+   "vi": "Hở Van Hai Lá (MR)"
+  },
+  "first_page": 364,
+  "last_page": 370,
+  "chunks": 12
+ },
+ "41": {
+  "section": 41,
+  "chapter": "II",
+  "title": {
+   "en": "Mitral Stenosis (MS)",
+   "km": "ការរួមតូចនៃលលបត្រេះ (MS)",
+   "lo": "ການຄັບແຄບຂອງຈິດຫຼັງຫົວໃຈ (MS)",
+   "vi": "Hẹp van hai lá (MS)"
+  },
+  "first_page": 371,
+  "last_page": 378,
+  "chunks": 12
+ },
+ "42": {
+  "section": 42,
+  "chapter": "II",
+  "title": {
+   "en": "Management And Surveillance of Prosthetic Valves",
+   "km": "ការគ្រប់គ្រង និងតាមដាន វ៉ាល់បេះដូងក្លែង",
+   "lo": "ການຄຸ້ມຄອງ ແລະ ການກວດສັງເກດວາວປະດິດ",
+   "vi": "Quản lý và Theo dõi Van Nhân tạo"
+  },
+  "first_page": 379,
+  "last_page": 383,
+  "chunks": 12
+ },
+ "43": {
+  "section": 43,
+  "chapter": "II",
+  "title": {
+   "en": "Deep Venous Thrombosis",
+   "km": "ការធ្លាក់កំណាត់ឈាមក្នុងសរសៃគូថជ្រៅ",
+   "lo": "ການແຂງຕົວຂອງເສັ້ນເລືອດໃຕ້ຜິວເລິກ (Deep Venous Thrombosis)",
+   "vi": "Huyết khối tĩnh mạch sâu"
+  },
+  "first_page": 384,
+  "last_page": 389,
+  "chunks": 15
+ },
+ "44": {
+  "section": 44,
+  "chapter": "II",
+  "title": {
+   "en": "Prevention Of Deep Venous Thrombosis",
+   "km": "ការបង្ការ​ការ​កើត​កំណាត់​ឈាម​ក្នុង​សរសៃ​គោក​ធំ",
+   "lo": "ການປ້ອງກັນການເກີດກ້ອນເລືອດໃນເສັ້ນເລືອດເດິກ",
+   "vi": "Phòng ngừa Thuyên tắc Tĩnh mạch Sâu"
+  },
+  "first_page": 390,
+  "last_page": 393,
+  "chunks": 12
+ },
+ "45": {
+  "section": 45,
+  "chapter": "II",
+  "title": {
+   "en": "Infectious Endocarditis",
+   "km": "ជំងឺ​អេ​ន្ទូ​កា​ឌី​ធី​ស​បង្ក​ដោយ​ការ​ឆ្លង​រោគ",
+   "lo": "ການອັກເສບປາຍຫົວໃຈຈາກການຕິດເຊື້ອ",
+   "vi": "Viêm nội tâm mạc nhiễm trùng"
+  },
+  "first_page": 394,
+  "last_page": 403,
+  "chunks": 46
+ },
+ "46": {
+  "section": 46,
+  "chapter": "II",
+  "title": {
+   "en": "Infectious Endocarditis",
+   "km": "ជំងឺ​អេ​ន្ទូ​កា​ឌី​ធី​ស​បង្ក​ដោយ​ការ​ឆ្លង​រោគ",
+   "lo": "ການອັກເສບປາຍຫົວໃຈຈາກການຕິດເຊື້ອ",
+   "vi": "Viêm nội tâm mạc nhiễm trùng"
+  },
+  "first_page": 404,
+  "last_page": 413,
+  "chunks": 45
+ },
+ "47": {
+  "section": 47,
+  "chapter": "II",
+  "title": {
+   "en": "Pericarditis",
+   "km": "ជំងឺជាប់ស្បូនបេះដូង (Pericarditis)",
+   "lo": "ເປຣິກາດິໄທສ໌",
+   "vi": "Viêm màng ngoài tim"
+  },
+  "first_page": 415,
+  "last_page": 418,
+  "chunks": 9
+ },
+ "48": {
+  "section": 48,
+  "chapter": "II",
+  "title": {
+   "en": "Constrictive Pericarditis",
+   "km": "ជំងឺជាប់ស្វិតនៃស្រោមបេះដូង (Constrictive Pericarditis)",
+   "lo": "ເປຣິກາດິໄທຕິດທີ່ເປັນພະຍາດຫຍໍ້",
+   "vi": "Viêm màng ngoài tim co thắt"
+  },
+  "first_page": 419,
+  "last_page": 427,
+  "chunks": 15
+ },
+ "49": {
+  "section": 49,
+  "chapter": "II",
+  "title": {
+   "en": "Management of Cardiovascular Diseases During Pregnancy",
+   "km": "ការគ្រប់គ្រងជំងឺសរសៃឈាមបេះដូងអំឡុងពេលមានផ្ទៃពោះ",
+   "lo": "ການຄຸ້ມຄອງໂຣຄພະຍາດຫົວໃຈແລະຫຼອດເລືອດໃນລະຫວ່າງການຖືພາ",
+   "vi": "Quản lý các Bệnh Tim mạch trong Thai kỳ"
+  },
+  "first_page": 428,
+  "last_page": 450,
+  "chunks": 53
+ },
+ "50": {
+  "section": 50,
+  "chapter": "II",
+  "title": {
+   "en": "Cardiovascular Drugs and Pregnancy",
+   "km": "ឱសថបេះដូង និង ការពរពោះ",
+   "lo": "ຢາເສີມ cardiovascular ແລະ ການຖືພາ",
+   "vi": "Thuốc Tim Mạch và Thai Kỳ"
+  },
+  "first_page": 451,
+  "last_page": 455,
+  "chunks": 15
+ },
+ "51": {
+  "section": 51,
+  "chapter": "II",
+  "title": {
+   "en": "Cardiac Evaluation before NON-Cardiac Surgery (NCS)",
+   "km": "ការវាយតម្លៃជំងឺបេះដូងមុនការវះកាត់ដែលមិនទាក់ទងនឹងជំងឺបេះដូង (NCS)",
+   "lo": "ການປະເມີນຜົນຫົວໃຈກ່ອນການຜ່າຕັດທີ່ບໍ່ກ່ຽວກັບຫົວໃຈ (NCS)",
+   "vi": "Đánh giá Tim mạch trước Phẫu thuật Không Tim mạch (NCS)"
+  },
+  "first_page": 456,
+  "last_page": 461,
+  "chunks": 14
+ }
+}

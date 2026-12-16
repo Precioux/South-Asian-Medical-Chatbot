@@ -1,0 +1,10 @@
+{
+ "beta": 0.4,
+ "gamma": 0.2,
+ "lam": 0.5,
+ "delta_s": 0.09,
+ "tau_ss": 1.1572,
+ "rho": 4.0,
+ "w": 0.0,
+ "source": "/out/offline/search/results.base.json"
+}

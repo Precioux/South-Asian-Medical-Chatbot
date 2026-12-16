@@ -1,0 +1,25 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# Secrets: never commit an API key
+.env
+.sealion_key
+
+# Logs (they hold the questions people asked)
+logs/
+
+# Made or downloaded again by run_mac.sh
+data/index_en.pkl
+data/quarantine_en.jsonl
+data/dense/
+data/phone_model/
+web/models/
+web/offline/
+web/vendor/
+/eval/

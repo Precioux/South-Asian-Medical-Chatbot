@@ -1,0 +1,3 @@
+# Step 2: neural search (BGE-M3 + bge-reranker-v2-m3). CPU, Apple GPU (mps) or CUDA.
+torch>=2.2
+sentence-transformers>=3.0
