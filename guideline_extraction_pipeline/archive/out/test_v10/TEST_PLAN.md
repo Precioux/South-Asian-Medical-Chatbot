@@ -18,5 +18,5 @@ S4 removed ids recorded in id_map_v8; all other old ids kept; new ids unique; on
 S5 README wording: check every number and claim in out/handoff_part2/README.md against the files; flag anything wrong, understated or unclear. Every image_path exists and opens; MANIFEST sizes and sha256.
 S6 rebuild: run uncapped.py only if it writes inside the allowed folder (it writes out/chunk_v8_work/uncapped.json: do not run it); run make_v8.py with out/test_v10/repro/ as output and cmp the three files.
 
-Deliverable: write your own report to out/test_v10/REPORT.md (pass/fail table C1-C13 and S1-S6; every error with page and chunk id; what was not tested). The user asked for the tester to write this file itself.
+Deliverable: write your own report to out/test_v10/REPORT.md (pass/fail table C1-C13 and S1-S6; every error with page and chunk id; what was not tested).
 If the tool refuses to let you write it, do not work around the refusal: return the complete report as your final message and say that it was refused.
