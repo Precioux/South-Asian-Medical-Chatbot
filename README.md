@@ -16,7 +16,7 @@ It has two modes:
 ![How the parts fit together](out/figures/repo_overview.png)
 
 ```
-data/source.pdf  (not in git)
+data/source.pdf
    │
    ▼
 guideline_extraction_pipeline/        PDF → 1,215 chunks, each linked to its page and box; 39 errata
@@ -61,7 +61,7 @@ The machine-translation benchmarks are listed under [Experiments](#experiments).
 | `jobs/` | GPU job scripts for the cluster (runai) | |
 | `config.yaml` | Every setting, plus machine-specific paths under `env:` | [Setup](#setup) |
 | `out/` | Results and reports; `out/figures/` holds figures that used to sit in the repo root | |
-| `data/` | Only `medical_glossary.json` is in git; see [Data that is not in the repo](#data-that-is-not-in-the-repo) | |
+| `data/` | `source.pdf` (the guideline) and `medical_glossary.json` are in git; see [Data that is not in the repo](#data-that-is-not-in-the-repo) | |
 
 ## Setup
 
@@ -127,7 +127,6 @@ for phones).
 
 | File | Needed for | Notes |
 |---|---|---|
-| `data/source.pdf` | Rebuilding the guideline chunks | The guideline PDF: 474 pages, about 31 MB. Ask the project team. |
 | `data/Cambodia_Medicine_AI_Validation_Questions_EN_KM_v1.xlsx` | Offline phase `validate-search` only | The 20 expert test questions and their answer key. Kept private as a test set, and its outputs (`out/offline/validation/`) are not committed either. |
 | `data/flores200/`, `data/khmer-medical-qa/`, raw glossary PDFs | Translation and retrieval notebooks | Third-party datasets |
 
@@ -283,7 +282,7 @@ sections.
 
 Follow [guideline_extraction_pipeline/README.md](guideline_extraction_pipeline/README.md). In short:
 
-- Put the PDF at `data/source.pdf`, use the `senv` environment, and set `BGE_M3_DIR` to a `BAAI/bge-m3` snapshot
+- The PDF is at `data/source.pdf`. Use the `senv` environment, and set `BGE_M3_DIR` to a `BAAI/bge-m3` snapshot
   folder that holds `tokenizer.json` (only the chunk steps need it).
 - Run every script from `guideline_extraction_pipeline/`, in the order of its section 3.
 - The GPU, OCR and Claude outputs that the steps read are committed, so no GPU is needed.

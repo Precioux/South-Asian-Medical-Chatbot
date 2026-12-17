@@ -37,7 +37,7 @@ The layout follows the code: the scripts use fixed relative paths, so files were
 
 | Item | Where | Notes |
 |---|---|---|
-| Source PDF | `../data/source.pdf` | **Not in the repository** (see the root README, "Data that is not in the repo"). 474 pages, about 31 MB, text layer on 469 pages. Every step that reads the PDF needs it. |
+| Source PDF | `../data/source.pdf` | In the repository. 474 pages, about 31 MB, text layer on 469 pages. Every step that reads the PDF needs it. |
 | Python environment `senv` | conda | Python 3.10.18, PyMuPDF 1.28.2, Pillow 12.1.0, transformers 4.50.0, torch 2.8.0. Pin PyMuPDF: word boxes and glyph decoding depend on its version. |
 | BGE-M3 tokenizer | `BGE_M3_DIR` environment variable | Folder of the `BAAI/bge-m3` snapshot that holds `tokenizer.json` (snapshot `5617a9f6…`). Only the chunk steps need it, to count tokens. |
 | Docling 2.156.0 | GPU job | Only to re-create `out/docling_raw.json`, which is already committed. |
@@ -115,8 +115,6 @@ cmp /tmp/rebuild/tables_v7.jsonl     out/tables_v7.jsonl
 Checked on 2026-12-13 on a fresh clone without the PDF:
 - `apply11.py` rebuilt `map_filled_v6`, `tables_v7` and `excluded_v2` byte-identically.
 - `build_handoff.py` rebuilt `out/handoff_part2/` byte-identically (177 files).
-
-Steps that open the PDF stop with `no such file: '../data/source.pdf'` until the PDF is in place.
 
 ## 5. Tests and accuracy sample
 

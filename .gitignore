@@ -4,6 +4,7 @@ pages/
 # source PDF, FLORES-200, Khmer medical QA parquet, raw glossary PDFs (third-party data, 200 MB)
 data/*
 !data/medical_glossary.json
+!data/source.pdf
 # Docling raw JSON (16 MB)
 ocr/output.json
 # bulky generated outputs
