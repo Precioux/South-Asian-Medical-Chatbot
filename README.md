@@ -26,9 +26,6 @@ offline/                              (GPU) translate chunks → question bank �
 app/scripts/build_data.py             → app/data/corpus/
    ▼
 app/                                  web app + API: online chat and offline phone search (run_mac.sh)
-
-run_pipeline.py + pipeline/           the first extraction pipeline (NLLB, 1,626 chunks); superseded for the app,
-                                      still read by the translation experiments in scripts/
 ```
 
 Every arrow's output is committed, so you can start at any step without rerunning the ones before it.
@@ -38,7 +35,7 @@ Every arrow's output is committed, so you can start at any step without rerunnin
 | What | Result | Full report |
 |---|---|---|
 | Guideline chunks | 1,215 chunks (779 text, 259 table, 177 figure); 39 places where the printed guideline itself looks wrong | `guideline_extraction_pipeline/out/handoff_part2/README.md` |
-| Chunk accuracy | 7 of 100 sampled chunks wrong (7.0%, 95% CI 3.4–13.7%); two blind model passes, on chunks v3 | `guideline_extraction_pipeline/out/accuracy_sample_v3/score_output.txt` |
+| Chunk accuracy | 7 of 100 sampled chunks wrong (unweighted); weighted to the whole chunk set, 3.3% with an error (95% CI 1.1–5.4%) and 0.5% with a critical error; two blind model passes, on chunks v3 | `guideline_extraction_pipeline/out/accuracy_sample_v3/score_output.txt`, `guideline_extraction_pipeline/archive/WORKLOG.md` (weighted critical rate) |
 | Chunks used by the offline mode and the app | 1,022 (figures, image-only tables and front matter dropped) | `out/phase2/chunks_256.jsonl` |
 | Chunk translation (Gemma-SEA-LION-v4-27B-IT) | pass every rule check: Khmer 94.8%, Lao 96.7%, Vietnamese 97.1%; 117 chunk-language pairs listed for native review | `out/offline/translate/report.md` |
 | Translation audit (30% sample) | chunk back-translation chrF++: km 70.5, lo 72.3, vi 75.4; COMET 0.860, 0.863, 0.859 | `out/offline/audit/report.md` |
@@ -47,7 +44,6 @@ Every arrow's output is committed, so you can start at any step without rerunnin
 | Offline search, held-out questions (even sections) | right section among 3 and right answer among 3 questions, in-bank questions: en 0.973, km 0.962, lo 0.959, vi 0.972 (fine-tuned model inside the section); 0.944, 0.926, 0.927, 0.945 with base BGE-M3 only, which is what the app ships | `out/offline/search/report.md` |
 | Same, questions reworded by NLLB | en 0.882, km 0.768, lo 0.834, vi 0.907 (fine-tuned) | `out/offline/search/report.md` |
 | Off-topic gate (English) | rejects 0.6% of in-scope questions and 54% of 57 real out-of-scope questions | `out/offline/search/flow.md`, `offtopic.md` |
-| First pipeline | all 6,362 numbers and 245 symbols of the PDF text layer kept; 1,626 chunks (256 tokens) / 905 (512) | `out/pipeline/pipeline_report.md` |
 
 The machine-translation benchmarks are listed under [Experiments](#experiments).
 
@@ -58,7 +54,7 @@ The machine-translation benchmarks are listed under [Experiments](#experiments).
 | `guideline_extraction_pipeline/` | Current PDF extraction: layout, text, tables, figures, chunks, errata, tests | [its README](guideline_extraction_pipeline/README.md), `archive/WORKLOG.md` |
 | `offline/` | Translation, question bank, search, and their checks | [its README](offline/README.md), [extra-experiments](offline/extra-experiments/README.md) |
 | `app/` | The web app and API (Starlette + uvicorn; plain JavaScript front end, installable on phones) | the header of `app/run_mac.sh`, `app/web/DESIGN.md` |
-| `run_pipeline.py`, `pipeline/`, `build_unified.py`, `verify_output.py`, `merge_sources.py` | First extraction pipeline | [pipeline/README.md](pipeline/README.md) |
+| `run_pipeline.py`, `pipeline/`, `build_unified.py`, `verify_output.py`, `merge_sources.py` | Legacy code, not part of the system | |
 | `scripts/`, `notebooks/`, `mt_safety_test.py` | Translation and retrieval experiments | [Experiments](#experiments) |
 | `jobs/` | GPU job scripts for the cluster (runai) | |
 | `config.yaml` | Every setting, plus machine-specific paths under `env:` | [Setup](#setup) |
@@ -75,7 +71,6 @@ What you need depends on what you run:
 | [Run the app](#2-run-the-app) | Python 3.10+; a Mac (Apple silicon) for the built-in chat model, or any machine with an OpenAI-compatible model server |
 | [Rerun the offline mode](#3-rerun-the-offline-mode-gpu) | one 80 GB GPU (A100-80GB was used), three Python envs, the models below |
 | [Rebuild the guideline chunks](#4-rebuild-the-guideline-chunks) | the source PDF, the `senv` env, a BGE-M3 tokenizer |
-| [Rerun the first pipeline](#5-rerun-the-first-pipeline) | the source PDF and other cluster-only inputs, the `senv` env, a GPU for stage 1 |
 
 ### Python environments
 
@@ -84,7 +79,7 @@ folder above the repo on the cluster, and that file was never committed. These a
 
 | Env (key in `config.yaml`) | Used for | Packages |
 |---|---|---|
-| `senv`, set as `env.python` | `run_pipeline.py`, `guideline_extraction_pipeline/`, `scripts/`, `notebooks/` | Python 3.10.18, PyMuPDF 1.28.2 (pin it: word boxes and glyph decoding depend on it), Pillow 12.1.0, transformers 4.50.0, torch 2.8.0, sacrebleu, PyYAML |
+| `senv`, set as `env.python` | `guideline_extraction_pipeline/`, `scripts/`, `notebooks/` | Python 3.10.18, PyMuPDF 1.28.2 (pin it: word boxes and glyph decoding depend on it), Pillow 12.1.0, transformers 4.50.0, torch 2.8.0, sacrebleu, PyYAML |
 | `env.offline_python` | offline steps marked `llm` | vLLM with the V1 engine's custom logits processors and `StructuredOutputsParams`, PyYAML. The exact version was not recorded. |
 | `env.emb_python` | offline steps marked `emb` | sentence-transformers, torch, scikit-learn, numpy, transformers, PyYAML. Versions not recorded. |
 | `env.comet_python` | `offline/checkers/audit_comet.py` only | unbabel-comet (it pins its own torch). Leave the key empty to skip this step. |
@@ -98,11 +93,10 @@ The `env:` section holds machine-specific paths and has no defaults: anything th
 
 | Key | Used by |
 |---|---|
-| `hf_home` | Hugging Face cache for the first pipeline, and for `bge-reranker-v2-m3` in `offline/` |
+| `hf_home` | Hugging Face cache for `bge-reranker-v2-m3` in `offline/` and for the MT experiments |
 | `hf_shared_cache` | Hugging Face cache for `bge-m3`, `nllb-200-3.3B` and COMET in `offline/` (can be the same folder as `hf_home`) |
-| `models_dir` | Local model folders: `Gemma-SEA-LION-v4-27B-IT`, `Llama-3.1-8B-Instruct` (offline), `Qwen3-VL-8B-Instruct`, `qwen2-vl-72b` (old extraction scripts) |
+| `models_dir` | Local model folders: `Gemma-SEA-LION-v4-27B-IT`, `Llama-3.1-8B-Instruct` (offline), `Qwen3-VL-8B-Instruct` |
 | `python`, `offline_python`, `emb_python`, `comet_python` | The environments above |
-| `tesseract`, `docling_pythonpath`, `mmore_pythonpath` | Old extraction scripts and jobs |
 | `submit_script`, `container_project_dir`, `runai_*` | GPU jobs on the runai cluster |
 
 Values containing `__USERNAME__` are placeholders. Replace them with your own paths.
@@ -117,7 +111,7 @@ huggingface-cli download BAAI/bge-m3
 huggingface-cli download facebook/nllb-200-3.3B
 huggingface-cli download Unbabel/wmt22-comet-da
 huggingface-cli download xlm-roberta-large
-export HF_HOME=<env.hf_home>                  # reranker; NLLB-1.3B for the first pipeline and MT tests
+export HF_HOME=<env.hf_home>                  # reranker; NLLB-1.3B for the MT tests
 huggingface-cli download BAAI/bge-reranker-v2-m3
 huggingface-cli download facebook/nllb-200-1.3B
 huggingface-cli download aisingapore/Gemma-SEA-LION-v4-27B-IT --local-dir <env.models_dir>/Gemma-SEA-LION-v4-27B-IT
@@ -131,13 +125,9 @@ for phones).
 
 | File | Needed for | Notes |
 |---|---|---|
-| `data/source.pdf` | Rebuilding chunks (both extraction pipelines) | The guideline PDF: 474 pages, about 31 MB. Ask the project team. |
+| `data/source.pdf` | Rebuilding the guideline chunks | The guideline PDF: 474 pages, about 31 MB. Ask the project team. |
 | `data/Cambodia_Medicine_AI_Validation_Questions_EN_KM_v1.xlsx` | Offline phase `validate-search` only | The 20 expert test questions and their answer key. Kept private as a test set, and its outputs (`out/offline/validation/`) are not committed either. |
-| `pages/page_NNNN.png`, `ocr/output.json`, `out/mmore/mmore_output.json`, `out/chandra_pages.jsonl` | First pipeline, stages 2–5 | Page renders at 200 DPI and raw Docling, mmore and Chandra OCR outputs, made by the jobs in `jobs/`. They are on the cluster. |
 | `data/flores200/`, `data/khmer-medical-qa/`, raw glossary PDFs | Translation and retrieval notebooks | Third-party datasets |
-| Image crops (`out/images/`) and large pipeline outputs (`out/pipeline/stage2_extract/unified_output.jsonl`, `stage3_verify/`, `stage5_validate/chunks_preview.html`) | Nothing: they are regenerated | Too large for git; see `.gitignore` |
-
-The full list of frozen inputs the first pipeline reads is under `inputs:` in `config.yaml`.
 
 ## Reproduce
 
@@ -297,31 +287,6 @@ Follow [guideline_extraction_pipeline/README.md](guideline_extraction_pipeline/R
 - The GPU, OCR and Claude outputs that the steps read are committed, so no GPU is needed.
 - The builders never overwrite a committed file. Give them an output folder and compare, as in check 1b.
 
-### 5. Rerun the first pipeline
-
-See [pipeline/README.md](pipeline/README.md) for what each stage does. Fill in `env:` in `config.yaml`, then put the
-cluster-only inputs in place (see [Data that is not in the repo](#data-that-is-not-in-the-repo)):
-
-```bash
-python run_pipeline.py                            # all stages; stages already done are skipped
-python run_pipeline.py --from extract --force     # stages 2-5 even if done: CPU, about 1.5 minutes
-python run_pipeline.py --from chunk               # chunk + validate only
-python run_pipeline.py --to translate             # stage 1 only
-python run_pipeline.py --report                   # only rewrite out/pipeline/pipeline_report.md
-```
-
-Run it with the `senv` Python (`env.python`). Models are loaded offline from the Hugging Face cache in `env.hf_home`.
-Stage 1 (NLLB translation) refuses to run without CUDA, so no model code runs on the cluster's login node; stages
-2–5 are CPU-only and run on the login node. On the cluster, stage 1 runs as a runai job:
-
-```bash
-bash <env.submit_script> h200 pipeline-translate "<env.container_project_dir>/run_pipeline.py --to translate" 1 8
-runai logs pipeline-translate -f
-```
-
-Stage 3 stops if any of the 6,362 numbers or 245 symbols of the text layer is missing, and stage 5 stops if any
-check fails. `out/pipeline/pipeline_report.md` is rewritten after every run.
-
 ## Experiments
 
 These scripts and notebooks informed the model choices. They run in `senv`, most of them on a GPU. Scripts resolve
@@ -330,13 +295,12 @@ paths against the project root, and notebooks change to it in their first cell.
 | Script / notebook | What it tests | Results |
 |---|---|---|
 | `notebooks/nllb_full_benchmark.ipynb` | NLLB-200 600M vs 1.3B: FLORES-200 Khmer/Lao/Vietnamese → English, query and document translation for retrieval | `out/nllb_benchmark_results.json` |
-| `mt_safety_test.py` | English → Khmer/Lao/Vietnamese with NLLB-1.3B on 50 guideline chunks: numbers, negations, drug names, units, back-translation (`--variant fixed` adds the pre/post-processing the first pipeline uses) | `out/mt_safety/REPORT.md` |
+| `mt_safety_test.py` | English → Khmer/Lao/Vietnamese with NLLB-1.3B on 50 guideline chunks: numbers, negations, drug names, units, back-translation (`--variant fixed` adds the pre/post-processing the legacy code uses) | `out/mt_safety/REPORT.md` |
 | `scripts/build_glossary.py`, `glossary_mt.py`, `ocr_glossary.py`, `tess_glossary.py` | OCR of the MOH English–Lao medical glossary; NLLB with glossary terms and drug names protected by placeholders | `out/glossary_mt/`, `out/mt_safety/` |
 | `scripts/translation_agent.py` | NLLB-1.3B vs small LLMs as translation agents (Llama-2-7B, Llama-3.1-8B, Gemma-3-4B, Qwen3-VL-8B text-only, SEA-LION-v4-27B): BLEU, chrF++, COMET, numbers kept, loops, speed | `out/translation_agent_report.md`, `out/translation_agent_results.json`, `out/translation_agent_bleu.png` |
 | `scripts/reverse_translation.py` | English → Khmer/Lao/Vietnamese on 100 random chunks: NLLB-1.3B vs Qwen3-VL-8B vs SEA-LION-v4-27B; checks (numbers, negation, drugs, units, script, loops) and round-trip chrF++/COMET, with NLLB and SEA-LION as back-translators | `out/reverse_mt_report.md`, `out/reverse_mt_results.json`, `out/reverse_mt.png`, `out/reverse_mt/` (not in git) |
 | `notebooks/translation_results.ipynb` | All translation results in one place: the rows above (FLORES-200, MT safety, glossary, translation agents, reverse translation) plus a final NLLB vs Qwen3-VL-8B vs SEA-LION comparison in both directions. Reads saved results only, so it runs on a CPU (the cluster's login node). | `out/translation_final_comparison.png` |
 | `notebooks/crosslingual_*.ipynb` | Cross-lingual retrieval with BGE-M3 and other embedders: Khmer medical questions vs English answers | `out/xling_*` |
-| `scripts/fill_gaps.py`, `extract_pages.py`, `describe_images.py`, `merge_sources.py` | Earlier extraction steps: VLM gap filling, page and table extraction, Qwen3-VL figure descriptions, the mmore-based merge | `out/` |
 | `offline/extra-experiments/` | Search, gate, embedder and prompt variants that were tried and dropped | [its README](offline/extra-experiments/README.md) |
 
 ## Known issues
