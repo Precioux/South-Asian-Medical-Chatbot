@@ -1,6 +1,6 @@
-# Frontline
+# Frontline: Verifiable Answers from a Clinical Guideline, Online and Offline
 
-Frontline is a question-answering assistant for health workers in Southeast Asia, built on the Cambodian Ministry of Health **Clinical Practice
+A question-answering assistant for health workers in Southeast Asia, built on the Cambodian Ministry of Health **Clinical Practice
 Guidelines for Medicine, Part 1** (Emergency + Cardiology, 474-page PDF), in English, Khmer, Lao and Vietnamese.
 It has two modes:
 
