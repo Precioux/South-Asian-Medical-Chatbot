@@ -74,19 +74,6 @@ What you need depends on what you run:
 | [Rerun the offline mode](#3-rerun-the-offline-mode-gpu) | one 80 GB GPU (A100-80GB was used), three Python envs, the models below |
 | [Rebuild the guideline chunks](#4-rebuild-the-guideline-chunks) | the source PDF, the `senv` env, a BGE-M3 tokenizer |
 
-### Python environments
-
-There is no lock file for the research code in git. The `senv` conda env was described in `environment.yml`, one
-folder above the repo on the cluster, and that file was never committed. These are the versions that were recorded:
-
-| Env (key in `config.yaml`) | Used for | Packages |
-|---|---|---|
-| `senv`, set as `env.python` | `guideline_extraction_pipeline/`, `scripts/`, `notebooks/` | Python 3.10.18, PyMuPDF 1.28.2 (pin it: word boxes and glyph decoding depend on it), Pillow 12.1.0, transformers 4.50.0, torch 2.8.0, sacrebleu, PyYAML |
-| `env.offline_python` | offline steps marked `llm` | vLLM with the V1 engine's custom logits processors and `StructuredOutputsParams`, PyYAML. The exact version was not recorded. |
-| `env.emb_python` | offline steps marked `emb` | sentence-transformers, torch, scikit-learn, numpy, transformers, PyYAML. Versions not recorded. |
-| `env.comet_python` | `offline/checkers/audit_comet.py` only | unbabel-comet (it pins its own torch). Leave the key empty to skip this step. |
-| `app/.venv` | the app | created by `app/run_mac.sh` from `app/requirements*.txt` (last tested with Python 3.13.2) |
-
 ### `config.yaml` → `env:`
 
 The `env:` section holds machine-specific paths and has no defaults: anything that needs an empty key stops with
@@ -303,20 +290,6 @@ paths against the project root, and notebooks change to it in their first cell.
 | `notebooks/translation_results.ipynb` | All translation results in one place: the rows above (FLORES-200, MT safety, glossary, translation agents, reverse translation) plus a final NLLB vs Qwen3-VL-8B vs SEA-LION comparison in both directions. Reads saved results only, so it runs on a CPU (the cluster's login node). | `out/translation_final_comparison.png` |
 | `notebooks/crosslingual_*.ipynb` | Cross-lingual retrieval with BGE-M3 and other embedders: Khmer medical questions vs English answers | `out/xling_*` |
 | `offline/extra-experiments/` | Search, gate, embedder and prompt variants that were tried and dropped | [its README](offline/extra-experiments/README.md) |
-
-## Known issues
-
-- **`out/mt_safety/REPORT.md` and `out/mt_safety/report.md` are both tracked.** On macOS's default case-insensitive
-  disk they are the same file, so git always shows one of them as modified. Rename one of them to fix this.
-- **No script in the repo writes `out/offline/digits_report.md`** (the digit and decimal check of the translations).
-  Treat it as a record, not something you can rerun.
-- **Package versions of the GPU environments were not recorded** (vLLM, sentence-transformers, COMET). Numbers from
-  a rerun will be close to the committed ones, not identical.
-- **The expert validation (`validate-search`) cannot be rerun from the repo.** Its questions and answer key are a
-  private test set.
-- Job scripts and some paths in `guideline_extraction_pipeline/` contain cluster placeholders (`__STORAGE__`,
-  `__USERNAME__`, `__UID__`, `__GID__`, `__IMAGE__`). That folder was called `phase2/` while it was built, and its
-  job scripts, docstrings and work log still use that name.
 
 ## Limits
 
