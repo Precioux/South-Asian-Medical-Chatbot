@@ -1,6 +1,6 @@
-# South Asian Medical Chatbot
+# Frontline
 
-A question-answering assistant for health workers in Southeast Asia, built on the Cambodian Ministry of Health **Clinical Practice
+Frontline is a question-answering assistant for health workers in Southeast Asia, built on the Cambodian Ministry of Health **Clinical Practice
 Guidelines for Medicine, Part 1** (Emergency + Cardiology, 474-page PDF), in English, Khmer, Lao and Vietnamese.
 It has two modes:
 
