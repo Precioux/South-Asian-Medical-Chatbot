@@ -10,7 +10,8 @@ Reads (all produced and checked by the team's pipeline):
     out/offline/search/offtopic_gen.jsonl     2,255 synthetic out-of-scope questions (gate training)
     out/offline/search/nllb.json              NLLB round-trip wordings of the test queries (harder test)
     out/offline/search/results.base.json      the team's tuned search weights (base BGE-M3 + reranker)
-    phase2/out/guideline_errata_v5.csv        known errors printed in the guideline (chunks carry metadata.errata_ids)
+    guideline_extraction_pipeline/out/guideline_errata_v5.csv   known errors printed in the guideline (chunks carry
+                                              metadata.errata_ids; the folder was called phase2/ before)
 Writes data/corpus/ (served) and data/eval/ (tests only).
 """
 import argparse, collections, csv, json, os, re
@@ -32,8 +33,11 @@ def wj(p, rows):
 
 
 def load_errata(R):
-    p = os.path.join(R, "phase2/out/guideline_errata_v5.csv")
-    if not os.path.exists(p):
+    # the folder was called phase2/ before it was renamed guideline_extraction_pipeline/
+    p = next((q for q in (os.path.join(R, d, "out/guideline_errata_v5.csv")
+                          for d in ("guideline_extraction_pipeline", "phase2")) if os.path.exists(q)), None)
+    if p is None:
+        print("!! guideline_errata_v5.csv not found: chunks get no errata ids")
         return {}
     rows = list(csv.DictReader(open(p, encoding="utf-8")))
     return {f"E{i:02d}": {"printed_page": r.get("printed_page"), "where": r.get("table_or_text"),

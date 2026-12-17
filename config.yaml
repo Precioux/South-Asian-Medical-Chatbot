@@ -12,6 +12,8 @@ env:
   mmore_pythonpath:        # PYTHONPATH with mmore installed (jobs/run_mmore.sh)
   offline_python: /scratch/__USERNAME__/miniconda3/envs/medbot/bin/python   # vLLM env for offline/ (translation, Q&A)
   emb_python: /scratch/__USERNAME__/miniconda3/envs/emb/bin/python        # sentence-transformers env for offline/ search + BGE-M3 checks
+  comet_python:            # unbabel-comet env for offline/checkers/audit_comet.py (left empty: that step is skipped)
+  hf_shared_cache:         # Hugging Face cache with BAAI/bge-m3, facebook/nllb-200-3.3B, Unbabel/wmt22-comet-da (offline/)
   # GPU jobs (runai)
   submit_script:           # login-node wrapper, called as: <submit_script> <node-pool> <job> "<script + args>" <gpus> <cpus>
   container_project_dir:   # this repo as seen inside the container (absolute)
