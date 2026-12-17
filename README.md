@@ -1,6 +1,6 @@
 # South Asian Medical Chatbot
 
-A question-answering assistant for health workers, built on the Cambodian Ministry of Health **Clinical Practice
+A question-answering assistant for health workers in Southeast Asia, built on the Cambodian Ministry of Health **Clinical Practice
 Guidelines for Medicine, Part 1** (Emergency + Cardiology, 474-page PDF), in English, Khmer, Lao and Vietnamese.
 It has two modes:
 
@@ -12,6 +12,8 @@ It has two modes:
 **No clinician has reviewed any of this content.** Every check is automatic or done by a model.
 
 ## How the parts fit together
+
+![How the parts fit together](out/figures/repo_overview.png)
 
 ```
 data/source.pdf  (not in git)
@@ -35,7 +37,7 @@ Every arrow's output is committed, so you can start at any step without rerunnin
 | What | Result | Full report |
 |---|---|---|
 | Guideline chunks | 1,215 chunks (779 text, 259 table, 177 figure); 39 places where the printed guideline itself looks wrong | `guideline_extraction_pipeline/out/handoff_part2/README.md` |
-| Chunk accuracy | 7 of 100 sampled chunks wrong (unweighted); weighted to the whole chunk set, 3.3% with an error (95% CI 1.1–5.4%) and 0.5% with a critical error; two blind model passes, on chunks v3 | `guideline_extraction_pipeline/out/accuracy_sample_v3/score_output.txt`, `guideline_extraction_pipeline/archive/WORKLOG.md` (weighted critical rate) |
+| Chunk accuracy | 7 of 100 sampled chunks wrong (unweighted); weighted to the whole chunk set, 3.3% with an error (95% CI 1.1–5.4%) and 0.5% with a critical error; two blind model passes, on chunks v3 | `guideline_extraction_pipeline/out/accuracy_sample_v3/score_output.txt` |
 | Chunks used by the offline mode and the app | 1,022 (figures, image-only tables and front matter dropped) | `out/phase2/chunks_256.jsonl` |
 | Chunk translation (Gemma-SEA-LION-v4-27B-IT) | pass every rule check: Khmer 94.8%, Lao 96.7%, Vietnamese 97.1%; 117 chunk-language pairs listed for native review | `out/offline/translate/report.md` |
 | Translation audit (30% sample) | chunk back-translation chrF++: km 70.5, lo 72.3, vi 75.4; COMET 0.860, 0.863, 0.859 | `out/offline/audit/report.md` |
@@ -51,10 +53,10 @@ The machine-translation benchmarks are listed under [Experiments](#experiments).
 
 | Path | What it is | More detail |
 |---|---|---|
-| `guideline_extraction_pipeline/` | Current PDF extraction: layout, text, tables, figures, chunks, errata, tests | [its README](guideline_extraction_pipeline/README.md), `archive/WORKLOG.md` |
+| `guideline_extraction_pipeline/` | Current PDF extraction: layout, text, tables, figures, chunks, errata, tests | [its README](guideline_extraction_pipeline/README.md) |
 | `offline/` | Translation, question bank, search, and their checks | [its README](offline/README.md), [extra-experiments](offline/extra-experiments/README.md) |
 | `app/` | The web app and API (Starlette + uvicorn; plain JavaScript front end, installable on phones) | the header of `app/run_mac.sh`, `app/web/DESIGN.md` |
-| `run_pipeline.py`, `pipeline/`, `build_unified.py`, `verify_output.py`, `merge_sources.py` | Legacy code, not part of the system | |
+| `run_pipeline.py`, `pipeline/`, `build_unified.py`, `verify_output.py`, `merge_sources.py` | Legacy code, not part of the system, except `pipeline/common.py`, which every part uses to read `config.yaml` | |
 | `scripts/`, `notebooks/`, `mt_safety_test.py` | Translation and retrieval experiments | [Experiments](#experiments) |
 | `jobs/` | GPU job scripts for the cluster (runai) | |
 | `config.yaml` | Every setting, plus machine-specific paths under `env:` | [Setup](#setup) |
